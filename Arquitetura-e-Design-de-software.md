@@ -11,12 +11,22 @@
 - Orientada a Serviços (SOA)
 - Microsserviços
 - Orientada a Eventos
-- Nuvem
 - CQRS (Command Query Responsibility Segregation)
+- Nuvem
 
 ## DESIGN DE SOFTWARE
+### Princípios de Design
+- DRY (Don't Repeat Yourself)
+- KISS (Keep It Simple, Stupid)
+- YAGNI (You Ain't Gonna Need It)
+- SOLID  
+  Single Responsability  
+  Open/Closed  
+  Liskov Substitution  
+  Interface Segregation  
+  Dependency Invertion  
 
-### Padrões GoF
+### Padrões GoF de Design
 São 23 padrões de solução para problemas recorrentes no design **orientado a objetos**.
 #### Padrões criacionais
 - Singleton
@@ -45,7 +55,7 @@ São 23 padrões de solução para problemas recorrentes no design **orientado a
 - Template Method
 - Visitor
 
-### Padrões GRASP
+### Padrões GRASP de Design
 São princípios/padrões para a atribuição de **responsabilidades** em uma aplicação **orientada a objetos**.
 - Information Expert
 - Creator
