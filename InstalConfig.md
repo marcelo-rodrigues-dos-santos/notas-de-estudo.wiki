@@ -2,6 +2,8 @@
 
 ## MAVEN e GIT
 
+O Apache **Maven** é uma ferramenta para o **gerenciamento de dependências** de projetos de software, especialmente com o Java, tendo como características a automatização da build, a padronização dos projetos e a integração com outras ferramentas. Para tal, ele faz uso de um arquivo pom.xml. O **git** é um sistema para **controle de versionamento**, sendo caracterizado por colaboração, backup e ramificações dos projetos.
+
 **1. Instalação e versão**
 
 - Atualização dos pacotes:  
