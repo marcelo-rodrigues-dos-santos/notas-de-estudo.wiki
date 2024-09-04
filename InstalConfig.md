@@ -6,10 +6,6 @@ O Apache **Maven** é uma ferramenta para o **gerenciamento de dependências** d
 
 **1. Instalação e versão**
 
-- Atualização dos pacotes:  
-  ```
-  $ sudo apt-get update
-  ```
 - Instalação e versão do Maven:
   ```
   $ sudo apt-get -y install maven
