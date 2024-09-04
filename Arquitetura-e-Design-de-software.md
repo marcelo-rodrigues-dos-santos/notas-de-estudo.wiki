@@ -28,32 +28,19 @@
 
 ### Padrões GoF de Design
 São 23 padrões de solução para problemas recorrentes no design **orientado a objetos**.
-#### Padrões criacionais
-- Singleton
-- Prototype
-- Builder
-- Abstract Factory
-- Factory Method
-#### Padrões estruturais
-- Adapter
-- Bridge
-- Composite
-- Decorator
-- Facade
-- Flyweight
-- Proxy
-#### Padrões comportamentais
-- Chain of Responsability
-- Command
-- Interpreter
-- Interator
-- Mediator
-- Memento
-- Observer
-- State
-- Strategy
-- Template Method
-- Visitor
+| Padrões criacionais | Padrões estruturais | Padrões comportamentais
+| --- | --- | --- |
+| Singleton | Adapter | Chain of Responsability |
+| Prototype | Bridge | Command |
+| Builder | Composite | Interpreter |
+| Abstract Factory | Decorator | Interator |
+| Factory Method | Facade | Mediator |
+| | Flyweight | Memento | 
+| | Proxy | Observer | 
+| | | State | 
+| | | Strategy | 
+| | | Template Method | 
+| | | Visitor | 
 
 ### Padrões GRASP de Design
 São princípios/padrões para a atribuição de **responsabilidades** em uma aplicação **orientada a objetos**.
