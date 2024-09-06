@@ -21,14 +21,19 @@ $ gcc --version
 
 - Instalação do Java:
 ```
+$ sudo apt install openjdk-11-jdk
 $ java --version
+$ javac --version
 ```
 - Configuração da variável de ambiente:
 ```
 $ sudo nano ~/.bashrc
 $ export JAVA_HOME=/usr/lib/jvm/"versão_do_java"
 $ echo $JAVA_HOME
-$ sudo update-alternatives --config java (comando para gerenciar/trocar a versão padrão do Java)
+```
+- Gerenciamento/troca da versão padrão do Java:
+```
+$ sudo update-alternatives --config java
 ```
 
 ## MAVEN
