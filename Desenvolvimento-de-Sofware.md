@@ -1,18 +1,41 @@
 # INSTALAÇÕES E CONFIGURAÇÕES
 
-## MAVEN e GIT
+## GIT
+O **git** é um sistema para **controle de versionamento**, sendo caracterizado por colaboração, backup e ramificações dos projetos.
 
-O Apache **Maven** é uma ferramenta para o **gerenciamento de dependências** de projetos de software, especialmente com o Java, tendo como características a automatização da build, importação de bibliotecas, padronização de projetos e integração com outras ferramentas. Para tal, ele faz uso de um arquivo pom.xml. O **git** é um sistema para **controle de versionamento**, sendo caracterizado por colaboração, backup e ramificações dos projetos.
-
-**1. Instalação e versão**
-
-- Instalação e versão do Maven:
-  ```
-  $ sudo apt-get -y install maven
-  $ mvn --version
-  ```
-- Instalação e versão do Git:
+- Instalação do Git:
   ```
   $ sudo apt-get install git
   $ git --version
+  ```
+
+## GCC
+
+- Instalação do GCC:
+```
+$ sudo apt-get install build-essential
+$ gcc --version
+```
+
+## JAVA
+
+- Instalação do Java:
+```
+$ java --version
+```
+- Configuração da variável de ambiente:
+```
+$ sudo nano ~/.bashrc
+$ export JAVA_HOME=/usr/lib/jvm/"versão_do_java"
+$ echo $JAVA_HOME
+$ sudo update-alternatives --config java (comando para gerenciar/trocar a versão padrão do Java)
+```
+
+## MAVEN
+O Apache **Maven** é uma ferramenta para o **gerenciamento de dependências** de projetos de software, especialmente com o Java, tendo como características a automatização da build, importação de bibliotecas, padronização de projetos e integração com outras ferramentas. Para tal, ele faz uso de um arquivo pom.xml.
+
+- Instalação do Maven:
+  ```
+  $ sudo apt-get -y install maven
+  $ mvn --version
   ```
