@@ -21,14 +21,15 @@ $ gcc --version
 
 - Instalação do Java:
 ```
-$ sudo apt install openjdk-11-jdk
+$ sudo apt install default-jre
+$ sudo apt install default-jdk
 $ java --version
 $ javac --version
 ```
 - Configuração da variável de ambiente:
 ```
 $ sudo nano ~/.bashrc
-$ export JAVA_HOME=/usr/lib/jvm/"versão_do_java"
+$ export JAVA_HOME=/diretório/do/jdk
 $ echo $JAVA_HOME
 ```
 - Gerenciamento/troca da versão padrão do Java:
