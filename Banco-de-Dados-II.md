@@ -25,3 +25,5 @@ Tipos de esquema:
 ## Machine Learning
 
 # BUSINESS INTELLIGENCE (BI)
+
+Conjunto de estratégias, processos e tecnologias para coleta, armazenamento, processamento, análise e **visualização** de grandes volumes de dados para extrair informação útil seguida de **tomada de decisão**.
