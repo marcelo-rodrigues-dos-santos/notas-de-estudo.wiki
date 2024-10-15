@@ -38,7 +38,7 @@ Métricas:
 
 **OLAP** (*Online Analytical Processing*) é o nome dado à **técnica de análise** dos dados que são armazenados em **data warehouses** sendo capazes de gerar **relatórios** para a tomada de decisões
 
-Operações em ferramentas OLAP:
+Operações em ferramentas OLAP:  
 1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)  
 2 - **drill-down**: aumenta o nível de detalhe (diminui a granularidade)  
 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério  
