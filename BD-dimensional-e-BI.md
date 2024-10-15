@@ -80,4 +80,4 @@ Arquiteturas de OLAP:
 
 ### Data Mining
 
-![Data warehousing](datawarehousing.png)  
+![Data warehousing](/documentation/datawarehousing.png)  
