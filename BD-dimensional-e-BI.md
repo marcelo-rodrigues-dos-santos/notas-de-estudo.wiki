@@ -50,9 +50,9 @@ Operações em ferramentas OLAP:
 
 Arquiteturas de OLAP:  
 
-- MOLAP: Arquitetura clássica, com modelos multidimensionais. Requer pré-processamento  
-- ROLAP: Trabalha com modelos relacionais. Não requer pré-processamento  
-- HOLAP: Arquitetura híbrida  
+- **MOLAP**: Arquitetura clássica, com modelos multidimensionais. Requer pré-processamento  
+- **ROLAP**: Trabalha com modelos relacionais. Não requer pré-processamento  
+- **HOLAP**: Arquitetura híbrida  
 
 ### Data Mining
 ### Machine Learning
