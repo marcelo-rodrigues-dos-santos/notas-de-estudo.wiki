@@ -48,5 +48,11 @@ Operações em ferramentas OLAP:
 6 - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão  
 7 - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão  
 
+Arquiteturas de OLAP:  
+
+- MOLAP: Arquitetura clássica, com modelos multidimensionais. Requer pré-processamento  
+- ROLAP: Trabalha com modelos relacionais. Não requer pré-processamento  
+- HOLAP: Arquitetura híbrida  
+
 ### Data Mining
 ### Machine Learning
