@@ -10,20 +10,6 @@ Tipos de esquema:
 - **Esquema estrela**: uma tabela fato no centro e uma tabela para cada dimensão (sem estar normalizada)
 - **Esquem floco de neve**: uma tabela fato no centro e múltiplas tabelas dimensão
 
-# ARMAZENAMENTO DE DADOS
-
-## Data Lake
-## Data Mart
-## Big Data
-## Data Warehouse
-
-# PROCESSAMENTO DE DADOS
-
-## ETL
-## OLAP
-## Data Mining
-## Machine Learning
-
 # BUSINESS INTELLIGENCE (BI)
 
 Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**
@@ -37,3 +23,17 @@ Tecnologias:
 
 Métricas:
 - **KPI** (*Key Performance Indicator*): indicador para avaliar e monitorar o desempenho dos objetivos estratégicos da organização
+
+# ARMAZENAMENTO DE DADOS
+
+## Data Warehouse
+## Big Data
+## Data Lake
+## Data Mart
+
+# PROCESSAMENTO DE DADOS
+
+## ETL
+## OLAP
+## Data Mining
+## Machine Learning
