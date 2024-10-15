@@ -45,8 +45,8 @@ Operações em ferramentas OLAP:
 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério  
 4 - **Slice**: parecida com a operação de dice, mas permite que selecione uma única dimensão  
 5 - **Pivot**: rotaciona a visão das dimensões  
-6 - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão
-7 - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão
+6 - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão  
+7 - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão  
 
 ### Data Mining
 ### Machine Learning
