@@ -28,7 +28,7 @@ Métricas:
 
 ### Data Warehouse
 
-**Data Warehouse** (DW) é um grande repositório de dados (multidimensionais), **não volátil** e **histórico**  
+**Data Warehouse** (DW) é um **grande repositório de dados** (multidimensionais), **não volátil** e **histórico**  
 
 Características:  
 
