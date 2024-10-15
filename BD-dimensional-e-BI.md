@@ -27,9 +27,22 @@ Métricas:
 ## ARMAZENAMENTO DE DADOS
 
 ### Data Warehouse
-### Big Data
-### Data Lake
+
+**Data Warehouse** é um grande repositório de dados (multidimensionais), **não volátil* e **histórico**  
+
+Características:  
+
+- Orientado a assunto  
+- Integrado  
+- Variante no tempo  
+- Não volátil  
+
 ### Data Mart
+
+**Data Mart** é um subconjunto de dados de um data warehouse, isto é, um repositório de dados especializado em uma determinada área ou departamento do negócio  
+
+### Data Lake
+### Big Data
 
 ## PROCESSAMENTO DE DADOS
 
