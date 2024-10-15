@@ -79,4 +79,5 @@ Arquiteturas de OLAP:
 - **HOLAP**: Arquitetura híbrida  
 
 ### Data Mining
-### Machine Learning
+
+![Data warehousing](datawarehousing.png)  
