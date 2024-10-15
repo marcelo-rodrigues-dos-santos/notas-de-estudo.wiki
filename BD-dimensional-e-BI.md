@@ -28,7 +28,7 @@ Métricas:
 
 ### Data Warehouse
 
-**Data Warehouse** é um grande repositório de dados (multidimensionais), **não volátil** e **histórico**  
+**Data Warehouse** (DW) é um grande repositório de dados (multidimensionais), **não volátil** e **histórico**  
 
 Características:  
 
@@ -39,7 +39,7 @@ Características:
 
 ### Data Mart
 
-**Data Mart** é um subconjunto de dados de um data warehouse, isto é, um repositório de dados especializado em uma determinada área ou departamento do negócio  
+**Data Mart** (DM) é um subconjunto de dados de um data warehouse, isto é, um repositório de dados especializado em uma determinada área ou departamento do negócio  
 
 ### Data Lake
 ### Big Data
@@ -47,6 +47,17 @@ Características:
 ## PROCESSAMENTO DE DADOS
 
 ### ETL
+
+**ETL** (*Extraction, Transform and Load*), é um procedimento realizado em dados provenientes de diferentes fontes (sistemas OLTP, usualmente) antes de serem carregados nos **Data Warehouses** e **Data Marts**  
+
+Fases:
+
+- **Extração**: dados extraídos de diversas fontes  
+- **Transformação**: limpeza, preparação e padronização dos dados  
+- **Carga**: dados carregados nos DWs w DMs  
+
+Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *data staging area*  
+
 ### OLAP
 
 **OLAP** (*Online Analytical Processing*) é o nome dado à **técnica de análise** dos dados que são armazenados em **data warehouses** sendo capazes de gerar **relatórios** para a tomada de decisões
