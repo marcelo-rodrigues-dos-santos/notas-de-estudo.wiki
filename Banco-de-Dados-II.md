@@ -24,19 +24,19 @@ Tecnologias:
 Métricas:
 - **KPI** (*Key Performance Indicator*): indicador para avaliar e monitorar o desempenho dos objetivos estratégicos da organização
 
-# ARMAZENAMENTO DE DADOS
+## ARMAZENAMENTO DE DADOS
 
-## Data Warehouse
-## Big Data
-## Data Lake
-## Data Mart
+### Data Warehouse
+### Big Data
+### Data Lake
+### Data Mart
 
-# PROCESSAMENTO DE DADOS
+## PROCESSAMENTO DE DADOS
 
-## ETL
+### ETL
 ### OLAP
 
 **OLAP** (*Online Analytical Processing*) é o nome dado à **técnica de análise** dos dados que são armazenados em **data warehouses** e são capazes de gerar **relatórios**
 
-## Data Mining
-## Machine Learning
+### Data Mining
+### Machine Learning
