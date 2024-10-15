@@ -1,14 +1,14 @@
-![](datawarehousing.png)# BANCO DE DADOS DIMENSIONAL
+# BANCO DE DADOS DIMENSIONAL
 
 **Cubos de dados** (*hipercubos* ou *cubos OLAP*) são matrizes de dados multidimensionais
 
 Tipos de tabela:
-- **Tabelas fato**: armazenam **atributos quantitativos**
-- **Tabelas dimensão**: armazenam **atributos qualitativos**
+- **Tabelas Fato**: armazenam **atributos quantitativos**
+- **Tabelas Dimensão**: armazenam **atributos qualitativos**
 
 Tipos de esquema:
-- **Esquema estrela**: uma tabela fato no centro e uma tabela para cada dimensão (sem estar normalizada)
-- **Esquem floco de neve**: uma tabela fato no centro e múltiplas tabelas dimensão
+- **Esquema Estrela**: uma tabela fato no centro e uma tabela para cada dimensão (sem estar normalizada)
+- **Esquema Floco de Neve**: uma tabela fato no centro e múltiplas tabelas dimensão
 
 # BUSINESS INTELLIGENCE (BI)
 
