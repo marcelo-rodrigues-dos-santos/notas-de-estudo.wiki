@@ -1,9 +1,14 @@
 # BANCO DE DADOS DIMENSIONAL
 
-**Cubos de dados** são matrizes de dados multidimensionais.
-Na modelagem multidimensional temos dois tipos de tabelas:
-- Tabelas fato: armazenam **atributos quantitativos**.
-- Tabelas dimensão: armazenam **atributos qualitativos**.
+**Cubos de dados** são matrizes de dados multidimensionais
+
+Tipo de tabela:
+- **Tabelas fato**: armazenam **atributos quantitativos**
+- **Tabelas dimensão**: armazenam **atributos qualitativos**
+
+Tipos de esquema:
+- **Esquema estrela**: uma tabela fato no centro e uma tabela para cada dimensão (sem estar normalizada)
+- **Esquem floco de neve**: uma tabela fato no centro e múltiplas tabelas dimensão
 
 # ARMAZENAMENTO DE DADOS
 
