@@ -34,6 +34,9 @@ Métricas:
 # PROCESSAMENTO DE DADOS
 
 ## ETL
-## OLAP
+### OLAP
+
+**OLAP** (*Online Analytical Processing*) é o nome dado à **técnica de análise** dos dados que são armazenados em **data warehouses** e são capazes de gerar **relatórios**
+
 ## Data Mining
 ## Machine Learning
