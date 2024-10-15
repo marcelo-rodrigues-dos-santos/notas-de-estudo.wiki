@@ -1,6 +1,6 @@
 # BANCO DE DADOS DIMENSIONAL
 
-**Cubos de dados** são matrizes de dados multidimensionais
+**Cubos de dados** (hipercubos ou cubos OLAP) são matrizes de dados multidimensionais
 
 Tipo de tabela:
 - **Tabelas fato**: armazenam **atributos quantitativos**
