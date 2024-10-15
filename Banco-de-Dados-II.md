@@ -26,4 +26,4 @@ Tipos de esquema:
 
 # BUSINESS INTELLIGENCE (BI)
 
-Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento**, **análise** e **visualização** de grandes volumes de dados para extrair informação útil seguida de **tomada de decisão**.
+Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**.
