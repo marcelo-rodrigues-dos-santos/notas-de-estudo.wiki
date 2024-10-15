@@ -34,3 +34,6 @@ Tecnologias:
 - **Hadoop**: framework para processamento de grandes volumes de dados
 - **Spark**: plataforma de big data para processamento em tempo real
 - **Tableau**, **Power BI** e **Qlik**: ferramentas para visualização de dados e criação de dashboards e relatórios interativos
+
+Métricas:
+- **KPI** (*Key Performance Indicator*): indicador para avaliar e monitorar o desempenho dos objetivos estratégicos da organização
