@@ -26,4 +26,11 @@ Tipos de esquema:
 
 # BUSINESS INTELLIGENCE (BI)
 
-Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**.
+Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**
+
+Tecnologias:
+- **SQL**: linguagem para manipulação de dados em bancos de dados relacionais
+- **Python** e **R**: liguagens para análise de dados e machine learning
+- **Hadoop**: framework para processamento de grandes volumes de dados
+- **Spark**: plataforma de big data para processamento em tempo real
+- **Tableau**, **Power BI** e **Qlik**: ferramentas para visualização de dados e criação de dashboards e relatórios interativos
