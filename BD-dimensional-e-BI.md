@@ -1,4 +1,4 @@
-# BANCO DE DADOS DIMENSIONAL
+![](datawarehousing.png)# BANCO DE DADOS DIMENSIONAL
 
 **Cubos de dados** (*hipercubos* ou *cubos OLAP*) são matrizes de dados multidimensionais
 
