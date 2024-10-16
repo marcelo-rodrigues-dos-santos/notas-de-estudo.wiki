@@ -95,6 +95,6 @@ Passos do CRISP-DM:
 
 Principais tarefas de Data Mining:
 
-1 - **Associação**: buscam descobrir padrões de ocorrência entre diferentes elementos (X -> Y)  
+1 - **Associação**: buscam descobrir **padrões** de ocorrência entre diferentes elementos (X -> Y)  
 2 - **Classificação**: é a tarefa de gerar um modelo que descreve diferentes classes de dados, onde as classes são predefinidas. Como as classes são previamente conhecidas, essa tarefa também é chamada de **aprendizado supervisionado**  
 3 - **Agrupamento**: A ideia também é gerar um modelo que descreve diferentes classes de dados, mas sem conhecer previamente as classes. Justamente por isso, essa tarefa também é chamada de **aprendizado não supervisionado**  
