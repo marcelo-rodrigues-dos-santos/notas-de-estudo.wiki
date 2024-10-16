@@ -93,10 +93,10 @@ Passos do CRISP-DM:
 5 - Avaliação: "Quais técnicas escolhidas atingem melhor o objetivo?"  
 6 - Implantação: "Como transmitimos o resultado para os usuários?"  
 
-![](https://www.escoladnc.com.br/blog/wp-content/webp-express/webp-images/uploads/elementor/thumbs/crispdm-p904ejc31xk24fu841uw9hxggo2ltjfp340n7kmpo0.png.webp)
+![CRISP-DM](https://[www.escoladnc.com.br/blog/wp-content/webp-express/webp-images/uploads/elementor/thumbs/crispdm-p904ejc31xk24fu841uw9hxggo2ltjfp340n7kmpo0.png.webp](https://miro.medium.com/v2/resize:fit:640/format:webp/1*53doUb45VP7QPsmFLksfbA.png))
 
 Principais tarefas de Data Mining:
 
-1 - Associação: buscam descobrir padrões de ocorrência entre diferentes elementos (X -> Y)  
-2 - Classificação  
-3 - Agrupamento  
+1 - **Associação**: buscam descobrir padrões de ocorrência entre diferentes elementos (X -> Y)  
+2 - **Classificação**  
+3 - **Agrupamento**  
