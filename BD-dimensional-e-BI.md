@@ -93,4 +93,4 @@ Passos do CRISP-DM:
 5 - Avaliação: "Quais técnicas escolhidas atingem melhor o objetivo?"  
 6 - Implantação: "Como transmitimos o resultado para os usuários?"  
 
-![CRISP](https://github.com/documentation/CRISP-DM.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/CRISP-DM_Process_Diagram.png/800px-CRISP-DM_Process_Diagram.png)
