@@ -86,11 +86,11 @@ Arquiteturas de OLAP:
 
 Passos do CRISP-DM:  
 
-1 - Entendimento do negócio  
-2 - Entendimento dos dados  
-3 - Preparação dos dados  
-4 - Modelagem  
-5 - Avaliação  
-6 - Implantação  
+1 - Entendimento do negócio: "O que o negócio precisa?"  
+2 - Entendimento dos dados: "Quais dados nós temos/precisamos? Estão limpos e confiáveis?"  
+3 - Preparação dos dados: "Como organizamos os dados para a modelagem?"  
+4 - Modelagem: "Quais técnicas de modelagem devemos utilizar?"  
+5 - Avaliação: "Quais técnicas escolhidas atingem melhor o objetivo?"  
+6 - Implantação: "Como transmitimos o resultado para os usuários?"  
 
 
