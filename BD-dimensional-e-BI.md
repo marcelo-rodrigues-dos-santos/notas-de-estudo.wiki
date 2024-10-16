@@ -93,7 +93,7 @@ Passos do CRISP-DM:
 5 - Avaliação: "Quais técnicas escolhidas atingem melhor o objetivo?"  
 6 - Implantação: "Como transmitimos o resultado para os usuários?"  
 
-![](https://[www.escoladnc.com.br/blog/wp-content/webp-express/webp-images/uploads/elementor/thumbs/crispdm-p904ejc31xk24fu841uw9hxggo2ltjfp340n7kmpo0.png.webp](https://miro.medium.com/v2/resize:fit:640/format:webp/1*53doUb45VP7QPsmFLksfbA.png)
+![](https://www.researchgate.net/publication/375984655/figure/fig1/AS:11431281207436586@1701196519078/Figura-1-Ciclo-da-Metodologia-CRISP-DM.ppm)
 
 Principais tarefas de Data Mining:
 
