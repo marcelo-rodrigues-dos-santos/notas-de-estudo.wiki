@@ -80,4 +80,4 @@ Arquiteturas de OLAP:
 
 ### Data Mining
 
-
+**Data mining** (mineração de dados) é o processo de investigar uma **quantidade massiva** de dados em busca de **padrões**
