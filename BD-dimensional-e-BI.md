@@ -81,3 +81,16 @@ Arquiteturas de OLAP:
 ### Data Mining
 
 **Data mining** (mineração de dados) é o processo de investigar uma **quantidade massiva** de dados em busca de **padrões**
+
+**CRISP-DM** (Cross Industry Standard Process for Data Mining) é um modelo (metodologia/ciclo) de processo utilizado como guia em projetos de Data Mining  
+
+Passos do CRISP-DM:  
+
+1 - Entendimento do negócio  
+2 - Entendimento dos dados  
+3 - Preparação dos dados  
+4 - Modelagem  
+5 - Avaliação  
+6 - Implantação  
+
+
