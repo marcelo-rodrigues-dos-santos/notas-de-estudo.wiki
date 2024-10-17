@@ -44,6 +44,11 @@ Tecnologias:
 Métricas:
 - **KPI** (*Key Performance Indicator*): indicador para avaliar e monitorar o desempenho dos objetivos estratégicos da organização
 
+Camadas de informação de um **Dashboard**:  
+- Monitoramento (operacional)  
+- Análise (tático)  
+- Gerenciamento (estratégico)  
+
 ## ARMAZENAMENTO DE DADOS
 
 ### Data Warehouse
