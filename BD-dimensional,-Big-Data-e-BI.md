@@ -53,7 +53,7 @@ Camadas de informação de um **Dashboard**:
 
 ### Data Lake
 
-É um repositório centralizado projetado para armazenar grandes quantidades de dados estruturados, semiestruturados e não estruturados
+É um repositório centralizado projetado para armazenar, processar e proteger grandes quantidades de dados estruturados, semiestruturados e não estruturados
 
 ### Data Warehouse
 
