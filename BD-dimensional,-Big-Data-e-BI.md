@@ -37,7 +37,16 @@ Framework **Hadoop** e seus componentes:
 
 # BUSINESS INTELLIGENCE (BI)
 
-Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**
+Conjunto de estratégias, processos e tecnologias para, a partir de grandes volumes de dados, **coletar**, **armazenar**, **processar**, **analisar**, **visualizar** e **tomar decisões**
+
+Componentes de uma arquitetura de BI:  
+- Fonte de Dados (transacionais e externos)  
+- ETL
+- Data Warehouse
+- Camada de Metadados  
+- Ferramentas de análise OLAP  
+- Camada de apresentação (Dashboard)  
+- Gerenciamento  
 
 Métricas:
 - **KPI** (*Key Performance Indicator*): indicador para avaliar e monitorar o desempenho dos objetivos estratégicos da organização
