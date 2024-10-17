@@ -71,11 +71,9 @@ Características:
 
 Fases:
 
-- **Extração**: dados extraídos de diversas fontes  
-- teste  
--- teste 2  
-- **Transformação**: limpeza, preparação e padronização dos dados  
-- **Carga**: dados carregados nos DWs e DMs  
+- **Extração**: Identificação da fonte de dados, conexão à fonte de dados, extração dos dados, tratamento inicial dos dados  
+- **Transformação**: Limpeza de dados, padronização, formatação, conversão de tipos de dados, aplicação de regras de negócio, agregação dos dados  
+- **Carga**: Definição da estrutura de destino, mapeamento dos dados, carregamento incremental, validação do carregamento, monitoramento e log de carga  
 
 Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *data staging area*  
 
