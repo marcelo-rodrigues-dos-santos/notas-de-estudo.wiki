@@ -73,7 +73,7 @@ Fases:
 
 - **Extração**: dados extraídos de diversas fontes  
 - **Transformação**: limpeza, preparação e padronização dos dados  
-- **Carga**: dados carregados nos DWs w DMs  
+- **Carga**: dados carregados nos DWs e DMs  
 
 Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *data staging area*  
 
