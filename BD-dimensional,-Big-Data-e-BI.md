@@ -30,15 +30,17 @@ Tipos de análise:
 - **Análise Preditiva**: prever cenários futuros  
 - **Análise Prescritiva**: encontrar as consequências de um evento  
 
+Framework **Hadoop** e seus componentes:  
+- Hadoop HDFS (unidade de armazenamento)
+- Hadoop MapReduce (unidade de processamento)
+- Hadoop YARN (gerenciamento de recursos)
+
 # BUSINESS INTELLIGENCE (BI)
 
 Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**
 
-Tecnologias:
-- **SQL**: linguagem para manipulação de dados em bancos de dados relacionais
-- **Python** e **R**: liguagens para análise de dados e machine learning
-- **Hadoop**: framework para processamento de grandes volumes de dados
-- **Spark**: plataforma de big data para processamento em tempo real
+Tecnologias e frameworks:
+
 - **Tableau**, **Power BI** e **Qlik**: ferramentas para visualização de dados e criação de dashboards e relatórios interativos
 
 Métricas:
