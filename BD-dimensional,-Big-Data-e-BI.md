@@ -51,6 +51,10 @@ Camadas de informação de um **Dashboard**:
 
 ## ARMAZENAMENTO DE DADOS
 
+### Data Lake
+
+É um repositório centralizado projetado para armazenar grandes quantidades de dados estruturados, semiestruturados e não estruturados
+
 ### Data Warehouse
 
 **Data Warehouse** (DW) é um **grande repositório de dados** (multidimensionais), **não volátil** e **histórico**  
@@ -65,8 +69,6 @@ Características:
 ### Data Mart
 
 **Data Mart** (DM) é um subconjunto de dados de um data warehouse, isto é, um repositório de dados especializado em uma determinada área ou departamento do negócio  
-
-### Data Lake
 
 ## PROCESSAMENTO DE DADOS
 
