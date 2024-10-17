@@ -39,8 +39,6 @@ Framework **Hadoop** e seus componentes:
 
 Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**
 
-
-
 Métricas:
 - **KPI** (*Key Performance Indicator*): indicador para avaliar e monitorar o desempenho dos objetivos estratégicos da organização
 
