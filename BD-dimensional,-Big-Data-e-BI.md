@@ -39,9 +39,7 @@ Framework **Hadoop** e seus componentes:
 
 Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**
 
-Tecnologias e frameworks:
 
-- **Tableau**, **Power BI** e **Qlik**: ferramentas para visualização de dados e criação de dashboards e relatórios interativos
 
 Métricas:
 - **KPI** (*Key Performance Indicator*): indicador para avaliar e monitorar o desempenho dos objetivos estratégicos da organização
@@ -50,6 +48,11 @@ Camadas de informação de um **Dashboard**:
 - Monitoramento (operacional)  
 - Análise (tático)  
 - Gerenciamento (estratégico)  
+
+Tecnologias e frameworks:  
+- **Power BI**
+- **Tableau**
+- **Qlik**
 
 ## ARMAZENAMENTO DE DADOS
 
