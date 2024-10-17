@@ -10,6 +10,19 @@ Tipos de esquema:
 - **Esquema Estrela**: uma tabela fato no centro e uma tabela para cada dimensão (sem estar normalizada)
 - **Esquema Floco de Neve**: uma tabela fato no centro e múltiplas tabelas dimensão
 
+# BIG DATA
+
+**Big Data** se caracteriza pelos **3 V's**:  
+
+- **Volume**: grande quantidade de dados  
+- **Variedade**: grande variedade de tipos de dados  
+- **Velocidade**: rapidez com o que os dados são produzidos  
+
+Hoje em dia se fala nos **5 V's**, pois foram incluídas mais duas características:  
+
+- **Veracidade**: qualidade dos dados  
+- **Valor**: utilidade para agregar valor  
+
 # BUSINESS INTELLIGENCE (BI)
 
 Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**
@@ -42,7 +55,6 @@ Características:
 **Data Mart** (DM) é um subconjunto de dados de um data warehouse, isto é, um repositório de dados especializado em uma determinada área ou departamento do negócio  
 
 ### Data Lake
-### Big Data
 
 ## PROCESSAMENTO DE DADOS
 
