@@ -72,6 +72,8 @@ Características:
 Fases:
 
 - **Extração**: dados extraídos de diversas fontes  
+- teste  
+-- teste 2  
 - **Transformação**: limpeza, preparação e padronização dos dados  
 - **Carga**: dados carregados nos DWs e DMs  
 
