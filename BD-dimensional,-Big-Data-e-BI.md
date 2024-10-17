@@ -23,6 +23,13 @@ Hoje em dia se fala nos **5 V's**, pois foram incluídas mais duas característi
 - **Veracidade**: qualidade dos dados  
 - **Valor**: utilidade para agregar valor  
 
+Tipos de análise:
+
+- **Análise Descritiva**: entender o cenário atual  
+- **Análise Preditiva**: prever cenários futuros  
+- **Análise Diagnóstica**: encontrar as causas de um evento  
+- **Análise Prescritiva**: encontrar as consequências de um evento  
+
 # BUSINESS INTELLIGENCE (BI)
 
 Conjunto de estratégias, processos e tecnologias para **coleta**, **armazenamento**, **processamento** e **análise** de grandes volumes de dados para extrair informação útil, **visualizando** e **tomando decisões**
