@@ -26,8 +26,8 @@ Hoje em dia se fala nos **5 V's**, pois foram incluídas mais duas característi
 Tipos de análise:
 
 - **Análise Descritiva**: entender o cenário atual  
-- **Análise Preditiva**: prever cenários futuros  
 - **Análise Diagnóstica**: encontrar as causas de um evento  
+- **Análise Preditiva**: prever cenários futuros  
 - **Análise Prescritiva**: encontrar as consequências de um evento  
 
 # BUSINESS INTELLIGENCE (BI)
