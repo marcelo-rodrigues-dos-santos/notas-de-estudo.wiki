@@ -22,10 +22,10 @@
 - Avaliação de Desempenho
 - Melhoria
 ### Controles da Segurança da Informação:
-- Controles Organizacionais
-- Controles Pessoais
-- Controles Físicos
-- Controles Tecnológicos
+- Controles **Organizacionais**: Relacionados a políticas, processos e governança.
+- Controles **Pessoais**: Focados em pessoas e sua conscientização sobre segurança.
+- Controles **Físicos**:  Envolvem proteção de infraestrutura e ambiente físico.
+- Controles **Tecnológicos**: Relacionados a medidas técnicas, como criptografia e firewalls.
 
 ![Controles de Segurança da Informação](https://github.com/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
