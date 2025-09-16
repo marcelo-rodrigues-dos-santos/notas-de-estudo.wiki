@@ -1,8 +1,8 @@
 # SEGURANÇA DA INFORMAÇÃO
 
-## Princípios
-- Disponibilidade
-- Integridade
-- Confidencialidade
-- Autenticidade
-- Não repúdio / Irretratabilidade
+| PRINCÍPIOS | ATAQUES | MEDIDAS |
+| Disponibilidade | Redundância |
+| Integridade | Modificação | Hashing |
+| Confidencialidade | | Criptografia |
+| Autenticidade | |
+| Não repúdio | | Assinatura Digital |
