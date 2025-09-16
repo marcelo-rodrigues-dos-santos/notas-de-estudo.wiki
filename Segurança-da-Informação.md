@@ -7,3 +7,7 @@
 | Confidencialidade | Interceptação | Criptografia, Controle de Acesso |
 | Autenticidade | | Autenticação |
 | Não repúdio | | Timestamps, Assinatura Digital |
+
+**Vulnerabilidade**:
+**Ameaça**:
+**Ataque**:
