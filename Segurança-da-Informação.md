@@ -18,3 +18,5 @@
 - Controles Pessoais
 - Controles Físicos
 - Controles Tecnológicos
+
+## Arquitetura Zero Trust
