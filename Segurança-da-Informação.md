@@ -19,4 +19,6 @@
 - Controles Físicos
 - Controles Tecnológicos
 
+![Controles de Segurança da Informação](/documentation/controles_seguranca_informacao)
+
 ## Arquitetura Zero Trust
