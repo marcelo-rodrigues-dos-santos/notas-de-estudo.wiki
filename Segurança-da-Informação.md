@@ -12,7 +12,15 @@
 - **Ameaça**: 
 - **Ataque**: 
 
-## ABNT ISO/IEC 27000
+## ABNT ISO/IEC 27001
+### Cláusulas
+- Contexto da Organização
+- Liderança
+- Planejamento
+- Apoio
+- Operação
+- Avaliação de Desempenho
+- Melhoria
 ### Controles da Segurança da Informação:
 - Controles Organizacionais
 - Controles Pessoais
