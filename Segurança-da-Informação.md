@@ -2,8 +2,8 @@
 
 | PRINCÍPIOS | ATAQUES | MEDIDAS |
 | --- | --- | --- |
-| Disponibilidade | Dos, DDos | Redundância |
+| Disponibilidade | Dos, DDos | Redundância, Resiliência |
 | Integridade | Modificação | Hashing |
-| Confidencialidade | Interceptação | Criptografia |
-| Autenticidade | |
-| Não repúdio | | Assinatura Digital |
+| Confidencialidade | Interceptação | Criptografia, Controle de Acesso |
+| Autenticidade | | Autenticação |
+| Não repúdio | | Timestamps, Assinatura Digital |
