@@ -8,6 +8,13 @@
 | Autenticidade | | Autenticação |
 | Não repúdio | | Timestamps, Assinatura Digital |
 
-- **Vulnerabilidade**:
-- **Ameaça**:
-- **Ataque**:
+- **Vulnerabilidade**: 
+- **Ameaça**: 
+- **Ataque**: 
+
+## ABNT ISO/IEC 27000
+- Controles da Segurança da Informação:
+-- Controles Organizacionais
+-- Controles Pessoais
+-- Controles Físicos
+-- Controles Tecnológicos
