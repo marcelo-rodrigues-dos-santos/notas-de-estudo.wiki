@@ -19,6 +19,6 @@
 - Controles Físicos
 - Controles Tecnológicos
 
-![Controles de Segurança da Informação](https://github.com/marcelo-d3v/documentation/blob/main/controles_seguranca_informacao.png?raw=true)
+![Controles de Segurança da Informação](https://github.com/marcelo-d3v/documentation/blob/main/controles_seguranca_informacao.png)
 
 ## Arquitetura Zero Trust
