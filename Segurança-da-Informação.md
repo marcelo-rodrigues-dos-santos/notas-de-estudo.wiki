@@ -8,6 +8,6 @@
 | Autenticidade | | Autenticação |
 | Não repúdio | | Timestamps, Assinatura Digital |
 
-**Vulnerabilidade**:
-**Ameaça**:
-**Ataque**:
+- **Vulnerabilidade**:
+- **Ameaça**:
+- **Ataque**:
