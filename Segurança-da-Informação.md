@@ -31,9 +31,9 @@
 
 ## Arquitetura "Zero Trust" (NIST 800-207)
 - **Conceito fundamental**: "*Never Trust, Always Verify*"
-- **Princípios**:
-   Verificação Explícita (*Explicitly Verify*)
-   Acesso com Privilégios Mínimos (*Least Privilege Access*)
-   Violação Presumida (*Assume Breach*)
+- **Princípios**: <br>
+   Verificação Explícita (*Explicitly Verify*)<br>
+   Acesso com Privilégios Mínimos (*Least Privilege Access*)<br>
+   Violação Presumida (*Assume Breach*)<br>
 - **Tecnologias / práticas**: microssegmentação da rede / monitoramento contínuo em tempo real / autenticação multifator (MFA) /gerenciamento de identidade e acesso (IAM) / criptografia / segurança de endpoint
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
