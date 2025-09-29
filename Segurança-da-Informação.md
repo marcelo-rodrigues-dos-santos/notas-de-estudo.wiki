@@ -29,4 +29,7 @@
 
 ![Controles de Segurança da Informação](https://github.com/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
-## Arquitetura Zero Trust
+## Arquitetura "Zero Trust"
+
+- Conceitos fundamentais: nunca confiar em ninguém / menor privilégio / verificação contínua
+- Práticas recomendadas: monitoramento de visibilidade / segmentação da rede / gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA)
