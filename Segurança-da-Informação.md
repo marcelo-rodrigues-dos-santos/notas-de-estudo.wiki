@@ -36,7 +36,7 @@
    - Acesso de Privilégio Mínimo (*Least Privilege Access*)<br>
    - Assumir Violação (*Assume Breach*)<br>
 - **Componentes**:<br>
-   - *Policy Engine* (PE)<br>
+   - *Policy Engine* (PE): é o "cérebro" do Zero Trust (ZT), que avalia e decide se o acesso deve ser ou não concedido<br>
    - *Policy Administrator* (PA): gerencia, distribui e atualiza a política para o PE<br>
    - *Policy Enforcement Point* (PEP)<br>
    - *Policy Informationa Point* (PIP) ou *Data Source* (DA): fornece os dados contextuais necessários para o PE tomar decisões informadas e dinâmicas<br>
