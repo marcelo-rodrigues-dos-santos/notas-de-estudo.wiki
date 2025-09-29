@@ -34,7 +34,7 @@
 - **Princípios**: <br>
    - Verificação Explícita (*Explicitly Verify*)<br>
    - Acesso de Privilégio Mínimo (*Least Privilege Access*)<br>
-   - Assummir Violação (*Assume Breach*)<br>
+   - Assumir Violação (*Assume Breach*)<br>
 - **Componentes**: *Policy Engine* (PE), *Policy Administrator* (PA), *Policy Enforcement Point* (PEP), *Data Source* (DA)
 - **Tecnologias / práticas**:<br>
    - Microssegmentação<br>
