@@ -33,7 +33,7 @@
 - **Conceito fundamental**: "*Never Trust, Always Verify*"
 - **Princípios**: <br>
    - Verificação Explícita (*Explicitly Verify*)<br>
-   - Acesso com Privilégios Mínimos (*Least Privilege Access*)<br>
+   - Acesso de Privilégio Mínimo (*Least Privilege Access*)<br>
    - Assummir Violação (*Assume Breach*)<br>
 - **Tecnologias / práticas**:<br>
    - Microssegmentação<br>
