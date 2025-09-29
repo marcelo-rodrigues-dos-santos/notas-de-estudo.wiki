@@ -35,7 +35,11 @@
    - Verificação Explícita (*Explicitly Verify*)<br>
    - Acesso de Privilégio Mínimo (*Least Privilege Access*)<br>
    - Assumir Violação (*Assume Breach*)<br>
-- **Componentes**: *Policy Engine* (PE), *Policy Administrator* (PA), *Policy Enforcement Point* (PEP), *Data Source* (DA)
+- **Componentes**:<br>
+   - *Policy Engine* (PE)<br>
+   - *Policy Administrator* (PA): gerencia, distribui e atualiza a política para o PE<br>
+   - *Policy Enforcement Point* (PEP)<br>
+   - *Policy Informationa Point* (PIP) ou *Data Source* (DA)<br>
 - **Tecnologias / práticas**:<br>
    - Microssegmentação<br>
    - *Zero Trust Network Access* (ZTNA)<br>
