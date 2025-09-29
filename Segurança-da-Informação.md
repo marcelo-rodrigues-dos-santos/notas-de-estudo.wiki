@@ -33,3 +33,4 @@
 
 - Conceitos fundamentais: nunca confiar em ninguém / menor privilégio / verificação contínua
 - Práticas recomendadas: monitoramento de visibilidade / segmentação da rede / gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA)
+- Tecnologias envolvidas: gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA) / microssegmentação / criptografia / segurança de endpoint / monitoramento e análise em tempo real
