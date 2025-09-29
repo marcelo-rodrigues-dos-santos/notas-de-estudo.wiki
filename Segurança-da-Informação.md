@@ -42,4 +42,5 @@
    - gerenciamento de identidade e acesso (IAM)<br>
    - criptografia<br>
    - segurança de endpoint<br>
+   - Zero Trust Network Access (ZTNA)<br><br>
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
