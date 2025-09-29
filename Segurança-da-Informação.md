@@ -38,7 +38,7 @@
 - **Componentes**:<br>
    - *Policy Engine* (PE): é o "cérebro" do Zero Trust (ZT), que avalia e decide se o acesso deve ser ou não concedido<br>
    - *Policy Administrator* (PA): gerencia, distribui e atualiza a política para o PE<br>
-   - *Policy Enforcement Point* (PEP)<br>
+   - *Policy Enforcement Point* (PEP): age como um gateway ou proxy de acesso que inspeciona o tráfego e aplica as decisões (permitir/negar) recebidas do Policy Engine<br>
    - *Policy Informationa Point* (PIP) ou *Data Source* (DA): fornece os dados contextuais necessários para o PE tomar decisões informadas e dinâmicas<br>
 - **Tecnologias / práticas**:<br>
    - Microssegmentação<br>
