@@ -39,7 +39,7 @@
    - *Policy Engine* (PE)<br>
    - *Policy Administrator* (PA): gerencia, distribui e atualiza a política para o PE<br>
    - *Policy Enforcement Point* (PEP)<br>
-   - *Policy Informationa Point* (PIP) ou *Data Source* (DA)<br>
+   - *Policy Informationa Point* (PIP) ou *Data Source* (DA): fornece os dados contextuais necessários para o PE tomar decisões informadas e dinâmicas<br>
 - **Tecnologias / práticas**:<br>
    - Microssegmentação<br>
    - *Zero Trust Network Access* (ZTNA)<br>
