@@ -36,11 +36,9 @@
    - Acesso com Privilégios Mínimos (*Least Privilege Access*)<br>
    - Violação Presumida (*Assume Breach*)<br>
 - **Tecnologias / práticas**:<br>
-   - microssegmentação da rede<br>
-   - monitoramento contínuo em tempo real<br>
-   - autenticação multifator (MFA)<br>
-   - gerenciamento de identidade e acesso (IAM)<br>
-   - criptografia<br>
-   - segurança de endpoint<br>
-   - Zero Trust Network Access (ZTNA)<br><br>
+   - Microssegmentação da rede<br>
+   - *Zero Trust Network Access* (ZTNA)<br>
+   - Monitoramento Contínuo em Tempo Real<br>
+   - Autenticação Multifator (MFA)<br>
+   - Gerenciamento de Identidade, Credencial e Acesso (ICAM)<br><br>
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
