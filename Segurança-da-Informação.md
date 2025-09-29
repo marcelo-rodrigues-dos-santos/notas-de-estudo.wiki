@@ -34,9 +34,9 @@
 - **Princípios**: <br>
    - Verificação Explícita (*Explicitly Verify*)<br>
    - Acesso com Privilégios Mínimos (*Least Privilege Access*)<br>
-   - Violação Presumida (*Assume Breach*)<br>
+   - Assummir Violação (*Assume Breach*)<br>
 - **Tecnologias / práticas**:<br>
-   - Microssegmentação da rede<br>
+   - Microssegmentação<br>
    - *Zero Trust Network Access* (ZTNA)<br>
    - Monitoramento Contínuo em Tempo Real<br>
    - Autenticação Multifator (MFA)<br>
