@@ -34,3 +34,4 @@
 - **Princípios**: *Explicitly Verify* - *Least Privilege Access* - *Assume Breach*
 - **Práticas recomendadas**: monitoramento de visibilidade / segmentação da rede / gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA)
 - **Tecnologias envolvidas**: gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA) / microssegmentação / criptografia / segurança de endpoint / monitoramento e análise em tempo real
+![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
