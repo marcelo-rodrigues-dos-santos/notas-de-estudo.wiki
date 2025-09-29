@@ -30,8 +30,8 @@
 ![Controles de Segurança da Informação](https://github.com/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
 ## Arquitetura "Zero Trust" (NIST 800-207)
-- **Conceito fundamental**: "Never Trust, Always Verify"
-- **Princípios**: *Explicitly Verify* - *Least Privilege Access* - *Assume Breach*
+- **Conceito fundamental**: "*Never Trust, Always Verify*"
+- **Princípios**: Verificação Explícita (*Explicitly Verify*) - Acesso com Privilégios Mínimos(*Least Privilege Access*) - Presumir Violação(*Assume Breach*)
 - **Práticas recomendadas**: monitoramento de visibilidade / segmentação da rede / gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA)
 - **Tecnologias envolvidas**: gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA) / microssegmentação / criptografia / segurança de endpoint / monitoramento e análise em tempo real
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
