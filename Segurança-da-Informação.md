@@ -31,6 +31,6 @@
 
 ## Arquitetura "Zero Trust" (NIST 800-207)
 
-- **Conceitos fundamentais**: "nunca confiar, sempre verificar" / menor privilégio / verificação contínua
+- **Conceitos fundamentais**: "never trust, always verify" / menor privilégio / microssegmentação da rede
 - **Práticas recomendadas**: monitoramento de visibilidade / segmentação da rede / gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA)
 - **Tecnologias envolvidas**: gerenciamento de identidade e acesso (IAM) / autenticação multifator (MFA) / microssegmentação / criptografia / segurança de endpoint / monitoramento e análise em tempo real
