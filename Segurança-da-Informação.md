@@ -46,5 +46,5 @@
    - Monitoramento Contínuo em Tempo Real
    - Autenticação Multifator (MFA)
    - mTLS
-   - Gerenciamento de Identidade, Credencial e Acesso (ICAM)<br>
+   - Gerenciamento de Identidade, Credencial e Acesso (ICAM)<br><br>
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
