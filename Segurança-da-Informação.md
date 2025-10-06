@@ -12,6 +12,9 @@
 - **Ameaça**: 
 - **Ataque**: 
 
+- **Privacy by Design** → privacidade desde a concepção e em todo o ciclo de vida do projeto
+- **Privacy by Default** → privacidade automática, no mais alto grau, já configurada por padrão sem depender do usuário
+
 ## ABNT ISO/IEC 27001
 ### Cláusulas
 - Contexto da Organização
