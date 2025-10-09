@@ -11,8 +11,8 @@
 - **Vulnerabilidade**: 
 - **Ameaça**: 
 - **Ataque**: <br>
-   - Ataque ativo: tenta modificar ativos do sistema ou afetar sua operação
-   - Ataque passivo: tenta descobrir ou fazer uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
+   - **Ataque ativo**: tenta modificar ativos do sistema ou afetar sua operação
+   - **Ataque passivo**: tenta descobrir ou fazer uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
 
 - **Privacy by Design** → privacidade desde a concepção e em todo o ciclo de vida do projeto
 - **Privacy by Default** → privacidade automática, no mais alto grau, já configurada por padrão sem depender do usuário
