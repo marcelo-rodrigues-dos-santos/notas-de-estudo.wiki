@@ -8,9 +8,11 @@
 | Autenticidade | | Autenticação |
 | Não repúdio | | Timestamps, Assinatura Digital |
 
-- **Vulnerabilidade**: 
-- **Ameaça**: 
-- **Risco**: 
+- **Vulnerabilidade**: falha ou fraqueza em um sistema que pode ser explorada por ameaças para comprometer a segurança da informação
+- **Falha**: incidente onde as medidas de segurança falharam em proteger as informações de ameaças
+- **Ameaça**: é qualquer indicação, circunstância ou evento com potencial de causar dano ou perda
+- **Risco**: é a combinação da probabilidade de um evento e suas consequências
+- **Incidente**: ocorre quando uma vulnerabilidade é explorada
 - **Ataque**: <br>
    - **Ataque ativo**: tenta modificar ativos do sistema ou afetar sua operação
    - **Ataque passivo**: tenta descobrir ou fazer uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
