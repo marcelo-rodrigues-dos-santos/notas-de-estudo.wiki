@@ -10,6 +10,7 @@
 
 - **Vulnerabilidade**: 
 - **Ameaça**: 
+- **Risco**: 
 - **Ataque**: <br>
    - **Ataque ativo**: tenta modificar ativos do sistema ou afetar sua operação
    - **Ataque passivo**: tenta descobrir ou fazer uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
