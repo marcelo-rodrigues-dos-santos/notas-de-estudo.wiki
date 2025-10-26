@@ -75,5 +75,5 @@
    - **IDS** (*Intrusion Detection System*): detecção e alerta (modo passivo) de intrusão. Pode ser baseado em assinatura ou comportamento (anomalia)
    - **IPS** (*Intrusion Prevention System*): similar ao IDS, mas com a capacidade de tomar ações para bloquear o tráfego malicioso em tempo real (ex: fechar a conexão, bloquear o IP de origem)
 - **Ferramentas de monitoramento de desempenho e gerenciamento**:
-   - **SNMP** (*Simple Network Management Protocol*): protocolo fundamental para gerenciamento e monitoramento. Permite a coleta de métricas (utilização de CPU/Memória, tráfego de interface, status de portas) de dispositivos de rede por meio de um Agente e um Gerenciador (utilizando a **MIB** - Management Information Base)
+   - **SNMP** (*Simple Network Management Protocol*): protocolo fundamental para gerenciamento e monitoramento. Permite a coleta de métricas (utilização de CPU/Memória, tráfego de interface, status de portas) de dispositivos de rede por meio de um Agente e um Gerenciador (utilizando a **MIB** - *Management Information Base*)
    - **Zabbix**, **Nagios**, **PRTG**: ferramentas populares que utilizam SNMP, ICMP (Ping) e outras técnicas para monitorar a saúde e o desempenho dos ativos de TI
