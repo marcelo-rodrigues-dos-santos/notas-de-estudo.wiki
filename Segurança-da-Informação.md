@@ -56,7 +56,9 @@
    - mTLS
    - Gerenciamento de Identidade, Credencial e Acesso (ICAM)<br><br>
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
+
 ## Monitoramento de Comportamento em Redes (NBA - *Network Behavior Analysis*)
+
 - **Conceitos fundamentais**:
    - **Linha de Base** (*Baseline*): **padrão normal de comportamento** (volume de tráfego, tipos de protocolo, conexões mais frequentes, horários de pico, etc.) para a rede. É o ponto de referência para identificar anomalias
    - **Anomalia**: qualquer desvio significativo da linha de base estabelecida. É um indicador primário de possível atividade maliciosa (ex: picos de tráfego incomuns, uso de portas atípicas, comunicação com IPs suspeitos)
@@ -77,4 +79,8 @@
    - **IPS** (*Intrusion Prevention System*): similar ao IDS, mas com a capacidade de tomar ações (*modo ativo*) para bloquear o tráfego malicioso em tempo real (ex: fechar a conexão, bloquear o IP de origem)
 - **Ferramentas de monitoramento de desempenho e gerenciamento**:
    - **SNMP** (*Simple Network Management Protocol*): protocolo fundamental para gerenciamento e monitoramento. Permite a coleta de métricas (utilização de CPU/Memória, tráfego de interface, status de portas) de dispositivos de rede por meio de um Agente e um Gerenciador (utilizando a **MIB** - *Management Information Base*)
-   - **Zabbix**, **Nagios**, **PRTG**: ferramentas populares que utilizam SNMP, ICMP (Ping) e outras técnicas para monitorar a saúde e o desempenho dos ativos de TI
+   - **Zabbix**, **Nagios**, **PRTG**: ferramentas populares que utilizam SNMP, ICMP (Ping) e outras técnicas para monitorar a saúde e o desempenho dos ativos de TI<br>
+
+## Controles do CIS v8
+
+1)
