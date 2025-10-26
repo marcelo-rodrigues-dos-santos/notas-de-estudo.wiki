@@ -83,4 +83,7 @@
 
 ## Controles do CIS v8
 
-1)
+| CONTROLE | AÇÃO |
+| --- | --- |
+| 1) Inventário e Controle de Ativos Corporativos | Identificar e gerenciar todos os dispositivos conectados à rede |
+| 2) Inventário e Controle de Ativos de Software| Identificar e gerenciar todos os softwares aprovados e instalados |
