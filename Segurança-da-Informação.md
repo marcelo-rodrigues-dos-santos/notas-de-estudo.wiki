@@ -49,10 +49,14 @@
    - *Policy Enforcement Point* (PEP): age como um gateway ou proxy de acesso que inspeciona o tráfego e aplica as decisões (permitir/negar) recebidas do Policy Engine<br>
    - *Policy Informationa Point* (PIP) ou *Data Source* (DA): fornece os dados contextuais necessários para o PE tomar decisões informadas e dinâmicas<br>
 - **Tecnologias / práticas**:<br>
-   - Microssegmentação
+   - Microssegmentação da rede
    - *Zero Trust Network Access* (ZTNA)
    - Monitoramento Contínuo em Tempo Real
    - Autenticação Multifator (MFA)
    - mTLS
    - Gerenciamento de Identidade, Credencial e Acesso (ICAM)<br><br>
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
+## Monitoramento de Comportamento em Redes (NBA - Network Behavior Analysis)
+- **Conceitos fundamentais**:
+   - IDS (Intrusion Detection System): Detecção e alerta (modo passivo) de
+   - IPS (Intrusion Prevention System)
