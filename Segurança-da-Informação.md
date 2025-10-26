@@ -58,8 +58,11 @@
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
 ## Monitoramento de Comportamento em Redes (NBA - *Network Behavior Analysis*)
 - **Conceitos fundamentais**:
-   - ***Baseline***: **padrão normal de comportamento** (volume de tráfego, tipos de protocolo, conexões mais frequentes, horários de pico, etc.) para a rede. É o ponto de referência para identificar anomalias
+   - **Linha de Base** (*Baseline*): **padrão normal de comportamento** (volume de tráfego, tipos de protocolo, conexões mais frequentes, horários de pico, etc.) para a rede. É o ponto de referência para identificar anomalias
    - **Anomalia**: qualquer desvio significativo da linha de base estabelecida. É um indicador primário de possível atividade maliciosa (ex: picos de tráfego incomuns, uso de portas atípicas, comunicação com IPs suspeitos)
-   - **Análise de fluxo** (*Flow Analysis*): 
+   - **Análise de fluxo** (*Flow Analysis*): monitoramento e registro dos **metadados** das conversações de rede (quem falou com quem, quando, por quanto tempo, volume de dados, etc.), em vez do conteúdo completo dos pacotes. É mais escalável para grandes redes. Tecnologias como NetFlow, IPFIX e sFlow são amplamente utilizadas
+   - **DPI** (*Deep Packet Inspection*): a técnica de examinar o conteúdo e os cabeçalhos dos pacotes de dados, indo além da simples análise de cabeçalhos IP e de transporte. Essencial para identificar aplicações, malware e padrões de ataque
+   - **SIEM** (*Security Information and Event Management*): sistema que centraliza dados de **logs** e **eventos** de segurança de diversos dispositivos de rede e sistemas operacionais
+   - **Detecção Baseada em Assinatura** (*Signature-based Detection*): identifica ameaças comparando o tráfego com um banco de dados de padrões de ataque conhecidos (assinaturas). Rápido, mas ineficaz contra ameaças zero-day
    - **IDS** (*Intrusion Detection System*): Detecção e alerta (modo passivo) de
    - **IPS** (*Intrusion Prevention System*)
