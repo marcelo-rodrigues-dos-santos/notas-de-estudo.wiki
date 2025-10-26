@@ -82,7 +82,7 @@
    - **Zabbix**, **Nagios**, **PRTG**: ferramentas populares que utilizam SNMP, ICMP (Ping) e outras técnicas para monitorar a saúde e o desempenho dos ativos de TI<br>
 
 ## Controles do CIS v8
-<span style="color:red;">Este texto ficará vermelho.</span>
+<font color="red">Este texto ficará vermelho.</font>
 | CONTROLE | AÇÃO |
 | --- | --- |
 | 1) Inventário e Controle de Ativos Corporativos | Identificar e gerenciar todos os dispositivos conectados à rede |
