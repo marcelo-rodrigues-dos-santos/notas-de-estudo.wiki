@@ -71,7 +71,7 @@
    - **sFlow**: protocolo alternativo ao NetFlow/IPFIX, baseado em amostragem (coleta uma fração do tráfego) para maior escalabilidade e menor impacto no desempenho do equipamento
 - **Ferramentas de coleta e análise**:
    - **Sensores de rede** (*Probes*): dispositivos ou softwares que capturam o tráfego em pontos estratégicos da rede (utilizando SPAN/Mirror Ports ou TAPs - Test Access Points) para análise
-   - **Analisadores de Protocolo** (Packet Sniffers): ferramentas como **Wireshark** ou **tcpdump** que capturam e decodificam pacotes individuais para análise manual ou detalhada
+   - **Analisadores de Protocolo** (*Packet Sniffers*): ferramentas como **Wireshark** ou **tcpdump** que capturam e decodificam pacotes individuais para análise manual ou detalhada
    - **IDS** (*Intrusion Detection System*): detecção e alerta (modo passivo) de intrusão. Pode ser baseado em assinatura ou comportamento (anomalia)
    - **IPS** (*Intrusion Prevention System*): similar ao IDS, mas com a capacidade de tomar ações para bloquear o tráfego malicioso em tempo real (ex: fechar a conexão, bloquear o IP de origem)
 - **Ferramentas de monitoramento de desempenho e gerenciamento**:
