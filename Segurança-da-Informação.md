@@ -65,8 +65,15 @@
    - **SIEM** (*Security Information and Event Management*): sistema que centraliza dados de **logs** e **eventos** de segurança de diversos dispositivos de rede e sistemas operacionais
    - **Detecção Baseada em Assinatura** (*Signature-based Detection*): identifica ameaças comparando o tráfego com um banco de dados de padrões de ataque conhecidos (assinaturas). Rápido, mas ineficaz contra ameaças *zero-day*
    - **Detecção Baseada em Comportamento** (*Behavior-based Detection*): identifica ameaças procurando por **desvios da normalidade** (anomalias). Eficaz contra ataques desconhecidos (*zero-day*), pois foca no o que está acontecendo, e não no como
+- **Protocolos e formatos de dados para análise de fluxo**:
+   - **NetFlow** (Cisco): padrão original e amplamente adotado para coletar e exportar metadados de fluxo de rede a partir de roteadores e switches
+   - **IPFIX** (*IP Flow Information Export*): padrão IETF baseado no NetFlow v9, destinado a ser o padrão universal para exportação de informações de fluxo
+   - **sFlow**: protocolo alternativo ao NetFlow/IPFIX, baseado em amostragem (coleta uma fração do tráfego) para maior escalabilidade e menor impacto no desempenho do equipamento
 - **Ferramentas de coleta e análise**:
    - **Sensores de rede** (*Probes*): dispositivos ou softwares que capturam o tráfego em pontos estratégicos da rede (utilizando SPAN/Mirror Ports ou TAPs - Test Access Points) para análise
    - **Analisadores de Protocolo** (Packet Sniffers): ferramentas como **Wireshark** ou **tcpdump** que capturam e decodificam pacotes individuais para análise manual ou detalhada
    - **IDS** (*Intrusion Detection System*): detecção e alerta (modo passivo) de intrusão. Pode ser baseado em assinatura ou comportamento (anomalia)
    - **IPS** (*Intrusion Prevention System*): similar ao IDS, mas com a capacidade de tomar ações para bloquear o tráfego malicioso em tempo real (ex: fechar a conexão, bloquear o IP de origem)
+- **Ferramentas de monitoramento de desempenho e gerenciamento**:
+   - **SNMP** (*Simple Network Management Protocol*): Protocolo fundamental para gerenciamento e monitoramento. Permite a coleta de métricas (utilização de CPU/Memória, tráfego de interface, status de portas) de dispositivos de rede por meio de um Agente e um Gerenciador (utilizando a **MIB** - Management Information Base)
+   - **Zabbix**, **Nagios**, **PRTG**: Ferramentas populares que utilizam SNMP, ICMP (Ping) e outras técnicas para monitorar a saúde e o desempenho dos ativos de TI
