@@ -97,3 +97,9 @@
 | 10) Defesas Contra Malware | Prevenir, detectar e remediar a atividade de malware |
 | 11) Recuperação de Dados | Estabelecer e manter processos de backup para garantir a recuperação de dados críticos |
 | 12) Gestão da Infraestrutura de Rede | Estabelecer, implementar e gerenciar dispositivos de rede ativamente |
+| 13) Monitoramento e Defesa da Rede | Implementar sistemas de defesa e monitoramento de rede (IDS/IPS/DLP) |
+| 14) Conscientização sobre Segurança e Treinamento | Treinar o pessoal para reconhecer e evitar ataques cibernéticos |
+| 15) Gestão de Provedor de Serviços | Avaliar e gerenciar os riscos de segurança introduzidos por provedores terceirizados (nuvem, SaaS) |
+| 16) Segurança de Aplicações | Gerenciar a segurança do ciclo de vida de desenvolvimento de aplicações (DevSecOps) |
+| 17) Gestão de Respostas a Incidentes | Desenvolver e manter um plano de resposta a incidentes |
+| 18) Testes de Invasão (*Penetration Tests*) | Realizar testes de segurança periódicos contra os ativos críticos |
