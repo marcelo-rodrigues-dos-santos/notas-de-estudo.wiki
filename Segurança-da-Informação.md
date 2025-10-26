@@ -82,7 +82,7 @@
    - **Zabbix**, **Nagios**, **PRTG**: ferramentas populares que utilizam SNMP, ICMP (Ping) e outras técnicas para monitorar a saúde e o desempenho dos ativos de TI<br>
 
 ## Controles do CIS v8
-<font color="red">Este texto ficará vermelho.</font>
+
 | CONTROLE | AÇÃO |
 | --- | --- |
 | 1) Inventário e Controle de Ativos Corporativos | Identificar e gerenciar todos os dispositivos conectados à rede |
@@ -93,3 +93,7 @@
 | 6) Gestão do Controle de Acesso | Usar o princípio do privilégio mínimo para acesso a sistemas e dados |
 | 7) Gestão Contínua de Vulnerabilidades | Identificar, priorizar e remediar vulnerabilidades de forma contínua |
 | 8) Gestão de Registros de Auditoria (Logs) | Coletar analisar e reter logs para detectar, investigar e recuperar-se de incidentes |
+| 9) Proteções de E-mail e Navegador Web | Implementar controles para minimizar riscos de e-mail e navegação |
+| 10) Defesas Contra Malware | Prevenir, detectar e remediar a atividade de malware |
+| 11) Recuperação de Dados | Estabelecer e manter processos de backup para garantir a recuperação de dados críticos |
+| 12) Gestão da Infraestrutura de Rede | Estabelecer, implementar e gerenciar dispositivos de rede ativamente |
