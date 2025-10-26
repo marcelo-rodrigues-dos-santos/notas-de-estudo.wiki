@@ -63,6 +63,10 @@
    - **Análise de fluxo** (*Flow Analysis*): monitoramento e registro dos **metadados** das conversações de rede (quem falou com quem, quando, por quanto tempo, volume de dados, etc.), em vez do conteúdo completo dos pacotes. É mais escalável para grandes redes. Tecnologias como NetFlow, IPFIX e sFlow são amplamente utilizadas
    - **DPI** (*Deep Packet Inspection*): a técnica de examinar o conteúdo e os cabeçalhos dos pacotes de dados, indo além da simples análise de cabeçalhos IP e de transporte. Essencial para identificar aplicações, malware e padrões de ataque
    - **SIEM** (*Security Information and Event Management*): sistema que centraliza dados de **logs** e **eventos** de segurança de diversos dispositivos de rede e sistemas operacionais
-   - **Detecção Baseada em Assinatura** (*Signature-based Detection*): identifica ameaças comparando o tráfego com um banco de dados de padrões de ataque conhecidos (assinaturas). Rápido, mas ineficaz contra ameaças zero-day
-   - **IDS** (*Intrusion Detection System*): Detecção e alerta (modo passivo) de
-   - **IPS** (*Intrusion Prevention System*)
+   - **Detecção Baseada em Assinatura** (*Signature-based Detection*): identifica ameaças comparando o tráfego com um banco de dados de padrões de ataque conhecidos (assinaturas). Rápido, mas ineficaz contra ameaças *zero-day*
+   - **Detecção Baseada em Comportamento** (*Behavior-based Detection*): identifica ameaças procurando por **desvios da normalidade** (anomalias). Eficaz contra ataques desconhecidos (*zero-day*), pois foca no o que está acontecendo, e não no como
+- **Ferramentas de coleta e análise**:
+   - **Sensores de rede** (*Probes*): dispositivos ou softwares que capturam o tráfego em pontos estratégicos da rede (utilizando SPAN/Mirror Ports ou TAPs - Test Access Points) para análise
+   - **Analisadores de Protocolo** (Packet Sniffers): ferramentas como **Wireshark** ou **tcpdump** que capturam e decodificam pacotes individuais para análise manual ou detalhada
+   - **IDS** (*Intrusion Detection System*): detecção e alerta (modo passivo) de intrusão. Pode ser baseado em assinatura ou comportamento (anomalia)
+   - **IPS** (*Intrusion Prevention System*): similar ao IDS, mas com a capacidade de tomar ações para bloquear o tráfego malicioso em tempo real (ex: fechar a conexão, bloquear o IP de origem)
