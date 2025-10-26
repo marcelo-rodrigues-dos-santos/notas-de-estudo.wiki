@@ -56,7 +56,10 @@
    - mTLS
    - Gerenciamento de Identidade, Credencial e Acesso (ICAM)<br><br>
 ![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
-## Monitoramento de Comportamento em Redes (NBA - Network Behavior Analysis)
+## Monitoramento de Comportamento em Redes (NBA - *Network Behavior Analysis*)
 - **Conceitos fundamentais**:
-   - IDS (Intrusion Detection System): Detecção e alerta (modo passivo) de
-   - IPS (Intrusion Prevention System)
+   - ***Baseline***: **padrão normal de comportamento** (volume de tráfego, tipos de protocolo, conexões mais frequentes, horários de pico, etc.) para a rede. É o ponto de referência para identificar anomalias
+   - **Anomalia**: qualquer desvio significativo da linha de base estabelecida. É um indicador primário de possível atividade maliciosa (ex: picos de tráfego incomuns, uso de portas atípicas, comunicação com IPs suspeitos)
+   - **Análise de fluxo** (*Flow Analysis*): 
+   - **IDS** (*Intrusion Detection System*): Detecção e alerta (modo passivo) de
+   - **IPS** (*Intrusion Prevention System*)
