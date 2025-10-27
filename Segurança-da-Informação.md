@@ -84,9 +84,9 @@
 ## Controles de Segurança do CIS v8
 
 - ***Implementation Groups***:
-   - IG1 (*Basic Cyber Higiene*)
-   - IG2
-   - IG3
+   - IG1 (*Basic Cyber Hygiene*): 56 medidas
+   - IG2: 74 medidas
+   - IG3: 23 medidas
 
 | CONTROLE | DESCRIÇÃO |
 | --- | --- |
