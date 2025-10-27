@@ -83,7 +83,10 @@
 
 ## Controles de Segurança do CIS v8
 
-- ***Implementation Groups***: IG1, IG2 e IG3<br>
+- ***Implementation Groups***:
+   - IG1 (*Basic Cyber Higiene*)
+   - IG2
+   - IG3
 
 | CONTROLE | DESCRIÇÃO |
 | --- | --- |
