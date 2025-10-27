@@ -88,11 +88,11 @@
 | 1) Inventário e Controle de Ativos Corporativos | Identificar e gerenciar todos os dispositivos conectados à rede |
 | 2) Inventário e Controle de Ativos de Software| Identificar e gerenciar todos os softwares aprovados e instalados |
 | 3) Proteção de Dados | Implementar processos e ferramentas para proteger dados sensíveis |
-| 4) Configuração Segura de Ativos e Software | Estabelecer e manter configurações seguras |
+| 4) Configuração Segura de Ativos Corporativos e Software | Estabelecer e manter configurações seguras (*hardening*) |
 | 5) Gestão de Contas | Gerenciar o ciclo de vida e a segurança de contas de usuários e serviços |
-| 6) Gestão do Controle de Acesso | Usar o princípio do privilégio mínimo para acesso a sistemas e dados |
+| 6) Gestão de Controle de Acesso | Usar o princípio do privilégio mínimo para acesso a sistemas e dados |
 | 7) Gestão Contínua de Vulnerabilidades | Identificar, priorizar e remediar vulnerabilidades de forma contínua |
-| 8) Gestão de Registros de Auditoria (Logs) | Coletar analisar e reter logs para detectar, investigar e recuperar-se de incidentes |
+| 8) Gestão de Logs de Auditoria | Coletar analisar e reter logs para detectar, investigar e recuperar-se de incidentes |
 | 9) Proteções de E-mail e Navegador Web | Implementar controles para minimizar riscos de e-mail e navegação |
 | 10) Defesas Contra Malware | Prevenir, detectar e remediar a atividade de malware |
 | 11) Recuperação de Dados | Estabelecer e manter processos de backup para garantir a recuperação de dados críticos |
