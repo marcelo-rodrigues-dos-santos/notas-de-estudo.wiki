@@ -116,4 +116,3 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) Ã
 ![SIEM](https://github.com/marcelo-d3v/documentation/blob/main/imgs/siem.png)
 ![](/marcelo-d3v/documentation/blob/main/imgs/siem.png)
 ![](/documentation/blob/main/imgs/siem.png)
-![](/imgs/siem.png)
