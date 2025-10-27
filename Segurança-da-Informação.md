@@ -111,6 +111,5 @@
 <br>
 
 ## Gerenciamento, análise e correlacionamento de logs e eventos
-<br>
 Esse processo é amplamente dominado pela tecnologia **SIEM** (*Security Information and Event Management*)
-<br>
+
