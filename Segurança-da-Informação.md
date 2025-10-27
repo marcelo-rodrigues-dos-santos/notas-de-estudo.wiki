@@ -83,7 +83,9 @@
 
 ## Controles de Segurança do CIS v8
 
-| CONTROLE | AÇÃO |
+- ***Implementation Groups***: IG1, IG2 e IG3<br>
+
+| CONTROLE | DESCRIÇÃO |
 | --- | --- |
 | 1) Inventário e Controle de Ativos Corporativos | Identificar e gerenciar todos os dispositivos conectados à rede |
 | 2) Inventário e Controle de Ativos de Software| Identificar e gerenciar todos os softwares aprovados e instalados |
