@@ -84,9 +84,9 @@
 ## Controles de Segurança do CIS v8
 
 - ***Implementation Groups***:
-   - IG1 (*Basic Cyber Hygiene*): 56 medidas
-   - IG2: 74 medidas
-   - IG3: 23 medidas
+   - IG1: Controles Essenciais (implementação básica - 56 medidas), chamado também de *Basic Cyber Hygiene*
+   - IG2: Controles Avançados (proteção aprimorada - 74 medidas)
+   - IG3: Controles de Segurança para Empresas Críticas (23 medidas)
 
 | CONTROLE | DESCRIÇÃO |
 | --- | --- |
