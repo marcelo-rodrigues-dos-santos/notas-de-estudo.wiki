@@ -108,3 +108,9 @@
 | 16) Segurança de Aplicações | Gerenciar a segurança do ciclo de vida de desenvolvimento de aplicações (DevSecOps) |
 | 17) Gestão de Respostas a Incidentes | Desenvolver e manter um plano de resposta a incidentes |
 | 18) Testes de Invasão (*Penetration Testing*) | Realizar testes de segurança periódicos contra os ativos críticos |
+<br>
+
+## Gerenciamento, análise e correlacionamento de logs e eventos
+<br>
+Esse processo é amplamente dominado pela tecnologia **SIEM** (*Security Information and Event Management*)
+<br>
