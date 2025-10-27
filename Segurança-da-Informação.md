@@ -114,9 +114,9 @@
 O objetivo principal do **SIEM** (*Security Information and Event Management*) é centralizar dados, fornecer visibilidade em tempo real e permitir a detecção proativa de ameaças complexas por meio da correlação
 
 ![SIEM](https://github.com/marcelo-d3v/documentation/blob/main/imgs/siem.png)
-![](marcelo-d3v/documentation/blob/main/imgs/siem.png)
-![](documentation/blob/main/imgs/siem.png)
-![](blob/main/imgs/siem.png)
-![](main/imgs/siem.png)
-![](imgs/siem.png)
-![](siem.png)
+![](/marcelo-d3v/documentation/blob/main/imgs/siem.png)
+![](/documentation/blob/main/imgs/siem.png)
+![](/blob/main/imgs/siem.png)
+![](/main/imgs/siem.png)
+![](/imgs/siem.png)
+![](/siem.png)
