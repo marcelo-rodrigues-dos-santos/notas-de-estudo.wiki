@@ -81,7 +81,7 @@
    - **SNMP** (*Simple Network Management Protocol*): protocolo fundamental para gerenciamento e monitoramento. Permite a coleta de métricas (utilização de CPU/Memória, tráfego de interface, status de portas) de dispositivos de rede por meio de um Agente e um Gerenciador (utilizando a **MIB** - *Management Information Base*)
    - **Zabbix**, **Nagios**, **PRTG**: ferramentas populares que utilizam SNMP, ICMP (Ping) e outras técnicas para monitorar a saúde e o desempenho dos ativos de TI<br>
 
-## Controles do CIS v8
+## Controles de Segurança do CIS v8
 
 | CONTROLE | AÇÃO |
 | --- | --- |
