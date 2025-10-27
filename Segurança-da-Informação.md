@@ -111,6 +111,7 @@
 <br>
 
 ## Gerenciamento, análise e correlacionamento de logs e eventos
-Esse processo é amplamente dominado pela tecnologia **SIEM** (*Security Information and Event Management*)<br>
+O objetivo principal do **SIEM** (*Security Information and Event Management*) é centralizar dados, fornecer visibilidade em tempo real e permitir a detecção proativa de ameaças complexas por meio da correlação
+Esse processo é amplamente dominado pela tecnologia 
 
 ![SIEM](https://github.com/marcelo-d3v/documentation/blob/main/imgs/siem.png)
