@@ -112,4 +112,4 @@
 
 ## Gerenciamento, análise e correlacionamento de logs e eventos
 Esse processo é amplamente dominado pela tecnologia **SIEM** (*Security Information and Event Management*)
-![SIEM](https://github.com/marcelo-d3v/documentation/blob/main/imgs/siem.png)
+<br>![SIEM](https://github.com/marcelo-d3v/documentation/blob/main/imgs/siem.png)
