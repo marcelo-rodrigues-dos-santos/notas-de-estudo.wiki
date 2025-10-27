@@ -102,4 +102,4 @@
 | 15) Gestão de Provedor de Serviços | Avaliar e gerenciar os riscos de segurança introduzidos por provedores terceirizados (nuvem, SaaS) |
 | 16) Segurança de Aplicações | Gerenciar a segurança do ciclo de vida de desenvolvimento de aplicações (DevSecOps) |
 | 17) Gestão de Respostas a Incidentes | Desenvolver e manter um plano de resposta a incidentes |
-| 18) Testes de Invasão (*Penetration Tests*) | Realizar testes de segurança periódicos contra os ativos críticos |
+| 18) Testes de Invasão (*Penetration Testing*) | Realizar testes de segurança periódicos contra os ativos críticos |
