@@ -118,5 +118,5 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) Ã
 ![](documentation/blob/main/imgs/siem.png)
 ![](blob/main/imgs/siem.png)
 ![](main/imgs/siem.png)
-![imgs/siem.png]
+![](imgs/siem.png)
 ![](siem.png)
