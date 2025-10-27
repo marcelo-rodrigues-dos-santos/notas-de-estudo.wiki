@@ -35,7 +35,7 @@
 - Controles **físicos**:  Envolvem proteção de infraestrutura e ambiente físico.
 - Controles **tecnológicos**: Relacionados a medidas técnicas, como criptografia e firewalls.
 
-![Controles de Segurança da Informação](https://github.com/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
+![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
 ## Arquitetura "Zero Trust" (NIST 800-207)
 - **Conceito fundamental**: "*Never Trust, Always Verify*"
@@ -55,7 +55,7 @@
    - Autenticação Multifator (MFA)
    - mTLS
    - Gerenciamento de Identidade, Credencial e Acesso (ICAM)<br><br>
-![Arquitetura Zero Trust](https://github.com/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
+![Arquitetura Zero Trust](/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
 
 ## Monitoramento de Comportamento em Redes (NBA - *Network Behavior Analysis*)
 
