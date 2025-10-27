@@ -111,7 +111,7 @@
 <br>
 
 ## Gerenciamento, análise e correlacionamento de *logs* e *eventos*
-O objetivo principal do **SIEM** (*Security Information and Event Management*) é centralizar **dados**, fornecer visibilidade em **tempo real** e permitir a detecção proativa de ameaças complexas por meio da correlação. Fornece dois resultados principais: **relatórios** e **alertas**.
+O objetivo principal do **SIEM** (*Security Information and Event Management*) é centralizar **dados**, fornecer visibilidade em **tempo real** e permitir a detecção proativa de ameaças complexas por meio da **correlação**. Fornece dois resultados principais: **relatórios** e **alertas**.
 - Etapas do SIEM:
   - Coleta e Agregação
   - Normalização
