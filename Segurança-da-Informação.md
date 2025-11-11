@@ -54,7 +54,7 @@
 - **Tratamento do risco de segurança da informação**
    - Evitar
    - Modificar (mitigar)
-   - Ação de reter (aceitar)
+   - Reter (aceitar)
    - Compartilhar (terceirizar)
 - **Aceitação do risco de segurança da informação**
 - **Comunicação e consulta do risco de segurança da informação**
