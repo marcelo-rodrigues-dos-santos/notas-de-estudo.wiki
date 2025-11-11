@@ -38,7 +38,7 @@
 ![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
-### Fases:
+### Processos:
 - Definição do contexto
 - Processo de avaliação de riscos da segurança da informação
 - Tratamento do risco de segurança da informação
