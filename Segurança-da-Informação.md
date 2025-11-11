@@ -45,6 +45,9 @@
 - Aceitação do risco de segurança da informação
 - Comunicação e consulta do risco de segurança da informação
 - Monitoramento e análise crítica de riscos de segurança da informação
+### Ciclos:
+- Estratégico
+- Operacional
 
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
