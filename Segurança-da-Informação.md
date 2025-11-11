@@ -49,6 +49,7 @@
      - Abordagem baseada em eventos: identificação de **cenários estratégicos**
      - Abordagem baseada em ativos: identificação de **cenários operacionais**
    - Análise dos riscos
+     - Abordagens das técnicas: **qualitativa**, **semi-quantitativa** e **quantitativa**
    - Avaliação dos riscos
 - **Tratamento do risco de segurança da informação**
    - Evitar
