@@ -38,7 +38,6 @@
 ![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
-
 ### Ciclos:
 - Estratégico
 - Operacional
@@ -61,6 +60,19 @@
 - **Monitoramento e análise crítica de riscos de segurança da informação**
 
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
+
+## Identificação, análise e correção de "vulnerabilidades"
+### Identificação de Ativos e Vulnerabilidades (Descoberta)
+- Inventário de ativos (CMDB - *Configuration Management Database*)
+- Escaneamento de vulnerabilidades (Scanners de vulnerabilidade - Nessus, Qualys, OpenVAS)
+- Testes de penetração (Metasploit, Burb Suite)
+- Análise de arquitetura e código (SAST/DAST Tools)
+### Análise e Priorização (Avaliação de Riscos)
+- Classificação de vulnerabilidades, análise de risco e priorização
+### Correção e Mitigação (Tratamento)
+- Correção, mitigação e aceitação do risco
+### Verificação e Monitoramento
+- Validação, monitoramento contínuo, documentação e relatórios
 
 ## Arquitetura "Zero Trust" (NIST 800-207)
 - **Conceito fundamental**: "*Never Trust, Always Verify*"
