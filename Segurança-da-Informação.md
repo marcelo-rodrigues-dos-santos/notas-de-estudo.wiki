@@ -131,7 +131,8 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
 2. Análise e Priorização (Avaliação de Riscos)
 - Classificação de Vulnerabilidades
 - Análise de Risco no Contexto do Negócio
-- Priorização3. Correção e Mitigação (Tratamento)
+- Priorização
+3. Correção e Mitigação (Tratamento)
 - Remediação (Correção Completa)
 - Mitigação (Redução de Risco)
 - Aceitação do Risco
