@@ -1,4 +1,4 @@
-## Segurança da Informação - Conceitos e termos gerais
+## Segurança da Informação - conceitos e termos gerais
 
 | PRINCÍPIOS | ATAQUES | MEDIDAS |
 | --- | --- | --- |
