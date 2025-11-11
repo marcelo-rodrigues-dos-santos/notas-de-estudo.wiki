@@ -38,25 +38,26 @@
 ![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
+
+### Ciclos:
+- Estratégico
+- Operacional
 ### Processos:
-- Definição do contexto
-- Processo de avaliação de riscos da segurança da informação
+- **Definição do contexto**
+- **Processo de avaliação de riscos da segurança da informação**
    - Identificação dos riscos
      - Abordagem baseada em eventos: identificação de **cenários estratégicos**
      - Abordagem baseada em ativos: identificação de **cenários operacionais**
    - Análise dos riscos
    - Avaliação dos riscos
-- Tratamento do risco de segurança da informação
+- **Tratamento do risco de segurança da informação**
    - Evitar
    - Modificar (mitigar)
    - Ação de reter (aceitar)
    - Compartilhar (terceirizar)
-- Aceitação do risco de segurança da informação
-- Comunicação e consulta do risco de segurança da informação
-- Monitoramento e análise crítica de riscos de segurança da informação
-### Ciclos:
-- Estratégico
-- Operacional
+- **Aceitação do risco de segurança da informação**
+- **Comunicação e consulta do risco de segurança da informação**
+- **Monitoramento e análise crítica de riscos de segurança da informação**
 
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
