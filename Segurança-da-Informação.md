@@ -46,6 +46,8 @@
 - Comunicação e consulta do risco de segurança da informação
 - Monitoramento e análise crítica de riscos de segurança da informação
 
+![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.png)
+
 ## Arquitetura "Zero Trust" (NIST 800-207)
 - **Conceito fundamental**: "*Never Trust, Always Verify*"
 - **Princípios**: <br>
