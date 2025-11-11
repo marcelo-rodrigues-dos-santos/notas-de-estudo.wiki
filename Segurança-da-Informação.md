@@ -20,7 +20,7 @@
 - **Privacy by Design** → privacidade desde a concepção e em todo o ciclo de vida do projeto
 - **Privacy by Default** → privacidade automática, no mais alto grau, já configurada por padrão sem depender do usuário
 
-## ABNT ISO/IEC 27001
+## ABNT ISO/IEC 27001 (requisitos para um Sistema de Gestão de Segurança da Informação)
 ### Cláusulas
 - Contexto da Organização
 - Liderança
@@ -36,6 +36,15 @@
 - Controles **tecnológicos**: Relacionados a medidas técnicas, como criptografia e firewalls.
 
 ![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
+
+## ABNT ISO/IEC 27005 (Gestão de Riscos)
+### Fases:
+- Definição do contexto
+- Processo de avaliação de riscos da segurança da informação
+- Tratamento do risco de segurança da informação
+- Aceitação do risco de segurança da informação
+- Comunicação e consulta do risco de segurança da informação
+- Monitoramento e análise crítica de riscos de segurança da informação
 
 ## Arquitetura "Zero Trust" (NIST 800-207)
 - **Conceito fundamental**: "*Never Trust, Always Verify*"
