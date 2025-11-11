@@ -42,7 +42,7 @@
 - Definição do contexto
 - Processo de avaliação de riscos da segurança da informação
 - Tratamento do risco de segurança da informação
-   - Opções: evitar, modificar (mitigar), reter ou compartilhar o(s) risco(s)
+   - Opções: evitar, modificar (mitigar), reter (aceitar) ou compartilhar o(s) risco(s)
 - Aceitação do risco de segurança da informação
 - Comunicação e consulta do risco de segurança da informação
 - Monitoramento e análise crítica de riscos de segurança da informação
