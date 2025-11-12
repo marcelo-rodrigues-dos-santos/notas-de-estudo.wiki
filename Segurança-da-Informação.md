@@ -62,7 +62,7 @@
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
 ## Gestão de Identidade e Acesso - IAM
-### Princípio
+### Princípios
 - Menor privilégio
 - Separação de funções (controle dual)
 - Responsabilidade e rastreabilidade
