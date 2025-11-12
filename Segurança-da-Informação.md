@@ -75,8 +75,12 @@
 ### Modelos
    - **DAC**: Controle de Acesso Discricionário
    - **MAC**: Controle de Acesso Obrigatório
-   - **RBAC**: Controle de Acesso Baseado em funções/papéis
    - **ABAC**: Controle de Acesso Baseado em atributos
+   - **RBAC**: Controle de Acesso Baseado em funções/papéis
+      - RBAC 0: Modelo básico com definição de papéis e permissões para usuários
+      - RBAC 1: Adiciona hierarquias de papéis, permitindo que papéis herdem permissões
+      - RBAC 2: Introduz restrições e relacionamentos dinâmicos baseados em eventos
+      - RBAC 3: Combina hierarquias e restrições dos níveis RBAC 1 e 2
 ### Mecanismos
 - **ACLs** (*Access Control List*): baseado em listas de permissão
 - **Firewall**: baseado em regras da rede
