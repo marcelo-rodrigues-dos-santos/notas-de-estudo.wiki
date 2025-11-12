@@ -61,18 +61,29 @@
 
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
+## Gestão de Identidade e Acesso
+- Identidade: conjunto de atributos que distinguem um usuário
+- Identificação: processo de apresentar-se ao sistema
+- Autenticação: verifica se a identidade é verdadeira
+- Autorização: define o que o usuário pode fazer
+- Auditoria: registro das ações realizadas pelos usuários
+- Token de acesso: objeto que permite acesso controlado
+- SSO (*Single Sign-On*): login único para múltiplos sistemas
+- Provimento: criação/atribuição de contas e acessos
+- Desprovimento: revogação de acessos
+
 ## Identificação, análise e correção de "vulnerabilidades"
-### Identificação de Ativos e Vulnerabilidades (Descoberta)
-- Inventário de ativos (CMDB - *Configuration Management Database*)
-- Escaneamento de vulnerabilidades (Scanners de vulnerabilidade - Nessus, Qualys, OpenVAS)
-- Testes de penetração (Metasploit, Burb Suite)
-- Análise de arquitetura e código (SAST/DAST Tools)
-### Análise e Priorização (Avaliação de Riscos)
-- Classificação de vulnerabilidades, análise de risco e priorização
-### Correção e Mitigação (Tratamento)
-- Correção, mitigação e aceitação do risco
-### Verificação e Monitoramento
-- Validação, monitoramento contínuo, documentação e relatórios
+- Identificação de Ativos e Vulnerabilidades (Descoberta)
+   - Inventário de ativos (CMDB - *Configuration Management Database*)
+   - Escaneamento de vulnerabilidades (Scanners de vulnerabilidade - Nessus, Qualys, OpenVAS)
+   - Testes de penetração (Metasploit, Burb Suite)
+   - Análise de arquitetura e código (SAST/DAST Tools)
+- Análise e Priorização (Avaliação de Riscos)
+   - Classificação de vulnerabilidades, análise de risco e priorização
+- Correção e Mitigação (Tratamento)
+   - Correção, mitigação e aceitação do risco
+- Verificação e Monitoramento
+   - Validação, monitoramento contínuo, documentação e relatórios
 
 ## Arquitetura "Zero Trust" (NIST 800-207)
 - **Conceito fundamental**: "*Never Trust, Always Verify*"
