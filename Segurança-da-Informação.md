@@ -92,11 +92,7 @@
 - **Sistemas IAM** (Active Directory, Azure AD, Okta): gerenciam identidade, autenticações e permissões
 - **Autenticação Multifator** (MFA): algo que você sabe, que você tem e/ou o que você é
 ### Tecnologias e protocolos
-- LDAP
-- RADIUS e TACACS
-- Kerberos
-- OAuth 2.0/OpenID Connect
-- SAML
+- LDAP, RADIUS e TACACS, Kerberos, OAuth 2.0/OpenID Connect, SAML, Keycloack
 
 ## Identificação, análise e correção de "vulnerabilidades"
 - Identificação de Ativos e Vulnerabilidades (Descoberta)
