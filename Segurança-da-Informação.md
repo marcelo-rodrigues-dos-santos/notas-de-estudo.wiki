@@ -79,6 +79,12 @@
    - **RBAC**: Controle de Acesso Baseado em funções/papéis
    - **ABAC**: Controle de Acesso Baseado em atributos
 
+### Mecanismos de Controle de Acesso
+- **ACLs** (*Access Control List*): baseado em listas de permissão
+- **Firewall**: baseado em regras da rede
+- **Sistemas IAM** (Active Directory, Azure AD, Okta): gerenciam identidade, autenticações e autorizações
+- **Autenticação Multifator** (MFA): algo que você sabe, que você tem e/ou o que você é
+
 ## Identificação, análise e correção de "vulnerabilidades"
 - Identificação de Ativos e Vulnerabilidades (Descoberta)
    - Inventário de ativos (CMDB - *Configuration Management Database*)
