@@ -62,15 +62,21 @@
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
 ## Gestão de Identidade e Acesso
-- Identidade: conjunto de atributos que distinguem um usuário
-- Identificação: processo de apresentar-se ao sistema
-- Autenticação: verifica se a identidade é verdadeira
-- Autorização: define o que o usuário pode fazer
-- Auditoria: registro das ações realizadas pelos usuários
-- Token de acesso: objeto que permite acesso controlado
-- SSO (*Single Sign-On*): login único para múltiplos sistemas
-- Provimento: criação/atribuição de contas e acessos
-- Desprovimento: revogação de acessos
+- **Identidade**: conjunto de atributos que distinguem um usuário
+- **Identificação**: processo de apresentar-se ao sistema
+- **Autenticação**: verifica se a identidade é verdadeira
+- **Autorização**: define o que o usuário pode fazer
+- **Auditoria**: registro das ações realizadas pelos usuários
+- **Token de acesso**: objeto que permite acesso controlado
+- **SSO** (*Single Sign-On*): login único para múltiplos sistemas
+- **Provimento**: criação/atribuição de contas e acessos
+- **Desprovimento**: revogação de acessos
+<br>
+- Modelos de Controle de Acesso:
+   - **DAC**: Discricionário
+   - **MAC**: Obrigatório
+   - **RBAC**: Baseado em Funções
+   - **ABAC**: Baseado em Atributos
 
 ## Identificação, análise e correção de "vulnerabilidades"
 - Identificação de Ativos e Vulnerabilidades (Descoberta)
