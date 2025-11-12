@@ -190,23 +190,3 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
   - Retenção e Análise Forense
 
 ![SIEM](/marcelo-d3v/documentation/blob/main/imgs/siem.png)
-
-## Identificação, análise e correção de *vulnerabilidades*
-
-1. Identificação de Ativos e Vulnerabilidades (Descoberta)
-- Inventário de Ativos
-- Escaneamento de Vulnerabilidades
-- Testes de Penetração
-- Análise de Arquitetura e Código
-2. Análise e Priorização (Avaliação de Riscos)
-- Classificação de Vulnerabilidades
-- Análise de Risco no Contexto do Negócio
-- Priorização
-3. Correção e Mitigação (Tratamento)
-- Remediação (Correção Completa)
-- Mitigação (Redução de Risco)
-- Aceitação do Risco
-4. Verificação e Monitoramento
-- Validação da Correção
-- Monitoramento Contínuo
-- Documentação e Relatórios
