@@ -72,7 +72,7 @@
 - **Provimento**: criação/atribuição de contas e acessos
 - **Desprovimento**: revogação de acessos
 <br>
-- Modelos de Controle de Acesso:
+- Modelos de Controle de Acesso:<br>
    - **DAC**: Discricionário
    - **MAC**: Obrigatório
    - **RBAC**: Baseado em Funções
