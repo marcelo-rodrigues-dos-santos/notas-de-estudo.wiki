@@ -62,6 +62,7 @@
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
 ## Gestão de Identidade e Acesso
+### Conceitos
 - **Identidade**: conjunto de atributos que distinguem um usuário
 - **Identificação**: processo de apresentar-se ao sistema
 - **Autenticação**: verifica se a identidade é verdadeira
@@ -71,8 +72,8 @@
 - **SSO** (*Single Sign-On*): login único para múltiplos sistemas
 - **Provimento**: criação/atribuição de contas e acessos
 - **Desprovimento**: revogação de acessos
-<br>
-- Modelos de Controle de Acesso:<br>
+
+### Modelos de Controle de Acesso
    - **DAC**: Discricionário
    - **MAC**: Obrigatório
    - **RBAC**: Baseado em Funções
