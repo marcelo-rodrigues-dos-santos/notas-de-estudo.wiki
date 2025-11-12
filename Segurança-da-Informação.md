@@ -61,7 +61,7 @@
 
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
-## Gestão de Identidade e Acesso
+## Gestão de Identidade e Acesso - IAM
 ### Conceitos
 - **Identidade**: conjunto de atributos que distinguem um usuário
 - **Identificação**: processo de apresentar-se ao sistema
@@ -84,6 +84,7 @@
 - **Autenticação Multifator** (MFA): algo que você sabe, que você tem e/ou o que você é
 ### Tecnologias e protocolos
 - LDAP
+- RADIUS e TACACS
 - Kerberos
 - OAuth 2.0/OpenID Connect
 - SAML
