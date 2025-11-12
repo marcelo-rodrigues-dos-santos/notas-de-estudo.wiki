@@ -62,6 +62,11 @@
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
 ## Gestão de Identidade e Acesso - IAM
+### Princípio
+- Menor privilégio
+- Separação de funções (controle dual)
+- Responsabilidade e rastreabilidade
+- *Just-In-Time Access*
 ### Conceitos
 - **Identidade**: conjunto de atributos que distinguem um usuário
 - **Identificação**: processo de apresentar-se ao sistema
