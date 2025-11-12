@@ -74,10 +74,10 @@
 - **Desprovimento**: revogação de acessos
 
 ### Modelos de Controle de Acesso
-   - **DAC**: Discricionário
-   - **MAC**: Obrigatório
-   - **RBAC**: Baseado em Funções
-   - **ABAC**: Baseado em Atributos
+   - **DAC**: Controle de Acesso Discricionário
+   - **MAC**: Controle de Acesso Obrigatório
+   - **RBAC**: Controle de Acesso Baseado em funções/papéis
+   - **ABAC**: Controle de Acesso Baseado em atributos
 
 ## Identificação, análise e correção de "vulnerabilidades"
 - Identificação de Ativos e Vulnerabilidades (Descoberta)
