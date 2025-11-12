@@ -73,16 +73,16 @@
 - **Provimento**: criação/atribuição de contas e acessos
 - **Desprovimento**: revogação de acessos
 
-### Modelos de Controle de Acesso
+### Modelos
    - **DAC**: Controle de Acesso Discricionário
    - **MAC**: Controle de Acesso Obrigatório
    - **RBAC**: Controle de Acesso Baseado em funções/papéis
    - **ABAC**: Controle de Acesso Baseado em atributos
 
-### Mecanismos de Controle de Acesso
+### Mecanismos
 - **ACLs** (*Access Control List*): baseado em listas de permissão
 - **Firewall**: baseado em regras da rede
-- **Sistemas IAM** (Active Directory, Azure AD, Okta): gerenciam identidade, autenticações e autorizações
+- **Sistemas IAM** (Active Directory, Azure AD, Okta): gerenciam identidade, autenticações e permissões
 - **Autenticação Multifator** (MFA): algo que você sabe, que você tem e/ou o que você é
 
 ## Identificação, análise e correção de "vulnerabilidades"
