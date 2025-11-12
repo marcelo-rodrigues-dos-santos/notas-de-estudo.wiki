@@ -72,18 +72,21 @@
 - **SSO** (*Single Sign-On*): login único para múltiplos sistemas
 - **Provimento**: criação/atribuição de contas e acessos
 - **Desprovimento**: revogação de acessos
-
 ### Modelos
    - **DAC**: Controle de Acesso Discricionário
    - **MAC**: Controle de Acesso Obrigatório
    - **RBAC**: Controle de Acesso Baseado em funções/papéis
    - **ABAC**: Controle de Acesso Baseado em atributos
-
 ### Mecanismos
 - **ACLs** (*Access Control List*): baseado em listas de permissão
 - **Firewall**: baseado em regras da rede
 - **Sistemas IAM** (Active Directory, Azure AD, Okta): gerenciam identidade, autenticações e permissões
 - **Autenticação Multifator** (MFA): algo que você sabe, que você tem e/ou o que você é
+### Tecnologias e protocolos
+- LDAP
+- Kerberos
+- OAuth 2.0/OpenID Connect
+- SAML
 
 ## Identificação, análise e correção de "vulnerabilidades"
 - Identificação de Ativos e Vulnerabilidades (Descoberta)
