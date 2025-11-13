@@ -1,6 +1,6 @@
 # Nuvem (*Cloud Computing*)
-- Objetivos e vantagens:
-- Escalabilidade, elasticidade, mobilidade, redução de custos e acesso a redes privadas de alto desempenho
+- **Objetivos e vantagens**:
+   - Escalabilidade, elasticidade, mobilidade, redução de custos e acesso a redes privadas de alto desempenho
 - **Conceitos**:
    - **Nuvem Pública**:
    - **Nuvem Privada**:
