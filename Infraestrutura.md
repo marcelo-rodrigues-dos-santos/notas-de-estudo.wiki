@@ -9,10 +9,10 @@
    - Elasticidade rápida
    - Serviço medido
 - **Modelos de implantação**:
-   - **Nuvem Pública**
-   - **Nuvem Privada**
-   - **Nuvem Híbrida**
-   - **Nuvem Comunitária**
+   - **Nuvem Pública**: provisionada para uso do público geral
+   - **Nuvem Privada**: provisionada para uso exclusivo por uma única organização
+   - **Nuvem Híbrida**: combina dois ou mais recursos
+   - **Nuvem Comunitária**: utilizada por uma comunidade de usuários que compartilham preocupações similares
 - **Modelos de serviço**:
    - **SaaS**: acesso sob demanda a software de aplicativo hospedado na nuvem e pronto para uso
    - **PaaS**: oferece ambiente de desenvolvimento e execução de aplicações, fornecendo bibliotecas, frameworks, serviços e outras ferramentas suportadas
