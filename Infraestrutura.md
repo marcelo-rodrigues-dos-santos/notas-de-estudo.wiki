@@ -1,4 +1,4 @@
-# CLOUD (Nuvem)
+# Cloud (Nuvem)
 ## Conceitos
 - Nuvem Pública
 - Nuvem Privada
