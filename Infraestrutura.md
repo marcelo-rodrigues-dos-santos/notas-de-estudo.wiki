@@ -1,7 +1,7 @@
 # Nuvem (*Cloud Computing*)
 - **Objetivos e vantagens**:
    - Escalabilidade, elasticidade, mobilidade, redução de custos e acesso a redes privadas de alto desempenho
-   - ISO/IEC 27017: norma específica para segurança da informação na nuvem
+   - **ISO/IEC 27017**: norma específica para segurança da informação na nuvem
 - **Conceitos**:
    - **Nuvem Pública**:
    - **Nuvem Privada**:
