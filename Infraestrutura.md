@@ -1,11 +1,14 @@
 # Nuvem (*Cloud Computing*)
-## Objetivos e vantagens
-- Escalabilidade, elasticidade, mobilidade, redução de custos, acesso a redes privadas de alto desempenho
-## Conceitos
-- Nuvem Pública
-- Nuvem Privada
-- Nuvem Híbrida
-## Modelos
-### IaaS
-### PaaS
-### SaaS
+- Objetivos e vantagens:
+- Escalabilidade, elasticidade, mobilidade, redução de custos e acesso a redes privadas de alto desempenho
+- **Conceitos**:
+   - **Nuvem Pública**:
+   - **Nuvem Privada**:
+   - **Nuvem Híbrida**:
+- **Modelos**:
+   - **SaaS**: acesso sob demanda a software de aplicativo hospedado na nuvem e pronto para uso
+   - **PaaS**: oferece ambiente de desenvolvimento e execução de aplicações, fornecendo bibliotecas, frameworks, serviços e outras ferramentas suportadas
+   - **IaaS**: provisiona processamento, armazenamento, redes e outros recursos
+   - Outros modelos:
+     - **FaaS** (*Function as a Service*): permite aos clientes executar código em resposta a eventos
+     - **DaaS** (*Desktop as a Service*): maneira de fornecer ambientes de desktop virtuais completos aos usuários, incluindo sistemas operacionais, aplicações, arquivos e preferências do usuário na nuvem
