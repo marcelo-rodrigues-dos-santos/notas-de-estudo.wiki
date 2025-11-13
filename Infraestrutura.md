@@ -4,6 +4,6 @@
 - Nuvem Privada
 - Nuvem Híbrida
 ## Modelos
-### Iaas
+### IaaS
 ### PaaS
 ### SaaS
