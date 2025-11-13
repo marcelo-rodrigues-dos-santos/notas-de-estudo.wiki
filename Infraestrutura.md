@@ -2,11 +2,18 @@
 - **Objetivos e vantagens**:
    - Escalabilidade, elasticidade, mobilidade, redução de custos e acesso a redes privadas de alto desempenho
    - **ISO/IEC 27017**: norma específica para segurança da informação na nuvem
-- **Conceitos**:
-   - **Nuvem Pública**:
-   - **Nuvem Privada**:
-   - **Nuvem Híbrida**:
-- **Modelos**:
+- **Características**
+   - Autoatendimento sob demanda
+   - Amplo acesso à rede
+   - Agrupamento de recursos
+   - Elasticidade rápida
+   - Serviço medido
+- **Modelos de implantação**:
+   - **Nuvem Pública**
+   - **Nuvem Privada**
+   - **Nuvem Híbrida**
+   - **Nuvem Comunitária**
+- **Modelos de serviço**:
    - **SaaS**: acesso sob demanda a software de aplicativo hospedado na nuvem e pronto para uso
    - **PaaS**: oferece ambiente de desenvolvimento e execução de aplicações, fornecendo bibliotecas, frameworks, serviços e outras ferramentas suportadas
    - **IaaS**: provisiona processamento, armazenamento, redes e outros recursos
