@@ -2,4 +2,8 @@
 ## Conceitos
 - Nuvem Pública
 - Nuvem Privada
-- Nuvem 
+- Nuvem Híbrida
+## Modelos
+### Iaas
+### PaaS
+### SaaS
