@@ -20,6 +20,9 @@
 - **CVS - Cadeia de Valor de Serviços**<br>
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
+- **Práticas da ITIL**<br>
+![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
+
 - **Categorias de Serviço de TI**:
    - **Serviços de Suporte**
    - **Serviços de Entrega**
