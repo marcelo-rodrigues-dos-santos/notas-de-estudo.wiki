@@ -1,6 +1,12 @@
-# GESTÃO DE PROJETOS
-
-
-
-# GOVERNANÇA DE TI
-# GESTÃO DE TI
+# Gestão de Projetos
+# Governança de TI
+## COBIT
+# Gestão de Serviços de TI
+## ITIL
+- **Categorias de Serviço de TI**:
+   - **Serviços de Suporte**
+   - **Serviços de Entrega**
+   - **Serviços Estratégicos**
+   - **Serviços de Transição**
+   - **Serviços de Operação**
+- **Cadeia de valor do serviço (Atividades)**:
