@@ -7,5 +7,5 @@
    - **Serviços Estratégicos**
    - **Serviços de Transição**
    - **Serviços de Operação**
-- **Cadeia de valor do serviço (Atividades)**:
+- **Atividades da cadeia de valor do serviço**:
    - Planejar, melhorar, engajar, desenho e transição, obter/construir, entrega e suporte
