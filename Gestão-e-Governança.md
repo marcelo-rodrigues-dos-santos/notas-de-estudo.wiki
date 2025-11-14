@@ -17,13 +17,12 @@
    - Mantenha a simplicidade e praticidade
    - Otimize e automatize
 
+- **CVS - Cadeia de Valor de Serviços**<br>
+![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
+
 - **Categorias de Serviço de TI**:
    - **Serviços de Suporte**
    - **Serviços de Entrega**
    - **Serviços Estratégicos**
    - **Serviços de Transição**
    - **Serviços de Operação**
-
-- **CVS - Cadeia de Valor de Serviços**<br>
-![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
-
