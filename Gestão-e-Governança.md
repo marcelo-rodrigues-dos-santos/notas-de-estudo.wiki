@@ -17,6 +17,11 @@
    - Mantenha a simplicidade e praticidade
    - Otimize e automatize
 
+- **Atividades de Governança**
+   - Avaliar (estratégia, portfólios e relacionamentos)
+   - Direcionar (responsabilidades e implementação de estratégias)
+   - Monitorar (desempenho)
+
 - **CVS - Cadeia de Valor de Serviços**<br>
    - O CVS representa as *atividades* interconectadas para realizar a entrega de um produto ou serviço
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
