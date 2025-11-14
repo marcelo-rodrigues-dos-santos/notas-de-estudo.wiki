@@ -9,7 +9,7 @@
 ![4 dimensões](/marcelo-d3v/documentation/blob/main/imgs/4dimensoes.png)
 
 - **SVS - Sistema de Valor de Serviços**<br>
-![SVS](/marcelo-d3v/documentation/blob/main/imgs/itil_svs.png)
+![SVS](/marcelo-d3v/documentation/blob/main/imgs/itil_svs.jpg)
 
 - **Categorias de Serviço de TI**:
    - **Serviços de Suporte**
