@@ -9,12 +9,12 @@
 ![SVS](/marcelo-d3v/documentation/blob/main/imgs/itil_svs.jpg)
 
 - **Princípios orientadores da ITIL**
-   - Foco no valor
+   - Foque no valor
    - Comece onde você está
    - Progrida iterativamente com feedback
-   - Colabore e promova visibilidade
-   - Pense e trabalhe holisticamente
-   - Mantenha as coisas simples e práticas
+   - Colabore e promova a visibilidade
+   - Pense e trabalhe de forma holística
+   - Mantenha a simplicidade e praticidade
    - Otimize e automatize
 
 - **Categorias de Serviço de TI**:
