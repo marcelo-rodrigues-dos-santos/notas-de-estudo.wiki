@@ -20,7 +20,7 @@
    - **PaaS**: oferece ambiente de desenvolvimento e execução de aplicações, fornecendo bibliotecas, frameworks, serviços e outras ferramentas suportadas
      - **Serverless**: forma avançada do modelo PaaS, sendo considerado um **FaaS** (*Function as a Service*), que permite aos clientes executar código em resposta a eventos, com modelo de precificação pay-as-you-go (PAYG, pagando apenas pelos recusos usados)
    - **IaaS**: provisiona processamento, armazenamento, redes e outros recursos
-- **Estratégias de Migração (7 Rs)**:
+- **Estratégias de Migração "7 Rs"**:
    - **Rehosting** (*lift-and-shift*)
    - **Replatforming** (*lift-and-optimize*)
    - **Refactoring** / **Rearchitecting**
