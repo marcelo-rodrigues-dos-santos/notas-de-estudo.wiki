@@ -18,7 +18,9 @@
    - Otimize e automatize
 
 - **CVS - Cadeia de Valor de Serviços**<br>
+   - O CVS representa as *atividades* interconectadas para realizar a entrega de um produto ou serviço
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
 - **Práticas da ITIL**<br>
+   -  As práticas são um conjunto de *recursos organizacionais* usados para trabalhar ou alcançar um objetivo
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
