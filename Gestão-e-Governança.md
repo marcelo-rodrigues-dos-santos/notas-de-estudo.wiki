@@ -4,8 +4,8 @@
 - Modelo de 4 dimensões<br>
    1 - Organizações e Pessoas<br>
    2 - Informação e Tecnologia<br>
-   3 - Fluxos de Valor e Processos<br>
-   4 - Parceiros e Fornecedores<br>
+   3 - Parceiros e Fornecedores<br>
+   4 - Fluxos de Valor e Processos<br>
 ![4 dimensões](/marcelo-d3v/documentation/blob/main/imgs/4dimensoes.png)
 
 - **Categorias de Serviço de TI**:
