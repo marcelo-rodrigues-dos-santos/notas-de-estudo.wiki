@@ -9,7 +9,7 @@
    - Elasticidade rápida
    - Serviço medido
 - **Modelos de implantação**:
-   - **Nuvem Pública**: provisionada para uso do público geral (*multitenancy*)
+   - **Nuvem Pública**: provisionada para uso do público geral (*multitenancy* - compartilhamento de recursos físicos)
      - **Multi Cloud**: mais de um provedor de nuvem pública na mesma estrutura
    - **Nuvem Privada**: provisionada para uso exclusivo por uma única organização
    - **Nuvem Híbrida**: combina duas ou mais nuvens distintas
