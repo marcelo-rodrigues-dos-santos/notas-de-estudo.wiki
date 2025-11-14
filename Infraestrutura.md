@@ -16,8 +16,7 @@
    - **Nuvem Comunitária**: utilizada por uma comunidade de usuários que compartilham preocupações compartilhadas
 - **Modelos de serviço**:
    - **SaaS**: acesso sob demanda a software de aplicativo hospedado na nuvem e pronto para uso
-   - **PaaS**: oferece ambiente de desenvolvimento e execução de aplicações, fornecendo bibliotecas, frameworks, serviços e outras ferramentas suportadas
-   - **IaaS**: provisiona processamento, armazenamento, redes e outros recursos
-   - Outros modelos:
-     - **FaaS** (*Function as a Service*): permite aos clientes executar código em resposta a eventos
      - **DaaS** (*Desktop as a Service*): maneira de fornecer ambientes de desktop virtuais completos aos usuários, incluindo sistemas operacionais, aplicações, arquivos e preferências do usuário na nuvem
+   - **PaaS**: oferece ambiente de desenvolvimento e execução de aplicações, fornecendo bibliotecas, frameworks, serviços e outras ferramentas suportadas
+     - **Serverless**: forma avançada do modelo PaaS, sendo considerado um **FaaS** (*Function as a Service*), que permite aos clientes executar código em resposta a eventos, com modelo de precificação pay-as-you-go (PAYG, pagando apenas pelos recusos usados)
+   - **IaaS**: provisiona processamento, armazenamento, redes e outros recursos
