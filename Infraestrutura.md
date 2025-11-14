@@ -10,6 +10,7 @@
    - Serviço medido
 - **Modelos de implantação**:
    - **Nuvem Pública**: provisionada para uso do público geral
+     - **Multi Cloud**: mais de um provedor de nuvem pública na mesma estrutura
    - **Nuvem Privada**: provisionada para uso exclusivo por uma única organização
    - **Nuvem Híbrida**: combina duas ou mais nuvens distintas
    - **Nuvem Comunitária**: utilizada por uma comunidade de usuários que compartilham preocupações compartilhadas
