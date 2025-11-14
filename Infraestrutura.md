@@ -21,10 +21,10 @@
      - **Serverless**: forma avançada do modelo PaaS, sendo considerado um **FaaS** (*Function as a Service*), que permite aos clientes executar código em resposta a eventos, com modelo de precificação pay-as-you-go (PAYG, pagando apenas pelos recusos usados)
    - **IaaS**: provisiona processamento, armazenamento, redes e outros recursos
 - **Estratégias de Migração (7 Rs)**:
-   - **Rehosting** (*Lift-and-Shift*)
-   - **Replatforming** (*Lift-and_Reshape*)
+   - **Rehosting** (*lift-and-shift*)
+   - **Replatforming** (*lift-and-optimize*)
    - **Refactoring** / **Rearchitecting**
-   - **Repurchasing** (*Drop and Shop*)
+   - **Repurchasing** (*drop and shop*)
    - **Retaining**
    - **Retiring**
    - **Relocating**
