@@ -11,8 +11,8 @@
 - **Modelos de implantação**:
    - **Nuvem Pública**: provisionada para uso do público geral
    - **Nuvem Privada**: provisionada para uso exclusivo por uma única organização
-   - **Nuvem Híbrida**: combina dois ou mais recursos
-   - **Nuvem Comunitária**: utilizada por uma comunidade de usuários que compartilham preocupações similares
+   - **Nuvem Híbrida**: combina duas ou mais nuvens distintas
+   - **Nuvem Comunitária**: utilizada por uma comunidade de usuários que compartilham preocupações compartilhadas
 - **Modelos de serviço**:
    - **SaaS**: acesso sob demanda a software de aplicativo hospedado na nuvem e pronto para uso
    - **PaaS**: oferece ambiente de desenvolvimento e execução de aplicações, fornecendo bibliotecas, frameworks, serviços e outras ferramentas suportadas
