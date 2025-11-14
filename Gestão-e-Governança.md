@@ -25,5 +25,5 @@
    - **Serviços de Operação**
 
 - **CVS - Cadeia de Valor de Serviços**<br>
-![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.jpg)
+![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
