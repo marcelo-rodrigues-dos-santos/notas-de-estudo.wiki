@@ -23,5 +23,7 @@
    - **Serviços Estratégicos**
    - **Serviços de Transição**
    - **Serviços de Operação**
-- **Atividades da cadeia de valor do serviço**:
-   - Planejar, melhorar, engajar, desenho e transição, obter/construir, entrega e suporte
+
+- **CVS - Cadeia de Valor de Serviços**<br>
+![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.jpg)
+
