@@ -8,3 +8,4 @@
    - **Serviços de Transição**
    - **Serviços de Operação**
 - **Cadeia de valor do serviço (Atividades)**:
+   - Planejar, melhorar, engajar, desenho e transição, obter/construir, entrega e suporte
