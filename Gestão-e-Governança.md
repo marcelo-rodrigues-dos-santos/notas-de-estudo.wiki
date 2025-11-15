@@ -22,6 +22,14 @@
    - Direcionar (responsabilidades e implementação de estratégias)
    - Monitorar (desempenho)
 
+- **Processo de Melhoria Contínua**
+   - Qual é a visão? <-> Visão, missão, metas, objeitos
+   - Onde estamos agora? <-> Linha de base atual
+   - Onde queremos estar? <-> Definir metas
+   - Como chegaremos lá? <-> Definir planos
+   - Fazer as ações <-> Executar ações
+   - Nós chegamos lá? <-> Avaliar indicadores
+
 - **CVS - Cadeia de Valor de Serviços**<br>
    - O CVS representa as *atividades* interconectadas para realizar a entrega de um produto ou serviço
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
