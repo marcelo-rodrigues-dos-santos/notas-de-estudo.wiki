@@ -38,8 +38,8 @@
    - Microsserviços
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
    - IaC (*Infrastructure as Code*)
-     - Declarativa
-     - Imperativa
+     - Declarativa: define o estado desejado do sistema
+     - Imperativa: define os comandos específicos necessários
 - **Práticas DevSecOps**
    - *Shift Left*
    - Rastreabilidade
