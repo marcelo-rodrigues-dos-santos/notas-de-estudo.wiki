@@ -32,7 +32,7 @@
 # DevSecOps
 - **Princípios**
    - Automação
-   - Colaboração
+   - Comunicação e Colaboração
    - Monitoramento contínuo
    - Ação centrada no cliente (*feedback*)
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
