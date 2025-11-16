@@ -28,3 +28,10 @@
    - **Retaining**
    - **Retiring**
    - **Relocating**
+
+# DevSecOps
+- Princípios
+   - Ci/CD (*Continus Integrations / Continuous Delivery*)
+   - IaC (Infrastructure as Code)
+   - *Logging and Monitoring*
+   - Communiation and Collaboration
