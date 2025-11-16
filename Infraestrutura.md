@@ -43,7 +43,7 @@
        - Execução de testes
        - Geração de artefatos
        - Implantação
-     = Pipeline (fases)
+     - Pipeline (fases)
        - Componente
        - Subsistema
        - Sistema
