@@ -30,11 +30,11 @@
    - **Relocating**
 
 # DevSecOps
-- **Princípios**
-   - Automação
-   - Comunicação e Colaboração
-   - Monitoramento Contínuo
+- **Princípios / Práticas**
+   - Comunicação e colaboração
+   - Monitoramento e registro em log
    - Ação centrada no cliente (*feedback*)
+   - Microsserviços
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
    - IaC (*Infrastructure as Code*)
      - Declarativa
