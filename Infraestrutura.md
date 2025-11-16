@@ -31,11 +31,12 @@
 
 # DevSecOps
 - **Princípios**
+   - Automação
+   - Colaboração
+   - Monitoramento contínuo
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
    - IaC (*Infrastructure as Code*)
      - Declarativa
      - Imperativa
-   - *Logging and Monitoring*
-   - *Communiation and Collaboration*
 
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
