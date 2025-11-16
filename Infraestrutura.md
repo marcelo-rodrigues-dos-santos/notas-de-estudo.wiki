@@ -29,9 +29,9 @@
    - **Retiring**
    - **Relocating**
 
-# DevSecOps
-- **Princípios / Práticas**
-   - *Shift Left*
+# DevOps e DevSecOps
+- **Práticas DevOps**
+   - Automação
    - Comunicação e colaboração
    - Monitoramento e registro em log
    - Ação centrada no cliente (*feedback*)
@@ -40,5 +40,10 @@
    - IaC (*Infrastructure as Code*)
      - Declarativa
      - Imperativa
+- **Práticas DevSecOps**
+   - *Shift Left*
+   - Rastreabilidade
+   - Auditabilidade
+   - Visibilidade
 
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
