@@ -34,6 +34,7 @@
    - Automação
    - Colaboração
    - Monitoramento contínuo
+   - Ação centrada no cliente (*feedback*)
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
    - IaC (*Infrastructure as Code*)
      - Declarativa
