@@ -38,11 +38,11 @@
    - Microsserviços
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
      - Pipeline
-       - Obtenção do código-fonte a partir do repositório
-       - Compilação do código-fonte
-       - Execução de testes unitários
-       - Geração dos artefatos
-       - Implantação de contêiner com o artefato em execução
+       - Obtenção do código-fonte
+       - Compilação e build
+       - Execução de testes
+       - Geração de artefatos
+       - Implantação
    - IaC (*Infrastructure as Code*)
      - Declarativa: define o estado desejado do sistema
      - Imperativa: define os comandos específicos necessários para a configuração desejada
