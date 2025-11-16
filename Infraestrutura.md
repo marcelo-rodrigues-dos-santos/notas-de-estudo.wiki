@@ -31,6 +31,7 @@
 
 # DevSecOps
 - **Princípios / Práticas**
+   - *Shift Left*
    - Comunicação e colaboração
    - Monitoramento e registro em log
    - Ação centrada no cliente (*feedback*)
