@@ -33,7 +33,7 @@
 - **Princípios**
    - Automação
    - Comunicação e Colaboração
-   - Monitoramento contínuo
+   - Monitoramento Contínuo
    - Ação centrada no cliente (*feedback*)
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
    - IaC (*Infrastructure as Code*)
