@@ -30,7 +30,7 @@
    - **Relocating**
 
 # DevSecOps
-- Princípios
+- **Princípios**
    - CI/CD (*Continus Integration / Continuous Delivery*)
    - IaC (Infrastructure as Code)
    - *Logging and Monitoring*
