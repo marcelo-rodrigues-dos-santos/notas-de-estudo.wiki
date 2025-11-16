@@ -39,7 +39,7 @@
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
    - IaC (*Infrastructure as Code*)
      - Declarativa: define o estado desejado do sistema
-     - Imperativa: define os comandos específicos necessários
+     - Imperativa: define os comandos específicos necessários para a configuração desejada
 - **Práticas DevSecOps**
    - *Shift Left*
    - Rastreabilidade
