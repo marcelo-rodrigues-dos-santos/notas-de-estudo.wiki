@@ -1,6 +1,6 @@
 # Gestão de Projetos (PMBOK)
 # Governança de TI (COBIT)
-# Gestão de Serviços de TI (ITIL)
+# Gestão de Serviços (ITIL)
 
 - **Modelo de 4 dimensões**<br>
 ![4 dimensões](/marcelo-d3v/documentation/blob/main/imgs/itil_4dimensoes.jpg)
