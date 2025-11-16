@@ -32,7 +32,9 @@
 # DevSecOps
 - **Princípios**
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
-   - IaC (Infrastructure as Code)
+   - IaC (*Infrastructure as Code*)
+     - Declarativa
+     - Imperativa
    - *Logging and Monitoring*
    - *Communiation and Collaboration*
 
