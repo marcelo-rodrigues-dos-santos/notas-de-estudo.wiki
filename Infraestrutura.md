@@ -39,7 +39,7 @@
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
      - Pipeline
        - Obtenção do código-fonte
-       - Compilação e build
+       - Compilação e *build*
        - Execução de testes
        - Geração de artefatos
        - Implantação
