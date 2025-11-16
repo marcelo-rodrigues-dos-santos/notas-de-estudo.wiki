@@ -37,12 +37,17 @@
    - Ação centrada no cliente (*feedback*)
    - Microsserviços
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
-     - Pipeline
+     - Pipeline (fluxo)
        - Obtenção do código-fonte
        - Compilação e *build*
        - Execução de testes
        - Geração de artefatos
        - Implantação
+     = Pipeline (fases)
+       - Componente
+       - Subsistema
+       - Sistema
+       - Produção
    - IaC (*Infrastructure as Code*)
      - Declarativa: define o estado desejado do sistema
      - Imperativa: define os comandos específicos necessários para a configuração desejada
