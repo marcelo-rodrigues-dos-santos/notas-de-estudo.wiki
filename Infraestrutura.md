@@ -35,3 +35,5 @@
    - IaC (Infrastructure as Code)
    - *Logging and Monitoring*
    - *Communiation and Collaboration*
+
+![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
