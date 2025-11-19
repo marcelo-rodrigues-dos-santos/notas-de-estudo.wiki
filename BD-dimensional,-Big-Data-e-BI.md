@@ -12,14 +12,11 @@ Tipos de esquema:
 
 # BIG DATA
 
-**Big Data** se caracteriza pelos **3 V's**:  
+**Big Data** se caracteriza pelos **5 V's**:
 
 - **Volume**: grande quantidade de dados  
 - **Variedade**: grande variedade de tipos de dados  
-- **Velocidade**: rapidez com o que os dados são produzidos  
-
-Hoje em dia se fala nos **5 V's**, pois foram incluídas mais duas características:  
-
+- **Velocidade**: rapidez com o que os dados são produzidos
 - **Veracidade**: qualidade dos dados  
 - **Valor**: utilidade para agregar valor  
 
