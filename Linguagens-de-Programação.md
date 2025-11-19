@@ -1,10 +1,10 @@
 ## Classificações
 | Linguagem | Paradigma | Tipagem | Plataforma
 | --- | --- | --- | --- |
-| C | Imperativo / Procedural | Estática fraca | SOs, Embarcados, Driver |
+| C | Imperativo / Procedural | Estática fraca | Sistemas Operacionais, Embarcados, Driver |
 | Java | Orientada a Objetos | Estática forte | JVM |
 | JavaScript | Multi-paradigma | Dinâmica fraca | Web (Frontend),  Web (Backend), Mobile, Desktop |
-| Python | Multi-paradigma | Dinâmica/Forte | Web (Backend), Data Science, Machine Learning, Desktop
+| Python | Multi-paradigma | Dinâmica forte | Web (Backend), Data Science, Machine Learning, Desktop
 | R | Funcional / Imperativo | Dinâmica | Desktop, Servidor
 | Scala | Multi-paradigma | Estática | JVM |
 | Dart | Multi-paradigma | Estática (com inferência) | Web, Mobile (iOS, Android), Desktop, Servidor |
