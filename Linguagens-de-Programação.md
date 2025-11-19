@@ -3,7 +3,7 @@
 | --- | --- | --- | --- |
 | C | Imperativo / Procedural | Estática fraca | SOs, Embarcados, Driver |
 | Java | Orientada a Objetos | Estática forte | JVM |
-| JavaScript | Multi-paradigma | Dinâmica fraca | Navegadores Web,  Web (Backend), Mobile, Desktop |
+| JavaScript | Multi-paradigma | Dinâmica fraca | Web (Frontend),  Web (Backend), Mobile, Desktop |
 | Python | Multi-paradigma | Dinâmica/Forte | Web (Backend), Data Science, Machine Learning, Desktop
 | R | Funcional / Imperativo | Dinâmica | Desktop, Servidor
 | Scala | Multi-paradigma | Estática | JVM |
