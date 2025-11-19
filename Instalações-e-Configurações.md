@@ -1,5 +1,3 @@
-# INSTALAÇÕES E CONFIGURAÇÕES
-
 ## GIT
 O **git** é um sistema para **controle de versionamento**, sendo caracterizado por colaboração, backup e ramificações dos projetos.
 
