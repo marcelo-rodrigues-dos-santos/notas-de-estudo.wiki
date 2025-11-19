@@ -103,7 +103,7 @@ Durante o processo de ETL, é utilizado um **repositório temporário** de dados
 Operações em ferramentas OLAP:  
 
 1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)  
-2 - **drill-down**: aumenta o nível de detalhe (diminui a granularidade)  
+2 - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)  
 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério  
 4 - **Slice**: parecida com a operação de dice, mas permite que selecione uma única dimensão  
 5 - **Pivot**: rotaciona a visão das dimensões  
