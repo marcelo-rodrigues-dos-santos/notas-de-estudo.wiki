@@ -1,7 +1,11 @@
 ## Classificações
-| -- | -- | -- |
 | Linguagem | Paradigma | Tipagem |
-
+| --- | --- | --- |
+| C | Imperativa/Procedura | Estática/forte |
+| Java | Orientada a Objetos | Tipagem |
+| JavaScript | Multi-paradigma | 
+| Python | Multi-paradigma | Dinâmica/Forte |
+| Dart | Multi-paradigma | Estática/Forte |
 
 ## Python
 
