@@ -21,4 +21,16 @@
 - Dicionários { }: dic_var = {"chave": valor}, .pop("chave")
 - Tuplas ( ):
 - Funções: def nome_funcao():
-- Instalar bibliotecas: (na pasta do projeto) -> pip install nome_biblioteca
+- Instalar bibliotecas: (na pasta do projeto) -> pip install *biblioteca*
+
+### Automação
+
+- PyAutoGui
+   - import **pyautogui**
+   - pyautogui.PAUSE = 1 (tempo)
+   - pyautogui.press("")
+   - pyautogui.write("")
+   - pyautogui.click("")
+   - pyautogui.position()
+- Pandas
+   - import **pandas** as **pd**
