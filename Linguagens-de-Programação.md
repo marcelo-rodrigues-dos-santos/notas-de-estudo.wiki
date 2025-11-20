@@ -10,7 +10,7 @@
 | Dart | Multi-paradigma | Estática (com inferência) | Web, Mobile (iOS, Android), Desktop, Servidor |
 
 ## Python
-<i class="fab fa-github"></i>
+<i class="fab fa-github">m</i>
 - Imprimir na tela: print("")
 - Formatação de string: print(f"{variavel}")
 - Operadores matemáticos: +, -, *, /, %, // (floor division)
@@ -27,10 +27,11 @@
 
 - PyAutoGui
    - import **pyautogui**
-   - pyautogui.PAUSE = 1 (tempo)
-   - pyautogui.press("")
-   - pyautogui.write("")
-   - pyautogui.click("")
-   - pyautogui.position()
+   - import **time**
+   - pyautogui.**PAUSE** = 1 (tempo)
+   - pyautogui.**press**("")
+   - pyautogui.**write**("")
+   - pyautogui.**click**("")
+   - pyautogui.**position**()
 - Pandas
    - import **pandas** as **pd**
