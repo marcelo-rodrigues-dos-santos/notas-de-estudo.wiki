@@ -29,6 +29,7 @@
 ```
 import pyautogui
 import time
+
 pyautogui.PAUSE = 1 (tempo)
 pyautogui.press("")
 pyautogui.write("")
@@ -38,4 +39,6 @@ pyautogui.position()
 - **Pandas** (Biblioteca para manipulação e análise de dados)
 ```
 import pandas as pd
+
+var = pd.read_excel("arquivo")   # armazena em uma variável a base de dados
 ```
