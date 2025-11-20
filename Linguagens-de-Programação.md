@@ -27,13 +27,15 @@
 
 - PyAutoGui
 ```
-import **pyautogui**
-import **time**
-pyautogui.**PAUSE** = 1 (tempo)
-pyautogui.**press**("")
-pyautogui.**write**("")
-pyautogui.**click**("")
-pyautogui.**position**()
+import pyautogui
+import time
+pyautogui.PAUSE = 1 (tempo)
+pyautogui.press("")
+pyautogui.write("")
+pyautogui.click("")
+pyautogui.position()
 ```
 - Pandas
-   - import **pandas** as **pd**
+```
+import pandas as pd
+```
