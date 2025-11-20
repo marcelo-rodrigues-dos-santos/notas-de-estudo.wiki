@@ -9,7 +9,7 @@
 | Scala | Multi-paradigma | Estática | JVM |
 | Dart | Multi-paradigma | Estática (com inferência) | Web, Mobile (iOS, Android), Desktop, Servidor |
 
-## Python
+## Python ![Python](/marcelo-d3v/documentation/blob/main/imgs/python_ico.png)
 
 - Imprimir na tela: print("")
 - Formatação de string: print(f"{variavel}")
