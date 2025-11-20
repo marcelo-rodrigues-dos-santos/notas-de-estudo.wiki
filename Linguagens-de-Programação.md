@@ -25,7 +25,7 @@
 
 ### Automação
 
-- PyAutoGui (Biblioteca para manipulação de mouse e teclado)
+- PyAutoGui (Biblioteca para automação de interface - mouse e teclado)
 ```
 import pyautogui
 import time
