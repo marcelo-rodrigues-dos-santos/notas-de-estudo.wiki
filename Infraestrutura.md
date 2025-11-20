@@ -62,3 +62,10 @@
 # Borda (*Edge Computing*)
 - **Conceito**: Arquitetura de processamento distribuído na borda de rede
 - **Fog computing** (Computação em névoa): camada intermediária entre a nuvem (*cloud*) e a borda (*edge*)
+- Características/vantagens:
+   - Latência ultra baixa
+   - Maior confiabilidade
+   - Economia de recursos
+- Fluxo de *workloads*:
+   - Upstream
+   - Downstream
