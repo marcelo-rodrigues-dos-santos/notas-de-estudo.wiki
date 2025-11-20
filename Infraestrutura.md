@@ -58,3 +58,6 @@
    - Visibilidade
 
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
+
+# Edge Computing
+- Conceito: se refere ao processamento distribuído na borda de rede
