@@ -38,7 +38,7 @@ pyautogui.position()
 ```
 - **Pandas** (Biblioteca para manipulação e análise de dados)
 ```
-import pandas as pd
+import pandas
 
-var = pd.read_excel("arquivo")   # armazena em uma variável a base de dados
+var = pandas.read_excel("arquivo")   # armazena em uma variável a base de dados
 ```
