@@ -25,7 +25,7 @@
 
 ### Automação
 
-- PyAutoGui (Biblioteca para automação de interface - mouse e teclado)
+- **PyAutoGui** (Biblioteca para automação de interface - mouse e teclado)
 ```
 import pyautogui
 import time
@@ -35,7 +35,7 @@ pyautogui.write("")
 pyautogui.click("")
 pyautogui.position()
 ```
-- Pandas (Biblioteca para manipulação e análise de dados)
+- **Pandas** (Biblioteca para manipulação e análise de dados)
 ```
 import pandas as pd
 ```
