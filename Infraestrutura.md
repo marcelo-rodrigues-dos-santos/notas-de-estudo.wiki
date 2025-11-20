@@ -73,11 +73,11 @@
 - **Desvantagens/desafios**:
    - Complexidade de implantação
 - **Fluxos de *workloads***:
-   - Upstream
+   - ***Upstream***
      - Sentido: da fonte para o núcleo
      - Foco: coleta, filtragem, análise
      - Importância: eficiência, economia, triagem
-   - Downstream
+   - ***Downstream***
      - Sentido: do núcelo para a fonte
      - Foco: entrega rápida
      - Importância: Experiência do usuário
