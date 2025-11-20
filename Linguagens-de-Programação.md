@@ -23,9 +23,9 @@
 - Funções: def nome_funcao():
 - Instalar bibliotecas: (na pasta do projeto) -> pip install *biblioteca*
 
-### Automação
+### Bibliotecas - Automação
 
-- **PyAutoGui** (Biblioteca para automação de interface - mouse e teclado)
+- **PyAutoGui** (Automação de interface - mouse e teclado)
 ```
 import pyautogui
 import time
@@ -36,9 +36,10 @@ pyautogui.write("")
 pyautogui.click("")
 pyautogui.position()
 ```
-- **Pandas** (Biblioteca para manipulação e análise de dados)
+- **Pandas** (Manipulação e análise de dados)
 ```
 import pandas
 
 var = pandas.read_excel("arquivo")   # armazena em uma variável a base de dados
 ```
+- *PyWin32* (Manipulação do SO Windows)
