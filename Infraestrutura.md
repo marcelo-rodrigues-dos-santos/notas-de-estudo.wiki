@@ -65,8 +65,13 @@
 - **Casos de uso**: IoT, IIoT, sensores industriais, veículos conectados, setor de energia e petróleo, monitores de saúde, telecomunicações e redes 5G (NFV, vRAN, MEC), CDNs e ambientes remotos e críicos
 - **Características**/**vantagens**:
    - Latência ultra baixa
-   - Maior confiabilidade
-   - Economia de recursos
+   - Maior segurança e conformidade
+   - Resiliência e consistência
+   - Interoperabilidade
+   - Experiência do usuário
+   - Redução de custos
+- **Desvantagens/desafios**:
+   - Complexidade de implantação
 - **Fluxos de *workloads***:
    - Upstream
    - Downstream
