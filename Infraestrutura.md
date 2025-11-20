@@ -60,7 +60,7 @@
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
 
 # Borda (*Edge Computing*)
-- **Conceito**: Arquitetura de processamento distribuído na borda de rede
+- **Conceito**: Arquitetura de processamento distribuído na borda da rede
 - **Fog computing** (Computação em névoa): camada intermediária entre a nuvem (*cloud*) e a borda (*edge*)
 - Características/vantagens:
    - Latência ultra baixa
