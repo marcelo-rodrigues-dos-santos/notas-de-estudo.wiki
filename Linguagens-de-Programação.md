@@ -35,7 +35,7 @@ pyautogui.write("")
 pyautogui.click("")
 pyautogui.position()
 ```
-- Pandas
+- Pandas (Biblioteca para manipulação e análise de dados)
 ```
 import pandas as pd
 ```
