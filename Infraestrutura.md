@@ -67,6 +67,6 @@
    - Latência ultra baixa
    - Maior confiabilidade
    - Economia de recursos
-- **Fluxo de *workloads***:
+- **Fluxos de *workloads***:
    - Upstream
    - Downstream
