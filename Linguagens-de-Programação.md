@@ -26,6 +26,7 @@
 ### Automação
 
 - PyAutoGui
+```
    - import **pyautogui**
    - import **time**
    - pyautogui.**PAUSE** = 1 (tempo)
@@ -33,5 +34,6 @@
    - pyautogui.**write**("")
    - pyautogui.**click**("")
    - pyautogui.**position**()
+```
 - Pandas
    - import **pandas** as **pd**
