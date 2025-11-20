@@ -10,7 +10,7 @@
 | Dart | Multi-paradigma | Estática (com inferência) | Web, Mobile (iOS, Android), Desktop, Servidor |
 
 ## Python
-<i class="fab fa-github">m</i>
+<u class="fab fa-github">m</u>
 - Imprimir na tela: print("")
 - Formatação de string: print(f"{variavel}")
 - Operadores matemáticos: +, -, *, /, %, // (floor division)
