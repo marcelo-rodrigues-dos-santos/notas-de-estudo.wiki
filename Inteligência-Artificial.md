@@ -11,7 +11,7 @@
    - **Aprendizado descentralizado**: aprendizado distribuído com coordenação e retorno do modelo atualizado e não dos dados)
    - **Non-IID**: Dados não independentes e não idênticos (distribuídos de forma deseigual)
    - **Training Round** (rodada de treinamento): Ciclo local + envio + agregação<br>
-     1 - Distribuição do modelo global<br>
+     1 - Inicialização: definição e distribuição do modelo global, configurado com hiperparâmetros<br>
      2 - Treinamento local em vários clientes (*Local Training*)<br>
      3 - Envio das atualizações<br>
      4 - Agregação e criação de um novo modelo global (*Aggregation*)<br>
