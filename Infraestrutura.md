@@ -83,4 +83,10 @@
      - Importância: Experiência do usuário
 
 # **SASE** (***Secure Access Service Edge***)
-- Conceito central: **convergência** de rede e segurança na nuvem
+- Conceito central: **convergência** de rede e segurança em uma plataforma única na nuvem
+- **Elementos**:
+   - **SD-WAN** (*Unified Conncectivity*)
+   - **FWaaS** (*Fire Wall as a Service*)
+   - **CASB** (*Cloud Access Security Broker*)
+   - **ZTNA** (*Zero Trust Network Access*)
+   - **SWG** (*Secure Web Gateway*)
