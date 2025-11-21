@@ -13,4 +13,4 @@
      2. Treinamento local em vários clientes (*Local Training*)
      3. Envio das atualizações
      4. Agregação e criação de um novo modelo global (*Aggregation*)
-       - **FedAvg**: Algoritmo de agregação (média ponderada dos parâmetros dos clientes)
+          - **FedAvg**: Algoritmo de agregação (média ponderada dos parâmetros dos clientes)
