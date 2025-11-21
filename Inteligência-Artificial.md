@@ -1,6 +1,6 @@
 ## *Machine Learning* (Aprendizado de Máquina)
 
-### *Federated Learning* (Aprendizado Federado)
+### FL - *Federated Learning* (Aprendizado Federado)
 - Motivações para o "aprendizado federado"
    - Privacidade dos dados
    - Redução do tráfego de rede
@@ -14,5 +14,5 @@
      1 - Inicialização: definição e distribuição do modelo global, configurado com hiperparâmetros<br>
      2 - Treinamento local em vários clientes (*Local Training*)<br>
      3 - Envio das atualizações<br>
-     4 - Iteração: Agregação (*Aggregation*) e criação de um novo modelo global<br>
+     4 - Iteração: Agregação (*Aggregation*) e criação de um novo modelo global a ser redistribuído<br>
          **FedAvg**: Algoritmo de agregação (média ponderada dos hiperparâmetros)<br>
