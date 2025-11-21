@@ -6,4 +6,4 @@
    - Grandes volumes de dados
 - Conceitos básicos
    - Silos de dados
-   - Aprendizado descentralizado (distribuído com coordenação e retorno)
+   - Aprendizado descentralizado (Aprendizado distribuído com coordenação e retorno do modelo atualizado e não dos dados)
