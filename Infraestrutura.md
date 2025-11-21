@@ -59,7 +59,7 @@
 
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
 
-# Borda (*Edge Computing*)
+# *Edge Computing*
 - **Conceito**: Arquitetura de processamento distribuído na borda da rede
 - **Fog computing** (Computação em névoa): camada intermediária entre a nuvem (*cloud*) e a borda (*edge*)
 - **Casos de uso**: IoT, IIoT, sensores industriais, veículos conectados, setor de energia e petróleo, monitores de saúde, telecomunicações e redes 5G (NFV, vRAN, MEC), CDNs e ambientes remotos e críicos
@@ -81,3 +81,6 @@
      - Sentido: do núcelo para a fonte
      - Foco: entrega rápida
      - Importância: Experiência do usuário
+
+# **SASE** (***Secure Access Service Edge***)
+- Conceito central: **convergência** de rede e segurança na nuvem
