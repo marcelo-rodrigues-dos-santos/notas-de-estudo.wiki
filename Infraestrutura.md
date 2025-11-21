@@ -84,11 +84,33 @@
 
 # **SASE** (***Secure Access Service Edge***)
 - **Conceito**: **Convergência** de rede e segurança em uma plataforma única na nuvem
-- **Elementos**:
-   - **SD-WAN** (*Unified Conncectivity*)
-   - **FWaaS** (*Fire Wall as a Service*)
-   - **CASB** (*Cloud Access Security Broker*)
-   - **ZTNA** (*Zero Trust Network Access*)
-   - **SWG** (*Secure Web Gateway*)
+- **Componentes**:
+   - **SD-WAN** (*Software-Defined Wide Area Network*): É o componente de **rede** do SASE
+     - Otimização e roteamento inteligente do tráfego
+     - Conexões seguras entre filiais, usuários e nuvem
+     - Redução de custos comparado a MPLS
+     - Priorização de aplicações (QoS)
+   - **FWaaS** (*Fire Wall as a Service*): Fire Wall moderno entregue pela nuvem
+     - Regras de firewall centralizadas
+     - Inspeção de pacotes
+     - IPS/IDS (detecção e prevenção de intrusão)
+     - Proteção contra ameaças avançadas
+     - Políticas uniformes para todos os pontos de acesso
+   - **CASB** (*Cloud Access Security Broker*): Controla e monitora o uso de aplicações em nuvem
+     - Visibilidade de apps usadas na empresa (shadow IT)
+     - Controle de acesso a aplicações SaaS
+     - DLP para dados em nuvem
+     - Políticas de segurança por usuário, local e dispositivo
+   - **ZTNA** (*Zero Trust Network Access*): Substituto moderno das VPNs tradicionais
+     - Acesso com o princípio “nunca confie, sempre verifique”
+     - Conexão apenas a recursos específicos (não toda a rede)
+     - Autenticação contínua
+     - Avaliação de contexto (usuário, dispositivo, localização, risco)
+   - **SWG** (*Secure Web Gateway*): Camada de proteção para navegação web
+     - Filtragem de URLs
+     - Bloqueio de sites maliciosos
+     - Inspeção de tráfego HTTPS
+     - Proteção contra malware na web
+     - Políticas de acesso por categorias
 
 ![Sase](/marcelo-d3v/documentation/blob/main/imgs/sase.png)
