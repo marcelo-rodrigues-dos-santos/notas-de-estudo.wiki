@@ -9,8 +9,8 @@
    - **Aprendizado descentralizado**: aprendizado distribuído com coordenação e retorno do modelo atualizado e não dos dados)
    - **Non-IID**: Dados distribuídos de forma desigual entre os clientes
    - **Training Round** (rodada de treinamento): Ciclo local + envio + agregação
-     1. Distribuição do modelo global
-     2. Treinamento local em vários clientes (*Local Training*)
-     3. Envio das atualizações
-     4. Agregação e criação de um novo modelo global (*Aggregation*)
-          - **FedAvg**: Algoritmo de agregação (média ponderada dos parâmetros dos clientes)
+     1 - Distribuição do modelo global
+     2 - Treinamento local em vários clientes (*Local Training*)
+     3 - Envio das atualizações
+     4 - Agregação e criação de um novo modelo global (*Aggregation*)
+         - **FedAvg**: Algoritmo de agregação (média ponderada dos parâmetros dos clientes)
