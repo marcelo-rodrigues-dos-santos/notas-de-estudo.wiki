@@ -1,9 +1,9 @@
 ## *Machine Learning* (Aprendizado de Máquina)
 
-## *Federated Learning* (Aprendizado Federado)
+### *Federated Learning* (Aprendizado Federado)
 - Motivações para o "aprendizado federado"
    - Privacidade dos dados
-   - Grandes volumes de dados
+   - Redução do tráfego de rede
 - Conceitos básicos
-   - Silos de dados
-   - Aprendizado descentralizado (Aprendizado distribuído com coordenação e retorno do modelo atualizado e não dos dados)
+   - **Silo de dados**: coleção de dados acessível apenas a um grupo restrito dentro da organização, sem integração ou interoperabilidade com outros sistemas ou áreas
+   - **Aprendizado descentralizado**: aprendizado distribuído com coordenação e retorno do modelo atualizado e não dos dados)
