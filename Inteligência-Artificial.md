@@ -1,7 +1,7 @@
 ## *Machine Learning* (Aprendizado de Máquina)
 
-### FL - *Federated Learning* (Aprendizado Federado)
-- Motivações para o "aprendizado federado"
+### *Federated Learning* (Aprendizado Federado)
+- Motivações para o aprendizado federado (FL)
    - Privacidade dos dados
    - Redução do tráfego de rede
 - **Conceitos básicos**
