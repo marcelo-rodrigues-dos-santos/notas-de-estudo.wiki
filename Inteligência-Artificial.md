@@ -16,3 +16,7 @@
      3 - Envio das atualizações<br>
      4 - Iteração: Agregação (*Aggregation*) e criação de um novo modelo global a ser redistribuído<br>
          **FedAvg**: Algoritmo de agregação (média ponderada dos hiperparâmetros)<br>
+   - **Técnicas** voltadas à segurança e privacidade
+     - *Differential Privacy*
+     - *Secure Aggregation*
+     - Criptografia Homomórfica
