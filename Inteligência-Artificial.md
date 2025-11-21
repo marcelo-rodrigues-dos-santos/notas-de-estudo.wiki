@@ -18,8 +18,8 @@
      - *Differential Privacy*
      - *Secure Aggregation*
      - Criptografia Homomórfica
-   - Classificação:
-     - Aprendizado Vertical
-     - Aprendizado Horizontal
-     - Aprendizado entre dispositivos (*Cross-Device FL*)
-     - Aprendizado entre silos/instituições (*Cross-Silo FL*)
+- **Classificação**:
+   - Aprendizado Vertical
+   - Aprendizado Horizontal
+   - Aprendizado entre dispositivos (*Cross-Device FL*)
+   - Aprendizado entre silos/instituições (*Cross-Silo FL*)
