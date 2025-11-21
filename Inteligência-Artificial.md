@@ -7,3 +7,6 @@
 - Conceitos básicos
    - **Silo de dados**: coleção de dados acessível apenas a um grupo restrito dentro da organização, sem integração ou interoperabilidade com outros sistemas ou áreas
    - **Aprendizado descentralizado**: aprendizado distribuído com coordenação e retorno do modelo atualizado e não dos dados)
+   - **FedAvg**: Algoritmo de agregação
+   - **Non-IID**: Dados distribuídos de forma desigual entre os clientes
+   - **Training Round** (rodada de treinamento): Ciclo local + envio + agregação
