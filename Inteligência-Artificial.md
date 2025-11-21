@@ -19,7 +19,7 @@
      - *Secure Aggregation*
      - Criptografia Homomórfica
 - **Classificação**:
-   - Aprendizado Vertical
-   - Aprendizado Horizontal
+   - Aprendizado Vertical (VFL)
+   - Aprendizado Horizontal (HFL)
    - Aprendizado entre dispositivos (*Cross-Device FL*)
    - Aprendizado entre silos/instituições (*Cross-Silo FL*)
