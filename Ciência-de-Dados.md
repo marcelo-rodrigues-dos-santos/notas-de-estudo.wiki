@@ -26,15 +26,21 @@
    - ***Equal Opportunity***
    - ***Equalized odds***
 - **Técnicas**:
-   - Pré-processamento: reamostragem, correção de atributos sensíveis
-   - In-processamento: uso de penalidades de *fairness* na função de perda
-   - Pós-processamento: ajuste das saídas do modelo
+   - **Pré-processamento** (reamostragem, correção de atributos sensíveis)
+   - **In-processamento** (uso de penalidades de *fairness* na função de perda)
+   - **Pós-processamento** (ajuste de decisões)
 ### **Privacidade diferencial** (*Differential Privacy*)
 - Técnica matemática para garantir que a inclusão ou exclusão de um indivíduo nos dados não afete significativamente o resultado das análises
    - Adiciona “ruído controlado” para proteger a privacidade individual, controlado por um parâmetro $\epsilon$ (orçamento de privacidade), que mede o nível de privacidade
 ### **Governança ética de algoritmos**
-- Políticas, processos e estruturas para garantir que modelos sejam **transparentes**, **auditáveis**, **explicáveis**, **seguros** e **responsáveis**
-   - Princípios de IA responsável
-   - Comitês Éticos
-   - Documentação de modelos (modelo card, datasheets for datasets)
-   - Monitoramento e Auditoria
+- Princípios:
+   - **Transparência**
+   - **Auditabilidade**
+   - **Explicabilidaed** (XAI)
+   - **Segurança**
+   - **Responsabilidade**
+- Mecanismos:
+   - Comitês de Ética
+   - Auditorias independentes
+   - Documentação de modelos (modelo cards / *datasheets for datasets*)
+   - Monitoramento
