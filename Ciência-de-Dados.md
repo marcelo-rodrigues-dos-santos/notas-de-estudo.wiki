@@ -7,6 +7,7 @@
    - **SHAP** (*SHapley Additive exPlanations*)
      - É uma técnica **agnóstica ao modelo**, baseada na **Teoria dos Jogos**, que provê explicações tanto **locais** quanto **globais**. Usa **valores de Shapley** para atribuir a contribuição de cada *feature* para o resultado de uma previsão
    - **Análise de Importância de Features** (*Feature Importance*)
+     - Mede a contribuição média de uma *feature* para o modelo em todo o *dataset*
 
 # **Data Ethics**
 
