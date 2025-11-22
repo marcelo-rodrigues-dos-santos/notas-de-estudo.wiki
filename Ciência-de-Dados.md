@@ -16,7 +16,7 @@
 - Princípios:
    - **Transparência**
    - **Auditabilidade**
-   - **Explicabilidaed** (XAI)
+   - **Explicabilidade** (XAI)
    - **Segurança**
    - **Responsabilidade**
 - Mecanismos:
