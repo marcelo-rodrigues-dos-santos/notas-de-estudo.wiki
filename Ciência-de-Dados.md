@@ -1,6 +1,6 @@
 # **Data Ethics**
 
-### Ética e responsabilidade
+### **Ética e responsabilidade**
 - **Objetivo**: garantir que o uso de algoritmos e informações siga **princípios** de justiça, transparência, responsabilidade e respeito aos direitos fundamentais. Envolve **prevenir** abusos, discriminações e usos indevidos de dados pessoais
 
 ### Viés algorítmico (*Algorithmic Bias*)
