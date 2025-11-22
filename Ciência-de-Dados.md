@@ -8,6 +8,11 @@
      - É uma técnica **agnóstica ao modelo**, baseada na **Teoria dos Jogos**, que provê explicações tanto **locais** quanto **globais**. Usa **valores de Shapley** para atribuir a contribuição de cada *feature* para o resultado de uma previsão
    - **Análise de Importância de Features** (*Feature Importance*)
      - Mede a contribuição **média** de cada *feature* para o modelo e tem como resultado um **ranking** das *features* que mais influenciam o comportamento geral do modelo
+- **Técnicas de XAI para *Deep Learning***
+   - **Mapas de Saliência** e **Gradientes**
+     - Para modelos de **Visão Computacional** (CNNs), essas técnicas usam o **gradiente** para destacar os **pixels** ou **regiões da imagem** que mais contribuíram para a classificação da rede
+   - **Visualização de Ativação**
+     - Permite ver o que neurônios específicos ou camadas inteiras aprenderam, mostrando as *patterns* (**padrões**) que eles ativam
 
 # **Data Ethics**
 
