@@ -194,4 +194,8 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
 ![SIEM](/marcelo-d3v/documentation/blob/main/imgs/siem.png)
 
 # Data Loss Prevention (DLP)
-- Conjunto de políticas, procedimentos e tecnologias projetado para detectar e prevenir a exfiltração (vazamento) ou o uso indevido de dados sensíveis ou confidenciais dentro e fora de uma organização
+- Conjunto de políticas, procedimentos e tecnologias projetado para detectar e prevenir o vazamento ou o uso indevido de dados sensíveis ou confidenciais dentro e fora de uma organização
+- As soluções DLP operam em diferentes pontos da infraestrutura, monitorando os dados em três estados: **em uso**, **em trânsito** e **em repouso**
+### DLP em uso
+### DLP em trânsito
+### DLP em repouso
