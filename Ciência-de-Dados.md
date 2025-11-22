@@ -30,4 +30,6 @@
    - In-processamento: uso de penalidades de *fairness* na função de perda
    - Pós-processamento: ajuste das saídas do modelo
 ### **Privacidade diferencial** (*Differential Privacy*)
+- Técnica matemática para garantir que a inclusão ou exclusão de um indivíduo nos dados não afete significativamente o resultado das análises
+   - Adiciona “ruído controlado” para proteger a privacidade individual, controlado por um parâmetro $\epsilon$ (epsilon), que mede o nível de privacidade
 ### **Governança ética de algoritmos**
