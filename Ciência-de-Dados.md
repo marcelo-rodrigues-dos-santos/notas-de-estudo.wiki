@@ -20,7 +20,7 @@
    - Análise de métrica de *fairness*
    - Auditoria algorítmica e testes de impacto
 ### *Fairness*
--  Conjunto de técnicas e princípios usados para garantir que modelos tratem indivíduos e grupos de forma justa
+-  Conjunto de métricas e técnicas usados para garantir que modelos tratem indivíduos e grupos de forma justa
 - **Métricas**:
    - ***Demographic Parity***
    - ***Equal Opportunity***
