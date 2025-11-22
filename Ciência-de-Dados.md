@@ -1,5 +1,6 @@
 # **Explainable AI - XAI**
 - **Conceito**: Métodos e técnicas que visarm tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
+- **Abordagens**: Global ou Local
 - **Técnicas**: LIME (*L Model-agnostic Explanations*) e SHAP (*SHapley Additive exPlanations*)
 - **LIME**
 - **SHAP**
