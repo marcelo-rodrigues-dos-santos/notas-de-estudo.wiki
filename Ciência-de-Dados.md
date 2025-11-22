@@ -3,6 +3,19 @@
 ### **Ética e responsabilidade**
 - **Objetivo**: garantir que o uso de algoritmos e informações siga **princípios** de justiça, transparência, responsabilidade e respeito aos direitos fundamentais. Envolve **prevenir** abusos, discriminações e usos indevidos de dados pessoais
 
+### **Governança ética de algoritmos**
+- Princípios:
+   - **Transparência**
+   - **Auditabilidade**
+   - **Explicabilidaed** (XAI)
+   - **Segurança**
+   - **Responsabilidade**
+- Mecanismos:
+   - Comitês de Ética
+   - Auditorias independentes
+   - Documentação de modelos (modelo cards / *datasheets for datasets*)
+   - Monitoramento
+
 ### Viés algorítmico (*Algorithmic Bias*)
 - Ocorre quando modelos de IA produzem **resultados injustos** ou **discriminatórios**
    - Dados de treinamento enviesados
@@ -19,6 +32,7 @@
    - Rebalanceamento
    - Análise de métrica de *fairness*
    - Auditoria algorítmica e testes de impacto
+
 ### *Fairness*
 -  Conjunto de métricas e técnicas usados para garantir que modelos tratem indivíduos e grupos de forma justa
 - **Métricas**:
@@ -29,18 +43,7 @@
    - **Pré-processamento** (reamostragem, correção de atributos sensíveis)
    - **In-processamento** (uso de penalidades de *fairness* na função de perda)
    - **Pós-processamento** (ajuste de decisões)
+
 ### **Privacidade diferencial** (*Differential Privacy*)
 - Técnica matemática para garantir que a inclusão ou exclusão de um indivíduo nos dados não afete significativamente o resultado das análises
    - Adiciona “ruído controlado” para proteger a privacidade individual, controlado por um parâmetro $\epsilon$ (orçamento de privacidade), que mede o nível de privacidade
-### **Governança ética de algoritmos**
-- Princípios:
-   - **Transparência**
-   - **Auditabilidade**
-   - **Explicabilidaed** (XAI)
-   - **Segurança**
-   - **Responsabilidade**
-- Mecanismos:
-   - Comitês de Ética
-   - Auditorias independentes
-   - Documentação de modelos (modelo cards / *datasheets for datasets*)
-   - Monitoramento
