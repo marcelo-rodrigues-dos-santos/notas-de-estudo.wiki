@@ -1,5 +1,8 @@
 # **Explainable AI - XAI**
-- **Conceito**: métodos e técnicas que visarm tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
+- **Conceito**: Métodos e técnicas que visarm tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
+- **Técnicas**: LIME (*L Model-agnostic Explanations*) e SHAP (*SHapley Additive exPlanations*)
+- **LIME**
+- **SHAP**
 
 # **Data Ethics**
 
