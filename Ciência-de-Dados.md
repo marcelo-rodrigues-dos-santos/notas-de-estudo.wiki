@@ -1,3 +1,6 @@
+# **Explainable AI - XAI**
+- **Conceito**: métodos e técnicas que visarm tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
+
 # **Data Ethics**
 
 ### **Ética e responsabilidade**
@@ -45,5 +48,5 @@
    - **Pós-processamento** (ajuste de decisões)
 
 ### **Privacidade diferencial** (*Differential Privacy*)
-- Técnica matemática para garantir que a inclusão ou exclusão de um indivíduo nos dados não afete significativamente o resultado das análises
+- **Técnica matemática** para garantir que a inclusão ou exclusão de um indivíduo nos dados não afete significativamente o resultado das análises
    - Adiciona “ruído controlado” para proteger a privacidade individual, controlado por um parâmetro $\epsilon$ (orçamento de privacidade), que mede o nível de privacidade
