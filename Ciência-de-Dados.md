@@ -14,11 +14,20 @@
    - Viés de representação
    - Viés de medição
    - Viés de seleção
-- Mitigação;
+- Mitigação:
    - Curadoria de dados
    - Rebalanceamento
    - Análise de métrica de *fairness*
    - Auditoria algorítmica e testes de impacto
 ### *Fairness*
+-  Conjunto de técnicas e princípios usados para garantir que modelos tratem indivíduos e grupos de forma justa
+- **Métricas**:
+   - ***Demographic Parity***
+   - ***Equal Opportunity***
+   - ***Equalized odds***
+- **Técnicas**:
+   - Pré-processamento: reamostragem, correção de atributos sensíveis
+   - In-processamento: uso de penalidades de *fairness* na função de perda
+   - Pós-processamento: ajuste das saídas do modelo
 ### **Privacidade diferencial** (*Differential Privacy*)
 ### **Governança ética de algoritmos**
