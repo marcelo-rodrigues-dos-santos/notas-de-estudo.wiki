@@ -2,7 +2,7 @@
 - **Conceito**: Métodos e técnicas que visarm tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
 - **Abordagens**: Global ou Local
 - **Técnicas**:
-   - **LIME** (*L Model-agnostic Explanations*)
+   - **LIME** (*Local Interpretable Model-agnostic Explanations*)
      - É uma técnica **agnóstica ao modelo** que foca em explicações **locais**, identificando quais *features* contribuíram mais para um **resultado específico**
    - **SHAP** (*SHapley Additive exPlanations*)
      - É uma técnica **agnóstica ao modelo**, baseada na **Teoria dos Jogos**, que provê explicações tanto **locais** quanto **globais**. Usa **valores de Shapley** para atribuir a contribuição de cada *feature* para o resultado de uma previsão
