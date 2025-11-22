@@ -9,7 +9,7 @@
    - **Análise de Importância de Features** (*Feature Importance*)
      - Mede a contribuição **média** de cada *feature* para o modelo e tem como resultado um **ranking** das *features* que mais influenciam o comportamento geral do modelo
 - **Técnicas de XAI para *Deep Learning***
-   - **Mapas de Saliência e Gradientes** (*Saliency Map / Grad-CAM*)
+   - **Mapas de Saliência** (*Saliency Map*) e **Gradientes** (*Grad-CAM - Gradient-weighted Class Activation Mapping*)
      - Para modelos de **Visão Computacional** (CNNs), essas técnicas usam o **gradiente** para destacar os **pixels** ou **regiões da imagem** que mais contribuíram para a classificação da rede
    - **Visualização de Ativação**
      - Permite ver o que neurônios específicos ou camadas inteiras aprenderam, mostrando as *patterns* (**padrões**) que eles ativam
