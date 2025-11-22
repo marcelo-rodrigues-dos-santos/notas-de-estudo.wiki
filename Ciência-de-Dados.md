@@ -3,7 +3,9 @@
 - **Abordagens**: Global ou Local
 - **Técnicas**: LIME (*L Model-agnostic Explanations*) e SHAP (*SHapley Additive exPlanations*)
 - **LIME**
+   - É uma técnica **agnóstica de modelo** que foca em explicações **locais**, identificando quais atributos contribuíram mais para um resultado específico
 - **SHAP**
+   - É uma técnica **agnóstica ao modelo**, baseada na **Teoria dos Jogos**, que provê explicações tanto **locais** quanto **globais**. Usa valores de Shapley para atribuir a contribuição de cada *feature* para o resultado de uma previsão
 
 # **Data Ethics**
 
