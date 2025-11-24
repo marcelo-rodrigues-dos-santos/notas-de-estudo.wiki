@@ -1,4 +1,7 @@
 ## **Lei de Acesso à Informação (LAI)** - Lei nº 12.527/2011
+
+!(LAI) LAI.webp
+
 ### Decreto nº 68.155/2023 (*regulamenta a LAI*)
 ## **Lei Carolina Dieckmann** - Lei nº 12.737/2012
 ## **Marco Civil da Internet** - Lei nº 12.965/2014
