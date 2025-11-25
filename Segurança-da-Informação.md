@@ -194,6 +194,11 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
 ![SIEM](/marcelo-d3v/documentation/blob/main/imgs/siem.png)
 
 # Data Loss Prevention (DLP)
+- Conceitos:
+   - Dados sensíveis (**PII**: Informação de Identificação Pessoal)
+   - Classificação dos dados: confidencial, público, restrito
+   - *Data Leak*: vazamento de dados
+   - *Data Exfiltration*: exfiltração de dados (roubo ou transferência não autorizada)
 - É uma solução integrada que usa **classificação avançada** para proteger **dados sensíveis** ou **confidenciais** contra roubos, perdas e usos indevidos. Atua em endpoints, redes corporativas e em serviços de nuvem. Operam em **três estados**:
 - DLP em repouso (*Data at Reset*)
    - Onde: armazenamento fixo
