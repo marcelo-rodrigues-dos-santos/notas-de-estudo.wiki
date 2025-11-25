@@ -218,8 +218,25 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
    - **DLP na nuvem**
 
 ## Segurança de *Endpoints*
-- **Conceitos**
+- **Conceitos tradicionais**:
+   - Antivírus, Antimalware, Antispayware, Firewall de Host, Controle de Dispositivos, Patch Management
 - **EPP** (*Endpoint Protection Platform*)
 - **EDR** (*Endpoint Detection and Response*)
+Evolução da segurança tradicional → foco em **detecção avançada**, **telemetria** e **resposta ativa**
+   - **Caraterísticas**
+     - Coleta contínua de eventos
+     - Análise comportamental
+     - Detecção de ataques modernos
+     - Telemetria enviada a servidor central
+   - **Funcionalidades**
+     - Detecção (*analytics*, IA, correlação de eventos)
+     - Resposta automatizada (isolamento de máquina, finalização de processos maliciosos, quarentena de arquivos)
+     - Investigação forense (*timeline*, visualização da cadeia de ataque)
+   - **Benefícios**
+     - Redução de tempo de detecção (MTTD)
+     - Resposta automatizada (MTTR)
+     - Ampla visibilidade de endpoints
 - **XDR** (*Extended Detection and Response*)
 - **NDR** (*Network Detection and Response*)
+
+![EDR XDR](/marcelo-d3v/documentation/blob/main/imgs/ativirus_EDR_XDR.webp)
