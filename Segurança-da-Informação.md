@@ -226,6 +226,7 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
 ![SIEM](/marcelo-d3v/documentation/blob/main/imgs/siem.png)
 
 ## Data Loss Prevention (DLP)
+
 - **Definição**: solução integrada que usa **classificação avançada** para proteger **dados sensíveis** ou **confidenciais** contra roubos, perdas e usos indevidos. Atua em *endpoints*, redes corporativas e em serviços de nuvem
 - **Conceitos**:
    - Dados sensíveis (**PII**: Informação de Identificação Pessoal)
@@ -250,6 +251,7 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
    - **DLP na nuvem**
 
 ## Segurança de *Endpoints*
+
 - **Conceitos tradicionais**:
    - Antivírus, Antimalware, Antispayware, Firewall de Host, Controle de Dispositivos, Patch Management
 - **EDR** (*Endpoint Detection and Response*)
@@ -283,3 +285,13 @@ Integra **múltiplas camadas** de segurança além dos endpoints
      - Detecção baseada em contexto global
 
 ![EDR XDR](/marcelo-d3v/documentation/blob/main/imgs/antivirus_EDR_XDR.webp)
+
+## Técnicas de testes de segurança em aplicações e sistemas
+
+- **SAST** (*Static Application Security Testing*)
+   - Objetivo: Analisar o código-fonte de forma estática (sem executá-lo) para identificar padrões de codificação inseguros e vulnerabilidades conhecidas
+- **DAST** (*Dynamic Application Security Testing*)
+   - Objetivo: Testar o sistema ou aplicação em **tempo de execução**, simulando ataques de fora (como um invasor). Analisa a resposta da aplicação a entradas maliciosas
+- **SCA** (*Software Composition Analysis*)
+   - Objetivo: Analisar o uso de componentes de código aberto (bibliotecas de terceiros) para verificar vulnerabilidades conhecidas e problemas de licença
+- **Penetration Test** (*Pentest*)
