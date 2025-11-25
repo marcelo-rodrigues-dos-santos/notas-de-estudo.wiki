@@ -202,17 +202,17 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
    - **Violação de dados**: incidente que resulte em acesso não autorizados a informações sensíveis ou confidenciais
    - **Vazamento de dados** (*Data Leak*): exposição acidental de dados
    - **Exfiltração de dados** (*Data Exfiltration*): roubo ou transferência não autorizada
+- **Dados em repouso** (*Data at Reset*)
+   - Função: descobrir dados sensíveis não classificados ou armazenados inadequadamente
+   - Tecnologia: scanners de conteúdo que analisam o armazenamento em busca de padrões
+- **Dados em trânsito** (*Data in Motion*)
+   - Função: previne a saída de dados confidenciais da rede
+   - Tecnologia: instalada em *gateways* para inspecionar pacotes de dados e bloquear/redirecionar comunicações que violem as políticas
+- **Dados em uso** (*Data in Use*)
+   - Função: controla a interação do usuário com os dados sensíveis
+     - Ex.: impede cópia para USB, impressão, captura de tela, colagem em aplicações não autorizadas
+   - Tecnologia: agentes instalados nos dispositivos dos usuários
 - **Tipos de soluções DLP**:
    - DLP de rede
    - DLP de endpoint
    - DLP na nuvem
-- **DLP em repouso** (*Data at Reset*)
-   - Função: descobrir dados sensíveis não classificados ou armazenados inadequadamente
-   - Tecnologia: scanners de conteúdo que analisam o armazenamento em busca de padrões
-- **DLP em trânsito** (*Data in Motion*)
-   - Função: previne a saída de dados confidenciais da rede
-   - Tecnologia: instalada em *gateways* para inspecionar pacotes de dados e bloquear/redirecionar comunicações que violem as políticas
-- **DLP em uso** (*Data in Use*)
-   - Função: controla a interação do usuário com os dados sensíveis
-     - Ex.: impede cópia para USB, impressão, captura de tela, colagem em aplicações não autorizadas
-   - Tecnologia: agentes instalados nos dispositivos dos usuários
