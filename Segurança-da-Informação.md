@@ -1,10 +1,9 @@
 ## Conceitos e Princípios de Segurança da Informação
-
-Autenticidade
-Confidencialidade
-Integridade
-Disponibilidade
-Irretratabilidade
+- Autenticidade
+- Confidencialidade
+- Integridade
+- Disponibilidade
+- Irretratabilidade
 
 - **Vulnerabilidade**: falha ou fraqueza em um sistema que pode ser explorada por ameaças para comprometer a segurança da informação
 - **Falha**: incidente onde as medidas de segurança falharam em proteger as informações de ameaças
