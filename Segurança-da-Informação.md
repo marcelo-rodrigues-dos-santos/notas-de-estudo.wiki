@@ -223,20 +223,34 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
 - **EPP** (*Endpoint Protection Platform*)
 - **EDR** (*Endpoint Detection and Response*)
 Evolução da segurança tradicional → foco em **detecção avançada**, **telemetria** e **resposta ativa**
-   - **Caraterísticas**
-     - Coleta contínua de eventos
+   - **Caraterísticas e funcionalidades**
+     - Coleta contínua de eventos (*Continuous Monitoring*)
      - Análise comportamental
-     - Detecção de ataques modernos
+     - Detecção de ataques modernos (*Zero-day*, *Fileless malware*, *Ransonware*)
+       - *Analytics*, IA, correlação de evento
      - Telemetria enviada a servidor central
-   - **Funcionalidades**
-     - Detecção (*analytics*, IA, correlação de eventos)
      - Resposta automatizada (isolamento de máquina, finalização de processos maliciosos, quarentena de arquivos)
      - Investigação forense (*timeline*, visualização da cadeia de ataque)
    - **Benefícios**
      - Redução de tempo de detecção (MTTD)
      - Resposta automatizada (MTTR)
      - Ampla visibilidade de endpoints
+
 - **XDR** (*Extended Detection and Response*)
+Integra **múltiplas camadas** de segurança além dos endpoints
+- **Fontes integradas**:
+   - EDR (endpoints)
+   - NDR (rede)
+   - SIEM / Logs
+   - E-mail security
+   - **Cloud security**
+- **Características e funcionalidades avançadas**:
+   - Telemetria unificada e correlacionada
+   - Plataforma única cpm visão holística
+   - Resposta coordenada (bloqueio de conta, política de rede, contenção de máquina, bloqueio de e-mail malicioso)
+   - Investigações centralizadas e análises avançadas + IA
+   - Detecção baseada em contexto global
+
 - **NDR** (*Network Detection and Response*)
 
 ![EDR XDR](/marcelo-d3v/documentation/blob/main/imgs/antivirus_EDR_XDR.webp)
