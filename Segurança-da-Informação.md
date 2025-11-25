@@ -1,5 +1,5 @@
 ## Conceitos e Princípios de Segurança da Informação
-- Princípios
+- **Princípios**:
    - Autenticidade
    - Confidencialidade
    - Integridade
