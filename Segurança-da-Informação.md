@@ -34,23 +34,23 @@
 
 | ATAQUES | DESCRIÇÃO | MEDIDAS |
 | --- | --- | --- |
-| SQL Injection | Inserção de comandos SQL maliciosos |  |
-| XSS (Cross-Site Scripting) | Inserir scripts maliciosos no navegador |  |
-| CSRF (Cross-Site Request Forgery) | Induz a vítima a enviar requisições indesejadas |  |
-| SSRF (Server-Side Request Forgery) | Ataque onde o servidor faz requisições internas involuntárias |  |
-| Broken Authentication | Erros de autenticação → sequestro de contas |  |
-| Directory Traversal | Acessar arquivos do sistema via manipulação de caminhos |  |
-| Command Injection | Execução de comandos no sistema operacional |  |
-| File Upload Atacks | Envio de arquivos maliciosos |  |
+| SQL Injection | Inserção de comandos SQL maliciosos | Prepared statements (biding parameters), ORM, validação de entrada |
+| XSS (Cross-Site Scripting) | Inserir scripts maliciosos no navegador | Outputing encoding, Content Secury Policy (CSP), Sanitização de entradas |
+| CSRF (Cross-Site Request Forgery) | Induz a vítima a enviar requisições indesejadas | Tokens CSRF, Cookies SameSite, Confirmação de ações críticas |
+| SSRF (Server-Side Request Forgery) | Ataque onde o servidor faz requisições internas involuntárias | Bloquear acesso ao 127.0.0.1, allowlists de URLs, WAF |
+| Broken Authentication | Erros de autenticação → sequestro de contas | MFA, senhas fortes, controle de sessão, rotação de tokens |
+| Directory Traversal | Acessar arquivos do sistema via manipulação de caminhos | Sanitizar caminhos, isolar diretórios, privilégios mínimos no servidor |
+| Command Injection | Execução de comandos no sistema operacional | Evitar chamadas diretas ao Shell, Executar serviços com privilégios mínimos |
+| File Upload Atacks | Envio de arquivos maliciosos | Verificação de conteúdo (MIME), Armazenar arquivos fora do webroot, Extensões restritas |
 
 - **Ataques Avançados**
 
 | ATAQUES | DESCRIÇÃO | MEDIDAS |
 | --- | --- | --- |
-| MITM (Man In The Middle) | Interceptação e alteração de tráfego |  |
-| Phishing / Spear Phishing | Engenharia social para roubo de dados |  |
-| Ransomware | Criptografa dados e exige resgate |  |
-| APT (Advanced Persistent Threat) | Ataques avançados e persistentes, geralmente de grupos organizados |  |
+| MITM (Man In The Middle) | Interceptação e alteração de tráfego | TLS/HTTPS, Certificados válidos, HSTS |
+| Phishing / Spear Phishing | Engenharia social para roubo de dados | Treinamento de usuários, Antispam, DMARC, DKIM, SPF |
+| Ransomware | Criptografa dados e exige resgate | Backups, EDR/XDR, Segmentação de rede, Patching constante |
+| APT (Advanced Persistent Threat) | Ataques avançados e persistentes, geralmente de grupos organizados | SOC 24/7, Threat Hunting, Zero Trust, Monitoramento contínuo |
 
 ## ABNT ISO/IEC 27001 (requisitos para um Sistema de Gestão de Segurança da Informação)
 ### Cláusulas
