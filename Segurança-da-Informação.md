@@ -218,6 +218,8 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) √
    - **DLP na nuvem**
 
 ## Seguran√ßa de *Endpoints*
-- Conceitos
-- **EDR (*Endpoint Detection and Response*)**
-- **XDR (*Extention Detection and Response*)**
+- **Conceitos**
+- **EPP** (*Endpoint Protection Platform*)
+- **EDR** (*Endpoint Detection and Response*)
+- **XDR** (*Extended Detection and Response*)
+- **NDR** (*Network Detection and Response*)
