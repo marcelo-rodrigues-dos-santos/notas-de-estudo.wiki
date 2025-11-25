@@ -5,7 +5,7 @@
    - Integridade
    - Disponibilidade
    - Irretratabilidade
-<br>
+
 - **Vulnerabilidade**: falha ou fraqueza em um sistema que pode ser explorada por ameaças para comprometer a segurança da informação
 - **Falha**: incidente onde as medidas de segurança falharam em proteger as informações de ameaças
 - **Ameaça**: é qualquer indicação, circunstância ou evento com potencial de causar dano ou perda
