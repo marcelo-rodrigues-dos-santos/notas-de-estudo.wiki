@@ -1,12 +1,10 @@
-## Segurança da Informação - conceitos e termos gerais
+## Conceitos e Princípios de Segurança da Informação
 
-| PRINCÍPIOS | ATAQUES | MEDIDAS |
-| --- | --- | --- |
-| Disponibilidade | Dos, DDos | Redundância, Resiliência |
-| Integridade | Modificação | Hashing |
-| Confidencialidade | Interceptação | Criptografia, Controle de Acesso |
-| Autenticidade | | Autenticação |
-| Não repúdio | | Timestamps, Assinatura Digital |
+Autenticidade
+Confidencialidade
+Integridade
+Disponibilidade
+Irretratabilidade
 
 - **Vulnerabilidade**: falha ou fraqueza em um sistema que pode ser explorada por ameaças para comprometer a segurança da informação
 - **Falha**: incidente onde as medidas de segurança falharam em proteger as informações de ameaças
@@ -16,9 +14,18 @@
 - **Ataque**: <br>
    - **Ataque ativo**: tenta modificar ativos do sistema ou afetar sua operação
    - **Ataque passivo**: tenta descobrir ou fazer uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
-
 - **Privacy by Design** → privacidade desde a concepção e em todo o ciclo de vida do projeto
 - **Privacy by Default** → privacidade automática, no mais alto grau, já configurada por padrão sem depender do usuário
+
+## Tipologia de Ataques
+
+| ATAQUES | DESCRIÇÃO | MEDIDAS |
+| --- | --- | --- |
+|  | Dos, DDos | Redundância, Resiliência |
+|  | Modificação | Hashing |
+|  | Interceptação | Criptografia, Controle de Acesso |
+|  | | Autenticação |
+|  | | Timestamps, Assinatura Digital |
 
 ## ABNT ISO/IEC 27001 (requisitos para um Sistema de Gestão de Segurança da Informação)
 ### Cláusulas
