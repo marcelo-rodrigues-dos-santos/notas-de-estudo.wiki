@@ -1,21 +1,21 @@
-## Conceitos e Princípios de Segurança da Informação
+## Princípios e Conceitos e Princípios de Segurança da Informação
 - **Princípios**:
    - Autenticidade
    - Confidencialidade
    - Integridade
    - Disponibilidade
    - Irretratabilidade
-
-- **Vulnerabilidade**: falha ou fraqueza em um sistema que pode ser explorada por ameaças para comprometer a segurança da informação
-- **Falha**: incidente onde as medidas de segurança falharam em proteger as informações de ameaças
-- **Ameaça**: é qualquer indicação, circunstância ou evento com potencial de causar dano ou perda
-- **Risco**: é a combinação da probabilidade de um evento e seu impacto
-- **Incidente**: evento inesperado com probabilidade de ameaçar a segurança da informação; ocorre quando uma vulnerabilidade é explorada
-- **Ataque**: <br>
-   - **Ataque ativo**: tenta modificar ativos do sistema ou afetar sua operação
-   - **Ataque passivo**: tenta descobrir ou fazer uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
-- **Privacy by Design** → privacidade desde a concepção e em todo o ciclo de vida do projeto
-- **Privacy by Default** → privacidade automática, no mais alto grau, já configurada por padrão sem depender do usuário
+- **Conceitos**:
+   - **Vulnerabilidade**: falha ou fraqueza em um sistema que pode ser explorada por ameaças para comprometer a segurança da informação
+   - **Falha**: incidente onde as medidas de segurança falharam em proteger as informações de ameaças
+   - **Ameaça**: é qualquer indicação, circunstância ou evento com potencial de causar dano ou perda
+   - **Risco**: é a combinação da probabilidade de um evento e seu impacto
+   - **Incidente**: evento inesperado com probabilidade de ameaçar a segurança da informação; ocorre quando uma vulnerabilidade é explorada
+   - **Ataque**: <br>
+     - **Ataque ativo**: tenta modificar ativos do sistema ou afetar sua operação
+     - **Ataque passivo**: tenta descobrir ou fazer uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
+   - **Privacy by Design** → privacidade desde a concepção e em todo o ciclo de vida do projeto
+   - **Privacy by Default** → privacidade automática, no mais alto grau, já configurada por padrão sem depender do usuário
 
 ## Tipologia de Ataques
 - **Ataques em Redes**
