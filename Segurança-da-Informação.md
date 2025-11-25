@@ -1,10 +1,11 @@
 ## Conceitos e Princípios de Segurança da Informação
-- Autenticidade
-- Confidencialidade
-- Integridade
-- Disponibilidade
-- Irretratabilidade
-
+- Princípios
+   - Autenticidade
+   - Confidencialidade
+   - Integridade
+   - Disponibilidade
+   - Irretratabilidade
+<br>
 - **Vulnerabilidade**: falha ou fraqueza em um sistema que pode ser explorada por ameaças para comprometer a segurança da informação
 - **Falha**: incidente onde as medidas de segurança falharam em proteger as informações de ameaças
 - **Ameaça**: é qualquer indicação, circunstância ou evento com potencial de causar dano ou perda
@@ -17,14 +18,39 @@
 - **Privacy by Default** → privacidade automática, no mais alto grau, já configurada por padrão sem depender do usuário
 
 ## Tipologia de Ataques
+- **Ataques em Redes**
 
 | ATAQUES | DESCRIÇÃO | MEDIDAS |
 | --- | --- | --- |
-|  | Dos, DDos | Redundância, Resiliência |
-|  | Modificação | Hashing |
-|  | Interceptação | Criptografia, Controle de Acesso |
-|  | | Autenticação |
-|  | | Timestamps, Assinatura Digital |
+| Sniffing | Interceptação de pacotes na rede |  |
+| ARP Spoofing | Ataque de Man-in-the-Middle (MITM) em redes LAN |  |
+| IP Spoofing | Falsificação de endereço de origem |  |
+| DoS/DDoS | Sobrecarga de serviços |  |
+| Port Scanning | Descoberta de portas e serviços (Nmap) |  |
+| VLAN Hopping | O atacante tenta acessar VLANs indevidas |  |
+| DHCP Starvation | Esgotamento de IPs ou inserção de servidor DHCP falso |  |
+
+- **Ataques em Aplicações**
+
+| ATAQUES | DESCRIÇÃO | MEDIDAS |
+| --- | --- | --- |
+| SQL Injection | Inserção de comandos SQL maliciosos |  |
+| XSS (Cross-Site Scripting) | Inserir scripts maliciosos no navegador |  |
+| CSRF (Cross-Site Request Forgery) | Induz a vítima a enviar requisições indesejadas |  |
+| SSRF (Server-Side Request Forgery) | Ataque onde o servidor faz requisições internas involuntárias |  |
+| Broken Authentication | Erros de autenticação → sequestro de contas |  |
+| Directory Traversal | Acessar arquivos do sistema via manipulação de caminhos |  |
+| Command Injection | Execução de comandos no sistema operacional |  |
+| File Upload Atacks | Envio de arquivos maliciosos |  |
+
+- **Ataques Avançados**
+
+| ATAQUES | DESCRIÇÃO | MEDIDAS |
+| --- | --- | --- |
+| MITM (Man In The Middle) | Interceptação e alteração de tráfego |  |
+| Phishing / Spear Phishing | Engenharia social para roubo de dados |  |
+| Ransomware | Criptografa dados e exige resgate |  |
+| APT (Advanced Persistent Threat) | Ataques avançados e persistentes, geralmente de grupos organizados |  |
 
 ## ABNT ISO/IEC 27001 (requisitos para um Sistema de Gestão de Segurança da Informação)
 ### Cláusulas
