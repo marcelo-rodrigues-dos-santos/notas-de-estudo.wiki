@@ -26,7 +26,7 @@
 | Port Scanning | Descoberta de portas e serviços (Nmap) | Firewalls stateful, IDS/IPS, Port Knocking, Redução da superfície de ataque |
 | VLAN Hopping | O atacante tenta acessar VLANs indevidas | Desabilitar trunk automático (DTP), Pruning manual de VLANs, Portas de acesso fixas |
 | ARP Spoofing | Ataque de **Man-in-the-Middle** (MITM) em redes LAN para onde vincula-se o MAC do atacante a um IP legítimo da rede | ARP estático, Port Security no switch, DHCP Snooping + Dynamic ARP Inspection |
-| IP Spoofing | Falsificação de endereço de origem | Filtros *ingress* e *egress*, Antispoofing em firewalls e roteadores |
+| IP spoofing | Falsificação de endereço de origem | Filtros *ingress* e *egress*, Antispoofing em firewalls e roteadores |
 | DoS/DDoS | Sobrecarga de serviços | WAF e CDN antiDoS, Ratelimiting, Blackhole routing, Scrubbing centers |
 | DHCP Starvation / Rogue DHCP | Esgotamento de IPs ou inserção de servidor DHCP falso | DHCP Snooping, Switches com proteção de portas |
 
