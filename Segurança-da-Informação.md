@@ -296,3 +296,9 @@ Integra **múltiplas camadas** de segurança além dos endpoints
    - Objetivo: Analisar o uso de componentes de código aberto (bibliotecas de terceiros) para verificar vulnerabilidades conhecidas e problemas de licença
 - **Penetration Test** (*Pentest*)
    - Objetivo: Simular um ataque real por um profissional (*pentester*)
+
+## Infraestrutura de Chaves Públicas (PKI) & Certificação Digital
+
+- **Infraestrutura de Chaves Públicas (PKI)**
+
+- **Certificação Digital**
