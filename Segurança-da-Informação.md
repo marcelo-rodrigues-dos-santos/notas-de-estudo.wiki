@@ -239,4 +239,4 @@ Evolução da segurança tradicional → foco em **detecção avançada**, **tel
 - **XDR** (*Extended Detection and Response*)
 - **NDR** (*Network Detection and Response*)
 
-![EDR XDR](/marcelo-d3v/documentation/blob/main/imgs/ativirus_EDR_XDR.webp)
+![EDR XDR](/marcelo-d3v/documentation/blob/main/imgs/antivirus_EDR_XDR.webp)
