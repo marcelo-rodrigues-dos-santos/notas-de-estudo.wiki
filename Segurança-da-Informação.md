@@ -22,13 +22,13 @@
 
 | ATAQUES | DESCRIÇÃO | MEDIDAS |
 | --- | --- | --- |
-| Sniffing | Interceptação de pacotes na rede |  |
-| ARP Spoofing | Ataque de Man-in-the-Middle (MITM) em redes LAN |  |
-| IP Spoofing | Falsificação de endereço de origem |  |
-| DoS/DDoS | Sobrecarga de serviços |  |
-| Port Scanning | Descoberta de portas e serviços (Nmap) |  |
-| VLAN Hopping | O atacante tenta acessar VLANs indevidas |  |
-| DHCP Starvation | Esgotamento de IPs ou inserção de servidor DHCP falso |  |
+| Sniffing | Interceptação de pacotes na rede | Uso de HTTPS, SSH e VPN, redes comutadas e segmentação, monitoramento de interfaces em modo promíscuo |
+| ARP Spoofing | Ataque de **Man-in-the-Middle** (MITM) em redes LAN | ARP estático, Port Security no switch, DHCP Snooping + Dynamic ARP Inspection |
+| IP Spoofing | Falsificação de endereço de origem | Filtros *ingress* e *egress*, Antispoofing em firewalls e roteadores |
+| DoS/DDoS | Sobrecarga de serviços | WAF e CDN antiDoS, Ratelimiting, Blackhole routing, Scrubbing centers |
+| Port Scanning | Descoberta de portas e serviços (Nmap) | Firewalls stateful, IDS/IPS, Port Knocking, Redução da superfície de ataque |
+| VLAN Hopping | O atacante tenta acessar VLANs indevidas | Desabilitar trunk automático (DTP), Pruning manual de VLANs, Portas de acesso fixas |
+| DHCP Starvation / Rogue DHCP | Esgotamento de IPs ou inserção de servidor DHCP falso | DHCP Snooping, Switches com proteção de portas |
 
 - **Ataques em Aplicações**
 
