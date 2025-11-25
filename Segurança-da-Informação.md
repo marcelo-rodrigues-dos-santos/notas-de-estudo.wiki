@@ -200,15 +200,15 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
    - *Data Leak*: vazamento de dados
    - *Data Exfiltration*: exfiltração de dados (roubo ou transferência não autorizada)
 - É uma solução integrada que usa **classificação avançada** para proteger **dados sensíveis** ou **confidenciais** contra roubos, perdas e usos indevidos. Atua em endpoints, redes corporativas e em serviços de nuvem. Operam em **três estados**:
-- DLP em repouso (*Data at Reset*)
+- **DLP em repouso** (*Data at Reset*)
    - Onde: armazenamento fixo
    - Função: descobrir dados sensíveis não classificados ou armazenados inadequadamente
    - Tecnologia: scanners de conteúdo que analisam o armazenamento em busca de padrões
-- DLP em trânsito (*Data in Motion*)
+- **DLP em trânsito** (*Data in Motion*)
    - Onde: tráfego de rede e comunicação em tempo real
    - Função: previne a saída de dados confidenciais da rede
    - Tecnologia: instalada em *gateways* para inspecionar pacotes de dados e bloquear/redirecionar comunicações que violem as políticas
-- DLP em uso (*Data in Use*)
+- **DLP em uso** (*Data in Use*)
    - Onde: *endpoints*
    - Função: controla a interação do usuário com os dados sensíveis
      - Ex.: impede cópia para USB, impressão, captura de tela, colagem em aplicações não autorizadas
