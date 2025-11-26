@@ -11,6 +11,6 @@
 |  | Gerenciador de Transações |  |
 |  | Gerenciador de Arquivos |  |
 
-- **Papéis**:<br>
-**DBA** (Administrador de Banco de Dados)<br>
-**AD** (Administrador de Dados)<br->
+- **Papéis**: <br>
+**DBA** (Administrador de Banco de Dados) <br>
+**AD** (Administrador de Dados) <br>
