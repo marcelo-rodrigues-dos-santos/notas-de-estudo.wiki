@@ -1,12 +1,16 @@
 # SGBDs
 
-| CONCEITOS | COMPONENTES | SGBDs RELACIONAIS | PAPÉIS |
-| --- | --- | --- | --- |
-| Controle de concorrência | Pré-compiladores | **MySQL** | **DBA** (Administrador de Banco de Dados) |
-| Controle de transação | Compiladores | **PostGreSQL** | **AD** (Administrador de Dados) |
-| Otimização de consultas | Interpretadores | **Microsoft SQL Server** |  |
-| Manutenção do catálogo dos metadados | Processador de consultas | **Oracle** |  |
-|  | Otimizador de consultas |  |  |
-|  | Gerenciador de Buffer |  |  |
-|  | Gerenciador de Transações |  |  |
-|  | Gerenciador de Arquivos |  |  |
+| CONCEITOS | COMPONENTES | SGBDs RELACIONAIS |
+| --- | --- | --- |
+| Controle de concorrência | Pré-compiladores | **MySQL** |
+| Controle de transação | Compiladores | **PostGreSQL** |
+| Otimização de consultas | Interpretadores | **Microsoft SQL Server** |
+| Manutenção do catálogo dos metadados | Processador de consultas | **Oracle** |
+|  | Otimizador de consultas |  |
+|  | Gerenciador de Buffer |  |
+|  | Gerenciador de Transações |  |
+|  | Gerenciador de Arquivos |  |
+
+- **Papéis**:<br>
+**DBA** (Administrador de Banco de Dados)
+**AD** (Administrador de Dados)
