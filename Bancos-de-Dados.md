@@ -6,9 +6,10 @@
 | Controle de **transação** | **Compiladores** | **PostGreSQL** |
 | **Otimização** de consultas | **Interpretadores** | **Microsoft SQL Server** |
 | Manutenção do **catálogo dos metadados** | **Processador de consultas** | **Oracle** |
-|  | **Gerenciador de Buffer** |  |
-|  | **Gerenciador de Transações** |  |
-|  | **Gerenciador de Arquivos** |  |
+|  | Otimizador de consultas |  |
+|  | Gerenciador de Buffer |  |
+|  | Gerenciador de Transações |  |
+|  | Gerenciador de Arquivos |  |
 
 - Papéis:
   - **DBA** (Administrador de Banco de Dados)
