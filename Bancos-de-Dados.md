@@ -19,7 +19,7 @@
 - Problemas de **inconsistência**:
    - **Lost Update** (Atualização Perdida)
    - **Dirty Read** (Leitura Suja)
-   - **Non-Repeatable Read** (Leitura Não-Repeível)
+   - **Non-Repeatable Read** (Leitura Não-Repetível)
    - **Phantom Read** (Leitura Fantasma)
 - Técnicas de Controle de Concorrência:
    - **Bloqueio** (*Locking*)
@@ -39,3 +39,6 @@
      - Preparação e Comprometimento ou Desistência
    - **3PC** (*Three-phase commit*)
      - Preparação, Pré-compromentimento e Compromentimento ou Desistência
+- Técnicas de balanceamento de carga
+   - **Round Robin**
+   - **Least Connections**
