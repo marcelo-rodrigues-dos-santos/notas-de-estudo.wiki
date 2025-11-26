@@ -1,4 +1,7 @@
 # SGBDs
+- **Papéis**: <br>
+**DBA** (Administrador de Banco de Dados) <br>
+**AD** (Administrador de Dados) <br>
 
 | **CONCEITOS / FERRAMENTAS** | **COMPONENTES** | **SGBDs RELACIONAIS** |
 | --- | --- | --- |
@@ -13,6 +16,9 @@
 |  | Interface de Usuário |  |
 |  | Gerenciador de Buffer |  |
 
-- **Papéis**: <br>
-**DBA** (Administrador de Banco de Dados) <br>
-**AD** (Administrador de Dados) <br>
+- Problemas resolvidos pelo Controle de Concorrência:
+   - **Lost Update** (Atualização Perdida)
+   - **Dirty Read** (Leitura Suja)
+   - **Non-Repeatable Read** (Leitura Não-Repeível)
+   - **Phantom Read** (Leitura Fantasma)
+
