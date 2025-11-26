@@ -10,9 +10,9 @@
 | Controle de Consistência | Interpretadores | Microsoft SQL Server |
 | Otimização de Consultas | Processador de consultas | Oracle |
 | Manutenção do Catálogo dos Metadados | Otimizador de consultas |  |
-|  | Gerenciador de Transações |  |
-|  | Gerenciador de Arquivos |  |
-|  | Gerenciador de Recuperação e Backup |  |
+| Triggers | Gerenciador de Transações |  |
+| Stored Procedures | Gerenciador de Arquivos |  |
+| Failover | Gerenciador de Recuperação e Backup |  |
 |  | Interface de Usuário |  |
 |  | Gerenciador de Buffer |  |
 
@@ -39,3 +39,4 @@
      - Preparação e Comprometimento ou Desistência
    - **3PC** (*Three-phase commit*)
      - Preparação, Pré-compromentimento e Compromentimento ou Desistência
+- Triggers
