@@ -23,6 +23,6 @@
    - **Phantom Read** (Leitura Fantasma)
 - Soluções para esse problemas:
    - **Bloqueio** (*Locking*)
-   - **Bloqueio exclusivo**
-   - **Bloqueio compartilhado**
-- Controle de concorrência por versão (MVCC)
+     - **Bloqueio exclusivo**
+     - **Bloqueio compartilhado**
+   - Controle de concorrência por versão (MVCC)
