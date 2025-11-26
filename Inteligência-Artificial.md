@@ -18,7 +18,7 @@
      - *Differential Privacy*
      - *Secure Aggregation*
      - Criptografia Homomórfica
-- **Classificação**:
+- **Tipos de Aprendizado Federado - FL**:
    - Aprendizado Vertical (VFL)
    - Aprendizado Horizontal (HFL)
    - Aprendizado entre dispositivos (*Cross-Device FL*)
