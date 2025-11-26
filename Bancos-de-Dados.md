@@ -2,10 +2,10 @@
 
 | CONCEITOS | COMPONENTES | SGBDs RELACIONAIS |
 | --- | --- | --- |
-| Controle de **concorrência** | **Pré-compiladores** | **MySQL** |
-| Controle de **transação** | **Compiladores** | **PostGreSQL** |
-| **Otimização** de consultas | **Interpretadores** | **Microsoft SQL Server** |
-| Manutenção do **catálogo dos metadados** | **Processador de consultas** | **Oracle** |
+| Controle de concorrência | Pré-compiladores | **MySQL** |
+| Controle de transação** | Compiladores | **PostGreSQL** |
+| Otimização de consultas | Interpretadores | **Microsoft SQL Server** |
+| Manutenção do **catálogo dos metadados | **Processador de consultas** | **Oracle** |
 |  | Otimizador de consultas |  |
 |  | Gerenciador de Buffer |  |
 |  | Gerenciador de Transações |  |
