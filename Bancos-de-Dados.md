@@ -42,3 +42,5 @@
 - Técnicas de balanceamento de carga
    - **Round Robin**
    - **Least Connections**
+   - **Algoritmos Ponderados**
+   - **Baseado em Conteúdo ou Consulta**
