@@ -12,7 +12,7 @@
 | Manutenção do Catálogo dos Metadados | Otimizador de consultas |  |
 | Triggers | Gerenciador de Transações |  |
 | Stored Procedures | Gerenciador de Arquivos |  |
-| Failover | Gerenciador de Recuperação e Backup |  |
+| Failover / Failback | Gerenciador de Recuperação e Backup |  |
 |  | Interface de Usuário |  |
 |  | Gerenciador de Buffer |  |
 
