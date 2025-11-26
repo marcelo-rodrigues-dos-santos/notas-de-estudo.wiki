@@ -10,6 +10,7 @@
 |  | Gerenciador de Transações |  |
 |  | Gerenciador de Arquivos |  |
 |  | Gerenciador de Recuperação e Backup |  |
+|  | Interface de Usuário |  |
 |  | Gerenciador de Buffer |  |
 
 - **Papéis**: <br>
