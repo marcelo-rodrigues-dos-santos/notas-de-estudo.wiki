@@ -16,7 +16,7 @@
 |  | Interface de Usuário |  |
 |  | Gerenciador de Buffer |  |
 
-- Problemas resolvidos pelo Controle de Concorrência:
+- Problemas resolvidos pelo **Controle de Concorrência**:
    - **Lost Update** (Atualização Perdida)
    - **Dirty Read** (Leitura Suja)
    - **Non-Repeatable Read** (Leitura Não-Repeível)
