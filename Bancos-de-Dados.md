@@ -14,7 +14,7 @@
 | Stored Procedures | Gerenciador de Arquivos |  |
 | Failover / Failback | Gerenciador de Recuperação e Backup |  |
 | Rollback | Interface de Usuário |  |
-|  | Gerenciador de Buffer |  |
+| Balanceamento de Cargas | Gerenciador de Buffer |  |
 
 - Problemas de **inconsistência**:
    - **Lost Update** (Atualização Perdida)
