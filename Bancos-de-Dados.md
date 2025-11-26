@@ -13,8 +13,11 @@
    - **Gerenciador de Transações**
    - **Gerenciador de Arquivos**
 
-- **SQL Server**
+- **Microsoft SQL Server**
+   - SGBD relacional **proprietário** usado em ambientes Windows
 - **PostGreSQL**
+   - SGBD relacional de **código aberto**, extensível, em conformidade com padrões, confiável, escalável e com recursos avançados
 - **MySQL**
    - SGBD relacional de **código aberto** conhecido por sua simplicidade, desempenho e facilidade de uso
 - **Oracle**
+   - SGBD relacional líder de mercado, altamente escalável, robusto e com recursos avançados, amplamente utilizado em empresas de grande porte para gerenciar grandes volumes de dados
