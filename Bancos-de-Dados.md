@@ -33,3 +33,4 @@
      - Repeatable Read
      - Serializable
    - **Filas de Espera** (*Wait-Die* e *Wound Wait*)
+   - **Controle de Concorrência Concorrente** (CC-CC)
