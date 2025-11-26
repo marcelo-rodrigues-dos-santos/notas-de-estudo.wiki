@@ -21,7 +21,7 @@
    - **Dirty Read** (Leitura Suja)
    - **Non-Repeatable Read** (Leitura Não-Repeível)
    - **Phantom Read** (Leitura Fantasma)
-- Soluções para esse problemas:
+- Técnicas de Controle de Concorrência:
    - **Bloqueio** (*Locking*)
      - **Bloqueio exclusivo**
      - **Bloqueio compartilhado**
