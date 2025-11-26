@@ -28,4 +28,8 @@
    - **Controle de concorrência por versão** (*Multiversion Concurrency - MVCC*)
    - **Timestamping**
    - **Isolamento de Níveis** (*Isolation Level*)
+     - Read Uncommitted
+     - Read Committed
+     - Repeatable Read
+     - Serializable
    - **Filas de Espera** (*Wait-Die* e *Wound Wait*)
