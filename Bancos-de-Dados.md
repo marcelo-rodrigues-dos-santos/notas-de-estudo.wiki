@@ -39,4 +39,3 @@
      - Preparação e Comprometimento ou Desistência
    - **3PC** (*Three-phase commit*)
      - Preparação, Pré-compromentimento e Compromentimento ou Desistência
-- Triggers
