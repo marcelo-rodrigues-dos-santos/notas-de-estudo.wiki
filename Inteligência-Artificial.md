@@ -14,12 +14,12 @@
      3 - Agregação global (*Aggregation*) através do recebimento das atualizações<br>
      4 - Iteração: criação de um novo modelo global a ser redistribuído<br>
          **FedAvg**: Algoritmo de agregação (média ponderada dos hiperparâmetros)<br>
-   - **Técnicas** voltadas à segurança e privacidade:
-     - *Differential Privacy*
-     - *Secure Aggregation*
-     - Criptografia Homomórfica
 - **Tipos de Aprendizado Federado - FL**:
    - Aprendizado Vertical (VFL)
    - Aprendizado Horizontal (HFL)
    - Aprendizado entre dispositivos (*Cross-Device FL*)
    - Aprendizado entre silos/instituições (*Cross-Silo FL*)
+- **Técnicas** voltadas à segurança e privacidade:
+   - *Differential Privacy*
+   - *Secure Aggregation*
+   - Criptografia Homomórfica
