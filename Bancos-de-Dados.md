@@ -26,3 +26,6 @@
      - **Bloqueio exclusivo**
      - **Bloqueio compartilhado**
    - **Controle de concorrência por versão** (MVCC)
+   - **Timestamping**
+   - **Isolamento de Níveis** (*Isolation Level*)
+   - **Filas de Espera** (*Wait-Die* e *Wound Wait*)
