@@ -1,6 +1,6 @@
 # SGBDs
 
-| Conceitos | Componentes | SGBDs relacionais |
+| CONCEITOS | COMPONENTES | SGBDs RELACIONAIS |
 | --- | --- | --- |
 | Controle de **concorrência** | **Pré-compiladores** | **MySQL** |
 | Controle de **transação** | **Compiladores** | **PostGreSQL** |
