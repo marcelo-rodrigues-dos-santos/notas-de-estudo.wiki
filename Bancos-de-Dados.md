@@ -1,4 +1,9 @@
 # SGBDs
+
+| Conceitos | Componentes | SGBDs relacionais |
+| --- | --- | --- |
+| a | b | c |
+
 - **Conceitos e características**:
    - Controle de **concorrência** (acesso simultâneo sem conflitos)
    - Controle de **transação** (garantindo as propriedades **ACID**)
