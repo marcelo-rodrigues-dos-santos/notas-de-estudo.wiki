@@ -2,7 +2,7 @@
 
 ### *Federated Learning* (Aprendizado Federado)
 - **Motivações** para o aprendizado federado (FL)
-   - Privacidade dos dados
+   - Privacidade dos dados (*Compliance*)
    - Redução do tráfego de rede
 - **Conceitos básicos**
    - **Cliente** (*Client*), **Servidor Coordenador** (*Central Server*)
