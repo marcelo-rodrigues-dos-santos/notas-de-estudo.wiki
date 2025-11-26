@@ -12,5 +12,5 @@
 |  | Gerenciador de Arquivos |  |
 
 - **Papéis**:<br>
-**DBA** (Administrador de Banco de Dados)
-**AD** (Administrador de Dados)
+**DBA** (Administrador de Banco de Dados)<br>
+**AD** (Administrador de Dados)<br->
