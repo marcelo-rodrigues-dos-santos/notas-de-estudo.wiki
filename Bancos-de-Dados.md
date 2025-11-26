@@ -15,7 +15,7 @@
 | Failover / Failback | Gerenciador de Recuperação e Backup |  |
 | Rollback | Interface de Usuário |  |
 | Balanceamento de Cargas | Gerenciador de Buffer |  |
-| Cursosres |  |  |
+| Cursores |  |  |
 
 - Problemas de **inconsistência**:
    - **Lost Update** (Atualização Perdida)
