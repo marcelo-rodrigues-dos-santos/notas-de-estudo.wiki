@@ -9,7 +9,7 @@
    - **Silos de dados**: coleção de dados acessível apenas a um grupo restrito dentro da organização, sem integração ou interoperabilidade com outros sistemas ou áreas
    - **Non-IID**: Dados não independentes e não idênticos (distribuídos de forma desigual)
    - **Training Round** (rodada de treinamento):<br>
-     1 - Inicialização: definição e distribuição do modelo global, configurado com hiperparâmetros<br>
+     1 - Inicialização: definição e distribuição do modelo global, configurado com hiperparâmetros básicos<br>
      2 - Treinamento local em vários clientes (*Local Training*)<br>
      3 - Envio das atualizações<br>
      4 - Iteração: Agregação (*Aggregation*) e criação de um novo modelo global a ser redistribuído<br>
