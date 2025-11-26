@@ -6,7 +6,7 @@
    - Redução do tráfego de rede
 - **Conceitos básicos**
    - **Cliente** (*Client*), **Servidor Coordenador** (*Central Server*)
-   - **Silo de dados**: coleção de dados acessível apenas a um grupo restrito dentro da organização, sem integração ou interoperabilidade com outros sistemas ou áreas
+   - **Silos de dados**: coleção de dados acessível apenas a um grupo restrito dentro da organização, sem integração ou interoperabilidade com outros sistemas ou áreas
    - **Non-IID**: Dados não independentes e não idênticos (distribuídos de forma desigual)
    - **Training Round** (rodada de treinamento):<br>
      1 - Inicialização: definição e distribuição do modelo global, configurado com hiperparâmetros<br>
