@@ -34,3 +34,5 @@
      - Serializable
    - **Filas de Espera** (*Wait-Die* e *Wound Wait*)
    - **Controle de Concorrência Concorrente** (CC-CC)
+- Técnicas de Controle de Consistência:
+   - **2PC**
