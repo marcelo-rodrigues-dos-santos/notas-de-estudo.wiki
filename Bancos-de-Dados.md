@@ -16,9 +16,11 @@
 |  | Interface de Usuário |  |
 |  | Gerenciador de Buffer |  |
 
-- Problemas resolvidos pelo **Controle de Concorrência**:
+- Problemas de **inconsistência**:
    - **Lost Update** (Atualização Perdida)
    - **Dirty Read** (Leitura Suja)
    - **Non-Repeatable Read** (Leitura Não-Repeível)
    - **Phantom Read** (Leitura Fantasma)
-
+- Soluções para esse problemas:
+   - **Bloqueio** (*Locking*)
+   - **Bloqueio exclusivo**
