@@ -13,7 +13,7 @@
 | Triggers | Gerenciador de Transações |  |
 | Stored Procedures | Gerenciador de Arquivos |  |
 | Failover / Failback | Gerenciador de Recuperação e Backup |  |
-|  | Interface de Usuário |  |
+| Rollback | Interface de Usuário |  |
 |  | Gerenciador de Buffer |  |
 
 - Problemas de **inconsistência**:
