@@ -5,11 +5,11 @@
 
 | **CONCEITOS / FERRAMENTAS** | **COMPONENTES** | **SGBDs RELACIONAIS** |
 | --- | --- | --- |
-| Controle de concorrência | Pré-compiladores | MySQL |
-| Controle de transação | Compiladores | PostGreSQL |
-| Otimização de consultas | Interpretadores | Microsoft SQL Server |
-| Manutenção do catálogo dos metadados | Processador de consultas | Oracle |
-|  | Otimizador de consultas |  |
+| Controle de Concorrência | Pré-compiladores | MySQL |
+| Controle de Transação | Compiladores | PostGreSQL |
+| Controle de Consistência | Interpretadores | Microsoft SQL Server |
+| Otimização de Consultas | Processador de consultas | Oracle |
+| Manutenção do Catálogo dos Metadados | Otimizador de consultas |  |
 |  | Gerenciador de Transações |  |
 |  | Gerenciador de Arquivos |  |
 |  | Gerenciador de Recuperação e Backup |  |
@@ -35,4 +35,5 @@
    - **Filas de Espera** (*Wait-Die* e *Wound Wait*)
    - **Controle de Concorrência Concorrente** (CC-CC)
 - Técnicas de Controle de Consistência:
-   - **2PC**
+   - **2PC** (*Two-phase commit*)
+   - **3PC** (*Three-phase commit*)
