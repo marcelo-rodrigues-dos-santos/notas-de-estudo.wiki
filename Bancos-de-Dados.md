@@ -36,4 +36,6 @@
    - **Controle de Concorrência Concorrente** (CC-CC)
 - Técnicas de Controle de Consistência:
    - **2PC** (*Two-phase commit*)
+     - Preparação e Comprometimento ou Desistência
    - **3PC** (*Three-phase commit*)
+     - Preparação, Pré-compromentimento e Compromentimento ou Desistência
