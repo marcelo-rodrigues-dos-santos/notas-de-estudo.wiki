@@ -9,3 +9,7 @@
 |  | **Gerenciador de Buffer** |  |
 |  | **Gerenciador de Transações** |  |
 |  | **Gerenciador de Arquivos** |  |
+
+- Papéis:
+  - **DBA** (Administrador de Banco de Dados)
+  - **AD** (Administrador de Dados)
