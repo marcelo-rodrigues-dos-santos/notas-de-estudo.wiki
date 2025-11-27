@@ -93,13 +93,12 @@
 ![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
 
 ## DataOps
-- **Conceito**: Metodologia (práticas e ferramentas) para a gestão (**governança**) do ciclo de vida dos dados através da **automação** de **pipelines de dados**
+- **Definição**: Metodologia (práticas e ferramentas) para a gestão (**governança**) do ciclo de vida dos dados através da **automação** de **pipelines de dados**
 
 
 ## Data Mesh
-
 - **Princípios**:
-   - Arquitetura de dados **descentralizada**
+   - **Arquitetura** de dados **descentralizada**
    - Orientação ao **domínio**
    - Dado como **produto**
    - Plataforma **self-service**
@@ -110,8 +109,9 @@
    - Segurança e conformidade
 
 ## Data Fabric
-   - **Conceito**: **integração** e **gerenciamento** de dados em ambientes **híbrido** e **multi-cloud**
+   - **Definição**: **Arquitetura** para **integração** e **gerenciamento** de dados distribuídos
    - **Técnicas**:
      - **Virtualização de Dados**
      - **Catálogo Unificado**
-     - **Automação** (IA/ML)
+     - **Automação**
+     - **IA/ML**
