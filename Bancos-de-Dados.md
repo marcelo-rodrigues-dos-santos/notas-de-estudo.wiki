@@ -54,7 +54,7 @@
    - Arquitetura de dados **descentralizada**
    - Orientação ao **domínio**
    - Dado como **produto**
-   - Infraestrutura para disponibilizar os dados como **self-service**
+   - Plataforma **self-service**
    - **Governança federada**
 - **Benefícios**:
    - Democratização dos dados
