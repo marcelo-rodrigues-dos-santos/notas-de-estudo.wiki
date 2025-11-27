@@ -46,25 +46,23 @@
    - **Algoritmos Ponderados**
    - **Baseado em Conteúdo ou Consulta**
 
-## Governança de Dados
+## Governança de Dados (DAMA DMBOK)
 - **Conceitos básicos**:
    - **Confiança**, **Segurança**, **Conformidade** (*Compliance*)
    - Definição das **Responsabilidades**
-   - **Programa de Governança de Dados**
-     - Estratégia
-     - Política
-     - Padrões de Qualidade
-     - Supervisão
-- **Arquitetura de Dados**
-- **Qualidade de Dados**
-   - Precisão
-   - Integridade
-   - Completude
-   - Consistência
-   - Pontualidade
-- **Metadados**
-   - Dados sobre os Dados (Contexto e Descrição)
-     - **Catálogo de Metadados** (onde são armazenados e gerenciados)
+   - **Programa de Governança de Dados** (Estratégia, Política, Padrões de Qualidade, Supervisão)
+- **Arquitetura e Operações** (A dimensão técnica)
+   - Arquitetura de Dados
+   - Gestão de Documentos e Conteúdo
+   - Gerenciamento do Ciclo de Vida do Dado 
+- **Qualidade de Dados** (A dimensão da **confiança**)
+   - Definição de regras de qualidade
+   - Monitoramento da qualidade
+   - Correção e Limpeza (*Data Cleansing*)
+- **Metadados** (A dimensão do **contexto**)
+   - **Catálogo de Metadados** (gerenciamento do inventário)
+   - **Linhagem de Dados** (rastreamento dos dados)
+   - **Glossário de Negócio** (definições padrão e termos de negócio)
 
 ## DataOps
 
