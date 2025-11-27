@@ -55,11 +55,11 @@
    - Supervisiona **linhagem** e **fluxo dos dados**.
    - Define **domínios** de dados (ex.: cliente, produto, contratos).
    - Conecta-se diretamente com governança e metadados.
-- **Qualidade de Dados** (A dimensão da **confiança**)
+- **Qualidade de Dados**
    - **Dimensões** de qualidade:
      - **Acurácia**: dado correto.
      - **Completude**: sem valores faltantes.
-    - **Consistência**: igual em diferentes fontes.
+     - **Consistência**: igual em diferentes fontes.
      - **Atualidade**: atualização no tempo necessário.
      - **Confiabilidade**: origem confiável.
      - **Unicidade**: evitar duplicações.
@@ -71,13 +71,14 @@
      - **Gestão de incidentes** de qualidade
      - Atribuições típicas do **Data Steward**
 - **Metadados** (A dimensão do **contexto**)
-   - **Catálogo de Metadados** (gerenciamento do inventário)
-   - **Linhagem de Dados** (rastreamento dos dados)
-   - **Glossário de Negócio** (definições padrão e termos de negócio)
-
-Controlam linhagem (origem → transformações → destino).
-Evitam ambiguidades e divergências entre áreas.
-São fundamentais para qualidade, catalogação, acesso e suporte ao analytics.
+   - Tipos de Metadados:
+     - Metadados Técnicos (Tabelas, campos, tipos de dados, estruturas físicas)
+     - Metadados de Negócio (Glossário de termos, regras de negócio, significados)
+     - Metadados Operacionais (Logs, histórico de carga, horários de atualização)
+     - Metadados de Processo (Fluxos, linhagem de dados)
+   - Atividades:
+     - **Catálogo de Metadados** (Gerenciamento do inventário)
+     - **Linhagem de Dados** (Rastreamento: origem → transformações → destino)
 
 - **Data Stewardship** (Guardião dos Dados)
    - ***Data Steward*** é o profissional responsável pela **gestão tática e operacional dos dados**, garantindo **qualidade**, **documentação**, **conformidade**, **uso adequado** e **alinhamento entre áreas de negócio e TI**, dentro das diretrizes de **Governança de Dados**. Os Stewards trabalham sob a supervisão do **Data Owner** (Proprietário dos Dados)
