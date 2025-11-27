@@ -63,3 +63,6 @@
 
 ## Data Fabric
    - **Conceito**: **integração** e **gerenciamento** de dados em ambientes **híbrido** e **multi-cloud**
+   - **Técnicas**:
+     - **Virtualização de Dados**
+     - **Catálogo Unificado**
