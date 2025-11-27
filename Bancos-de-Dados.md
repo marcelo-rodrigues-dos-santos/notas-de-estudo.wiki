@@ -94,6 +94,8 @@
 
 ## DataOps
 - **Definição**: Metodologia (práticas e ferramentas) para a gestão (**governança**) do ciclo de vida dos dados através da criação e **automação** de **pipelines de dados**
+- **Conceitos básicos**:
+   - Automação, simplificação, colaboração
 - **Ferramentas** para criação de *pipelines*:
    - **Apache Airflow**
    - **Dagster**
