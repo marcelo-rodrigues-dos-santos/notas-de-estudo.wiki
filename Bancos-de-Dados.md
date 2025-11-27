@@ -66,3 +66,4 @@
    - **Técnicas**:
      - **Virtualização de Dados**
      - **Catálogo Unificado**
+     - **Automação** (IA/ML)
