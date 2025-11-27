@@ -62,6 +62,8 @@
    - Consistência
    - Pontualidade
 - **Metadados**
+   - Dados sobre os Dados (Contexto e Descrição)
+     - **Catálogo de Metadados** (onde são armazenados e gerenciados)
 
 ## DataOps
 
