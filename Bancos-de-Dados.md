@@ -46,6 +46,15 @@
    - **Algoritmos Ponderados**
    - **Baseado em Conteúdo ou Consulta**
 
+## Governança de Dados
+- **Conceitos básicos**:
+   - Confiança
+   - Segurança
+   - Conformidade (*compliance*)
+- **Arquitetura de Dados**
+- **Qualidade de Dados**
+- **Metadados**
+
 ## DataOps
 
 ## Data Mesh
