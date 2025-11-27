@@ -51,9 +51,14 @@
 ## Data Mesh
 
 - **Princípios**:
-   - Arquitetura de dados **descentralizada** orientada ao **domínio**
+   - Arquitetura de dados **descentralizada**
+   - Orientação ao **domínio**
    - Dado como **produto**
    - Infraestrutura para disponibilizar os dados como **self-service**
    - **Governança federada**
+- **Benefícios**:
+   - Democratização dos dados
+   - Interoperabilidade
+   - Segurança e conformidade
 
 ## Data Fabric
