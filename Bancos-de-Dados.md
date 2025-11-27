@@ -40,14 +40,14 @@
      - Preparação e Comprometimento ou Desistência
    - **3PC** (*Three-phase commit*)
      - Preparação, Pré-compromentimento e Compromentimento ou Desistência
-- Técnicas de balanceamento de carga
+- Técnicas de balanceamento de carga:
    - **Round Robin**
    - **Least Connections**
    - **Algoritmos Ponderados**
    - **Baseado em Conteúdo ou Consulta**
 
 ## Governança de Dados (DAMA DMBOK)
-- **Arquitetura de Dados**:
+- **Arquitetura de Dados**
    - Define **modelos** de dados (conceitual, lógico e físico).
    - Estabelece **padrões** de dados corporativos.
    - Define **integração** de dados, **interoperabilidade** e padronização.
@@ -70,7 +70,7 @@
      - **Avaliação** e **melhoria contínua** (data profiling, data cleansing)
      - **Gestão de incidentes** de qualidade
      - Atribuições típicas do **Data Steward**
-- **Metadados** (A dimensão do **contexto**)
+- **Metadados**
    - Tipos de Metadados:
      - Metadados Técnicos (Tabelas, campos, tipos de dados, estruturas físicas)
      - Metadados de Negócio (Glossário de termos, regras de negócio, significados)
