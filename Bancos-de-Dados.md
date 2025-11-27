@@ -54,7 +54,7 @@
 - **Arquitetura e Operações** (A dimensão técnica)
    - Arquitetura de Dados
    - Gestão de Documentos e Conteúdo
-   - Gerenciamento do Ciclo de Vida do Dado 
+   - Gerenciamento do Ciclo de Vida do Dado (*Data Lifecycle Management*)
 - **Qualidade de Dados** (A dimensão da **confiança**)
    - Definição de regras de qualidade
    - Monitoramento da qualidade
