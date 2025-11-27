@@ -49,6 +49,7 @@
 ## Governança de Dados
 - **Conceitos básicos**:
    - **Confiança**, **Segurança**, **Conformidade** (*Compliance*)
+   - Definição das **Responsabilidades**
    - **Programa de Governança de Dados**
      - Estratégia
      - Política
