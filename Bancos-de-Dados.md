@@ -67,10 +67,12 @@
 - **Data Stewardship** (Guardião dos Dados)
    - ***Data Steward*** é o profissional responsável pela **gestão tática e operacional dos dados**, garantindo **qualidade**, **documentação**, **conformidade**, **uso adequado** e **alinhamento entre áreas de negócio e TI**, dentro das diretrizes de **Governança de Dados**. Os Stewards trabalham sob a supervisão do **Data Owner** (Proprietário dos Dados)
    - **Responsabilidades**:
-     - Criação e gerência do Catálogo de Metadados
-     - Documentação das regras de negócio, padrões de dados e regras de qualidade de dados
+     - Qualidade dos Dados
+     - Documentação e Metadados
      - Identificação e resolução de problemas relacionados à qualidade de dados
-     - Aplicar as políticas de **Governança**, **Segurança** e **Privacidade** (**LGPD**)
+     - Conformidade e políticas
+       - **Governança**, **Segurança** e **Privacidade** (**LGPD**)
+     - Integração entre Negócio e TI
 
 ![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
 
