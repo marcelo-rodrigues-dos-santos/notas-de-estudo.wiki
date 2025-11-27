@@ -47,7 +47,7 @@
    - **Baseado em Conteúdo ou Consulta**
 
 ## Governança de Dados (DAMA DMBOK)
-- **Arquitetura de Dados**
+- **Arquitetura de Dados**:
    - Define **modelos** de dados (conceitual, lógico e físico).
    - Estabelece **padrões** de dados corporativos.
    - Define **integração** de dados, **interoperabilidade** e padronização.
