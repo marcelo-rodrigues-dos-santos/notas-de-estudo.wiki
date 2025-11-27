@@ -53,6 +53,11 @@
    - Conformidade (*compliance*)
 - **Arquitetura de Dados**
 - **Qualidade de Dados**
+   - Precisão
+   - Integridade
+   - Completude
+   - Consistência
+   - Pontualidade
 - **Metadados**
 
 ## DataOps
