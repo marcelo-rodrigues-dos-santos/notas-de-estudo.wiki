@@ -49,7 +49,7 @@
 ## Governança de Dados (DAMA DMBOK)
 - **Conceitos básicos**:
    - **Confiança**, **Segurança**, **Conformidade** (*Compliance*)
-   - Definição das **Responsabilidades**
+   - Definição de **Responsabilidades**
    - **Programa de Governança de Dados** (Estratégia, Política, Padrões de Qualidade, Supervisão)
 - **Arquitetura e Operações** (A dimensão técnica)
    - Arquitetura de Dados
