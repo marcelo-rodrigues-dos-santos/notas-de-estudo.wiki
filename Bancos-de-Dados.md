@@ -47,14 +47,15 @@
    - **Baseado em Conteúdo ou Consulta**
 
 ## Governança de Dados (DAMA DMBOK)
-- **Conceitos básicos**:
-   - **Confiança**, **Segurança**, **Conformidade** (*Compliance*)
-   - Definição de **Responsabilidades**
-   - **Programa de Governança de Dados** (Estratégia, Política, Padrões de Qualidade, Supervisão)
-- **Arquitetura de Dados** (A dimensão técnica)
-   - Arquitetura de Dados
-   - Gestão de Documentos e Conteúdo
-   - Gerenciamento do Ciclo de Vida do Dado (*Data Lifecycle Management*)
+
+- **Arquitetura de Dados** (define os modelos, princípios e padrões para organizar, estruturar e integrar os dados da organização)
+   - Define modelos de dados (conceitual, lógico e físico).
+   - Estabelece padrões de dados corporativos.
+   - Define integração de dados, interoperabilidade e padronização.
+   - Dá suporte à arquitetura corporativa (TOGAF aparece às vezes).
+   - Supervisiona linhagem e fluxo dos dados.
+   - Define domínios de dados (ex.: cliente, produto, contratos).
+   - Conecta-se diretamente com governança e metadados.
 - **Qualidade de Dados** (A dimensão da **confiança**)
    - Definição de regras de qualidade
    - Monitoramento da qualidade
