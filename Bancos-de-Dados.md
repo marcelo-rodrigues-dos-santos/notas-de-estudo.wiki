@@ -51,7 +51,7 @@
    - **Confiança**, **Segurança**, **Conformidade** (*Compliance*)
    - Definição de **Responsabilidades**
    - **Programa de Governança de Dados** (Estratégia, Política, Padrões de Qualidade, Supervisão)
-- **Arquitetura e Operações** (A dimensão técnica)
+- **Arquitetura de Dados** (A dimensão técnica)
    - Arquitetura de Dados
    - Gestão de Documentos e Conteúdo
    - Gerenciamento do Ciclo de Vida do Dado (*Data Lifecycle Management*)
