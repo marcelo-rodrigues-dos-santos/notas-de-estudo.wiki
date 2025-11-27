@@ -64,6 +64,8 @@
    - **Linhagem de Dados** (rastreamento dos dados)
    - **Glossário de Negócio** (definições padrão e termos de negócio)
 
+![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
+
 ## DataOps
 
 ## Data Mesh
