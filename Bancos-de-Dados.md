@@ -45,3 +45,9 @@
    - **Least Connections**
    - **Algoritmos Ponderados**
    - **Baseado em Conteúdo ou Consulta**
+
+## DataOps
+
+## Data Mesh
+
+## Data Fabric
