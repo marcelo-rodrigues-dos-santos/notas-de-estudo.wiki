@@ -24,7 +24,7 @@
      - Group-by
      - Média, soma, contagem, percentis
 - **Ingestão de Dados**
-   - **Ingestão de dados**: estruturados, semiestruturados e não estruturados
+   - Ingestão de dados estruturados, semiestruturados e não estruturados
    - **Ingestão de dados em lote (*batch*)**
      - Grandes volumes de dados em **intervalos regulares**
    - **Ingestão de dados em *streaming***
@@ -32,10 +32,11 @@
    - **Ingestão de dados Full x Incremental**
      - Ingestão Full: copia tudo
      - Ingestão Incremental: copia apenas mudanças
-   - **Ingestão de dados CDC (*change data capture*)**: detecta alterações em bases
-     - Log-based
-     - Trigger-based
-     - Timestamp-based
+   - **Ingestão de dados CDC (*change data capture*)**
+     - Identifica, rastreia e envia apenas as modificações feitas desde a última extração, otimizando o uso de rede e o tempo de processamento
+       - Log-based
+       - Trigger-based
+       - Timestamp-based
 - **Processamento de Dados**
    - **Processamento massivo**
      - Dividir **grandes volumes de dados** entre muitos nós, geralmente usando frameworks distribuídos (Hadoop/Spark)
