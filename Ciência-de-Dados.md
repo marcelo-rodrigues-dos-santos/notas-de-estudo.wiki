@@ -43,6 +43,8 @@
    - **Processamento em lote (*batch*)**
    - **Processamento em tempo real (*real time*)**
    - **Processamento MapReduce**
+     - Map: transformação dos dados brutos em **pares chave-valor**
+     - Reduce:
 
 ## **Explainable AI - XAI**
 
