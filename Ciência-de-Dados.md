@@ -13,8 +13,8 @@
      - Remoção de linhas/colunas
      - Imputação
        - média
-       - mediana (para valores numéricos contínuos)
-       - moda (para dados categóricos)
+       - mediana (objetivo: valores numéricos e presença de outliers)
+       - moda (objetivo: dados categóricos)
      - Técnicas avançadas (KNN, MICE)
      - Flags de ausência
    - **Tratameto de *outliers* e agregações *outliers*** (valores atípicos)
