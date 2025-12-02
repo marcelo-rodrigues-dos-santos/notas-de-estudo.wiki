@@ -59,12 +59,10 @@
    - **Conceitos/Definições**: Data Quality, Critical Data, Data Quality Dimensions
    - **Dimensões**:
      - Acurácia, Completude, Consistência, Integridade, Razoabilidade, Atualidade, Unicidade, Validade
-   - **Atividades**:
-     - Definição de **regras de qualidade**
-     - Monitoramento de **KPIs de qualidade**
-     - **Avaliação** e **melhoria contínua** (data profiling, data cleansing)
-     - **Gestão de incidentes** de qualidade
-     - Atribuições típicas do **Data Steward**
+   - **Técnicas**:
+     - **Data Profiling** (Perfilamento)
+     - **Data Cleansing** (Limpeza)
+     - **Data Matching** (Correspondência)
 - **Metadados**
    - Tipos de Metadados:
      - Metadados Técnicos (Tabelas, campos, tipos de dados, estruturas físicas)
