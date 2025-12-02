@@ -30,8 +30,8 @@
    - **Ingestão de dados em *streaming***
      - Ingestão **contínua** de dados em tempo real. Possui **baixa latência**
    - **Ingestão de dados Full x Incremental**
-     - Ingestão Full: copia tudo
-     - Ingestão Incremental: copia apenas mudanças
+     - Ingestão Full: garante a **integridade** completa dos dados, mas exige alta largura de banda e **alto custo de armazenamento**
+     - Ingestão Incremental: Eficiente em recursos, mas exige complexidade extra para rastrear mudanças (CDC)
    - **Ingestão de dados CDC (*change data capture*)**
      - Identifica, rastreia e envia apenas as modificações feitas desde a última extração, otimizando o uso de rede e o tempo de processamento
        - *Log-based*
