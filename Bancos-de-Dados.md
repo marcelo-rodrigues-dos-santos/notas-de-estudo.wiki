@@ -56,14 +56,9 @@
    - Define **domínios** de dados (ex.: cliente, produto, contratos).
    - Conecta-se diretamente com governança e metadados.
 - **Qualidade de Dados**
-   - **Dimensões** de qualidade:
-     - **Acurácia**: dado correto.
-     - **Completude**: sem valores faltantes.
-     - **Consistência**: igual em diferentes fontes.
-     - **Atualidade**: atualização no tempo necessário.
-     - **Confiabilidade**: origem confiável.
-     - **Unicidade**: evitar duplicações.
-     - **Precisão**: detalhamento adequado.
+   - **Conceitos/Definições**: Data Quality, Critical Data, Data Quality Dimensions
+   - **Dimensões**:
+     - Precisão, Completude, Consistência, Atualidade, Integridade, Acessibilidade, Validade, Unicidade
    - **Atividades**:
      - Definição de **regras de qualidade**
      - Monitoramento de **KPIs de qualidade**
