@@ -34,9 +34,9 @@
      - Ingestão Incremental: copia apenas mudanças
    - **Ingestão de dados CDC (*change data capture*)**
      - Identifica, rastreia e envia apenas as modificações feitas desde a última extração, otimizando o uso de rede e o tempo de processamento
-       - Log-based
-       - Trigger-based
-       - Timestamp-based
+       - *Log-based*
+       - *Trigger-based*
+       - *Timestamp-based*
 - **Processamento de Dados**
    - **Processamento massivo**
      - Dividir **grandes volumes de dados** entre muitos nós, geralmente usando frameworks distribuídos (Hadoop/Spark)
