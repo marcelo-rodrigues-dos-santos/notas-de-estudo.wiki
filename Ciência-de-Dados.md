@@ -23,8 +23,8 @@
 - **Ingestão de Dados**
    - **Ingestão de dados**: estruturados, semiestruturados e não estruturados
    - **Ingestão de dados em lote (*batch*)**: grandes volumes em intervalos
-   - **Ingestão de dados em *streaming***: processamento contínuo em tempo real
-   - **Ingestão de dados full x incremental**
+   - **Ingestão de dados em *streaming***: ingestão contínua em tempo real
+   - **Ingestão de dados Full x Incremental**
      - Ingestão Full: copia tudo
      - Ingestão Incremental: copia apenas mudanças
    - **Ingestão de dados CDC (*change data capture*)**: detecta alterações em bases
@@ -35,7 +35,10 @@
    - **Processamento massivo**
      - Dividir **grandes volumes de dados** entre muitos nós, geralmente usando frameworks distribuídos (Hadoop/Spark)
    - **Processamento paralelo**
-     - Executar **múltiplas partes** de um problema ao mesmo tempo, usando multicore, GPUs ou clusters
+     - Executar **múltiplas partes** de um problema ao mesmo tempo, usando *multicore*, GPUs ou *clusters*
+   - **Processamento em lote**
+   - **Processamento em tempo real**
+   - **MapReduce**
 
 ## **Explainable AI - XAI**
 
