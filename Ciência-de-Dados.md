@@ -1,7 +1,10 @@
 ## Tratamento, Ingestão e Processamento de Dados
 
 - **Tratamento de Dados**
-   - **Normalização numérica**
+   - **Normalização numérica**: Técnicas que transformam valores numéricos para uma mesma escala, visando melhorar o desempenho de algoritmos
+     - Min-Max Scaling (0 a 1)
+     - Z-score (média 0, desvio 1)
+     - Normalização L1/L2
    - **Discretização**
    - **Tratamento de dados ausentes**
    - **Tratameto de outliers e agregações**
