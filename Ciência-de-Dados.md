@@ -1,6 +1,6 @@
 ## Tratamento, Ingestão e Processamento de Dados
 
-- **Tratamento de Dados** (Etapa de pré-processamento)
+- **TRATAMENTO DE DADOS** (Etapa de pré-processamento)
    - **Normalização numérica**: Altera a escala de valores para um intervalo fixo
      - Min-Max Scaling (0 a 1)
      - Z-score (média 0, desvio 1)
@@ -23,7 +23,7 @@
      - IQR Agregações
      - Group-by
      - Média, soma, contagem, percentis
-- **Ingestão de Dados**
+- **INGESTÃO DE DADOS**
    - Ingestão de dados estruturados, semiestruturados e não estruturados
    - **Ingestão de dados em lote (*batch*)**
      - Grandes volumes de dados em **intervalos regulares**. Possui **alta latência**
@@ -37,7 +37,7 @@
        - *Log-based*
        - *Trigger-based*
        - *Timestamp-based*
-- **Processamento de Dados**
+- **PROCESSAMENTO DE DADOS**
    - **Processamento massivo e paralelo** (MPP - *Massively Parallel Processing*)
      - Divisão de um grande conjunto de dados em subconjuntos (nós) menores (frameworks Hadoop/Spark) e o processamento simultâneo desses subconjuntos por múltiplos processadores (*multicore*, GPUs ou *clusters*)
    - **Processamento em lote (*batch*)**
