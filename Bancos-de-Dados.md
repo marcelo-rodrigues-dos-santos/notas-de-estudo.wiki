@@ -48,15 +48,14 @@
 
 ## Governança de Dados (DAMA DMBOK)
 - **Arquitetura de Dados**
-   - Define **modelos** de dados (conceitual, lógico e físico).
-   - Estabelece **padrões** de dados corporativos.
-   - Define **integração** de dados, **interoperabilidade** e padronização.
-   - Dá suporte à arquitetura corporativa (TOGAF).
-   - Supervisiona **linhagem** e **fluxo dos dados**.
-   - Define **domínios** de dados (ex.: cliente, produto, contratos).
-   - Conecta-se diretamente com governança e metadados.
+   - Define **modelos** de dados (conceitual, lógico e físico)
+   - Estabelece **padrões** de dados corporativos
+   - Define **integração** de dados, **interoperabilidade** e padronização
+   - Dá suporte à arquitetura corporativa (TOGAF)
+   - Supervisiona **linhagem** e **fluxo dos dados**
+   - Define **domínios** de dados (ex.: cliente, produto, contratos)
+   - Conecta-se diretamente com governança e metadados
 - **Qualidade de Dados**
-   - **Conceitos/Definições**: Data Quality, Critical Data, Data Quality Dimensions
    - **Dimensões**:
      - Acurácia, Completude, Consistência, Integridade, Razoabilidade, Atualidade, Unicidade, Validade
    - **Técnicas**:
