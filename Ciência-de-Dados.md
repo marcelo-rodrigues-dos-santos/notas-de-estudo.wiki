@@ -11,7 +11,10 @@
      - Discretização supervisionada
    - **Tratamento de dados ausentes**
      - Remoção de linhas/colunas
-     - Imputação (média, mediana, moda)
+     - Imputação
+       - média
+       - mediana (para valores numéricos contínuos)
+       - moda (para valores categóricos)
      - Técnicas avançadas (KNN, MICE)
      - Flags de ausência
    - **Tratameto de *outliers* e agregações *outliers*** (valores atípicos)
