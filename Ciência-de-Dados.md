@@ -45,8 +45,9 @@
    - **Processamento em lote (*batch*)**
    - **Processamento em tempo real (*real time*)**
    - **Processamento MapReduce**
-     - Map: transformação dos dados brutos em **pares chave-valor**
-     - Reduce:
+     - **Map**: transforma os dados brutos em **pares chave-valor**
+     - **Shuffle/Sort**: junta todos os pares por chave, ordena e distribui valores
+     - **Reduce**: aplica uma função de agregação, sumarização ou computação final
 
 ## **Explainable AI - XAI**
 
