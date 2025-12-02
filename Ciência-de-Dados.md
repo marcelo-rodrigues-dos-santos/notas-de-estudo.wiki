@@ -21,7 +21,7 @@
      - Group-by
      - Média, soma, contagem, percentis
 - **Ingestão de Dados**
-   - **Ingestão de dados estruturados, dados semiestruturados e não estruturados**
+   - **Ingestão de dados**: estruturados, semiestruturados e não estruturados
    - **Ingestão de dados em lote (*batch*)**: grandes volumes em intervalos
    - **Ingestão de dados em *streaming***: processamento contínuo em tempo real
    - **Ingestão de dados full x incremental**
@@ -33,7 +33,9 @@
      - Timestamp-based
 - **Processamento de Dados**
    - **Processamento massivo**
+     - Dividir **grandes volumes de dados** entre muitos nós, geralmente usando frameworks distribuídos (Hadoop/Spark)
    - **Processamento paralelo**
+     - Executar **múltiplas partes** de um problema ao mesmo tempo, usando multicore, GPUs ou clusters
 
 ## **Explainable AI - XAI**
 
