@@ -13,8 +13,8 @@
      - Remoção de linhas/colunas
      - Imputação
        - média
-       - mediana (objetivo: valores numéricos e presença de outliers)
-       - moda (objetivo: dados categóricos)
+       - mediana (aplicação: valores numéricos e presença de outliers)
+       - moda (aplicação: dados categóricos)
        - múltipla: preserva a variabilidade e a incerteza dos dados ausentes, gerando múltiplos conjuntos de dados completos e combinando seus resultados estatísticos
      - Técnicas avançadas (KNN, MICE)
      - Flags de ausência
