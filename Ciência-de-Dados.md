@@ -1,11 +1,11 @@
 ## Tratamento, Ingestão e Processamento de Dados
 
 - **Tratamento de Dados** (Etapa de pré-processamento)
-   - **Normalização numérica**: Técnicas que transformam valores numéricos para uma mesma escala, visando melhorar o desempenho de algoritmos
+   - **Normalização numérica**: Altera a escala de valores para um intervalo fixo
      - Min-Max Scaling (0 a 1)
      - Z-score (média 0, desvio 1)
      - Normalização L1/L2
-   - **Discretização**: Conversão de variáveis contínuas em categorias
+   - **Discretização**: Conversão de variáveis **contínuas** em **categorias**
      - Binning uniforme
      - Binning por frequência (*quantis*)
      - Discretização supervisionada
@@ -14,7 +14,7 @@
      - Imputação (média, mediana, moda)
      - Técnicas avançadas (KNN, MICE)
      - Flags de ausência
-   - **Tratameto de outliers e agregações outliers**
+   - **Tratameto de *outliers* e agregações *outliers*** (valores atípicos)
      - Winsorização
      - Z-score
      - IQR Agregações
