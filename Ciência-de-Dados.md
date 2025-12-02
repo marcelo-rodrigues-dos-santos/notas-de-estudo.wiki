@@ -36,9 +36,9 @@
      - Dividir **grandes volumes de dados** entre muitos nós, geralmente usando frameworks distribuídos (Hadoop/Spark)
    - **Processamento paralelo**
      - Executar **múltiplas partes** de um problema ao mesmo tempo, usando *multicore*, GPUs ou *clusters*
-   - **Processamento em lote**
-   - **Processamento em tempo real**
-   - **MapReduce**
+   - **Processamento em lote (*batch*)**
+   - **Processamento em tempo real (*real time*)**
+   - **Processamento MapReduce**
 
 ## **Explainable AI - XAI**
 
