@@ -1,4 +1,4 @@
-# **Explainable AI - XAI**
+## **Explainable AI - XAI**
 - **Conceito**: Métodos e técnicas que visarm tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
 - **Abordagens**: Global ou Local
 - **Técnicas**:
@@ -14,7 +14,7 @@
    - **Visualização de Ativação**
      - Permite ver o que neurônios específicos ou camadas inteiras aprenderam, mostrando as *patterns* (**padrões**) que eles ativam
 
-# **Data Ethics**
+## **Data Ethics**
 
 ### **Ética e responsabilidade**
 - **Objetivo**: garantir que o uso de algoritmos e informações siga **princípios** de justiça, transparência, responsabilidade e respeito aos direitos fundamentais. Envolve **prevenir** abusos, discriminações e usos indevidos de dados pessoais
