@@ -49,6 +49,15 @@
      - **Shuffle/Sort**: junta todos os pares por chave, ordena e os distribui para o Reduce
      - **Reduce**: aplica uma função de agregação, sumarização ou computação final
 
+## **MLOps** (*Machine Learning Operations*)
+
+- **Definição**: conjunto de práticas que visa automatizar e padronizar o gerenciamento e a implantação de modelos de *Machine Learning* (ML) com o objetivo de construir, implantar e manter modelos de forma confiável e eficiente. Ele combina as práticas do DevOps com o domínio de Machine Learning, abordando os desafios específicos do ciclo de vida dos modelos
+- **Práticas** para **operacionalização** de **modelos**:
+   - **Versionamento de modelos**
+   - **CI/CD para ML**
+   - **Monitoramento de performance**
+   - **Tratamento de Drift de modelos**
+
 ## **Explainable AI - XAI**
 
 - **Conceito**: Métodos e técnicas que visam tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
@@ -70,19 +79,6 @@
 
 ### **Ética e responsabilidade**
 - **Objetivo**: garantir que o uso de algoritmos e informações siga **princípios** de justiça, transparência, responsabilidade e respeito aos direitos fundamentais. Envolve **prevenir** abusos, discriminações e usos indevidos de dados pessoais
-
-### **Governança ética de algoritmos**
-- Princípios:
-   - **Transparência**
-   - **Auditabilidade**
-   - **Explicabilidade** (XAI)
-   - **Segurança**
-   - **Responsabilidade**
-- Mecanismos:
-   - Comitês de Ética
-   - Auditorias independentes
-   - Documentação de modelos (modelo cards / *datasheets for datasets*)
-   - Monitoramento
 
 ### Viés algorítmico (*Algorithmic Bias*)
 - Ocorre quando modelos de IA produzem **resultados injustos** ou **discriminatórios**
@@ -115,3 +111,16 @@
 ### **Privacidade diferencial** (*Differential Privacy*)
 - **Técnica matemática** para garantir que a inclusão ou exclusão de um indivíduo nos dados não afete significativamente o resultado das análises
    - Adiciona “ruído controlado” para proteger a privacidade individual, controlado por um parâmetro $\epsilon$ (orçamento de privacidade), que mede o nível de privacidade
+
+### **Governança ética de algoritmos**
+- Princípios:
+   - **Transparência**
+   - **Auditabilidade**
+   - **Explicabilidade** (XAI)
+   - **Segurança**
+   - **Responsabilidade**
+- Mecanismos:
+   - Comitês de Ética
+   - Auditorias independentes
+   - Documentação de modelos (modelo cards / *datasheets for datasets*)
+   - Monitoramento
