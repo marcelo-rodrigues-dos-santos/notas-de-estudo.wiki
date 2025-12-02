@@ -14,7 +14,7 @@
      - Imputação
        - média
        - mediana (para valores numéricos contínuos)
-       - moda (para valores categóricos)
+       - moda (para dados categóricos)
      - Técnicas avançadas (KNN, MICE)
      - Flags de ausência
    - **Tratameto de *outliers* e agregações *outliers*** (valores atípicos)
