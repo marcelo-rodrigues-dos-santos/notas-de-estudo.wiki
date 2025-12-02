@@ -1,6 +1,6 @@
 ## Tratamento, Ingestão e Processamento de Dados
 
-- **Tratamento de Dados**
+- **Tratamento de Dados** (Etapa de pré-processamento)
    - **Normalização numérica**: Técnicas que transformam valores numéricos para uma mesma escala, visando melhorar o desempenho de algoritmos
      - Min-Max Scaling (0 a 1)
      - Z-score (média 0, desvio 1)
