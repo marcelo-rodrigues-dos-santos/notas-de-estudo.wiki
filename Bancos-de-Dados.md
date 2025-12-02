@@ -60,9 +60,16 @@
    - **Dimensões**:
      - Acurácia, Completude, Consistência, Integridade, Razoabilidade, Atualidade, Unicidade, Validade
    - **Técnicas**:
-     - **Data Profiling** (Perfilamento)
-     - **Data Cleansing** (Limpeza)
-     - **Data Matching** (Correspondência)
+     - **Data Profiling** (Perfilamento): examinar dados de fontes existentes, identificando a qualidade real dos dados
+     - **Data Enrichment** (Enriquecimento): adicionar valor aos dados existente
+     - **Data Cleansing** (Limpeza de Dados): corrigir ou remover dados incorretos, incompletos, inconsistentes
+     - **Data Matching** (Correspondência): comparar registros para identificar aqueles que representam a mesma entidade real
+     - **Deduplicação**: eliminar ou mesclar dados duplicados
+   - **Boas Práticas**:
+     - **Data Ownership**: definição de responsabilidades
+     - **KPIs**: definição de indicadores-chave de desempenho
+     - **Monitoramento Contínuo**
+     - **Treinamento de usuários**
 - **Metadados**
    - Tipos de Metadados:
      - Metadados Técnicos (Tabelas, campos, tipos de dados, estruturas físicas)
