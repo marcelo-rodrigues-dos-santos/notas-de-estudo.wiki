@@ -30,6 +30,7 @@
      - Grandes volumes de dados em **intervalos regulares**. Possui **alta latência**
    - **Ingestão de dados em *streaming***
      - Ingestão **contínua** de dados em tempo real. Possui **baixa latência**
+     - Apache Kafka e Amazon Kinesis
    - **Ingestão de dados Full x Incremental**
      - Ingestão Full: garante a **integridade** completa dos dados, mas exige alta largura de banda e **alto custo de armazenamento**
      - Ingestão Incremental: Eficiente em recursos, mas exige complexidade extra para rastrear mudanças (CDC)
