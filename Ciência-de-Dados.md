@@ -3,7 +3,7 @@
 - **TRATAMENTO DE DADOS** (Etapa de pré-processamento)
    - **Normalização numérica**: Altera a escala de valores para um intervalo fixo
      - Min-Max Scaling (0 a 1)
-     - Z-score (Média ($\mu$) = 0 e desvio padrão ($\sigma$) = 1)
+     - Z-score (média ($\mu$) = 0 e desvio padrão ($\sigma$) = 1)
      - Normalização L1/L2
    - **Discretização**: Conversão de variáveis **contínuas** em **categorias**
      - Binning uniforme
