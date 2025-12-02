@@ -25,8 +25,10 @@
      - Média, soma, contagem, percentis
 - **Ingestão de Dados**
    - **Ingestão de dados**: estruturados, semiestruturados e não estruturados
-   - **Ingestão de dados em lote (*batch*)**: grandes volumes em intervalos
-   - **Ingestão de dados em *streaming***: ingestão contínua em tempo real
+   - **Ingestão de dados em lote (*batch*)**
+     - Grandes volumes de dados em **intervalos regulares**
+   - **Ingestão de dados em *streaming***
+     - Ingestão **contínua** de dados em tempo real
    - **Ingestão de dados Full x Incremental**
      - Ingestão Full: copia tudo
      - Ingestão Incremental: copia apenas mudanças
