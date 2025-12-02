@@ -26,9 +26,9 @@
 - **Ingestão de Dados**
    - Ingestão de dados estruturados, semiestruturados e não estruturados
    - **Ingestão de dados em lote (*batch*)**
-     - Grandes volumes de dados em **intervalos regulares**
+     - Grandes volumes de dados em **intervalos regulares**. Possui **alta latência**
    - **Ingestão de dados em *streaming***
-     - Ingestão **contínua** de dados em tempo real
+     - Ingestão **contínua** de dados em tempo real. Possui **baixa latência**
    - **Ingestão de dados Full x Incremental**
      - Ingestão Full: copia tudo
      - Ingestão Incremental: copia apenas mudanças
