@@ -58,7 +58,7 @@
 - **Qualidade de Dados**
    - **Conceitos/Definições**: Data Quality, Critical Data, Data Quality Dimensions
    - **Dimensões**:
-     - Precisão, Completude, Consistência, Atualidade, Integridade, Acessibilidade, Validade, Unicidade
+     - Acurácia, Completude, Consistência, Integridade, Razoabilidade, Atualidade, Unicidade, Validade
    - **Atividades**:
      - Definição de **regras de qualidade**
      - Monitoramento de **KPIs de qualidade**
