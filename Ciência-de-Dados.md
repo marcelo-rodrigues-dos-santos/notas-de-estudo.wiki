@@ -1,5 +1,26 @@
+## Tratamento, Ingestão e Processamento de Dados
+
+- **Tratamento de Dados**
+   - **Normalização numérica**
+   - **Discretização**
+   - **Tratamento de dados ausentes**
+   - **Tratameto de outliers e agregações**
+- **Ingestão de Dados**
+   - **Conceito**
+   - **Ingestão de dados estruturados**
+   - **Ingestão de dados semiestruturados**
+   - **Ingestão de dados não estruturados**
+   - **Ingestão de dados em lote (*batch*)**
+   - **Ingestão de dados em *streaming***
+   - **Ingestão de dados full x incremental**
+   - **Ingestão de dados CDC (*change data capture*)**
+- **Processamento de Dados**
+   - **Processamento massivo**
+   - **Processamento paralelo**
+
 ## **Explainable AI - XAI**
-- **Conceito**: Métodos e técnicas que visarm tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
+
+- **Conceito**: Métodos e técnicas que visam tornar os modelos de IA **transparentes** e **interpretáveis** (compreensíveis)
 - **Abordagens**: Global ou Local
 - **Técnicas**:
    - **LIME** (*Local Interpretable Model-agnostic Explanations*)
