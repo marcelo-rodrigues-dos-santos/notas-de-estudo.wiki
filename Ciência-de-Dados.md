@@ -5,18 +5,32 @@
      - Min-Max Scaling (0 a 1)
      - Z-score (média 0, desvio 1)
      - Normalização L1/L2
-   - **Discretização**
+   - **Discretização**: Conversão de variáveis contínuas em categorias
+     - Binning uniforme
+     - Binning por frequência (*quantis*)
+     - Discretização supervisionada
    - **Tratamento de dados ausentes**
-   - **Tratameto de outliers e agregações**
+     - Remoção de linhas/colunas
+     - Imputação (média, mediana, moda)
+     - Técnicas avançadas (KNN, MICE)
+     - Flags de ausência
+   - **Tratameto de outliers e agregações outliers**
+     - Winsorização
+     - Z-score
+     - IQR Agregações
+     - Group-by
+     - Média, soma, contagem, percentis
 - **Ingestão de Dados**
-   - **Conceito**
-   - **Ingestão de dados estruturados**
-   - **Ingestão de dados semiestruturados**
-   - **Ingestão de dados não estruturados**
-   - **Ingestão de dados em lote (*batch*)**
-   - **Ingestão de dados em *streaming***
+   - **Ingestão de dados estruturados, dados semiestruturados e não estruturados**
+   - **Ingestão de dados em lote (*batch*)**: grandes volumes em intervalos
+   - **Ingestão de dados em *streaming***: processamento contínuo em tempo real
    - **Ingestão de dados full x incremental**
-   - **Ingestão de dados CDC (*change data capture*)**
+     - Ingestão Full: copia tudo
+     - Ingestão Incremental: copia apenas mudanças
+   - **Ingestão de dados CDC (*change data capture*)**: detecta alterações em bases
+     - Log-based
+     - Trigger-based
+     - Timestamp-based
 - **Processamento de Dados**
    - **Processamento massivo**
    - **Processamento paralelo**
