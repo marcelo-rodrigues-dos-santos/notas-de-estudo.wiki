@@ -38,10 +38,8 @@
        - *Trigger-based*
        - *Timestamp-based*
 - **Processamento de Dados**
-   - **Processamento massivo**
-     - Dividir **grandes volumes de dados** entre muitos nós, geralmente usando frameworks distribuídos (Hadoop/Spark)
-   - **Processamento paralelo**
-     - Executar **múltiplas partes** de um problema ao mesmo tempo, usando *multicore*, GPUs ou *clusters*
+   - **Processamento massivo e paralelo** (MPP - *Massively Parallel Processing*)
+     - Divisão de um grande conjunto de dados em subconjuntos (nós) menores (frameworks Hadoop/Spark) e o processamento simultâneo desses subconjuntos por múltiplos processadores (*multicore*, GPUs ou *clusters*)
    - **Processamento em lote (*batch*)**
    - **Processamento em tempo real (*real time*)**
    - **Processamento MapReduce**
