@@ -75,7 +75,21 @@
      - RMSE, MAE
      - Tempo de inferência
      - Throughput
-- **Tratamento de Drift de modelos**
+- **Drift de modelos** (O drift pode exigir retreinamento contínuo)
+   - **Data Drift** (*Covariate Shift*)
+     - Mudança na distribuição dos inputs ao longo do tempo
+   - **Concept Drift**
+     - Mudança na relação entre entrada → saída
+   - **Model Drift** (*Performance Drift*)
+     - Perda de performance por: data drift, novos padrões, envelhecimento do modelo
+     - Monitoramento de drift:
+       - KS Test (Kolmogorov-Smirnov)
+       - PSI (Population Stability Index)
+       - Divergência KL
+       - Estatísticas de distribuição (média, variância, percentis)
+       - Windowing (janela móvel)
+     - Ferramentas:
+       - Evidently AI
 
 ## **Explainable AI - XAI**
 
