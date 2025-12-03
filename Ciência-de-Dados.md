@@ -75,7 +75,7 @@
 - **Monitoramento de performance**
    - **Objetivo**: identificar degradação do modelo
    - Performance do modelo:
-     - Accuracy, precision, recall
+     - Accuracy, Precision, Recall, F1-score
      - RMSE, MAE
      - Tempo de inferência
      - Throughput
