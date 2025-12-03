@@ -65,9 +65,12 @@
      - Métricas obtidas
      - Autor e data
 - **CI/CD para ML**
-   - **CI**: testes de **código**, testes de **dados**, testes de **modelo**
+   - **CI**:
+     - Teste do **código**
+     - Teste dos **dados**
+     - Teste do **modelo**
      - Reprodutibilidade com ambientes controlados (Poetry, Conda)
-   - **CD**: empacotar o modelo, validar o modelo em ambiente de staging, promover para produção, testar contra regressões de performance
+   - **CD**: empacotar o modelo, validar o modelo em ambiente de ***staging***, promover para **produção**, testar contra regressões de performance
      - Estratégias de Deployment:
        - **Canary**
        - **Blue-Green**
