@@ -72,9 +72,9 @@
      - Reprodutibilidade com ambientes controlados (Poetry, Conda)
    - **CD**: empacotar o modelo, validar o modelo em ambiente de ***staging***, promover para **produção**, testar contra regressões de performance
      - Estratégias de Deployment:
-       - **Canary**
-       - **Blue-Green**
-       - **Shadow**
+       - **Canary** (***releases*** do modelo para uma pequena parcela do tráfego real, ampliando gradualmente o tráfego )
+       - **Blue-Green** (Tudo é testado no **ambiente Green**, depois todo o tráfego migra de **Blue -> Green** instantaneamente)
+       - **Shadow** (novo modelo recebe uma **cópia do tráfego real**, mas suas respostas não afetam o usuário)
 - **Monitoramento de performance**
    - **Objetivo**: identificar degradação do modelo
    - **Performance** do modelo:
