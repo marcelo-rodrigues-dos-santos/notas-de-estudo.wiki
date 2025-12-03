@@ -74,7 +74,7 @@
        - **Shadow**
 - **Monitoramento de performance**
    - **Objetivo**: identificar degradação do modelo
-   - Performance do modelo:
+   - **Performance** do modelo:
      - Accuracy, Precision, Recall, F1-score
      - RMSE, MAE
      - Tempo de inferência
