@@ -16,7 +16,7 @@
    - **Dimensões**: contexto para análise
    - **Hierarquias**: níveis de drill-down e roll-up
 
-# BIG DATA
+## BIG DATA
 
 **Big Data** se caracteriza pelos **5 V's**:
 
@@ -38,7 +38,7 @@ Framework **Hadoop** e seus componentes:
 - Hadoop MapReduce (unidade de processamento)
 - Hadoop YARN (gerenciamento de recursos)
 
-# BUSINESS INTELLIGENCE (BI)
+## BUSINESS INTELLIGENCE (BI)
 
 Conjunto de estratégias, processos e tecnologias para, a partir de grandes volumes de dados, **coletar**, **armazenar**, **processar**, **analisar**, **visualizar** e **tomar decisões**
 
@@ -66,40 +66,30 @@ Tecnologias e frameworks:
 
 ## ARMAZENAMENTO DE DADOS
 
-### Data Lake
+- **Data Lake**: é um repositório centralizado projetado para armazenar, processar e proteger grandes quantidades de dados estruturados, semiestruturados e não estruturados
+- **Data Warehouse**: é um **grande repositório de dados** (multidimensionais), **não volátil** e **histórico**  
 
-É um repositório centralizado projetado para armazenar, processar e proteger grandes quantidades de dados estruturados, semiestruturados e não estruturados
-
-### Data Warehouse
-
-**Data Warehouse** (DW) é um **grande repositório de dados** (multidimensionais), **não volátil** e **histórico**  
-
-Características:  
+Características:
 
 - Orientado a assunto  
 - Integrado  
 - Variante no tempo  
 - Não volátil  
 
-### Data Mart
-
-**Data Mart** (DM) é um subconjunto de dados de um data warehouse, isto é, um repositório de dados especializado em uma determinada área ou departamento do negócio  
+**Data Mart**: é um subconjunto de dados de um *Data Warehouse*, isto é, um repositório de dados especializado em uma determinada área ou departamento do negócio
 
 ## PROCESSAMENTO DE DADOS
 
-### ETL
+**ETL** (*Extraction, Transform and Load*): é um procedimento realizado em dados provenientes de diferentes fontes (sistemas OLTP, usualmente) antes de serem carregados nos **Data Warehouses** e **Data Marts**  
 
-**ETL** (*Extraction, Transform and Load*), é um procedimento realizado em dados provenientes de diferentes fontes (sistemas OLTP, usualmente) antes de serem carregados nos **Data Warehouses** e **Data Marts**  
-
-Fases:
-
-- **Extração**: Identificação da fonte de dados, conexão à fonte de dados, extração dos dados, tratamento inicial dos dados  
-- **Transformação**: Limpeza de dados, padronização, formatação, conversão de tipos de dados, aplicação de regras de negócio, agregação dos dados  
-- **Carga**: Definição da estrutura de destino, mapeamento dos dados, carregamento incremental, validação do carregamento, monitoramento e log de carga  
+- Fases:
+   - **Extração**: Identificação da fonte de dados, conexão à fonte de dados, extração dos dados, tratamento inicial dos dados  
+   - **Transformação**: Limpeza de dados, padronização, formatação, conversão de tipos de dados, aplicação de regras de negócio, agregação dos dados  
+   - **Carga**: Definição da estrutura de destino, mapeamento dos dados, carregamento incremental, validação do carregamento, monitoramento e log de carga  
 
 Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *data staging area*  
 
-### OLAP
+## OLAP
 
 **OLAP** (*Online Analytical Processing*) é o nome dado à **técnica de análise** dos dados que são armazenados em **data warehouses** sendo capazes de gerar **relatórios** para a tomada de decisões
 
@@ -119,7 +109,7 @@ Arquiteturas de OLAP:
 - **ROLAP**: Trabalha com modelos relacionais. Não requer pré-processamento  
 - **HOLAP**: Arquitetura híbrida  
 
-### Data Mining
+## Data Mining
 
 **Data mining** (mineração de dados) é o processo de investigar uma **quantidade massiva** de dados em busca de **padrões**
 
