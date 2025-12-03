@@ -110,12 +110,15 @@
 ![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
 
 ## DataOps
-- **Definição**: Práticas e ferramentas para a **governança** dos dados através da criação e **automação** de **pipelines de dados**
-- **Conceitos básicos**: Automação, Colaboração, Orquestração, Observabilidade, Autoatendimento, Democratização
-- **Ferramentas**: Apache Airflow, Dagster, Prefect
-- **Versionamento de dados**
-- **Testes automatizados**
-- **Monitoramento contínuo**
+- **Definição**: Metodologia para a **governança** dos dados através da criação e **automação** de **pipelines de dados**
+- **Características**: Simplicidade, Colaboração, Autoatendimento, Democratização
+- **Automação e Governança de *pipelines* de dados**
+   - **Orquestração**:
+     - Agendamento, paralelismo, *retries* e *checkpoints*
+     - Apache Airflow, Dagster, Prefect
+   - **Versionamento de dados**
+   - **Testes automatizados**
+   - **Monitoramento contínuo** (Observabilidade)
 
 ## Data Mesh
 - **Princípios**:
