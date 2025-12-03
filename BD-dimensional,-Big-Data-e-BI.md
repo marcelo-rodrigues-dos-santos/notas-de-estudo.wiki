@@ -7,8 +7,14 @@ Tipos de tabela:
 - **Tabelas Dimensão**: armazenam **atributos qualitativos**
 
 Tipos de esquema:
-- **Esquema Estrela**: uma tabela fato no centro e uma tabela para cada dimensão (sem estar normalizada)
-- **Esquema Floco de Neve**: uma tabela fato no centro e múltiplas tabelas dimensão
+- **Esquema em Estrela** (*Star Schema*): uma tabela fato no centro e uma tabela para cada dimensão (sem estar normalizada)
+- **Esquema em Floco de Neve** (*Snowflake Schema*): uma tabela fato no centro e múltiplas tabelas dimensão
+- **Esquema de Constelação** (*Galaxy Schema*):
+- **Modelo Dimensional de Kimball**:
+- **Dimensões de Tipo Especial**:
+   - **Degenerada**: valores no fato
+   - **Junk dimension**: atributos *misc* agrupados
+   - **Mini-dimension**: usada para controle de alterações rápidas (SCD Type 4 + pontes)
 
 # BIG DATA
 
