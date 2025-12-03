@@ -4,8 +4,8 @@
    - **Flexibilidade** (*schemaless*)
    - **Disponibilidade** (*clusterização*)
    - **Baixo custo** (*open source*)
+   - **Recursos específicos**
    - **Escalabilidade**
-   - Recursos específicos
 
 | TIPOS | BD | APLICABILIDADE |
 | --- | --- | --- |
