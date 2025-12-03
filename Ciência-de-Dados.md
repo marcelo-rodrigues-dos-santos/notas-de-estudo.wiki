@@ -1,33 +1,11 @@
 ## Tratamento, Ingestão e Processamento de Dados
 
 
-<table>
-  <tr>
-    <th>Estratégia</th>
-    <th>Tráfego para o novo modelo</th>
-    <th>Nível de risco</th>
-    <th>Uso típico</th>
-  </tr>
-  <tr>
-    <td>Canary</td>
-    <td>Uma pequena porcentagem inicial, aumentando gradualmente</td>
-    <td>Baixo</td>
-    <td>Atualizações graduais com monitoramento em produção</td>
-  </tr>
-  <tr>
-    <td>Blue/Green</td>
-    <td>100% do tráfego após testes no ambiente paralelo</td>
-    <td>Médio</td>
-    <td>Troca rápida e controlada entre dois ambientes completos</td>
-  </tr>
-  <tr>
-    <td>Shadow</td>
-    <td>0% (tráfego duplicado; resposta não afeta o usuário)</td>
-    <td>Zero</td>
-    <td>Avaliação paralela sem impacto no ambiente de produção</td>
-  </tr>
-</table>
-
+| Estratégia     | Tráfego para o novo modelo                           | Nível de risco | Uso típico                                                   |
+|----------------|--------------------------------------------------------|----------------|--------------------------------------------------------------|
+| Canary         | Pequena porcentagem inicial, crescendo                | Baixo          | Atualizações graduais                                        |
+| Blue/Green     | 100% após testes                                      | Médio          | Troca rápida entre ambientes                                  |
+| Shadow         | 0% (tráfego duplicado, sem impacto)                   | Zero           | Avaliação paralela                                            |
 
 
 - **TRATAMENTO DE DADOS** (Etapa de pré-processamento)
