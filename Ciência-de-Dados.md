@@ -55,7 +55,7 @@
    - **DVC** (*Data Version Control*)
    - **LakeFS**
 - **Versionamento de Modelos**
-   - Objetivo: garantir reprodutibilidade e rastreabilidade
+   - **Objetivo**: garantir reprodutibilidade e rastreabilidade
    - **Model Registries**: MLflow Model Registry, Amazon SageMaker Model Registry, KServe, TFX Model Registry
    - **Metadados**:
      - Versão do modelo
