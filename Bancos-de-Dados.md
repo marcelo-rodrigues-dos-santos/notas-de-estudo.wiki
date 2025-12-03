@@ -6,7 +6,7 @@
 | TIPOS | BD | APLICABILIDADE |
 | --- | --- | --- |
 | Key/Value | MemcacheD, Riak, REDIS | jogos, publicidade on-line, IoT |
-| Grafos | Property Graph, RDF, Neo4j, Giraph | redes sociais, detec. fraudes, gráficos de conhecimento |
+| Orientado a Grafos | Property Graph, RDF, Neo4j, Giraph | redes sociais, detec. fraudes, gráficos de conhecimento |
 | Orientado a Documentos | MongoDB, CouchDB | Documentos |
 | Orientado a Colunas | Cassandra, Hbase |  |
 | Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semi-estruturados) |
