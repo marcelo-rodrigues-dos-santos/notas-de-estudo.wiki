@@ -1,8 +1,8 @@
-# BANCO DE DADOS DIMENSIONAL
+## BANCOS DE DADOS DIMENSIONAL
 
-**Cubos de dados** (*hipercubos* ou *cubos OLAP*) são matrizes de dados multidimensionais
+- **Cubos de dados** (*hipercubos* ou *cubos OLAP*) são matrizes de dados multidimensionais
 
-**Tipos de esquema**<br>
+- **Tipos de esquema**<br>
 **Esquema em Estrela** (*Star Schema*): uma tabela fato no centro e tabelas dimensão ao redor (**desnormalizadas**)<br>
 **Esquema em Floco de Neve** (*Snowflake Schema*): uma tabela fato no centro e múltiplas tabelas dimensão (**normalizadas**)<br>
 **Esquema de Constelação** (*Galaxy Schema*): várias tabelas fato compartilhando dimensões<br>
