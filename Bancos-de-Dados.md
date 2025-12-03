@@ -1,3 +1,18 @@
+## NoSQL
+- Alguns tipos:
+   - Chave-valor (jogos, publicidade on-line, IoT)
+     - MemcacheD, Riak, REDIS
+   - Grafos (redes sociais, detecção de fraudes, mecanismos de reconhecimento, gráficos de conhecimento)
+     - Property Graph, RDF, Neo4j, Giraph
+   - Colunar (Orientado a colunas)
+     - Cassandra, Hbase
+   - Pesquisa (indexação, agregação, dados semi-estruturados)
+     - Amazon ElasticSearch Server, Expedia
+   - Documento (Modelo de dados semi-estruturados)
+   - MongoDB, CouchDB
+
+
+
 ## SGBDs
 - **Papéis**: <br>
 **DBA** (Administrador de Banco de Dados) <br>
