@@ -1,8 +1,5 @@
 ## Tratamento, Ingestão e Processamento de Dados
 
-
-
-
 - **TRATAMENTO DE DADOS** (Etapa de pré-processamento)
    - **Normalização numérica**: Altera a escala de valores para um intervalo fixo
      - Min-Max Scaling (0 a 1)
@@ -78,7 +75,7 @@
 
 | Estratégia | Tráfego para o novo modelo | Nível de risco | Uso típico |
 | --- | --- | --- | --- |
-| **Canary** | Uma pequena porcentagem inicial, aumentando gradualmente | Baixo | Atualizações graduais com monitoramento em produção      |
+| **Canary** | Pequena % inicial, crescendo gradualmente | Baixo | Atualizações graduais com monitoramento em produção      |
 | **Blue/Green** | 100% do tráfego após testes no ambiente paralelo     | Médio | Troca rápida e controlada entre dois ambientes completos |
 | **Shadow**     | 0% (tráfego duplicado; resposta não afeta o usuário) | Zero | Avaliação paralela sem impacto no ambiente de produção    |
 
