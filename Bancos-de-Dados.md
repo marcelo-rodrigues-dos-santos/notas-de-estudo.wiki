@@ -110,7 +110,7 @@
 ![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
 
 ## DataOps
-- **Definição**: Metodologia (práticas e ferramentas) para a gestão (**governança**) do ciclo de vida dos dados através da criação e **automação** de **pipelines de dados**
+- **Definição**: Práticas e ferramentas para a gestão (**governança**) do ciclo de vida dos dados através da criação e **automação** de **pipelines de dados**
 - **Conceitos básicos**:
    - Automação, Simplificação, Colaboração, Orquestração, Observabilidade, Autoatendimento, Democratização do acesso
 - **Ferramentas** para criação de *pipelines*:
