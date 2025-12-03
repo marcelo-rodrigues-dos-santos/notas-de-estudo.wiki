@@ -111,7 +111,7 @@
 
 ## DataOps
 - **Definição**: Metodologia para a **governança** dos dados através da criação e **automação** de **pipelines de dados**
-- **Características**: Simplicidade, Colaboração, Autoatendimento, Democratização
+- **Características**: Rastreabilidade, Reprodutibilidade, Observabilidade, Colaboração, Autoatendimento, Democratização
 - **Automação e Governança de *pipelines* de dados**
    - **Orquestração**:
      - Agendamento, paralelismo, *retries* e *checkpoints*
