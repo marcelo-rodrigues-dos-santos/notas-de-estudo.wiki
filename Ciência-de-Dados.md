@@ -51,27 +51,25 @@
 
 ## **MLOps** (*Machine Learning Operations*)
 
-- **Definição**: conjunto de práticas que integra o desenvolvimento de modelos de *Machine Learning* (ML) e as práticas de DevOps, para garantir que modelos de ML sejam desenvolvidos, testados, implantados, monitorados e atualizados de forma confiável, eficiente e contínua
-- **Práticas** para **operacionalização** de **modelos**:
-   - **Versionamento de Dados**
-     - **DVC** (*Data Version Control*)
-     - **LakeFS**
-   - **Versionamento de Modelos**
-     - Objetivo: garantir reprodutibilidade e rastreabilidade
-     - **Model Registries**: MLflow Model Registry, Amazon SageMaker Model Registry, KServe, TFX Model Registry
-     - **Metadados**:
-       - Versão do modelo
-       - Hyperparâmetros
-       - Dataset usado
-       - Métricas obtidas
-       - Autor e data
-   - **CI/CD para ML**
-     - **CI**: testes de **código**, testes de **dados**, testes de **modelo**
-       - Reprodutibilidade com ambientes controlados (Poetry, Conda)
-     - **CD**: empacotar o modelo, validar o modelo em ambiente de staging, promover para produção, testar contra regressões de performance
-       - Estratégias de Deployment: **Canary**, **Blue-Green** e **Shadow**
-   - **Monitoramento de performance**
-   - **Tratamento de Drift de modelos**
+- **Versionamento de Dados**
+   - **DVC** (*Data Version Control*)
+   - **LakeFS**
+- **Versionamento de Modelos**
+   - Objetivo: garantir reprodutibilidade e rastreabilidade
+   - **Model Registries**: MLflow Model Registry, Amazon SageMaker Model Registry, KServe, TFX Model Registry
+   - **Metadados**:
+     - Versão do modelo
+     - Hyperparâmetros
+     - Dataset usado
+     - Métricas obtidas
+     - Autor e data
+- **CI/CD para ML**
+   - **CI**: testes de **código**, testes de **dados**, testes de **modelo**
+     - Reprodutibilidade com ambientes controlados (Poetry, Conda)
+   - **CD**: empacotar o modelo, validar o modelo em ambiente de staging, promover para produção, testar contra regressões de performance
+     - Estratégias de Deployment: **Canary**, **Blue-Green** e **Shadow**
+- **Monitoramento de performance**
+- **Tratamento de Drift de modelos**
 
 ## **Explainable AI - XAI**
 
