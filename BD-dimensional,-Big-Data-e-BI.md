@@ -1,5 +1,6 @@
 ## BANCOS DE DADOS DIMENSIONAL
 
+**TÉCNICAS DE MODELAGEM DIMENSIONAL**<br>
 - **Cubos de dados** (*hipercubos* ou *cubos OLAP*): são matrizes de dados multidimensionais
 - **Tipos de esquema**
    - **Esquema em Estrela** (*Star Schema*): uma tabela fato no centro e tabelas dimensão ao redor (**desnormalizadas**)
