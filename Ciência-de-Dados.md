@@ -69,6 +69,12 @@
    - **CD**: empacotar o modelo, validar o modelo em ambiente de staging, promover para produção, testar contra regressões de performance
      - Estratégias de Deployment: **Canary**, **Blue-Green** e **Shadow**
 - **Monitoramento de performance**
+   - **Objetivo**: identificar degradação do modelo
+   - Performance do modelo:
+     - Accuracy, precision, recall
+     - RMSE, MAE
+     - Tempo de inferência
+     - Throughput
 - **Tratamento de Drift de modelos**
 
 ## **Explainable AI - XAI**
