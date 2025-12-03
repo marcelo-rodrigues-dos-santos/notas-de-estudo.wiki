@@ -10,7 +10,7 @@
 | TIPOS | BD | APLICABILIDADE |
 | --- | --- | --- |
 | Key/Value | MemcacheD, Riak, REDIS | jogos, publicidade on-line, IoT |
-| Orientado a Documentos | MongoDB, CouchDB | Documentos |
+| Orientado a Documentos | MongoDB, CouchDB | Documentos, dados semi-estruturados |
 | Orientado a Grafos | Property Graph, RDF, Neo4j, Giraph | redes sociais, detec. fraudes, gráficos de conhecimento |
 | Orientado a Colunas | Cassandra, Hbase | consultas analíticas, otimização de leitura e gravação |
 | Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semi-estruturados) |
