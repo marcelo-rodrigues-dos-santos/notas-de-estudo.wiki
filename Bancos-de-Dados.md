@@ -1,4 +1,7 @@
-## NoSQL
+## Bancos de Dados NoSQL
+
+- **Características**:
+   - Flexibilidade, escalabilidade, disponibilidade (clusterização), baixo custo (*open source*), recursos específicos
 
 | TIPOS | BD | APLICABILIDADE |
 | --- | --- | --- |
