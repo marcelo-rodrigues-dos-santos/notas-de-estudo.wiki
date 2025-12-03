@@ -76,7 +76,7 @@
 | Estratégia | Tráfego para o novo modelo | Risco | Uso típico |
 | --- | --- | --- | --- |
 | **Canary** | Pequena % inicial, crescendo gradualmente | Baixo | Atualizações graduais com monitoramento |
-| **Blue/Green** | 100% do tráfego após testes no ambiente paralelo     | Médio | Troca rápida e controlada entre dois ambientes completos |
+| **Blue/Green** | 100% do tráfego após testes em paralelo | Médio | Troca rápida entre dois ambientes completos |
 | **Shadow**     | 0% (tráfego duplicado, sem impacto) | Zero | Avaliação paralela sem impacto em produção    |
 
 
