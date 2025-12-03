@@ -119,11 +119,11 @@
    - **Versionamento de dados**
      - Implementação: o versionamento armazena metadados (como hashes e ponteiros) que representam o estado dos arquivos em um determinado momento
      - DVC (*Data Version Control*), Delta Lake, Apache Hudi
-   - **Testes automatizados**
+   - **Testes automatizados**:
      - Teste de **Schema** (visa a garantir que o esquema de entrada e saída esteja conforme o esperado)
      - Teste de **Qualidade/Integridade** (aplica regras de qualidade de dados (QD) no código de transfomação)
      - Teste de **Distribuição** (verifica se a distribuição estatística dos dados mudou drasticamente)
-   - **Monitoramento contínuo** (Observabilidade)
+   - **Monitoramento contínuo**:
      - Monitoramento **Técnico** (desempenho da *pipeline*)
      - Monitoramento de **Qualidade** (*drifts* e anomalias)
      - Prometeus, Grafana
