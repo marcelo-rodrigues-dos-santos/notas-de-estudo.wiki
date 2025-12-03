@@ -1,4 +1,4 @@
-### BANCOS DE DADOS DIMENSIONAL
+## BANCOS DE DADOS DIMENSIONAL
 
 - **Cubos de dados** (*hipercubos* ou *cubos OLAP*): são matrizes de dados multidimensionais
 - **Tipos de esquema**
