@@ -71,7 +71,7 @@
      - Estratégias de Deployment:
        - **Canary**
        - **Blue-Green**
-       - *Shadow**
+       - **Shadow**
 - **Monitoramento de performance**
    - **Objetivo**: identificar degradação do modelo
    - Performance do modelo:
