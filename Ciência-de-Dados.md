@@ -82,6 +82,7 @@
 - **Drift de modelos** (O drift pode exigir retreinamento contínuo)
    - **Data Drift** (*Covariate Shift*)
      - Mudança na distribuição dos inputs ao longo do tempo
+     - **Training-Serving Skew**: distorção de cálculo de features nos modelos em treinamento e de produção
    - **Concept Drift**
      - Mudança na relação entre entrada → saída
    - **Model Drift** (*Performance Drift*)
