@@ -51,9 +51,24 @@
 
 ## **MLOps** (*Machine Learning Operations*)
 
-- **Definição**: conjunto de práticas que visa automatizar e padronizar o gerenciamento e a implantação de modelos de *Machine Learning* (ML) com o objetivo de construir, implantar e manter modelos de forma confiável e eficiente. Ele combina as práticas do DevOps com o domínio de Machine Learning, abordando os desafios específicos do ciclo de vida dos modelos
+- **Definição**: conjunto de práticas que integra o desenvolvimento de modelos de *Machine Learning* (ML) e as práticas de DevOps, para garantir que modelos de ML sejam desenvolvidos, testados, implantados, monitorados e atualizados de forma confiável, eficiente e contínua
 - **Práticas** para **operacionalização** de **modelos**:
-   - **Versionamento de modelos**
+   - **Versionamento de Dados**
+     - **DVC** (*Data Version Control*)
+     - **LakeFS**
+   - **Versionamento de Modelos**
+     - Objetivo: garantir reprodutibilidade e rastreabilidade
+     - **Model Registries**
+       - MLflow Model Registry
+       - Amazon SageMaker Model Registry
+       - KServe
+       - TFX Model Registry
+     - **Metadados**:
+       - Versão do modelo
+       - Hyperparâmetros
+       - Dataset usado
+       - Métricas obtidas
+       - Autor e data
    - **CI/CD para ML**
    - **Monitoramento de performance**
    - **Tratamento de Drift de modelos**
