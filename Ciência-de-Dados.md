@@ -79,14 +79,6 @@
 | **Blue/Green** | 100% do tráfego após testes em paralelo | Médio | Troca rápida entre dois ambientes completos |
 | **Shadow**     | 0% (tráfego duplicado, sem impacto) | Zero | Avaliação paralela sem impacto em produção    |
 
-
-| Estratégia     | Tráfego para o novo modelo                           | Nível de risco | Uso típico                                                   |
-|----------------|--------------------------------------------------------|----------------|--------------------------------------------------------------|
-| Canary         | Pequena porcentagem inicial, crescendo                | Baixo          | Atualizações graduais                                        |
-| Blue/Green     | 100% após testes                                      | Médio          | Troca rápida entre ambientes                                  |
-| Shadow         | 0% (tráfego duplicado, sem impacto)                   | Zero           | Avaliação paralela                                            |
-
-
 - **Monitoramento de performance**
    - **Objetivo**: identificar degradação do modelo
    - **Performance** do modelo:
