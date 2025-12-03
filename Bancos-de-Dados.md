@@ -5,7 +5,7 @@
    - **Flexibilidade** (*schemaless*)
    - **Disponibilidade** (*clustering*)
    - **Baixo custo** (*open source*)
-   - **Recursos específicos**
+   - **Recursos específicos** (Framework *Spark*)
 
 | TIPOS | BD | APLICABILIDADE |
 | --- | --- | --- |
