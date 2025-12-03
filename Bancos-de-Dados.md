@@ -124,6 +124,9 @@
      - Teste de **Qualidade/Integridade** (aplica regras de qualidade de dados (QD) no código de transfomação)
      - Teste de **Distribuição** (verifica se a distribuição estatística dos dados mudou drasticamente)
    - **Monitoramento contínuo** (Observabilidade)
+     - Monitoramento **Técnico** (desempenho da *pipeline*)
+     - Monitoramento de **Qualidade** (*drifts* e anomalias)
+     - Prometeus, Grafana
 
 ## Data Mesh
 - **Princípios**:
