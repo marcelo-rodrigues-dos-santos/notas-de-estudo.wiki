@@ -1,11 +1,6 @@
 ## Tratamento, Ingestão e Processamento de Dados
 
 
-| Estratégia     | Tráfego para o novo modelo                           | Nível de risco | Uso típico                                                   |
-|----------------|--------------------------------------------------------|----------------|--------------------------------------------------------------|
-| Canary         | Pequena porcentagem inicial, crescendo                | Baixo          | Atualizações graduais                                        |
-| Blue/Green     | 100% após testes                                      | Médio          | Troca rápida entre ambientes                                  |
-| Shadow         | 0% (tráfego duplicado, sem impacto)                   | Zero           | Avaliação paralela                                            |
 
 
 - **TRATAMENTO DE DADOS** (Etapa de pré-processamento)
@@ -86,6 +81,14 @@
 | **Canary** | Uma pequena porcentagem inicial, aumentando gradualmente | Baixo | Atualizações graduais com monitoramento em produção      |
 | **Blue/Green** | 100% do tráfego após testes no ambiente paralelo     | Médio | Troca rápida e controlada entre dois ambientes completos |
 | **Shadow**     | 0% (tráfego duplicado; resposta não afeta o usuário) | Zero | Avaliação paralela sem impacto no ambiente de produção    |
+
+
+| Estratégia     | Tráfego para o novo modelo                           | Nível de risco | Uso típico                                                   |
+|----------------|--------------------------------------------------------|----------------|--------------------------------------------------------------|
+| Canary         | Pequena porcentagem inicial, crescendo                | Baixo          | Atualizações graduais                                        |
+| Blue/Green     | 100% após testes                                      | Médio          | Troca rápida entre ambientes                                  |
+| Shadow         | 0% (tráfego duplicado, sem impacto)                   | Zero           | Avaliação paralela                                            |
+
 
 - **Monitoramento de performance**
    - **Objetivo**: identificar degradação do modelo
