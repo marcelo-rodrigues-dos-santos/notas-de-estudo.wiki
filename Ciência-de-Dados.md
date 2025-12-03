@@ -72,11 +72,13 @@
      - Reprodutibilidade com ambientes controlados (Poetry, Conda)
    - **CD**: empacotar o modelo, validar o modelo em ambiente de ***staging***, promover para **produção**, testar contra regressões de performance
      - Estratégias de Deployment:
+
 | Estratégia | Tráfego para o novo modelo | Nível de risco | Uso típico |
 | --- | --- | --- | --- |
 | **Canary** | Uma pequena porcentagem inicial, aumentando gradualmente | Baixo | Atualizações graduais com monitoramento em produção      |
 | **Blue/Green** | 100% do tráfego após testes no ambiente paralelo     | Médio | Troca rápida e controlada entre dois ambientes completos |
 | **Shadow**     | 0% (tráfego duplicado; resposta não afeta o usuário) | Zero | Avaliação paralela sem impacto no ambiente de produção    |
+
 - **Monitoramento de performance**
    - **Objetivo**: identificar degradação do modelo
    - **Performance** do modelo:
