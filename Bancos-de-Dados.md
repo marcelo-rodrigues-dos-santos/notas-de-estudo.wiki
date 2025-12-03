@@ -112,7 +112,7 @@
 ## DataOps
 - **Definição**: Práticas e ferramentas para a **governança** dos dados através da criação e **automação** de **pipelines de dados**
 - **Conceitos básicos**: Automação, Colaboração, Orquestração, Observabilidade, Autoatendimento, Democratização
-- **Ferramentas** para criação de *pipelines*: **Apache Airflow**, **Dagster**, **Prefect**
+- **Ferramentas**: Apache Airflow, Dagster, Prefect
 - **Versionamento de dados**
 - **Testes automatizados**
 - **Monitoramento contínuo**
