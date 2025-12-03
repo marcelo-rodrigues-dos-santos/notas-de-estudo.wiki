@@ -3,7 +3,7 @@
 - **Características**:
    - **Escalabilidade** (*sharding*)
    - **Flexibilidade** (*schemaless*)
-   - **Disponibilidade** (*clusterização*)
+   - **Disponibilidade** (*clustering*)
    - **Baixo custo** (*open source*)
    - **Recursos específicos**
 
