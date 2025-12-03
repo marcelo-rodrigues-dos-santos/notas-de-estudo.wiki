@@ -1,16 +1,13 @@
 ## NoSQL
-- Alguns tipos:
-   - Chave-valor (jogos, publicidade on-line, IoT)
-     - MemcacheD, Riak, REDIS
-   - Grafos (redes sociais, detecção de fraudes, mecanismos de reconhecimento, gráficos de conhecimento)
-     - Property Graph, RDF, Neo4j, Giraph
-   - Colunar (Orientado a colunas)
-     - Cassandra, Hbase
-   - Pesquisa (indexação, agregação, dados semi-estruturados)
-     - Amazon ElasticSearch Server, Expedia
-   - Documento (Modelo de dados semi-estruturados)
-   - MongoDB, CouchDB
 
+| TIPOS | BD | APLICABILIDADE |
+| --- | --- | --- |
+| Key/Value | MemcacheD, Riak, REDIS | jogos, publicidade on-line, IoT |
+| Grafos | Property Graph, RDF, Neo4j, Giraph | redes sociais, detecção de fraudes, mecanismos de reconhecimento, gráficos de conhecimento |
+| Orientado a Documentos | MongoDB, CouchDB | Documentos |
+| Orientado a Colunas | Cassandra, Hbase |  |
+| Orientado a Pesquisas | Amazon ElasticSearch Server, Expedia | (indexação, agregação, dados semi-estruturados) |
+|  |  |  |
 
 
 ## SGBDs
