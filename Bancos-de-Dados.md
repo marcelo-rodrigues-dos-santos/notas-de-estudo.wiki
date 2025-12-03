@@ -1,22 +1,5 @@
-## Bancos de Dados NoSQL
-
-- **Características**:
-   - **Escalabilidade** (*sharding*)
-   - **Flexibilidade** (*schemaless*)
-   - **Disponibilidade** (*clustering*)
-   - **Baixo custo** (*open source*)
-   - **Recursos específicos** (Framework *Spark*)
-
-| TIPOS | BD | APLICABILIDADE |
-| --- | --- | --- |
-| Key/Value | Amazon DynamoDB, Riak, REDIS | jogos, publicidade on-line, IoT |
-| Orientado a Documentos | MongoDB, CouchDB | Documentos, dados semi-estruturados |
-| Orientado a Grafos | Property Graph, RDF, Neo4j, Giraph | redes sociais, detec. fraudes, gráficos de conhecimento |
-| Orientado a Colunas | Cassandra, Hbase | consultas analíticas, otimização de leitura e gravação |
-| Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semi-estruturados) |
-
-
 ## SGBDs
+
 - **Papéis**: <br>
 **DBA** (Administrador de Banco de Dados) <br>
 **AD** (Administrador de Dados) <br>
@@ -63,6 +46,23 @@
    - **Least Connections**
    - **Algoritmos Ponderados**
    - **Baseado em Conteúdo ou Consulta**
+
+## Bancos de Dados NoSQL
+
+- **Características**:
+   - **Escalabilidade** (*sharding*)
+   - **Flexibilidade** (*schemaless*)
+   - **Disponibilidade** (*clustering*)
+   - **Baixo custo** (*open source*)
+   - **Recursos específicos** (Framework *Spark*)
+
+| TIPOS | BD | APLICABILIDADE |
+| --- | --- | --- |
+| Key/Value | Amazon DynamoDB, Riak, REDIS | jogos, publicidade on-line, IoT |
+| Orientado a Documentos | MongoDB, CouchDB | Documentos, dados semiestruturados |
+| Orientado a Grafos | Property Graph, RDF, Neo4j, Giraph | redes sociais, detec. fraudes, gráficos de conhecimento |
+| Orientado a Colunas | Cassandra, Hbase | consultas analíticas, otimização de leitura e gravação |
+| Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semiestruturados) |
 
 ## Governança de Dados (DAMA DMBOK)
 - **Arquitetura de Dados**
