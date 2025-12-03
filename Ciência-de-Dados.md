@@ -58,11 +58,7 @@
      - **LakeFS**
    - **Versionamento de Modelos**
      - Objetivo: garantir reprodutibilidade e rastreabilidade
-     - **Model Registries**
-       - MLflow Model Registry
-       - Amazon SageMaker Model Registry
-       - KServe
-       - TFX Model Registry
+     - **Model Registries**: MLflow Model Registry, Amazon SageMaker Model Registry, KServe, TFX Model Registry
      - **Metadados**:
        - Versão do modelo
        - Hyperparâmetros
@@ -70,6 +66,10 @@
        - Métricas obtidas
        - Autor e data
    - **CI/CD para ML**
+     - **CI**: testes de **código**, testes de **dados**, testes de **modelo**
+       - Reprodutibilidade com ambientes controlados (Poetry, Conda)
+     - **CD**: empacotar o modelo, validar o modelo em ambiente de staging, promover para produção, testar contra regressões de performance
+       - Estratégias de Deployment: **Canary**, **Blue-Green** e **Shadow**
    - **Monitoramento de performance**
    - **Tratamento de Drift de modelos**
 
