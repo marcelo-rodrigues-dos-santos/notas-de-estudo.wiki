@@ -23,17 +23,37 @@
 - **Tipo 1** – sobrescreve o valor
 - **Tipo 2** – historiza criando novo registro
 - **Tipo 3** – cria coluna alternativa
-- **Tipos 4 e 6** – híbridos para análises avançadas
+- **Tipos 4** e **6** – híbridos para análises avançadas
 
 **TÉCNICAS DE OTIMIZAÇÃO MULTIDIMENSIONAL**
 
 - **Indexação específica para Data Warehouse**
+   - Bitmap Index
+   - B-Tree Index
+   - Star Join Index
+   - Join Index
 - **Particionamento**
+   - Por intervalo
+   - Por hash
+   - Por lista
+   - Particionamento composto
 - **Materialized Views**
+   - Guardam resultados de agregações e junções
+   - Otimizam queries que fariam cálculos pesados
+   - Usadas para roll-up, drill-down e cubos pré-calculados
 - **Cubos OLAP Pré-calculados**
+   - ROLAP
+   - MOLAP
+   - HOLAP
 - **Otimização de granularidade**
+   - Menor granularidade ⇒ mais detalhes ⇒ maior volume ⇒ consultas mais pesadas
 - **Compressão de Dados**
+   - Eficiente com **bitmap indexes**
+   - Melhora tempo de I/O e ocupa menos armazenamento
 - **Tuning para Worloads Analíticos**
+   - Segmentação de fato (fatos transacionais vs. agregados)
+   - Uso de surrogate keys nas dimensões
+   - Pré-join de dimensões estáticas (denormalização)
 
 ## BIG DATA
 
