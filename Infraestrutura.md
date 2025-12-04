@@ -121,7 +121,17 @@
    - **Logs** = **Registros** textuais e **estruturados** de eventos
    - **Traces** = **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
 - **Protocolos**
-   - **SNMP** = Monitoramento de equipamentos de rede:
+   - **SNMP** = Monitoramento de equipamentos de rede
+     - **Manager** – servidor de monitoramento.
+     - **Agent** – dispositivo monitorado.
+     - **MIB** (Management Information Base) – base de objetos gerenciados.
+     - **Versões**:
+        - v1 – básica, insegura
+        - V2c – performance melhor, ainda insegura (community strings)
+        - v3 – adiciona autenticação e criptografia (mais segura)
+     - **Comunicação**:
+        - Polling: GET, GET-NEXT, GET-BULK
+        - Notificações: TRAP (não confirmado), INFORM (confirmado)
    - **NetFlow**/**sFlow**/**IPFix** = Monitoramento de fluxos de tráfego
    - **ICMP** = Monitoramento de disponibilidade e latência (ping, tracerout)
    - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
