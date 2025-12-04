@@ -118,8 +118,13 @@
 ## Observabilidade e Monitoramento
 - **3 pilares**: **Métricas**, **Logs** e **Traces**
 - **Protocolos**:
-   - Monitoramento de equipamentos de rede: **SNMP** (Simple Network Management Protocol)
-   - Monitoramento de fluxos de tráfego: **NetFlow**, **sFlow**, **IPFix**
-   - Monitoramento de disponibilidade e latência: **ICMP** (ping, tracerout)
-   - Monitoramento remoto de máquinas Windows: WMI / WinRM
-   - Centralização de logs: **Syslog**
+   - Monitoramento de equipamentos de rede:
+     - **SNMP** (*Simple Network Management Protocol*)
+   - Monitoramento de fluxos de tráfego:
+     - **NetFlow**, **sFlow**, **IPFix**
+   - Monitoramento de disponibilidade e latência:
+     - **ICMP** (ping, tracerout)
+   - Monitoramento remoto de máquinas Windows:
+     - WMI / WinRM
+   - Centralização de logs:
+     - **Syslog**
