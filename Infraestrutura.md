@@ -121,24 +121,15 @@
    - **Logs** = **Registros** textuais e **estruturados** de eventos
    - **Traces** = **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
 - **Protocolos**:
-   - **SNMP**: Monitoramento de equipamentos de rede:
-   - **NetFlow**/**sFlow**/**IPFix**: Monitoramento de fluxos de tráfego
-   - **ICMP**: Monitoramento de disponibilidade e latência (ping, tracerout)
-   - **WMI**/**WinRM**: Monitoramento remoto de máquinas Windows
-   - **Syslog**: Registro centralizado de logs
+   - **SNMP** = Monitoramento de equipamentos de rede:
+   - **NetFlow**/**sFlow**/**IPFix** = Monitoramento de fluxos de tráfego
+   - **ICMP** = Monitoramento de disponibilidade e latência (ping, tracerout)
+   - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
+   - **Syslog** = Registro centralizado de logs
 - **Ferramentas**:
-   - **Prometheus**
-     - Coletor de métricas por **pull** (*scraping*)
-     - Usa o **PromQL**
-   - **Grafana**
-     - **Dashboards** para visualização (métricas, logs e traces)
-   - **Elastic Stack** (ELK - ElasticSearch, Logstash, Kibana)
-     - Manipulação centralizada de *logs* e métricas em **tempo real**
-   - **Loki**
-     - Agregação eficiente e econômica de *logs*
-     - O Loki indexa apenas os **metadados** dos *logs*, chamados de ***labels***
-   - **Jaeger/Zipkin**
-     - Tracing distribuído
-   - **OpenTelemetry** (OTel)
-     - **Padrão aberto** para coleta de dados de **telemetria** (métricas, logs e traces)
-     - Protocolo **OTLP**
+   - **Prometheus** = Coletor de métricas por **pull** (*scraping*), usa o **PromQL**
+   - **Grafana** = *Dashboards* para visualização (métricas, logs e traces)
+   - **Elastic Stack** = Manipulação centralizada de *logs* e métricas em **tempo real**
+   - **Loki** = Agregação eficiente e econômica de *logs*. Indexa apenas os **metadados** dos *logs*, chamados de ***labels***
+   - **Jaeger/Zipkin** = Tracing distribuído
+   - **OpenTelemetry** = **Padrão aberto** para coleta de dados de **telemetria** (métricas, logs e traces), usa o protocolo **OTLP**
