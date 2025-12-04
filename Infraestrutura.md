@@ -123,7 +123,6 @@
      - Elastic Stack, Loki
    - **Traces**: Acompanham uma requisição **end-to-end** entre microserviços
      - OpenTelemetry, Jaeger, Zipkin
-
 - **Protocolos**:
    - Monitoramento de equipamentos de rede:
      - **SNMP** (*Simple Network Management Protocol*)
