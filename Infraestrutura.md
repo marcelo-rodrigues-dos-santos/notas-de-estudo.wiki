@@ -1,4 +1,4 @@
-# Nuvem (*Cloud Computing*)
+## Nuvem (*Cloud Computing*)
 - **Objetivos e vantagens**:
    - Escalabilidade, elasticidade, mobilidade, redução de custos e acesso a redes privadas de alto desempenho
    - **ISO/IEC 27017**: norma específica para segurança da informação na nuvem
@@ -29,7 +29,7 @@
    - **Retiring**
    - **Relocating**
 
-# DevOps e DevSecOps
+## DevOps e DevSecOps
 - **Práticas DevOps**
    - Automação
    - Comunicação e colaboração
@@ -59,7 +59,7 @@
 
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
 
-# *Edge Computing*
+## *Edge Computing*
 - **Conceito**: Arquitetura de processamento distribuído na borda da rede
 - **Fog computing** (Computação em névoa): camada intermediária entre a nuvem (*cloud*) e a borda (*edge*)
 - **Casos de uso**: IoT, IIoT, sensores industriais, veículos conectados, setor de energia e petróleo, monitores de saúde, telecomunicações e redes 5G (NFV, vRAN, MEC), CDNs e ambientes remotos e críicos
@@ -82,7 +82,7 @@
      - Foco: entrega rápida
      - Importância: Experiência do usuário
 
-# **SASE** (***Secure Access Service Edge***)
+## **SASE** (***Secure Access Service Edge***)
 - **Conceito**: **Convergência** de rede e segurança em uma plataforma única na nuvem
 - **Componentes**:
    - **SD-WAN** (*Software-Defined Wide Area Network*): É o componente de **rede** do SASE
@@ -114,3 +114,14 @@
      - Políticas de acesso por categorias
 
 ![Sase](/marcelo-d3v/documentation/blob/main/imgs/sase.png)
+
+## Observabilidade e Monitoramento
+
+- 3 pilares: **Métricas**, **Logs** e **Traces**
+
+- Protocolos:
+   - Monitoramento de equipamentos de rede: **SNMP** (Simple Network Management Protocol)
+   - Monitoramento de fluxos de tráfego: **NetFlow**, **sFlow**, **IPFix**
+   - Monitoramento de disponibilidade e latência: **ICMP** (ping, tracerout)
+   - Monitoramento remoto de máquinas Windows: WMI / WinRM
+   - Centralização de logs: **Syslog**
