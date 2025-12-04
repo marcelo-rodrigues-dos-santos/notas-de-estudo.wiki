@@ -133,7 +133,7 @@
    - **Loki** = Agregação eficiente e econômica de *logs*. Indexa apenas os **metadados** dos *logs*, chamados de ***labels***
    - **Jaeger/Zipkin** = Tracing distribuído
    - **OpenTelemetry** = **Padrão aberto** para coleta de dados de **telemetria** (métricas, logs e traces), usa o protocolo **OTLP**
-- **Monitoramento de Desempenho de Aplicações - APM**
+- **Monitoramento de Performance de Aplicações - APM**
    - Monitorar internamente a aplicação, desde o código até a infraestrutura
    - **Funcionalidades**:
      - Tempo de resposta por endpoint
