@@ -154,5 +154,5 @@
    - **SLI** (*Service Level Indicator*) = É uma **métrica** quantitativa que mede um aspecto específico da qualidade do serviço
    - **SLO** (*Service Level Object*) = É a **meta** ou o valor-alvo definido para um ou mais SLIs durante um período específico
 - **Alerting inteligente**
-   - É uma evolução do monitoramento tradicional que utiliza **automação**, **aprendizado de máquina** (ML) e **inteligência artificial** (IA) para reduzir o "ruído" de alertas irrelevantes, focar no impacto real ao usuário e prever problemas proativamente
+   - Monitoramento avançado que utiliza **automação**, **aprendizado de máquina** (ML) e **inteligência artificial** (IA) para reduzir o "ruído" de alertas irrelevantes, focar no impacto real ao usuário e prever problemas proativamente
      - Taxa de erro, tendências (algoritmos), limiares dinâmicos, SLOs, anomalias detectadas por IA
