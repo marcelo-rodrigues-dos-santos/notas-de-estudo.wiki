@@ -57,7 +57,7 @@
 
 ## BIG DATA
 
-**Big Data** se caracteriza pelos **5 V's**:
+**Conceito dos 5 V's**:
 
 - **Volume**: grande quantidade de dados  
 - **Variedade**: grande variedade de tipos de dados  
