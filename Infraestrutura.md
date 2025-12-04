@@ -121,7 +121,7 @@
      - Prometheus, CloudWatch, Datadog Metric
    - **Logs**: **Registros** textuais e **estruturados** de eventos
      - Elastic Stack, Loki
-   - **Traces**: Acompanham uma requisição **end-to-end** entre microserviços
+   - **Traces**: **rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
      - OpenTelemetry, Jaeger, Zipkin
 - **Protocolos**:
    - Monitoramento de equipamentos de rede:
