@@ -118,11 +118,9 @@
 ## Observabilidade e Monitoramento
 - **3 pilares** da observabilidade:
    - **Métricas**: Valores **numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
-     - Prometheus, CloudWatch, Datadog Metric
    - **Logs**: **Registros** textuais e **estruturados** de eventos
-     - Elastic Stack, Loki
    - **Traces**: **rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
-     - OpenTelemetry, Jaeger, Zipkin
+
 - **Protocolos**:
    - Monitoramento de equipamentos de rede:
      - **SNMP** (*Simple Network Management Protocol*)
@@ -134,3 +132,8 @@
      - WMI / WinRM
    - Registro centralizado de logs:
      - **Syslog**
+
+- **Ferramentas**:
+   - Prometheus, CloudWatch, Datadog Metric
+   - Elastic Stack, Loki
+   - OpenTelemetry, Jaeger, Zipkin
