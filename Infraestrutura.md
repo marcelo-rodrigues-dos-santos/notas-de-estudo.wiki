@@ -121,16 +121,11 @@
    - **Logs** = **Registros** textuais e **estruturados** de eventos
    - **Traces** = **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
 - **Protocolos**:
-   - **SNMP** (*Simple Network Management Protocol*)
-     - Monitoramento de equipamentos de rede:
-   - **NetFlow**, **sFlow**, **IPFix**
-     - Monitoramento de fluxos de tráfego
-   - **ICMP** (*Internet Control Message Protocol*): ping, tracerout
-     - Monitoramento de disponibilidade e latência
-   - **WMI** / **WinRM**
-     - Monitoramento remoto de máquinas Windows
-   - **Syslog**
-     - Registro centralizado de logs
+   - **SNMP**: Monitoramento de equipamentos de rede:
+   - **NetFlow**/**sFlow**/**IPFix**: Monitoramento de fluxos de tráfego
+   - **ICMP**: Monitoramento de disponibilidade e latência (ping, tracerout)
+   - **WMI**/**WinRM**: Monitoramento remoto de máquinas Windows
+   - **Syslog**: Registro centralizado de logs
 - **Ferramentas**:
    - **Prometheus**
      - Coletor de métricas por **pull** (*scraping*)
