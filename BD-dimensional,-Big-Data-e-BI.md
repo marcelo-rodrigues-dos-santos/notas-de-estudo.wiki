@@ -27,7 +27,7 @@
 
 **TÉCNICAS DE OTIMIZAÇÃO MULTIDIMENSIONAL**
 
-- **Indexação específica para Data Warehouse**
+- **Indexação**
    - Bitmap Index
    - B-Tree Index
    - Star Join Index
