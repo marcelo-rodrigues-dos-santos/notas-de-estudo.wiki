@@ -116,7 +116,14 @@
 ![Sase](/marcelo-d3v/documentation/blob/main/imgs/sase.png)
 
 ## Observabilidade e Monitoramento
-- **3 pilares**: **Métricas**, **Logs** e **Traces**
+- **3 pilares** da observabilidade:
+   - **Métricas**: Valores **numéricos** que mudam com o tempo (ex.: CPU, memória, requisições/seg)
+     - Prometheus, CloudWatch, Datadog Metric
+   - **Logs**: **Registros** textuais e **estruturados** de eventos
+     - Elastic Stack, Loki
+   - **Traces**: Acompanham uma requisição **end-to-end** entre microserviços
+     - OpenTelemetry, Jaeger, Zipkin
+
 - **Protocolos**:
    - Monitoramento de equipamentos de rede:
      - **SNMP** (*Simple Network Management Protocol*)
