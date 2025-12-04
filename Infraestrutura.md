@@ -136,13 +136,14 @@
 - **Monitoramento de Desempenho de Aplicações - APM**
    - Monitorar internamente a aplicação, desde o código até a infraestrutura
    - **Funcionalidades**:
-
-| Tempo de resposta por endpoint | Distributed tracing | Mapa de dependências |
-| --- | --- | --- |
-| Rastreamento de transações | Uso de CPU/memória por processo | Erros e exceções |
-| --- | --- | --- |
-| Monitoramento de queries SQL | Detecção de gargalos no código |  |
- 
+     - Tempo de resposta por endpoint
+     - Rastreamento de transações
+     - Monitoramento de queries SQL
+     - Distributed tracing
+     - Uso de CPU/memória por processo
+     - Detecção de gargalos no código
+     - Mapa de dependências
+     - Erros e exceções 
    - **Ferramentas APM**:
      - New Relic
      - Dynatrace
