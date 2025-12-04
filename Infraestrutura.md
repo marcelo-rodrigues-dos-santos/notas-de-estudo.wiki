@@ -127,12 +127,8 @@
    - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
    - **Syslog** = Registro centralizado de logs
 - **Ferramentas**:
-   - **Prometheus**
-     - Coletor de métricas por **pull** (*scraping*)
-     - **PromQL**
-     - Métricas *time series*
-     - Exporters, alertmanager
-   - **Grafana** = *Dashboards* para visualização (métricas, logs e traces)
+   - **Prometheus** = Coletor de métricas por **pull** (*scraping*), *time series*, **PromQL**, exporters, alertmanager
+   - **Grafana** = *Dashboards* multiplataforma para visualização (métricas, logs e traces)
    - **Elastic Stack** = Manipulação centralizada de *logs* e métricas em **tempo real**
    - **Loki** = Agregação eficiente e econômica de *logs*. Indexa apenas os **metadados** dos *logs*, chamados de ***labels***
    - **Jaeger/Zipkin** = Tracing distribuído
