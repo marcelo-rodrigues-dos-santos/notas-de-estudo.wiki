@@ -116,17 +116,17 @@
 ![Sase](/marcelo-d3v/documentation/blob/main/imgs/sase.png)
 
 ## Observabilidade e Monitoramento
-- **Os 3 Pilares**:
+- **Os 3 Pilares**
    - **Métricas** = **Valores numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
    - **Logs** = **Registros** textuais e **estruturados** de eventos
    - **Traces** = **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
-- **Protocolos**:
+- **Protocolos**
    - **SNMP** = Monitoramento de equipamentos de rede:
    - **NetFlow**/**sFlow**/**IPFix** = Monitoramento de fluxos de tráfego
    - **ICMP** = Monitoramento de disponibilidade e latência (ping, tracerout)
    - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
    - **Syslog** = Registro centralizado de logs
-- **Ferramentas**:
+- **Ferramentas**
    - **Prometheus** = Coletor de métricas por **pull** (*scraping*), *time series*, **PromQL**, exporters, alertmanager
    - **Grafana** = *Dashboards* multiplataforma para visualização (métricas, logs e traces)
    - **Elastic Stack** = Manipulação centralizada de *logs* e métricas em **tempo real**
@@ -150,3 +150,8 @@
      - Datadog APM
      - AppDynamics
      - Elastic APM
+- **Métricas de SLI/SLO**
+   - **SLI** (*Service Level Indicator*) = É uma **métrica** quantitativa que mede um aspecto específico da qualidade do serviço
+   - **SLO** (*Service Level Object*) = É a **meta** ou o valor-alvo definido para um ou mais SLIs durante um período específico
+- **Alerting inteligente**
+   - É uma evolução do monitoramento tradicional que utiliza **automação**, **aprendizado de máquina** (ML) e **inteligência artificial** (IA) para reduzir o "ruído" de alertas irrelevantes, focar no impacto real ao usuário e prever problemas proativamente
