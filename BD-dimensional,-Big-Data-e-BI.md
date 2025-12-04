@@ -17,13 +17,23 @@
    - **Dimensões**: contexto para análise
    - **Hierarquias**: níveis de drill-down e roll-up
 
-**TÉCNICAS DE GERENCIAMENTO DE DIMENSÕES**
+**TÉCNICAS DE GERENCIAMENTO DE DIMENSÕES** (SCD – *Slowly Changing Dimensions*)
 
 - **Tipo 0** – mantém o valor original
 - **Tipo 1** – sobrescreve o valor
 - **Tipo 2** – historiza criando novo registro
 - **Tipo 3** – cria coluna alternativa
 - **Tipos 4 e 6** – híbridos para análises avançadas
+
+**TÉCNICAS DE OTIMIZAÇÃO MULTIDIMENSIONAL**
+
+- **Indexação específica para Data Warehouse**
+- **Particionamento**
+- **Materialized Views**
+- **Cubos OLAP Pré-calculados**
+- **Otimização de granularidade**
+- **Compressão de Dados**
+- **Tuning para Worloads Analíticos**
 
 ## BIG DATA
 
