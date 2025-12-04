@@ -120,7 +120,6 @@
    - **Métricas**: Valores **numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
    - **Logs**: **Registros** textuais e **estruturados** de eventos
    - **Traces**: **rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
-
 - **Protocolos**:
    - Monitoramento de equipamentos de rede:
      - **SNMP** (*Simple Network Management Protocol*)
@@ -132,7 +131,6 @@
      - WMI / WinRM
    - Registro centralizado de logs:
      - **Syslog**
-
 - **Ferramentas**:
    - Prometheus, CloudWatch, Datadog Metric
    - Elastic Stack, Loki
