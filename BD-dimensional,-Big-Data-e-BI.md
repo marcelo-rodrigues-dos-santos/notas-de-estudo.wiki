@@ -17,6 +17,14 @@
    - **Dimensões**: contexto para análise
    - **Hierarquias**: níveis de drill-down e roll-up
 
+**TÉCNICAS DE GERENCIAMENTO DE DIMENSÕES**
+
+- Tipo 0 – mantém o valor original
+- Tipo 1 – sobrescreve o valor
+- Tipo 2 – historiza criando novo registro
+- Tipo 3 – cria coluna alternativa
+- Tipos 4 e 6 – híbridos para análises avançadas
+
 ## BIG DATA
 
 **Big Data** se caracteriza pelos **5 V's**:
