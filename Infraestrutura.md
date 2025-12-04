@@ -117,12 +117,9 @@
 
 ## Observabilidade e Monitoramento
 - **Os 3 Pilares**:
-   - **Métricas**
-     - **Valores numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
-   - **Logs**
-     - **Registros** textuais e **estruturados** de eventos
-   - **Traces**
-     - **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
+   - **Métricas** = **Valores numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
+   - **Logs** = **Registros** textuais e **estruturados** de eventos
+   - **Traces** = **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
 - **Protocolos**:
    - **SNMP** (*Simple Network Management Protocol*)
      - Monitoramento de equipamentos de rede:
