@@ -138,6 +138,7 @@
    - **Funcionalidades**:
 
 | Tempo de resposta por endpoint | Distributed tracing | Mapa de dependências |
+| - | - | - |
 | Rastreamento de transações | Uso de CPU/memória por processo | Erros e exceções |
 | Monitoramento de queries SQL | Detecção de gargalos no código |  |
  
