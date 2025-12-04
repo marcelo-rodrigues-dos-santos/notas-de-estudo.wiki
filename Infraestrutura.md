@@ -132,6 +132,18 @@
    - **Syslog**
      - Registro centralizado de logs
 - **Ferramentas**:
-   - Prometheus, CloudWatch, Datadog Metric
-   - Elastic Stack, Loki
-   - OpenTelemetry, Jaeger, Zipkin
+   - **Prometheus**
+     - Coletor de métricas por **pull** (*scraping*)
+     - Usa o **PromQL**
+   - **Grafana**
+     - **Dashboards** para visualização (métricas, logs e traces)
+   - **Elastic Stack** (ELK - ElasticSearch, Logstash, Kibana)
+     - Manipulação centralizada de *logs* e métricas em **tempo real**
+   - **Loki**
+     - Agregação eficiente e econômica de *logs*
+     - O Loki indexa apenas os **metadados** dos *logs*, chamados de ***labels***
+   - **Jaeger/Zipkin**
+     - Tracing distribuído
+   - **OpenTelemetry** (OTel)
+     - **Padrão aberto** para coleta de dados de **telemetria** (métricas, logs e traces)
+     - Protocolo **OTLP**
