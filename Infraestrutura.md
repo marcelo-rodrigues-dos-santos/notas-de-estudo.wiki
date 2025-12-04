@@ -116,10 +116,8 @@
 ![Sase](/marcelo-d3v/documentation/blob/main/imgs/sase.png)
 
 ## Observabilidade e Monitoramento
-
-- 3 pilares: **Métricas**, **Logs** e **Traces**
-
-- Protocolos:
+- **3 pilares**: **Métricas**, **Logs** e **Traces**
+- **Protocolos**:
    - Monitoramento de equipamentos de rede: **SNMP** (Simple Network Management Protocol)
    - Monitoramento de fluxos de tráfego: **NetFlow**, **sFlow**, **IPFix**
    - Monitoramento de disponibilidade e latência: **ICMP** (ping, tracerout)
