@@ -117,7 +117,7 @@
 
 ## Observabilidade e Monitoramento
 - **3 pilares** da observabilidade:
-   - **Métricas**: Valores **numéricos** que mudam com o tempo (ex.: CPU, memória, requisições/seg)
+   - **Métricas**: Valores **numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
      - Prometheus, CloudWatch, Datadog Metric
    - **Logs**: **Registros** textuais e **estruturados** de eventos
      - Elastic Stack, Loki
