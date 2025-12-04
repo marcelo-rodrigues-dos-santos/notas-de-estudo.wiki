@@ -135,7 +135,7 @@
    - **NetFlow**/**sFlow**/**IPFix** = Monitoramento de fluxos de tráfego
    - **ICMP** = Monitoramento de disponibilidade e latência (ping, tracerout)
    - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
-   - **Syslog** = Registro centralizado de logs
+   - **Syslog** = Registro centralizado de logs (porta **514/UDP**)
 - **Ferramentas**
    - **Prometheus** = Coletor de métricas por **pull** (*scraping*), *time series*, **PromQL**, exporters, alertmanager
    - **Grafana** = *Dashboards* multiplataforma para visualização (métricas, logs e traces)
