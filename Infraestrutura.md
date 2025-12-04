@@ -116,21 +116,24 @@
 ![Sase](/marcelo-d3v/documentation/blob/main/imgs/sase.png)
 
 ## Observabilidade e Monitoramento
-- **3 pilares** da observabilidade:
-   - **Métricas**: Valores **numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
-   - **Logs**: **Registros** textuais e **estruturados** de eventos
-   - **Traces**: **rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
+- **Os 3 Pilares**:
+   - **Métricas**
+     - **Valores numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
+   - **Logs**
+     - **Registros** textuais e **estruturados** de eventos
+   - **Traces**
+     - **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
 - **Protocolos**:
-   - Monitoramento de equipamentos de rede:
-     - **SNMP** (*Simple Network Management Protocol*)
-   - Monitoramento de fluxos de tráfego:
-     - **NetFlow**, **sFlow**, **IPFix**
-   - Monitoramento de disponibilidade e latência:
-     - **ICMP** (*Internet Control Message Protocol*): ping, tracerout
-   - Monitoramento remoto de máquinas Windows:
-     - WMI / WinRM
-   - Registro centralizado de logs:
-     - **Syslog**
+   - **SNMP** (*Simple Network Management Protocol*)
+     - Monitoramento de equipamentos de rede:
+   - **NetFlow**, **sFlow**, **IPFix**
+     - Monitoramento de fluxos de tráfego
+   - **ICMP** (*Internet Control Message Protocol*): ping, tracerout
+     - Monitoramento de disponibilidade e latência
+   - **WMI** / **WinRM**
+     - Monitoramento remoto de máquinas Windows
+   - **Syslog**
+     - Registro centralizado de logs
 - **Ferramentas**:
    - Prometheus, CloudWatch, Datadog Metric
    - Elastic Stack, Loki
