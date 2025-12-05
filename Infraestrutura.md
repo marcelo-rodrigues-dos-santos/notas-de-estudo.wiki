@@ -182,8 +182,7 @@
    - Estabelecimento de Orçamentos e Alertas
    - **Showback** (Prestação de contas) = fatura **informativa**
    - **Chargeback** (Cobrança) = fatura **real**
-
-- Ferramentas de CCM (*Cloud Cost Management*)
+- **Ferramentas de CCM** (*Cloud Cost Management*)
    - Ferramentas nativas:
      - AWS Cost Explorer
      - Azure Cost Management
