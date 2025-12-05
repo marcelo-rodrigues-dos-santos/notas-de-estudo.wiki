@@ -7,8 +7,8 @@
    - **Gateway VoIP** = conversão entre os pacotes de voz IP e os sinais da Rede Telefônica Pública Comutada (PSTN)
    - **Servidor de Mediação** (*Media Server*) = processamento de áudio, como conversão de *codecs* e mixagem de voz
 - **Protocolos**:
-   - **SIP**
-   - **H.323**
+   - **SIP**: é um protocolo de camada de aplicação baseado em texto (similar ao HTTP), usado para **gerenciar sessões** de comunicação multimídia (voz, vídeo, mensagens)
+   - **H.323**: protocolo mais complexo e antigo, baseado em padrão ITU-T
 
 ## Nuvem (*Cloud Computing*)
 - **Objetivos e vantagens**:
