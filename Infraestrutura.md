@@ -169,10 +169,10 @@
 
 ## FinOps
 - **Fase 1: Informar** = Obter **visibilidade** total sobre os gastos
-   - Alocação de Custos
-     - **Tagging**: Uso de metadados (*tags*) nos recursos de *cloud* para identificar a qual time, projeto, centro de custo ou ambiente (Dev, Homologação, Prod) o custo pertence
-     - Monitoramento em Tempo Real do consumo
-     - Análise de Drivers de Custo (o que está gastando
+   - Alocação de Custos (*Tagging*)
+     - Uso de metadados (*tags*) nos recursos de *cloud* para identificar a qual time, projeto, centro de custo ou ambiente (Dev, Homologação, Prod) o custo pertence
+   - Monitoramento em Tempo Real do consumo
+   - Análise de Drivers de Custo (o que está gastando
 - **Fase 2: Otimizar** = Reduzir o **desperdício** e maximizar o **retorno** sobre o investimento (ROI)
    - Otimização de Recursos (redimensionamento de máquinas)
    - Uso de Instâncias Reservadas (RIs) e Compromissos de Uso (CUDs)
