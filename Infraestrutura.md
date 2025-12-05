@@ -168,7 +168,6 @@
      - Taxa de erro, tendências (algoritmos), limiares dinâmicos, SLOs, anomalias detectadas por IA
 
 ## FinOps
-
 - **Gestão Financeira de ambientes cloud**
 - **Otimização de custos**
 - **Chargeback**
