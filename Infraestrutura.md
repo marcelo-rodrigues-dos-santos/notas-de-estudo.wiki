@@ -184,7 +184,7 @@
      - **Centro de Excelência em Nuvem** (*Cloud Center of Excellence* - CCoE)
    - Estabelecimento de Orçamentos e Alertas
    - **Showback** (Prestação de contas) = fatura **informativa**
-   - **Chargeback** (Cobrança) = fatura **real** <br>
+   - **Chargeback** (Cobrança) = fatura **real** <br><br>
 - **Ferramentas de CCM** (*Cloud Cost Management*)
    - Ferramentas nativas:
      - AWS Cost Explorer
