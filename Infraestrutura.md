@@ -9,6 +9,13 @@
 - **Protocolos**:
    - **SIP**: é um protocolo de camada de aplicação baseado em texto (similar ao HTTP), usado para **gerenciar sessões** de comunicação multimídia (voz, vídeo, mensagens)
    - **H.323**: protocolo mais complexo e antigo, baseado em padrão ITU-T
+- **Soluções Unificadas de Comunicação em Nuvem (UCaaS)**
+   - **Comunicações Unificadas (UC)**
+   - **UCaaS** (*Unified Communications as a Service*)
+   - Exemplos:
+     - Microsoft Teams Phone System
+     - Cisco Webex Calling
+     - Zoom Phone
 
 ## Nuvem (*Cloud Computing*)
 - **Objetivos e vantagens**:
