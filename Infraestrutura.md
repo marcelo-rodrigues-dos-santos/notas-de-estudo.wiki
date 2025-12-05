@@ -180,7 +180,13 @@
 - **Fase 3: Operar**
    - Implementação de Governança e automação de políticas de otimização
    - Estabelecimento de Orçamentos e Alertas
-   - **Showback** (Prestação de contas)
-     - É uma fatura **informativa**
-   - **Chargeback** (Cobrança)
-     - É uma fatura **real**
+   - **Showback** (Prestação de contas) = fatura **informativa**
+   - **Chargeback** (Cobrança) = fatura **real**
+
+- Ferramentas de CCM (*Cloud Cost Management*)
+   - Ferramentas nativas:
+     - AWS Cost Explorer
+     - Azure Cost Management
+     - Google Cloud Cost Management
+   - Plataformas de terceiros:
+     - CloudHealth, Apptio ou Kubecost
