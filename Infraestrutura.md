@@ -22,9 +22,9 @@
        - PRACK: Possui a mesma função do método ACK, porém é utilizado em mensagens provisórias
        - SUBSCRIBE: A entidade que utiliza este método pede para ser avisada sobre um evento em particular
    - **H.323**: protocolo mais complexo e antigo, baseado em padrão ITU-T
-     - Terminais (endpoints) – equipamentos finais que realizam a comunicação.
-     - Gateways – fazem a interconexão entre redes H.323 e outras redes (por exemplo, PSTN).
-     - Gatekeepers – executam funções de controle, como tradução de endereços e gerenciamento de largura de banda.
+     - Terminais (endpoints) – equipamentos finais que realizam a comunicação
+     - Gateways – fazem a interconexão entre redes H.323 e outras redes (por exemplo, PSTN)
+     - Gatekeepers – executam funções de controle, como tradução de endereços e gerenciamento de largura de banda
      - MCU (Multipoint Control Unit) – responsável pelo suporte a conferências multiponto
 - **Soluções Unificadas de Comunicação em Nuvem (UCaaS)**
    - **Comunicações Unificadas (UC)** = integração de múltiplas formas de comunicação em uma única plataforma
