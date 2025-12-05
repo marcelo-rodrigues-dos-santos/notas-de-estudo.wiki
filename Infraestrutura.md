@@ -166,3 +166,12 @@
 - **Alerting inteligente**
    - Monitoramento avançado (baseado em **SLO**) que utiliza **automação**, **aprendizado de máquina** (ML) e **inteligência artificial** (IA) para reduzir o "ruído" de alertas irrelevantes, focar no impacto real ao usuário e prever problemas proativamente
      - Taxa de erro, tendências (algoritmos), limiares dinâmicos, SLOs, anomalias detectadas por IA
+
+## FinOps
+
+- **Gestão Financeira de ambientes cloud**
+- **Otimização de custos**
+- **Chargeback**
+- **Showback**
+- **Ferramentas de CCM (*Cloud Cost Management*)**
+- **Práticas de Governança Financeira em Nuvem**
