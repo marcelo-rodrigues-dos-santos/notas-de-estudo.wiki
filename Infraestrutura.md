@@ -189,3 +189,7 @@
      - Google Cloud Cost Management
    - Plataformas de terceiros:
      - CloudHealth, Apptio ou Kubecost
+- **Governança Finanaceira em Nuvem**:
+   - **Orçamentação** (*Budgeting*)
+   - **Automação de Desligamento**
+   - **Centro de Excelência em Nuvem** (*Cloud Center of Excellence* - CCoE)
