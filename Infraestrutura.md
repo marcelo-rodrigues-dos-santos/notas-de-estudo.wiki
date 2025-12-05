@@ -8,6 +8,14 @@
    - **Servidor de Mediação** (*Media Server*) = processamento de áudio, como conversão de *codecs* e mixagem de voz
 - **Protocolos**:
    - **SIP**: é um protocolo de camada de aplicação baseado em texto (similar ao HTTP), usado para **gerenciar sessões** de comunicação multimídia (voz, vídeo, mensagens)
+     - INVITE: Estabelece uma sessão
+     - ACK: Confirma o comando INVITE
+     - BYE: Finaliza uma sessão
+     - CANCEL: Cancela a sessão ainda não respondida
+     - REGISTER: Informa a localização do usuário (nome do usuário, IP)
+     - OPTIONS: Informa a capacidade e disponibilidade dos telefones de chamada e recebimento SIP
+     - PRACK: Possui a mesma função do método ACK, porém é utilizado em mensagens provisórias
+     - SUBSCRIBE: A entidade que utiliza este método pede para ser avisada sobre um evento em particular
    - **H.323**: protocolo mais complexo e antigo, baseado em padrão ITU-T
 - **Soluções Unificadas de Comunicação em Nuvem (UCaaS)**
    - **Comunicações Unificadas (UC)** = integração de múltiplas formas de comunicação em uma única plataforma
