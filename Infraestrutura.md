@@ -174,10 +174,13 @@
    - Monitoramento em Tempo Real do consumo
    - Análise de Drivers de Custo (o que está gastando
 - **Fase 2: Otimizar** = Reduzir o **desperdício** e maximizar o **retorno** sobre o investimento (ROI)
-   - Otimização de Recursos (redimensionamento de máquinas)
-   - Uso de Instâncias Reservadas (RIs) e Compromissos de Uso (CUDs)
-   - Eliminação de recursos ociosos
-- **Fase 3: Operar** = Integrar a gestão de custos no fluxo de trabalho diário (DevOps/MLOps)
-   - Estabelecimento de Orçamentos e Alertas
+   - Otimização de Recursos
+     - Redimensionamento (*Right-sizing*)
+     - Uso de Instâncias Reservadas (RIs) e Compromissos de Uso (CUDs)
+- **Fase 3: Operar** = Integrar a gestão de custos no fluxo de trabalho diário
    - Implementação de Governança e automação de políticas de otimização
-   - Práticas de Showback/Chargeback   
+   - Estabelecimento de Orçamentos e Alertas
+   - **Showback** (Prestação de contas)
+     - É uma fatura **informativa**
+   - **Chargeback** (Cobrança)
+     - É uma fatura **real**
