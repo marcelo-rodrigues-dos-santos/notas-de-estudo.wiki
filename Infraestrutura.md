@@ -1,3 +1,15 @@
+## Telefonia IP
+- **VoIP** (*Voice over IP*): Tecnologia que permite a transmissão de **voz** (e outros dados de comunicação) como pacotes de dados através de uma rede IP
+- **Vantagens**: redução de custos, flexibilidade, mobilidade e integração
+- **Elementos** de uma Rede de Telefonia IP:
+   - **PABX IP** (IP-PBX) = O coração do sistema, **gerencia** e **controla** todas as chamadas, funcionalidades avançadas (correio de voz, URA) e conecta ramais internos e linhas externas
+   - **Hardphone/Softphone** = o *hardphone* é um aparelho **físico** (Telefone IP) conectado à rede de dados, o *softphone* é um **aplicativo** instalado em um computador ou smartphone
+   - **Gateway VoIP** = conversão entre os pacotes de voz IP e os sinais da Rede Telefônica Pública Comutada (PSTN)
+   - **Servidor de Mediação** (*Media Server*) = processamento de áudio, como conversão de *codecs* e mixagem de voz
+- **Protocolos**:
+   - **SIP**
+   - **H.323**
+
 ## Nuvem (*Cloud Computing*)
 - **Objetivos e vantagens**:
    - Escalabilidade, elasticidade, mobilidade, redução de custos e acesso a redes privadas de alto desempenho
