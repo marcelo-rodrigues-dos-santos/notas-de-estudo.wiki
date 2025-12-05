@@ -168,9 +168,9 @@
      - Taxa de erro, tendências (algoritmos), limiares dinâmicos, SLOs, anomalias detectadas por IA
 
 ## FinOps
-- **Fases**:
+- **Fases**: **Informar**, **Otimizar**, **Operar**
 
-| FASE | OBJETIVO | ATIVIDADES |
+| FASE | OBJETIVO | PRÁTICAS |
 | --- | --- | --- |
 | 1) Informar | Obter **visibilidade** total sobre os gastos | Alocação de Custos (Tagging/Marcação), Monitoramento em Tempo Real do consumo, Análise de Drivers de Custo (o que está gastando) |
 | 2) Otimizar | Reduzir o **desperdício** e maximizar o **retorno** sobre o investimento (ROI) | Otimização de Recursos (redimensionamento de máquinas), Uso de Instâncias Reservadas (RIs) e Compromissos de Uso (CUDs), Eliminação de recursos ociosos |
@@ -182,3 +182,5 @@
 - **Showback**
 - **Ferramentas de CCM (*Cloud Cost Management*)**
 - **Práticas de Governança Financeira em Nuvem**
+   - Alocação de Custos
+     - **Tagging**: Uso de metadados (*tags*) nos recursos de *cloud* para identificar a qual time, projeto, centro de custo ou ambiente (Dev, Homologação, Prod) o custo pertence
