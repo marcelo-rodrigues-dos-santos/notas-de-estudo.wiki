@@ -168,16 +168,16 @@
      - Taxa de erro, tendências (algoritmos), limiares dinâmicos, SLOs, anomalias detectadas por IA
 
 ## FinOps
-- **Fase 1: Informar** = Obter **visibilidade** total sobre os gastos
+- **Fase 1: Informar**
    - Alocação de Custos (*Tagging*)
      - Uso de metadados (*tags*) nos recursos de *cloud* para identificar a qual time, projeto, centro de custo ou ambiente (Dev, Homologação, Prod) o custo pertence
    - Monitoramento em Tempo Real do consumo
-   - Análise de Drivers de Custo (o que está gastando
-- **Fase 2: Otimizar** = Reduzir o **desperdício** e maximizar o **retorno** sobre o investimento (ROI)
+   - Análise de *Drivers* de Custo
+- **Fase 2: Otimizar**
    - Otimização de Recursos
      - Redimensionamento (*Right-sizing*)
      - Uso de Instâncias Reservadas (RIs) e Compromissos de Uso (CUDs)
-- **Fase 3: Operar** = Integrar a gestão de custos no fluxo de trabalho diário
+- **Fase 3: Operar**
    - Implementação de Governança e automação de políticas de otimização
    - Estabelecimento de Orçamentos e Alertas
    - **Showback** (Prestação de contas)
