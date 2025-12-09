@@ -28,6 +28,7 @@
 - **Secure SLDC** e **Threat Modeling**
    - **Princípio**: *shift left*
    - **Threat Modeling**: técnica estruturada para identificar, comunicar e mitigar ameaças de segurança e vulnerabilidades em um sistema antes que o código seja escrito
+     - **Framework STRIDE**
    - **Requisitos/design**: *Threat Modeling* e Definição de Requisitos de Segurança
    - **Implementação**: Revisão de Código e SAST
    - **Teste**: DAST, IAST e Teste de Penetração
