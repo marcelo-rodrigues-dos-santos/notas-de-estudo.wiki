@@ -12,6 +12,13 @@
    - Tempo de resposta
    - Uso de memória
    - Velocidade
+- **SLI** (Indicador de Nível de Serviço)
+   - **Uptime** (Disponibilidade): tempo em que o sistema está disponível para o usuário
+   - **Response Time** (Latência): tempo necessário para o servidor responder a uma solicitação
+   - **Error Rate** (Taxa de Erro): proporção de requisições que resultam em falhas ou erros
+   - **Success Rate** (Taxa de Sucesso): porcentagem de requisições bem sucedidas
+   - **Throughput** (Carga de trabalho): quantidade de trabalho ou número de operações executadas por unidade de tempo
+   - ***Recovery Time* (Tempo de recuperação): tempo necessário para restaurar o serviço após uma falha
 
 ## Segurança no Desenvolvimento (Secure SLDC)
 
