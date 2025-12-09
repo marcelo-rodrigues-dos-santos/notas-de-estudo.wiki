@@ -1,5 +1,17 @@
 ## Teste de Software
 
+## Qualidade de Software
+
+- Métricas **estáticas** de qualidade
+   - Tamanho do código
+   - Complexidade ciclomática
+   - Número de funções
+   - Profundidade de condicionais
+- Métricas **dinâmicas** de qualidade
+   - Tempo de inicialização
+   - Tempo de resposta
+   - Uso de memória
+   - Velocidade
 
 ## Segurança no Desenvolvimento (Secure SLDC)
 
