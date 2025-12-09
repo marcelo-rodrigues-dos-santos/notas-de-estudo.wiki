@@ -1,5 +1,4 @@
 ## Teste de Software
-
 - **Testes unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
 - **Teste de integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
 - **Teste de validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
