@@ -1,0 +1,9 @@
+## Segurança no Desenvolvimento (Secure SLDC)
+
+- **Práticas de programação segura e revisão de código**
+   - Princípios chave:
+     - **Princípio do privilégio mínimo**: permissões necessárias apenas para realizar suas funções
+     - **Defesa em profundidade**: utilizar múltiplas camadas de segurança
+     - **Fail Securely (Falha segura)**: em caso de erro ou falha, o sistema deve entrar em um estado mais restritivo e seguro
+
+- **Revisão de Código** (*Code Review*): Processo essencial onde desenvolvedores examinam o código de seus pares para identificar bugs, falhas lógicas e, crucialmente, vulnerabilidades de segurança antes que o código seja mesclado ao branch principal (branch principal)
