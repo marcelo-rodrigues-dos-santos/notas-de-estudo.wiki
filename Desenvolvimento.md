@@ -1,6 +1,7 @@
 ## Segurança no Desenvolvimento (Secure SLDC)
 
-- **Práticas de programação segura e revisão de código**
+- **Programação Segura**: Conjunto de práticas e técnicas usadas durante a codificação para prevenir que o software introduza vulnerabilidades conhecidas
+- **Práticas de programação segura**
    - Princípios chave:
      - **Princípio do privilégio mínimo**: permissões necessárias apenas para realizar suas funções
      - **Defesa em profundidade**: utilizar múltiplas camadas de segurança
