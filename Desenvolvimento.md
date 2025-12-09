@@ -18,7 +18,7 @@
    - **Error Rate** (Taxa de Erro): proporção de requisições que resultam em falhas ou erros
    - **Success Rate** (Taxa de Sucesso): porcentagem de requisições bem sucedidas
    - **Throughput** (Carga de trabalho): quantidade de trabalho ou número de operações executadas por unidade de tempo
-   - ***Recovery Time* (Tempo de recuperação): tempo necessário para restaurar o serviço após uma falha
+   - **Recovery Time** (Tempo de recuperação): tempo necessário para restaurar o serviço após uma falha
 
 ## Segurança no Desenvolvimento (Secure SLDC)
 
