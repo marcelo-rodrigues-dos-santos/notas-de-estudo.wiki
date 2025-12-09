@@ -14,3 +14,9 @@
    - **DAST** (*Dynamic Application Security Testing*): análise **dinâmica** (aplicação em execução)
    - **IAST** (*Interactive Application Security Testing*): combina SAST e DAST
    - **Pen Test** (Teste de Penetração): análise manual e exploratória
+
+- **Controles e Testes de Segurança para Web Services**
+   - **Autenticação e Autorização**: implementar o padrão **OAuth 2.0** e protocolos como **OIDC** (*OpenID Connect*).
+   - **Rate Limiting** (Limite de Requisições): Prevenir abusos e ataques de Denial of Service (DoS) limitando o número de requisições que um cliente pode fazer em um período.
+   - **Validação de Schema**: Garantir que as cargas de dados (JSON/XML) que entram e saem da API sigam exatamente o esquema de dados esperado, prevenindo injeções.
+   - **Testes Específicos**: Aplicação de DAST e SAST focado nos *endpoints* da API.
