@@ -1,5 +1,11 @@
 ## Teste de Software
 
+- **Testes unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
+- **Teste de integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
+- **Teste de validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
+- **Teste de sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
+- **Teste de aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
+
 - **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
 - **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
 - **Teste de Volume**: Verifica a performance do software ao processar **grandes volumes de dados**
