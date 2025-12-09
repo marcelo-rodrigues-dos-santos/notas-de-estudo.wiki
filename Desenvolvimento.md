@@ -8,3 +8,9 @@
      - **Fail Securely (Falha segura)**: em caso de erro ou falha, o sistema deve entrar em um estado mais restritivo e seguro
 
 - **Revisão de Código** (*Code Review*): Processo essencial onde desenvolvedores examinam o código de seus pares para identificar bugs, falhas lógicas e, crucialmente, vulnerabilidades de segurança antes que o código seja mesclado ao branch principal (branch principal)
+
+- **Controles e Testes de Segurança para Aplicações Web**
+   - **SAST** (*Static Application Security Testing*): análise **estática** (código-fonte)
+   - **DAST** (*Dynamic Application Security Testing*): análise **dinâmica** (aplicação em execução)
+   - **IAST** (*Interactive Application Security Testing*): combina SAST e DAST
+   - **Pen Test** (Teste de Penetração): análise manual e exploratória
