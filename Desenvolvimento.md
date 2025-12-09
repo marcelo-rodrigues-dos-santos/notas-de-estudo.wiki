@@ -16,7 +16,20 @@
    - **Pen Test** (Teste de Penetração): análise manual e exploratória
 
 - **Controles e Testes de Segurança para Web Services**
-   - **Autenticação e Autorização**: implementar o padrão **OAuth 2.0** e protocolos como **OIDC** (*OpenID Connect*).
-   - **Rate Limiting** (Limite de Requisições): Prevenir abusos e ataques de Denial of Service (DoS) limitando o número de requisições que um cliente pode fazer em um período.
-   - **Validação de Schema**: Garantir que as cargas de dados (JSON/XML) que entram e saem da API sigam exatamente o esquema de dados esperado, prevenindo injeções.
-   - **Testes Específicos**: Aplicação de DAST e SAST focado nos *endpoints* da API.
+   - **Autenticação e Autorização**: implementar o padrão **OAuth 2.0** e protocolos como **OIDC** (*OpenID Connect*)
+   - **Rate Limiting** (Limite de Requisições): Prevenir abusos e ataques de Denial of Service (DoS) limitando o número de requisições que um cliente pode fazer em um período
+   - **Validação de Schema**: garantir que as cargas de dados (JSON/XML) que entram e saem da API sigam exatamente o esquema de dados esperado, prevenindo injeções
+   - **Testes Específicos**: aplicação de DAST e SAST focado nos *endpoints* da API
+
+- **Melhores práticas de codificação segura OWASP**
+   - **OWASP Top 10**: É um **guia de referência** que lista as 10 vulnerabilidades de segurança mais críticas para aplicações web
+   - **OWASP SAMM** (*Software Assurance Maturity Model*): Fornece um framework para as organizações avaliarem e formularem uma estratégia para integrar a segurança em seu SDLC
+
+- **Secure SLDC** e **Threat Modeling**
+
+   - Threat Modeling: técnica estruturada para identificar, comunicar e mitigar ameaças de segurança e vulnerabilidades em um sistema antes que o código seja escrito
+
+   - **Requisitos/design**: *Threat Modeling* e Definição de Requisitos de Segurança
+   - **Implementação**: Revisão de Código e SAST
+   - **Teste**: DAST, IAST e Teste de Penetração
+   - **Implantação**: Análise de Configuração de Infraestrutura e Monitoramento
