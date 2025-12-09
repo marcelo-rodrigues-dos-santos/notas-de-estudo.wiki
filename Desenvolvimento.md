@@ -26,9 +26,7 @@
    - **OWASP SAMM** (*Software Assurance Maturity Model*): Fornece um framework para as organizações avaliarem e formularem uma estratégia para integrar a segurança em seu SDLC
 
 - **Secure SLDC** e **Threat Modeling**
-
-   - Threat Modeling: técnica estruturada para identificar, comunicar e mitigar ameaças de segurança e vulnerabilidades em um sistema antes que o código seja escrito
-
+   - **Threat Modeling**: técnica estruturada para identificar, comunicar e mitigar ameaças de segurança e vulnerabilidades em um sistema antes que o código seja escrito
    - **Requisitos/design**: *Threat Modeling* e Definição de Requisitos de Segurança
    - **Implementação**: Revisão de Código e SAST
    - **Teste**: DAST, IAST e Teste de Penetração
