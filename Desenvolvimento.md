@@ -6,8 +6,10 @@
    - Tamanho do código
    - Complexidade ciclomática
    - Número de funções
+     - fan-in/fan-out
    - Profundidade de condicionais
 - Métricas **dinâmicas** de qualidade
+   - Número de relatórios de bugs
    - Tempo de inicialização
    - Tempo de resposta
    - Uso de memória
