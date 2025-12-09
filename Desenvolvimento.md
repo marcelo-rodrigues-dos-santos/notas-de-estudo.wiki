@@ -24,8 +24,16 @@
    - **Success Rate** (Taxa de Sucesso): porcentagem de requisições bem sucedidas
    - **Throughput** (Carga de trabalho): quantidade de trabalho ou número de operações executadas por unidade de tempo
    - **Recovery Time** (Tempo de recuperação): tempo necessário para restaurar o serviço após uma falha
+- Atividades de **SQA** (*Software Quality Assurance*)
+   - (1) aplicação de métodos técnicos
+   - (2) realização de revisões técnicas formais
+   - (3) atividades de testes de software
+   - (4) aplicação de padrões e procedimentos
+   - (5) controle de mudanças
+   - (6) medição
+   - (7) anotação e manutenção de registros
 
-## Segurança no Desenvolvimento (Secure SLDC)
+## Segurança no Desenvolvimento (*Secure SLDC*)
 
 - **Programação Segura**: Conjunto de práticas e técnicas usadas durante a codificação para prevenir que o software introduza vulnerabilidades conhecidas
 - **Práticas de programação segura**
