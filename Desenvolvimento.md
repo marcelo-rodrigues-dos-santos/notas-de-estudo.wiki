@@ -13,6 +13,9 @@
    - Uso de memória
    - Velocidade
 - **SLI** (Indicador de Nível de Serviço)
+   - **MTTF** (*Mean Time to Failure*): tempo médio até a primeira falha de um sistema ou componente
+   - **MTBF** (*Mean Time Between Falire*): tempo médio entre falhas sucessivas
+   - **MTTR** (*Mean Time To Repare*):  tempo médio para reparar
    - **Uptime** (Disponibilidade): tempo em que o sistema está disponível para o usuário
    - **Response Time** (Latência): tempo necessário para o servidor responder a uma solicitação
    - **Error Rate** (Taxa de Erro): proporção de requisições que resultam em falhas ou erros
