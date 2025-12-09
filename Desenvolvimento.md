@@ -1,5 +1,14 @@
 ## Teste de Software
 
+- **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
+- **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
+- **Teste de Volume**: Verifica a performance do software ao processar **grandes volumes de dados**
+- **Teste de Escalabilidade**: Avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
+- **Teste de Confiabilidade**: Mede a estabilidade do software em **uso contínuo** por um longo período
+- **Teste de Pico**: Analisa a resposta do sistema a **picos súbitos de carga** ou acesso
+- **Teste de Capacidade**: Determina o **número máximo de usuários ou transações** que o sistema consegue suportar
+- **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
+
 ## Qualidade de Software
 
 - Métricas **estáticas** de qualidade
