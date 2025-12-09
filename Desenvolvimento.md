@@ -32,6 +32,14 @@
    - (5) controle de mudanças
    - (6) medição
    - (7) anotação e manutenção de registros
+- **ISO/IEC 9126**
+   - Norma ISO para qualidade de produto de software. Ela define um conjunto de **parâmetros** com o objetivo de padronizar a avaliação da qualidade de software
+     -  **Funcionalidade**: funções para satisfazer necessidades explícitas e implícitas
+     -  **Confiabilidade**: capacidade do software de manter o seu nível de desempenho dentro de condições estabelecidas por um dado período de tempo
+     -  **Usabilidade**: facilidade de uso e de aprendizagem
+     -  **Eficiência**: relação entre os resultados obtidos e os recursos empregados
+     -  **Manutenibilidade**: facilidade para fazer alterações
+     -  **Portabilidade**: facilidade de ser portado para outro ambiente
 
 ## Segurança no Desenvolvimento (*Secure SLDC*)
 
