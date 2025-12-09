@@ -22,8 +22,8 @@
    - **Testes Específicos**: aplicação de DAST e SAST focado nos *endpoints* da API
 
 - **Melhores práticas de codificação segura OWASP**
-   - **OWASP Top 10**: É um **guia de referência** que lista as 10 vulnerabilidades de segurança mais críticas para aplicações web
-   - **OWASP SAMM** (*Software Assurance Maturity Model*): Fornece um framework para as organizações avaliarem e formularem uma estratégia para integrar a segurança em seu SDLC
+   - **OWASP Top 10**: É um **guia de referência** que lista as **10 vulnerabilidades** de segurança mais críticas para aplicações web
+   - **OWASP SAMM** (*Software Assurance Maturity Model*): Fornece um framework para as organizações avaliarem a **maturidade** de seu processo de desenvolvimento seguro e estabelecerem um roteiro de melhoria contínua
 
 - **Secure SLDC** e **Threat Modeling**
    - **Princípio**: *shift left*
