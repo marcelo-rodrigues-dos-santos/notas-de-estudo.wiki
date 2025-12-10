@@ -1,6 +1,7 @@
 ## **Design Patterns**
 
 ![GoF](/marcelo-d3v/documentation/blob/main/imgs/GoF.png)
+![GoF 2](/marcelo-d3v/documentation/blob/main/imgs/GoF2.png)
 
 ## Teste de Software
 - **Testes unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
