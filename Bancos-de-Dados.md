@@ -128,19 +128,21 @@
      - Monitoramento de **Qualidade** (*drifts* e anomalias)
      - Prometeus, Grafana
 
-## Data Mesh
-- **Princípios**:
-   - **Arquitetura** de dados **descentralizada**
-   - Orientação ao **domínio**
-   - Dado como **produto**
-   - Plataforma **self-service**
-   - **Governança federada**
-- **Benefícios**:
-   - Democratização dos dados
-   - Interoperabilidade
-   - Segurança e conformidade
+## Data Mesh / Data Fabric
 
-## Data Fabric
+- **Data Mesh**
+   - **Princípios**:
+     - **Arquitetura** de dados **descentralizada**
+     - Orientação ao **domínio**
+     - Dado como **produto**
+     - Plataforma **self-service**
+     - **Governança federada**
+   - **Benefícios**:
+     - Democratização dos dados
+     - Interoperabilidade
+     - Segurança e conformidade
+
+- **Data Fabric**
    - **Integração**
    - **Virtualização de Dados**
    - **Catálogo Unificado**
