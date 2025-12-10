@@ -166,7 +166,7 @@
      - **MIB** (Management Information Base) – base de objetos gerenciados.
      - **Versões**:
         - v1 – básica, insegura
-        - V2c – performance melhor, ainda insegura (community strings)
+        - v2c – performance melhor, ainda insegura (community strings)
         - v3 – adiciona autenticação e criptografia (mais segura)
      - **Comunicação**:
         - Polling: GET, GET-NEXT, GET-BULK
