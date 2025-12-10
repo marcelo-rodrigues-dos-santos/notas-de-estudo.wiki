@@ -130,22 +130,22 @@
 
 ## Data Mesh / Data Fabric
 - **Data Mesh**
-   - **Princípios**:
-     - **Arquitetura** de dados **descentralizada**
+   - Conceitos:
      - Orientação ao **domínio**
      - Dado como **produto**
      - Plataforma **self-service**
      - **Governança federada**
-   - **Benefícios**:
+   - Benefícios:
      - Democratização dos dados
      - Interoperabilidade
      - Segurança e conformidade
 - **Data Fabric**
-   - **Integração**
-   - **Virtualização de Dados**
-   - **Catálogo Unificado**
-   - **Acesso Unificado**
-   - **Governança Unificada**
-   - **Automação inteligente**
-     - Metadados ativos
-     - *Machine Learning*
+   - Conceitos:
+     - **Integração**
+     - **Virtualização de Dados**
+     - **Catálogo Unificado**
+     - **Acesso Unificado**
+     - **Governança Unificada**
+     - **Automação inteligente**
+       - Metadados ativos
+       - Machine Learning
