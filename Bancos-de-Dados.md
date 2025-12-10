@@ -89,10 +89,10 @@
      - **Treinamento de usuários**
 - **Metadados**
    - Tipos de Metadados:
-     - Metadados Técnicos (Tabelas, campos, tipos de dados, estruturas físicas)
-     - Metadados de Negócio (Glossário de termos, regras de negócio, significados)
-     - Metadados Operacionais (Logs, histórico de carga, horários de atualização)
-     - Metadados de Processo (Fluxos, linhagem de dados)
+     - Metadados **Técnicos** (Tabelas, campos, tipos de dados, estruturas físicas)
+     - Metadados **de Negócio** (Glossário de termos, regras de negócio, significados)
+     - Metadados **Operacionais** (Logs, histórico de carga, horários de atualização)
+     - Metadados **de Processo** (Fluxos, linhagem de dados)
    - Atividades:
      - **Catálogo de Metadados** (Gerenciamento do inventário)
      - **Linhagem de Dados** (Rastreamento: origem → transformações → destino)
