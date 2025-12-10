@@ -139,7 +139,7 @@
    - **Benefícios**:
      - Democratização dos dados
      - Interoperabilidade
-     - Segurança e conformidade<br><br>
+     - Segurança e conformidade
 - **Data Fabric**
    - **Integração**
    - **Virtualização de Dados**
