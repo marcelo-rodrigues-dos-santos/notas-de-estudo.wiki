@@ -122,6 +122,7 @@
 
 ## **SASE** (***Secure Access Service Edge***)
 - **Conceito**: **Convergência** de rede e segurança em uma plataforma única na nuvem
+- **Vantagem**: Ao distribuir a segurança por pontos de presença (PoPs) globais, o SASE garante que o tráfego seja inspecionado perto do usuário (*Service Edge*), evitando o *hairpinning* (roteamento desnecessário para o datacenter central)
 - **Componentes**:
    - **SD-WAN** (*Software-Defined Wide Area Network*): É o componente de **rede** do SASE
      - Otimização e roteamento inteligente do tráfego
