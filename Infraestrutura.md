@@ -219,6 +219,7 @@
    - ***Reserved Instances*** (RIs)
    - ***Saving Plans***
    - ***Committed Use Discounts*** (CUDs)
+   - **Desativação de Recursos Ociosos** (*Idle Resources*)
 - **Fase 3: Operar**
    - Implementação da **Governança Finanaceira em Nuvem**
      - **Orçamentação** (*Budgeting*)
