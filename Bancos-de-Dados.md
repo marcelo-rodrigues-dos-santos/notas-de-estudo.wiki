@@ -145,5 +145,6 @@
    - **Técnicas**:
      - **Virtualização de Dados**
      - **Catálogo Unificado**
-     - **Automação**
+     - **Acesso unificado**
+     - **Automação inteligente**
      - **IA/ML**
