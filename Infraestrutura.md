@@ -216,7 +216,7 @@
    - Análise de *Drivers* de Custo
 - **Fase 2: Otimizar**
    - **Dimensionamento Correto** (*Right-sizing*)
-   - ***Reserved INstances*** (RIs)
+   - ***Reserved Instances*** (RIs)
    - ***Saving Plans***
    - ***Committed Use Discounts*** (CUDs)
 - **Fase 3: Operar**
