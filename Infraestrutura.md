@@ -215,17 +215,16 @@
    - Monitoramento em Tempo Real do consumo
    - Análise de *Drivers* de Custo
 - **Fase 2: Otimizar**
-   - **Dimensionamento Correto** (*Right-sizing*)
+   - ***Right-sizing***
    - ***Reserved Instances*** (RIs)
    - ***Saving Plans***
    - ***Committed Use Discounts*** (CUDs)
    - **Desativação de Recursos Ociosos** (*Idle Resources*)
-- **Fase 3: Operar**
-   - Implementação da **Governança Finanaceira em Nuvem**
-     - **Orçamentação** (*Budgeting*)
-     - **Automação de Desligamento** (*Schedule Shutdown*)
-     - **Centro de Excelência em Nuvem** (*Cloud Center of Excellence* - CCoE)
-   - Estabelecimento de Orçamentos e Alertas
+- **Fase 3: Operar** (Implementação da **Governança Financeira em Nuvem**)
+   - **Orçamentação** (*Budgeting*)
+   - **Automação de Desligamento** (*Schedule Shutdown*)
+   - **Centro de Excelência em Nuvem** (*Cloud Center of Excellence* - CCoE)
+   - **Alertas de Orçamento**
    - **Showback** (Prestação de contas) = fatura **informativa**
    - **Chargeback** (Cobrança) = fatura **real** <br><br>
 - **Ferramentas de CCM** (*Cloud Cost Management*)
