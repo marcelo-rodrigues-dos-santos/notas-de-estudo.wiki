@@ -98,14 +98,16 @@
      - **Linhagem de Dados** (Rastreamento: origem → transformações → destino)
 
 - **Data Stewardship** (Guardião dos Dados)
-   - ***Data Steward*** é responsável por definir e aplicar a política de dados em um domínio específico. Os *Stewards* trabalham sob a supervisão do **Data Owner** (Proprietário dos Dados)
+   - ***Data Steward*** é responsável por. 
    - **Responsabilidades**:
-     - Qualidade dos Dados
-     - Documentação de Metadados
+     - Definir e aplicar a política de dados em um domínio específico
+     - Qualidade
+     - Documentação
      - Identificação e resolução de problemas relacionados à qualidade de dados
      - Conformidade e políticas
        - **Governança**, **Segurança** e **Privacidade** (**LGPD**)
      - Integração entre Negócio e TI
+     - Os *Stewards* trabalham sob a supervisão do **Data Owner** (Proprietário dos Dados)
 
 ![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
 
