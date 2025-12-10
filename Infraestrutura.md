@@ -175,6 +175,8 @@
    - **ICMP** = Monitoramento de disponibilidade e latência (ping, tracerout)
    - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
    - **Syslog** = Registro centralizado de logs (porta **514/UDP**)
+     - Campo **Facility** (origem)
+     - Campo **Severity** (importância: Emergency, Error, Notice)
 - **Ferramentas**
    - **Prometheus** = Coletor de métricas por **pull** (*scraping*), *time series*, **PromQL**, exporters, alertmanager
    - **Grafana** = *Dashboards* multiplataforma para visualização (métricas, logs e traces)
