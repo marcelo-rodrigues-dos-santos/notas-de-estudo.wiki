@@ -141,11 +141,11 @@
    - Segurança e conformidade
 
 ## Data Fabric
-   - **Definição**: **Arquitetura** para **integração** e **gerenciamento** de dados distribuídos
-   - **Técnicas**:
-     - **Virtualização de Dados**
-     - **Catálogo Unificado**
-     - **Acesso unificado**
-     - **Automação inteligente**
-       - Metadados ativos
-       - *Machine Learning*
+   - **Integração**
+   - **Virtualização de Dados**
+   - **Catálogo Unificado**
+   - **Acesso Unificado**
+   - **Governança Unificada**
+   - **Automação inteligente**
+     - Metadados ativos
+     - *Machine Learning*
