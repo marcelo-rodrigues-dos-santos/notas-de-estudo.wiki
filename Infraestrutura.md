@@ -217,7 +217,9 @@
 - **Fase 2: Otimizar**
    - Otimização de Recursos
      - Redimensionamento (*Right-sizing*)
-     - Uso de Instâncias Reservadas (RIs) e Compromissos de Uso (CUDs)
+     - Instâncias Reservadas (RIs)
+     - Saving Plans
+     - Compromissos de Uso (CUDs)
 - **Fase 3: Operar**
    - Implementação da **Governança Finanaceira em Nuvem**
      - **Orçamentação** (*Budgeting*)
