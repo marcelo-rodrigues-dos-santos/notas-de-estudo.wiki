@@ -98,10 +98,10 @@
      - **Linhagem de Dados** (Rastreamento: origem → transformações → destino)
 
 - **Data Stewardship** (Guardião dos Dados)
-   - ***Data Steward*** é o profissional responsável pela **gestão tática e operacional dos dados**, garantindo **qualidade**, **documentação**, **conformidade**, **uso adequado** e **alinhamento entre áreas de negócio e TI**, dentro das diretrizes de **Governança de Dados**. Os Stewards trabalham sob a supervisão do **Data Owner** (Proprietário dos Dados)
+   - ***Data Steward*** é responsável por definir e aplicar a política de dados em um domínio específico. Os *Stewards* trabalham sob a supervisão do **Data Owner** (Proprietário dos Dados)
    - **Responsabilidades**:
      - Qualidade dos Dados
-     - Documentação e Metadados
+     - Documentação de Metadados
      - Identificação e resolução de problemas relacionados à qualidade de dados
      - Conformidade e políticas
        - **Governança**, **Segurança** e **Privacidade** (**LGPD**)
