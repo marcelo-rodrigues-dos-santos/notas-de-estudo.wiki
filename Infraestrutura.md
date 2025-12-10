@@ -98,9 +98,7 @@
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
 
 ## *Edge Computing*
-- **Conceito**: Arquitetura de processamento distribuído na borda da rede
-- **Fog computing** (Computação em névoa): camada intermediária entre a nuvem (*cloud*) e a borda (*edge*)
-- **Casos de uso**: IoT, IIoT, sensores industriais, veículos conectados, setor de energia e petróleo, monitores de saúde, telecomunicações e redes 5G (NFV, vRAN, MEC), CDNs e ambientes remotos e críicos
+- **Fog computing**: camada intermediária (*middleware*) entre a nuvem (*cloud*) e a borda (*edge*)
 - **Características**/**vantagens**:
    - Latência ultra baixa
    - Maior segurança e conformidade
