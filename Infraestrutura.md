@@ -222,7 +222,7 @@
 - **Fase 3: Operar**
    - Implementação da **Governança Finanaceira em Nuvem**
      - **Orçamentação** (*Budgeting*)
-     - **Automação de Desligamento**
+     - **Automação de Desligamento** (*Schedule Shutdown*)
      - **Centro de Excelência em Nuvem** (*Cloud Center of Excellence* - CCoE)
    - Estabelecimento de Orçamentos e Alertas
    - **Showback** (Prestação de contas) = fatura **informativa**
