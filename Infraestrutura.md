@@ -79,10 +79,10 @@
        - Geração de artefatos
        - Implantação
      - Pipeline (fases)
-       - Componente
-       - Subsistema
-       - Sistema
-       - Produção
+       - Componente: certificação por revisões de código, testes e analisadores de código
+       - Subsistema: certificação no ambiente de **testing**
+       - Sistema: certificação no ambiente de **staging**
+       - Produção: certificação no ambiente de **produção**
    - IaC (*Infrastructure as Code*)
      - Declarativa: define o estado desejado do sistema
      - Imperativa: define os comandos específicos necessários para a configuração desejada
