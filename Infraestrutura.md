@@ -169,8 +169,8 @@
         - v2c – performance melhor, ainda insegura (community strings)
         - v3 – adiciona autenticação e criptografia (mais segura)
      - **Comunicação**:
-        - Polling: GET, GET-NEXT, GET-BULK
-        - Notificações: TRAP (não confirmado), INFORM (confirmado)
+        - Polling (ativo e periódico): GET, GET-NEXT, GET-BULK
+        - Notificações (reativo e imediato): TRAP (não confirmado), INFORM (confirmado)
    - **NetFlow**/**sFlow**/**IPFix** = Monitoramento de fluxos de tráfego
    - **ICMP** = Monitoramento de disponibilidade e latência (ping, tracerout)
    - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
