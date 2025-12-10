@@ -129,7 +129,6 @@
      - Prometeus, Grafana
 
 ## Data Mesh / Data Fabric
-
 - **Data Mesh**
    - **Princípios**:
      - **Arquitetura** de dados **descentralizada**
@@ -141,7 +140,6 @@
      - Democratização dos dados
      - Interoperabilidade
      - Segurança e conformidade
-
 - **Data Fabric**
    - **Integração**
    - **Virtualização de Dados**
