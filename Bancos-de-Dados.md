@@ -147,4 +147,5 @@
      - **Catálogo Unificado**
      - **Acesso unificado**
      - **Automação inteligente**
-     - **IA/ML**
+       - Metadados ativos
+       - *Machine Learning*
