@@ -220,7 +220,7 @@
    - ***Saving Plans***
    - ***Committed Use Discounts*** (CUDs)
    - **Desativação de Recursos Ociosos** (*Idle Resources*)
-- **Fase 3: Operar** (Implementação da **Governança Financeira em Nuvem**)
+- **Fase 3: Operar**
    - **Orçamentação** (*Budgeting*)
    - **Automação de Desligamento** (*Schedule Shutdown*)
    - **Centro de Excelência em Nuvem** (*Cloud Center of Excellence* - CCoE)
