@@ -1,6 +1,6 @@
 ## BANCOS DE DADOS DIMENSIONAL
 
-**TÉCNICAS DE MODELAGEM DIMENSIONAL**<br>
+**MODELAGEM DIMENSIONAL**<br>
 - **Tipos de esquema**
    - **Esquema em Estrela** (*Star Schema*): uma tabela fato no centro e tabelas dimensão ao redor (**desnormalizadas**)
    - **Esquema em Floco de Neve** (*Snowflake Schema*): uma tabela fato no centro e múltiplas tabelas dimensão (**normalizadas**)
@@ -24,7 +24,9 @@
 - **Tipo 3** – cria coluna alternativa
 - **Tipos 4** e **6** – híbridos para análises avançadas
 
-**TÉCNICAS DE OTIMIZAÇÃO MULTIDIMENSIONAL**
+**TÉCNICAS DE OTIMIZAÇÃO**
+
+![Métricas BD](/marcelo-d3v/documentation/blob/main/imgs/metricas_BD.png)
 
 - **Indexação**
    - Bitmap Index
