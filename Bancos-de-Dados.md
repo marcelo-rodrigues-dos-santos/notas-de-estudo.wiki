@@ -73,8 +73,8 @@
 | --- | --- | --- | --- |
 | **Estrutura** | Relacional | Relacional | Relacional e Distribuído |
 | **Mecanismos** | MySQL, PostgreSQL, MariaDB, Oracle, SQL Server, Amazon Aurora | SQL Server | Proprietário do Google |
-| Escalabilidade | Vertical/Horizontal | Elástica automatizada | Horizontal nativa, global e automática |
-| Diferencial principal | Várias opções de BD e facilidade | Automação, segurança e integração com soluções MS | Operação global, consistência rigorosa |
+| Escalabilidade | Vertical e Horizontal (Multi-AZ) | Elástica automatizada | Horizontal nativa, global e automática |
+| Diferencial principal | Várias opções de BD e facilidade de uso | Automação, segurança (TDE, MFA) e integração com soluções MS | Escala global (TrueTime), consistência forte |
 
 ## Governança de Dados (DAMA DMBOK)
 - **Arquitetura de Dados**
