@@ -23,6 +23,11 @@
    - **Dirty Read** (Leitura Suja)
    - **Non-Repeatable Read** (Leitura Não-Repetível)
    - **Phantom Read** (Leitura Fantasma)
+- Técnicas de Controle de Consistência:
+   - **2PC** (*Two-phase commit*)
+     - Preparação e Comprometimento ou Desistência
+   - **3PC** (*Three-phase commit*)
+     - Preparação, Pré-compromentimento e Compromentimento ou Desistência
 - Técnicas de Controle de Concorrência:
    - **Bloqueio** (*Locking*)
      - **Bloqueio exclusivo**
@@ -36,11 +41,6 @@
      - Serializable
    - **Filas de Espera** (*Wait-Die* e *Wound Wait*)
    - **Controle de Concorrência Concorrente** (CC-CC)
-- Técnicas de Controle de Consistência:
-   - **2PC** (*Two-phase commit*)
-     - Preparação e Comprometimento ou Desistência
-   - **3PC** (*Three-phase commit*)
-     - Preparação, Pré-compromentimento e Compromentimento ou Desistência
 - Técnicas de balanceamento de carga:
    - **Round Robin**
    - **Least Connections**
@@ -68,9 +68,10 @@
 - Elementos centrais:
    - **Escalabilidade automática** (*auto-scaling*)
    - **Alta disponibilidade**
-- **AWS RDS**
-- **Azure SQL Database**
-- **Google Cloud Spanner**
+|   | **AWS RDS** | **Azure SQL Database** | **Google Cloud Spanner** |
+| --- | --- | --- | --- |
+| **Estrutura** | Relacional | Relacional | Relacional e Distribuído |
+|  |  |  |  |
 
 ## Governança de Dados (DAMA DMBOK)
 - **Arquitetura de Dados**
