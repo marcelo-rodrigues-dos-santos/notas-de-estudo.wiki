@@ -80,6 +80,8 @@ Framework **Hadoop** e seus componentes:
 
 Conjunto de estratégias, processos e tecnologias para, a partir de grandes volumes de dados, **coletar**, **armazenar**, **processar**, **analisar**, **visualizar** e **tomar decisões**
 
+![DW](/marcelo-d3v/documentation/blob/main/imgs/DW.jpg)
+
 Componentes de uma arquitetura de BI:  
 - Fonte de Dados (transacionais e externos)  
 - ETL
@@ -98,23 +100,13 @@ Camadas de informação de um **Dashboard**:
 - Gerenciamento (estratégico)  
 
 Tecnologias e frameworks:  
-- **Power BI**
-- **Tableau**
-- **Qlik**
+- **Power BI**, **Tableau**, **Qlik**
 
 ## ARMAZENAMENTO DE DADOS
 
-- **Data Lake**: é um repositório centralizado projetado para armazenar, processar e proteger grandes quantidades de dados estruturados, semiestruturados e não estruturados
-- **Data Warehouse**: é um **grande repositório de dados** (multidimensionais), **não volátil** e **histórico**  
-
-Características:
-
-- Orientado a assunto  
-- Integrado  
-- Variante no tempo  
-- Não volátil  
-
-**Data Mart**: é um subconjunto de dados de um *Data Warehouse*, isto é, um repositório de dados especializado em uma determinada área ou departamento do negócio
+- **Data Lake**: repositório centralizado para armazenar grandes quantidades de dados estruturados, semiestruturados e não estruturados
+- **Data Warehouse**: repositório de dados não volátil e **histórico**  
+- **Data Mart**: subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
 
 ## PROCESSAMENTO DE DADOS
 
@@ -125,29 +117,22 @@ Características:
    - **Transformação**: Limpeza de dados, padronização, formatação, conversão de tipos de dados, aplicação de regras de negócio, agregação dos dados  
    - **Carga**: Definição da estrutura de destino, mapeamento dos dados, carregamento incremental, validação do carregamento, monitoramento e log de carga  
 
-Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *data staging area*  
+Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *staging area*  
 
-## OLAP
+## OLAP (*Online Analytical Processing*)
 
-**OLAP** (*Online Analytical Processing*) é o nome dado à **técnica de análise** dos dados que são armazenados em **data warehouses** sendo capazes de gerar **relatórios** para a tomada de decisões
-
-Operações em ferramentas OLAP:  
-
-1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)  
-2 - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)  
-3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério  
-4 - **Slice**: parecida com a operação de dice, mas permite que selecione uma única dimensão  
-5 - **Pivot**: rotaciona a visão das dimensões  
-6 - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão  
-7 - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão  
-
-Arquiteturas de OLAP:  
-
-- **MOLAP**: Arquitetura clássica, com modelos multidimensionais. Requer pré-processamento  
-- **ROLAP**: Trabalha com modelos relacionais. Não requer pré-processamento  
-- **HOLAP**: Arquitetura híbrida  
-
-![DW](/marcelo-d3v/documentation/blob/main/imgs/DW.jpg)
+- Técnicas:
+   - 1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)  
+   - 2 - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)  
+   - 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério  
+   - 4 - **Slice**: parecida com a operação de dice, mas permite que selecione uma única dimensão  
+   - 5 - **Pivot**: rotaciona a visão das dimensões  
+   - 6 - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão  
+   - 7 - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão  
+- Arquiteturas de OLAP:
+   - **MOLAP**: Arquitetura clássica, com modelos multidimensionais. Requer pré-processamento  
+   - **ROLAP**: Trabalha com modelos relacionais. Não requer pré-processamento  
+   - **HOLAP**: Arquitetura híbrida  
 
 ## Data Mining
 
