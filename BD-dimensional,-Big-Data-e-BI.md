@@ -1,6 +1,4 @@
 ## BANCOS DE DADOS DIMENSIONAL
-
-**MODELAGEM DIMENSIONAL**<br>
 - **Tipos de esquema**
    - **Esquema em Estrela** (*Star Schema*): uma tabela fato no centro e tabelas dimensão ao redor (**desnormalizadas**)
    - **Esquema em Floco de Neve** (*Snowflake Schema*): uma tabela fato no centro e múltiplas tabelas dimensão (**normalizadas**)
@@ -9,24 +7,21 @@
      - **Degenerada**: valores no fato
      - **Junk dimension**: atributos *misc* agrupados
      - **Mini-dimension**: usada para controle de alterações rápidas (SCD Type 4 + pontes)
-
 - **Modelo Dimensional de Kimball**:
    - **Granularidade**: nível de detalhe do fato
    - **Fatos**: medidas numéricas
    - **Dimensões**: contexto para análise
    - **Hierarquias**: níveis de drill-down e roll-up
 
-**TÉCNICAS DE GERENCIAMENTO DE DIMENSÕES** (SCD – *Slowly Changing Dimensions*)
-
-- **Tipo 0** – mantém o valor original
-- **Tipo 1** – sobrescreve o valor
-- **Tipo 2** – historiza criando novo registro
-- **Tipo 3** – cria coluna alternativa
-- **Tipos 4** e **6** – híbridos para análises avançadas
-
 ![Métricas BD](/marcelo-d3v/documentation/blob/main/imgs/metricas_BD.png)
 
 ## **TÉCNICAS DE OTIMIZAÇÃO**
+- **Gerenciamento de Dimensões** (SCD – *Slowly Changing Dimensions*)
+   - **Tipo 0** – mantém o valor original
+   - **Tipo 1** – sobrescreve o valor
+   - **Tipo 2** – historiza criando novo registro
+   - **Tipo 3** – cria coluna alternativa
+   - **Tipos 4** e **6** – híbridos para análises avançadas
 - **Indexação**
    - B-Tree Index
      - Alta cardinalidade (igualde e intervalos)
@@ -64,26 +59,21 @@
    - Pré-join de dimensões estáticas (denormalização)
 
 ## BIG DATA
-
-**Conceito dos 5 V's**:
-
-- **Volume**: grande quantidade de dados  
-- **Variedade**: grande variedade de tipos de dados  
-- **Velocidade**: rapidez com o que os dados são produzidos
-- **Veracidade**: qualidade dos dados  
-- **Valor**: utilidade para agregar valor  
-
-Tipos de análise:
-
-- **Análise Descritiva**: entender o cenário atual  
-- **Análise Diagnóstica**: encontrar as causas de um evento  
-- **Análise Preditiva**: prever cenários futuros  
-- **Análise Prescritiva**: encontrar as consequências de um evento  
-
-Framework **Hadoop** e seus componentes:  
-- Hadoop HDFS (unidade de armazenamento)
-- Hadoop MapReduce (unidade de processamento)
-- Hadoop YARN (gerenciamento de recursos)
+- **Conceito dos 5 V's**
+   - **Volume**: grande quantidade de dados  
+   - **Variedade**: grande variedade de tipos de dados  
+   - **Velocidade**: rapidez com o que os dados são produzidos
+   - **Veracidade**: qualidade dos dados  
+   - **Valor**: utilidade para agregar valor  
+- Tipos de análise:
+   - **Análise Descritiva**: entender o cenário atual  
+   - **Análise Diagnóstica**: encontrar as causas de um evento  
+   - **Análise Preditiva**: prever cenários futuros  
+   - **Análise Prescritiva**: encontrar as consequências de um evento  
+- Ecossistema Hadoop:
+   - **Hadoop HDFS** (unidade de armazenamento)
+   - **Hadoop MapReduce** (unidade de processamento)
+   - **Hadoop YARN** (gerenciamento de recursos)
 
 ## BUSINESS INTELLIGENCE (BI)
 
