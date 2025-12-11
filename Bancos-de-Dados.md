@@ -71,7 +71,7 @@
 | Aspectos  | **AWS RDS** | **Azure SQL Database** | **Google Cloud Spanner** |
 | --- | --- | --- | --- |
 | **Estrutura** | Relacional | Relacional | Relacional e Distribuído |
-|  |  |  |  |
+| **Mecanismos** | MySQL, PostgreSQL, MariaDB, Oracle, SQL Server, Amazon Aurora | SQL Server | Proprietário do Google |
 
 ## Governança de Dados (DAMA DMBOK)
 - **Arquitetura de Dados**
