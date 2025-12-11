@@ -33,12 +33,12 @@
    - Star Join Index
    - Join Index
 - **Fragmentação**
-   - Particionamento **composto** (dois particionamentos aninhados)
    - Particionamento **vertical** (divide colunas)
    - Particionamento **horizontal** (divide linhas)
-     - Por intervalo (valores numéricos)
-     - Por lista (categorias)
-     - Por hash (divisão uniforme)
+     - Intervalo (valores numéricos)
+     - Lista (categorias)
+     - Hash (divisão uniforme)
+     - Composto (dois particionamentos aninhados)
      - **Sharding**: particionamento **distribuído**
 - **Materialized Views**
    - Guardam resultados de agregações e junções
