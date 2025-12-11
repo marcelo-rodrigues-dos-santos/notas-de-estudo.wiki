@@ -27,7 +27,7 @@
 ![Métricas BD](/marcelo-d3v/documentation/blob/main/imgs/metricas_BD.png)
 
 **TÉCNICAS DE OTIMIZAÇÃO**
-- **Indexação**
+- **Indexação** (otimização de leitura)
    - B-Tree Index
      - Alta cardinalidade (igualde e intervalos)
    - Bitmap Index
@@ -36,7 +36,7 @@
      - Chaves de tabelas (JOINs repetitivos)
    - Star Join Index
      - Dimensões + fato (JOINs em star schema)
-- **Fragmentação**
+- **Fragmentação** (otimização estrutural: leitura + escrita)
    - Particionamento **vertical** (divide colunas)
    - Particionamento **horizontal** (divide linhas)
      - Intervalo (valores numéricos)
