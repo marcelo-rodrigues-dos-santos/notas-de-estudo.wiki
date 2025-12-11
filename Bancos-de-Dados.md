@@ -68,7 +68,7 @@
 - Elementos centrais:
    - **Escalabilidade automática** (*auto-scaling*)
    - **Alta disponibilidade**
-|   | **AWS RDS** | **Azure SQL Database** | **Google Cloud Spanner** |
+| Aspectos  | **AWS RDS** | **Azure SQL Database** | **Google Cloud Spanner** |
 | --- | --- | --- | --- |
 | **Estrutura** | Relacional | Relacional | Relacional e Distribuído |
 |  |  |  |  |
