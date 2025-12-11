@@ -103,7 +103,7 @@ Durante o processo de ETL, é utilizado um **repositório temporário** de dados
    - **Data Warehouse**: repositório de dados não volátil e **histórico**
    - **Data Mart**: subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
 
-- **ANÁLISE DE DADOS
+- **ANÁLISE DE DADOS**
    - **Técnicas de OLAP**
      - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)
      - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)
