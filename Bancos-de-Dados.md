@@ -65,10 +65,12 @@
 | Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semiestruturados) |
 
 ## Bancos de Dados em Nuvem (DBaaS)
-
-- AWS RDS
-- Azure SQL Database
-- Google Cloud Spanner
+- Elementos centrais:
+   - **Escalabilidade automática** (*auto-scaling*)
+   - **Alta disponibilidade**
+- **AWS RDS**
+- **Azure SQL Database**
+- **Google Cloud Spanner**
 
 ## Governança de Dados (DAMA DMBOK)
 - **Arquitetura de Dados**
