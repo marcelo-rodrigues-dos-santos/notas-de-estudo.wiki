@@ -24,10 +24,9 @@
 - **Tipo 3** – cria coluna alternativa
 - **Tipos 4** e **6** – híbridos para análises avançadas
 
-**TÉCNICAS DE OTIMIZAÇÃO**
-
 ![Métricas BD](/marcelo-d3v/documentation/blob/main/imgs/metricas_BD.png)
 
+**TÉCNICAS DE OTIMIZAÇÃO**
 - **Indexação**
    - Bitmap Index
    - B-Tree Index
