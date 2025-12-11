@@ -92,11 +92,10 @@ Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar
 - Tecnologias:  
    - **Power BI**, **Tableau**, **Qlik**
 
-- **ETL** (*Extraction, Transform and Load*)
-   - **Extração**: Identificação da fonte de dados, conexão à fonte de dados, extração dos dados, tratamento inicial dos dados  
-   - **Transformação**: Limpeza de dados, padronização, formatação, conversão de tipos de dados, aplicação de regras de negócio, agregação dos dados  
-   - **Carga**: Definição da estrutura de destino, mapeamento dos dados, carregamento incremental, validação do carregamento, monitoramento e log de carga
-Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *staging area*
+- **ETL** (área de *staging*)
+   - **Extração**: Identificação, conexão à fonte de dados, extração e tratamento inicial dos dados  
+   - **Transformação**: Limpeza, padronização, formatação e conversão de tipos de dados, aplicação de regras de negócio, agregação dos dados  
+   - **Carga**: Definição da estrutura de destino, mapeamento e carregamento **incremental**, validação do carregamento, monitoramento e log de carga
 
 - **ARMAZENAMENTO DE DADOS**
    - **Data Lake** = repositório de dados **não estruturados**
