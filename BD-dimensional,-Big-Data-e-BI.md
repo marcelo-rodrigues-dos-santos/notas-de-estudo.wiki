@@ -33,7 +33,7 @@
    - B-Tree Index
    - Star Join Index
    - Join Index
-- **Particionamento**
+- **Particionamento/Fragmentação**
    - Por intervalo
    - Por hash
    - Por lista
