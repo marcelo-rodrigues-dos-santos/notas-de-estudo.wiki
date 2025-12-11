@@ -103,18 +103,19 @@ Durante o processo de ETL, é utilizado um **repositório temporário** de dados
    - **Data Warehouse**: repositório de dados não volátil e **histórico**
    - **Data Mart**: subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
 
-- **ANÁLISE DE DADOS - OLAP** (*Online Analytical Processing*)
-   - 1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)
-   - 2 - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)
-   - 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério
-   - 4 - **Slice**: parecida com a operação de dice, mas permite que selecione uma única dimensão
-   - 5 - **Pivot**: rotaciona a visão das dimensões
-   - 6 - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão
-   - 7 - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão
-- **Arquiteturas de OLAP**
-   - **MOLAP**: Arquitetura com modelos multidimensionais. Requer pré-processamento
-   - **ROLAP**: Arquitetura com modelos relacionais. Não requer pré-processamento
-   - **HOLAP**: Arquitetura híbrida
+- **ANÁLISE DE DADOS
+   - **Técnicas de OLAP**
+     - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)
+     - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)
+     - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério
+     - **Slice**: parecida com a operação de dice, mas permite que selecione uma única dimensão
+     - **Pivot**: rotaciona a visão das dimensões
+     - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão
+     - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão
+   - **Arquiteturas de OLAP**
+     - **MOLAP**: Arquitetura com modelos multidimensionais. Requer pré-processamento
+     - **ROLAP**: Arquitetura com modelos relacionais. Não requer pré-processamento
+     - **HOLAP**: Arquitetura híbrida
 
 - **Self-Service Analytics**
    - Autonomia para criar dashboards, relatórios e consultas
