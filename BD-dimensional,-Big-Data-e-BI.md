@@ -99,9 +99,9 @@ Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar
 Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *staging area*
 
 - **ARMAZENAMENTO DE DADOS**
-   - **Data Lake**: repositório centralizado para armazenar grandes quantidades de dados estruturados, semiestruturados e não estruturados
-   - **Data Warehouse**: repositório de dados não volátil e **histórico**
-   - **Data Mart**: subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
+   - **Data Lake** = repositório de dados **não estruturados**
+   - **Data Warehouse** = repositório de dados **estruturados** e históricos
+   - **Data Mart** = subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
 
 - **ANÁLISE DE DADOS**
    - **Técnicas de OLAP**
@@ -113,9 +113,9 @@ Durante o processo de ETL, é utilizado um **repositório temporário** de dados
      - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão
      - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão
    - **Arquiteturas de OLAP**
-     - **MOLAP**: Arquitetura com modelos multidimensionais. Requer pré-processamento
-     - **ROLAP**: Arquitetura com modelos relacionais. Não requer pré-processamento
-     - **HOLAP**: Arquitetura híbrida
+     - **MOLAP** = Arquitetura com modelos **multidimensionais**. Requer pré-processamento
+     - **ROLAP** = Arquitetura com modelos **relacionais**. Não requer pré-processamento
+     - **HOLAP** = Arquitetura **híbrida**
 
 - **Self-Service Analytics**
    - Autonomia para criar dashboards, relatórios e consultas
