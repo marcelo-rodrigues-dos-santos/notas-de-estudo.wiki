@@ -25,7 +25,6 @@
        - Qualquer ponto de dados que esteja mais distante de 1,5 vezes o IQR acima do Q3 ou abaixo do Q1
      - Agregação (*Group-by*, média, soma, contagem, percentis)
 - **INGESTÃO DE DADOS**
-   - Ingestão de dados estruturados, semiestruturados e não estruturados
    - **Ingestão de dados em lote (*batch*)**
      - Grandes volumes de dados em **intervalos regulares** (ciclos). Possui **alta latência**
    - **Ingestão de dados em *streaming***
