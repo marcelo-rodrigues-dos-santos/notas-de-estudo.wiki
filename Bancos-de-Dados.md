@@ -64,7 +64,7 @@
 | Orientado a Colunas | Cassandra, Hbase | consultas analíticas, otimização de leitura e gravação |
 | Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semiestruturados) |
 
-## Bancos de Dados em Nuvem
+## Bancos de Dados em Nuvem (DBaaS)
 
 - AWS RDS
 - Azure SQL Database
