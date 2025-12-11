@@ -28,10 +28,14 @@
 
 **TÉCNICAS DE OTIMIZAÇÃO**
 - **Indexação**
-   - Bitmap Index
    - B-Tree Index
-   - Star Join Index
+     - Alta cardinalidade (igualde e intervalos)
+   - Bitmap Index
+     - Baixa cardinalidade (combinação de filtros)
    - Join Index
+     - Chaves de tabelas (JOINs repetitivos)
+   - Star Join Index
+     - Dimensões + fato (JOINs em star schema)
 - **Fragmentação**
    - Particionamento **vertical** (divide colunas)
    - Particionamento **horizontal** (divide linhas)
