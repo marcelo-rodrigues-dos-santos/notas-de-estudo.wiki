@@ -147,6 +147,8 @@ Arquiteturas de OLAP:
 - **ROLAP**: Trabalha com modelos relacionais. Não requer pré-processamento  
 - **HOLAP**: Arquitetura híbrida  
 
+![DW](/marcelo-d3v/documentation/blob/main/imgs/DW.jpg)
+
 ## Data Mining
 
 **Data mining** (mineração de dados) é o processo de investigar uma **quantidade massiva** de dados em busca de **padrões**
