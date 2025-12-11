@@ -78,29 +78,25 @@ Framework **Hadoop** e seus componentes:
 
 ## BUSINESS INTELLIGENCE (BI)
 
-Conjunto de estratégias, processos e tecnologias para, a partir de grandes volumes de dados, **coletar**, **armazenar**, **processar**, **analisar**, **visualizar** e **tomar decisões**
+Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar**, **analisar** e **visualizar** grandes volumes de dados
 
 ![DW](/marcelo-d3v/documentation/blob/main/imgs/DW.jpg)
 
 Componentes de uma arquitetura de BI:  
-- Fonte de Dados (transacionais e externos)  
-- ETL
-- Data Warehouse
-- Camada de Metadados  
-- Ferramentas de análise OLAP  
-- Camada de apresentação (Dashboard)  
-- Gerenciamento  
+- Fonte de Dados
+- ETL / ELT
+- Armazenamento
+- Ferramentas de Análise
+- Camada de Apresentação (*Dashboard*)
+- Governança
 
-Métricas:
-- **KPI** (*Key Performance Indicator*): indicador para avaliar e monitorar o desempenho dos objetivos estratégicos da organização
+Tecnologias e frameworks:  
+- **Power BI**, **Tableau**, **Qlik**
 
 Camadas de informação de um **Dashboard**:  
 - Monitoramento (operacional)  
 - Análise (tático)  
 - Gerenciamento (estratégico)  
-
-Tecnologias e frameworks:  
-- **Power BI**, **Tableau**, **Qlik**
 
 ## ARMAZENAMENTO DE DADOS
 
@@ -110,7 +106,7 @@ Tecnologias e frameworks:
 
 ## PROCESSAMENTO DE DADOS
 
-**ETL** (*Extraction, Transform and Load*): é um procedimento realizado em dados provenientes de diferentes fontes (sistemas OLTP, usualmente) antes de serem carregados nos **Data Warehouses** e **Data Marts**  
+**ETL** (*Extraction, Transform and Load*): é um procedimento realizado em dados antes de serem carregados nos **Data Warehouses** e **Data Marts**  
 
 - Fases:
    - **Extração**: Identificação da fonte de dados, conexão à fonte de dados, extração dos dados, tratamento inicial dos dados  
@@ -119,20 +115,25 @@ Tecnologias e frameworks:
 
 Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *staging area*  
 
-## OLAP (*Online Analytical Processing*)
+- **OLAP** (*Online Analytical Processing*)
+   - 1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)
+   - 2 - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)
+   - 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério
+   - 4 - **Slice**: parecida com a operação de dice, mas permite que selecione uma única dimensão
+   - 5 - **Pivot**: rotaciona a visão das dimensões
+   - 6 - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão
+   - 7 - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão
+- **Arquiteturas de OLAP**
+   - **MOLAP**: Arquitetura com modelos multidimensionais. Requer pré-processamento
+   - **ROLAP**: Arquitetura com modelos relacionais. Não requer pré-processamento
+   - **HOLAP**: Arquitetura híbrida
 
-- Técnicas:
-   - 1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)  
-   - 2 - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)  
-   - 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério  
-   - 4 - **Slice**: parecida com a operação de dice, mas permite que selecione uma única dimensão  
-   - 5 - **Pivot**: rotaciona a visão das dimensões  
-   - 6 - **Drill-across**: permite pular um nível intermediário dentro de uma mesma dimensão  
-   - 7 - **Drill-through**: a partir de uma determinada dimensão, passa a analisar outra dimensão  
-- Arquiteturas de OLAP:
-   - **MOLAP**: Arquitetura clássica, com modelos multidimensionais. Requer pré-processamento  
-   - **ROLAP**: Trabalha com modelos relacionais. Não requer pré-processamento  
-   - **HOLAP**: Arquitetura híbrida  
+- **Self-Service Analytics**
+   - Autonomia para criar dashboards, relatórios e consultas
+   - Interfaces **no-code** ou **low-code**
+   - Catálogos e mecanismos de descoberta de dados
+   - Governança e controle de acesso centralizados
+   - Métricas padronizadas e **semantic layer** (modelo semântico) para evitar interpretações divergentes
 
 ## Data Mining
 
