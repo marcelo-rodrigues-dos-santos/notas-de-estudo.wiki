@@ -1,4 +1,4 @@
-## BANCOS DE DADOS DIMENSIONAL
+### BANCOS DE DADOS DIMENSIONAL
 
 **TÉCNICAS DE MODELAGEM DIMENSIONAL**<br>
 - **Tipos de esquema**
@@ -54,7 +54,7 @@
    - Uso de surrogate keys nas dimensões
    - Pré-join de dimensões estáticas (denormalização)
 
-## BIG DATA
+### BIG DATA
 
 **Conceito dos 5 V's**:
 
@@ -76,7 +76,7 @@ Framework **Hadoop** e seus componentes:
 - Hadoop MapReduce (unidade de processamento)
 - Hadoop YARN (gerenciamento de recursos)
 
-## BUSINESS INTELLIGENCE (BI)
+### BUSINESS INTELLIGENCE (BI)
 
 Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar**, **analisar** e **visualizar** grandes volumes de dados
 
@@ -103,9 +103,7 @@ Durante o processo de ETL, é utilizado um **repositório temporário** de dados
    - **Data Warehouse**: repositório de dados não volátil e **histórico**
    - **Data Mart**: subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
 
-- **ANÁLISE DE DADOS**
-
-- **Técnicas de OLAP** (*Online Analytical Processing*)
+- **ANÁLISE DE DADOS - OLAP** (*Online Analytical Processing*)
    - 1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)
    - 2 - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)
    - 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério
@@ -125,7 +123,7 @@ Durante o processo de ETL, é utilizado um **repositório temporário** de dados
    - Governança e controle de acesso centralizados
    - Métricas padronizadas e **semantic layer** (modelo semântico) para evitar interpretações divergentes
 
-## Data Mining
+### Data Mining
 
 **Data mining** (mineração de dados) é o processo de investigar uma **quantidade massiva** de dados em busca de **padrões**
 
