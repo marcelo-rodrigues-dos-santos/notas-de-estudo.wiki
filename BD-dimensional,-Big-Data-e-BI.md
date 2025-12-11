@@ -1,4 +1,4 @@
-### BANCOS DE DADOS DIMENSIONAL
+## BANCOS DE DADOS DIMENSIONAL
 
 **TÉCNICAS DE MODELAGEM DIMENSIONAL**<br>
 - **Tipos de esquema**
@@ -54,7 +54,7 @@
    - Uso de surrogate keys nas dimensões
    - Pré-join de dimensões estáticas (denormalização)
 
-### BIG DATA
+## BIG DATA
 
 **Conceito dos 5 V's**:
 
@@ -76,7 +76,7 @@ Framework **Hadoop** e seus componentes:
 - Hadoop MapReduce (unidade de processamento)
 - Hadoop YARN (gerenciamento de recursos)
 
-### BUSINESS INTELLIGENCE (BI)
+## BUSINESS INTELLIGENCE (BI)
 
 Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar**, **analisar** e **visualizar** grandes volumes de dados
 
@@ -124,20 +124,15 @@ Durante o processo de ETL, é utilizado um **repositório temporário** de dados
    - Governança e controle de acesso centralizados
    - Métricas padronizadas e **semantic layer** (modelo semântico) para evitar interpretações divergentes
 
-### Data Mining
+## **DATA MINING**
 
-**Data mining** (mineração de dados) é o processo de investigar uma **quantidade massiva** de dados em busca de **padrões**
-
-**CRISP-DM** (Cross Industry Standard Process for Data Mining) é um modelo (metodologia/ciclo) de processo utilizado como guia em projetos de Data Mining  
-
-Passos do CRISP-DM:  
-
-1 - Entendimento do negócio: "O que o negócio precisa?"  
-2 - Entendimento dos dados: "Quais dados nós temos/precisamos? Estão limpos e confiáveis?"  
-3 - Preparação dos dados: "Como organizamos os dados para a modelagem?"  
-4 - Modelagem: "Quais técnicas de modelagem devemos utilizar?"  
-5 - Avaliação: "Quais técnicas escolhidas atingem melhor o objetivo?"  
-6 - Implantação: "Como transmitimos o resultado para os usuários?"  
+- **CRISP-DM** (*Cross Industry Standard Process for Data Mining*)
+   - 1 - Entendimento do negócio: "O que o negócio precisa?"  
+   - 2 - Entendimento dos dados: "Quais dados nós temos/precisamos? Estão limpos e confiáveis?"  
+   - 3 - Preparação dos dados: "Como organizamos os dados para a modelagem?"  
+   - 4 - Modelagem: "Quais técnicas de modelagem devemos utilizar?"  
+   - 5 - Avaliação: "Quais técnicas escolhidas atingem melhor o objetivo?"  
+   - 6 - Implantação: "Como transmitimos o resultado para os usuários?"  
 
 Principais tarefas de Data Mining:
 
