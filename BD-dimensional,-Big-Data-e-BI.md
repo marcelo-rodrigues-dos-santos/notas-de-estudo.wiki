@@ -26,7 +26,7 @@
 
 ![Métricas BD](/marcelo-d3v/documentation/blob/main/imgs/metricas_BD.png)
 
-**TÉCNICAS DE OTIMIZAÇÃO**
+## **TÉCNICAS DE OTIMIZAÇÃO**
 - **Indexação**
    - B-Tree Index
      - Alta cardinalidade (igualde e intervalos)
@@ -49,11 +49,15 @@
    - Refresh automático (*on schedule*): intervalos definidos
    - Refresh incremental (*fast refresh*): apenas as mudanças
 - **Cubos OLAP Pré-calculados**
+   - **Views materializadas em várias dimensões** ao mesmo tempo
 - **Otimização de granularidade**
-   - Menor granularidade ⇒ mais detalhes ⇒ maior volume ⇒ consultas mais pesadas
+   - Definir o nível adequado de detalhe dos dados de modo a equilibrar desempenho, custo, espaço e flexibilidade de consulta
 - **Compressão de Dados**
-   - Eficiente com **bitmap indexes**
-   - Melhora tempo de I/O e ocupa menos armazenamento
+   - Compressão por linha (*Row Compression*)
+   - Compressão por página/bloco (*Page/Block Compression*)
+   - Compressão por coluna (*Columnar Compression*)
+   - Compressão de índices
+   - Compressão baseada em dicionário
 - **Tuning para Worloads Analíticos**
    - Segmentação de fato (fatos transacionais vs. agregados)
    - Uso de surrogate keys nas dimensões
