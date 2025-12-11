@@ -64,6 +64,12 @@
 | Orientado a Colunas | Cassandra, Hbase | consultas analíticas, otimização de leitura e gravação |
 | Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semiestruturados) |
 
+## Bancos de Dados em Nuvem
+
+- AWS RDS
+- Azure SQL Database
+- Google Cloud Spanner
+
 ## Governança de Dados (DAMA DMBOK)
 - **Arquitetura de Dados**
    - Define **modelos** de dados (conceitual, lógico e físico)
