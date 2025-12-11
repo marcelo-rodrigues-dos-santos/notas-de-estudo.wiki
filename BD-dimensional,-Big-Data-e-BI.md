@@ -33,10 +33,13 @@
    - B-Tree Index
    - Star Join Index
    - Join Index
-- **Particionamento**
-   - Por intervalo
-   - Por hash
-   - Por lista
+- **Fragmentação**
+   - Horizontal (divide linhas)
+     - Por intervalo (valores numéricos)
+     - Por lista (categorias)
+     - Por hash (divisão uniforme)
+     - Sharding: distribuído
+   - Vertical (divide colunas)
    - Particionamento composto
 - **Materialized Views**
    - Guardam resultados de agregações e junções
