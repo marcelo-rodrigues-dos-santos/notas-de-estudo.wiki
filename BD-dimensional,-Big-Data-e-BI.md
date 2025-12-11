@@ -27,7 +27,7 @@
 ![Métricas BD](/marcelo-d3v/documentation/blob/main/imgs/metricas_BD.png)
 
 **TÉCNICAS DE OTIMIZAÇÃO**
-- **Indexação** (otimização de leitura)
+- **Indexação**
    - B-Tree Index
      - Alta cardinalidade (igualde e intervalos)
    - Bitmap Index
@@ -36,7 +36,7 @@
      - Chaves de tabelas (JOINs repetitivos)
    - Star Join Index
      - Dimensões + fato (JOINs em star schema)
-- **Fragmentação** (otimização estrutural: leitura + escrita)
+- **Fragmentação**
    - Particionamento **vertical** (divide colunas)
    - Particionamento **horizontal** (divide linhas)
      - Intervalo (valores numéricos)
@@ -45,9 +45,9 @@
      - Composto (dois particionamentos aninhados)
      - **Sharding**: particionamento **distribuído**
 - **Materialized Views**
-   - Guardam resultados de agregações e junções
-   - Otimizam queries que fariam cálculos pesados
-   - Usadas para roll-up, drill-down e cubos pré-calculados
+   - Refresh manual
+   - Refresh automático (*on schedule*): intervalos definidos
+   - Refresh incremental (*fast refresh*): apenas as mudanças
 - **Cubos OLAP Pré-calculados**
 - **Otimização de granularidade**
    - Menor granularidade ⇒ mais detalhes ⇒ maior volume ⇒ consultas mais pesadas
