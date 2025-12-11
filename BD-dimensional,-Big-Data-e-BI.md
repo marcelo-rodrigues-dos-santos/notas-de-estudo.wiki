@@ -82,40 +82,30 @@ Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar
 
 ![DW](/marcelo-d3v/documentation/blob/main/imgs/DW.jpg)
 
-Componentes de uma arquitetura de BI:  
-- Fonte de Dados
-- ETL / ELT
-- Armazenamento
-- Ferramentas de Análise
-- Camada de Apresentação (*Dashboard*)
-- Governança
+- Componentes de uma arquitetura de BI:  
+   - Fonte de Dados
+   - ETL / ELT
+   - Armazenamento
+   - Ferramentas de Análise
+   - Camada de Apresentação (*Dashboard*)
+   - Governança
+- Tecnologias:  
+   - **Power BI**, **Tableau**, **Qlik**
 
-Tecnologias e frameworks:  
-- **Power BI**, **Tableau**, **Qlik**
-
-Camadas de informação de um **Dashboard**:  
-- Monitoramento (operacional)  
-- Análise (tático)  
-- Gerenciamento (estratégico)  
-
-## ARMAZENAMENTO DE DADOS
-
-- **Data Lake**: repositório centralizado para armazenar grandes quantidades de dados estruturados, semiestruturados e não estruturados
-- **Data Warehouse**: repositório de dados não volátil e **histórico**  
-- **Data Mart**: subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
-
-## PROCESSAMENTO DE DADOS
-
-**ETL** (*Extraction, Transform and Load*): é um procedimento realizado em dados antes de serem carregados nos **Data Warehouses** e **Data Marts**  
-
-- Fases:
+- **ETL** (*Extraction, Transform and Load*)
    - **Extração**: Identificação da fonte de dados, conexão à fonte de dados, extração dos dados, tratamento inicial dos dados  
    - **Transformação**: Limpeza de dados, padronização, formatação, conversão de tipos de dados, aplicação de regras de negócio, agregação dos dados  
-   - **Carga**: Definição da estrutura de destino, mapeamento dos dados, carregamento incremental, validação do carregamento, monitoramento e log de carga  
+   - **Carga**: Definição da estrutura de destino, mapeamento dos dados, carregamento incremental, validação do carregamento, monitoramento e log de carga
+Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *staging area*
 
-Durante o processo de ETL, é utilizado um **repositório temporário** de dados chamado *staging area*  
+- **ARMAZENAMENTO DE DADOS**
+   - **Data Lake**: repositório centralizado para armazenar grandes quantidades de dados estruturados, semiestruturados e não estruturados
+   - **Data Warehouse**: repositório de dados não volátil e **histórico**
+   - **Data Mart**: subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
 
-- **OLAP** (*Online Analytical Processing*)
+- **ANÁLISE DE DADOS**
+
+- **Técnicas de OLAP** (*Online Analytical Processing*)
    - 1 - **Roll-up**: diminui o nível de detalhe (aumenta a granularidade)
    - 2 - **Drill-down**: aumenta o nível de detalhe (diminui a granularidade)
    - 3 - **Dice**: seleciona uma ou mais dimensões do cubo que satisfazem algum critério
