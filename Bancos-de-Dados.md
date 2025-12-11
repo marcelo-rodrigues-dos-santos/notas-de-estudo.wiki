@@ -97,7 +97,7 @@
      - **Catálogo de Metadados** (Gerenciamento do inventário)
      - **Linhagem de Dados** (Rastreamento: origem → transformações → destino)
 
-- **Data Stewardship** (Guardião dos Dados)
+- **Data Stewardship** (Responsabilidade dos Dados)
    - Responsabilidades:
      - Definir e aplicar a política de dados em um domínio específico
      - Qualidade
@@ -106,7 +106,7 @@
      - Conformidade e políticas
        - **Governança**, **Segurança** e **Privacidade** (**LGPD**)
      - Integração entre Negócio e TI
-     - Os *Stewards* trabalham sob a supervisão do **Data Owner** (Proprietário dos Dados)
+     - **Data Owner** -> **data Steward* -> **Data Custodian**
 
 ![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
 
