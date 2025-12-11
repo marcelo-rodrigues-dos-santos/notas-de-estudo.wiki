@@ -67,7 +67,8 @@
 ## Bancos de Dados em Nuvem (DBaaS)
 - Elementos centrais:
    - **Escalabilidade automática** (*auto-scaling*)
-   - **Alta disponibilidade**
+   - **Alta disponibilidade**<br>
+
 | Aspectos  | **AWS RDS** | **Azure SQL Database** | **Google Cloud Spanner** |
 | --- | --- | --- | --- |
 | **Estrutura** | Relacional | Relacional | Relacional e Distribuído |
