@@ -43,9 +43,6 @@
    - Otimizam queries que fariam cálculos pesados
    - Usadas para roll-up, drill-down e cubos pré-calculados
 - **Cubos OLAP Pré-calculados**
-   - ROLAP
-   - MOLAP
-   - HOLAP
 - **Otimização de granularidade**
    - Menor granularidade ⇒ mais detalhes ⇒ maior volume ⇒ consultas mais pesadas
 - **Compressão de Dados**
