@@ -106,7 +106,7 @@
      - Conformidade e políticas
        - **Governança**, **Segurança** e **Privacidade** (**LGPD**)
      - Integração entre Negócio e TI
-     - **Data Owner** -> **data Steward* -> **Data Custodian**
+     - **Data Owner** -> **Data Steward** -> **Data Custodian**
 
 ![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
 
