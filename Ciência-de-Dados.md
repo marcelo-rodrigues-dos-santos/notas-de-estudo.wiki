@@ -24,6 +24,8 @@
      - Z-Score
      - Agregação (*Group-by*, média, soma, contagem, percentis)
 - **INGESTÃO DE DADOS**
+   - **Em lote (*batch*)**: ingestão periódica (ciclos), com alta latência
+   - **Em tempo real (*streaming*)**: ingestão contínua, com baixa latência
    - **Full**: garante a **integridade** completa dos dados, mas exige alta largura de banda e **alto custo de armazenamento**
    - **Incremental**: eficiente em recursos, mas exige complexidade extra para rastrear mudanças (CDC)
    - **CDC** (*change data capture*)**: identifica, rastreia e envia apenas as modificações feitas desde a última extração
@@ -33,10 +35,6 @@
 - **PROCESSAMENTO DE DADOS**
    - **Massivo e Paralelo** (MPP - *Massively Parallel Processing*)
      - Divisão de um grande conjunto de dados em subconjuntos (nós) menores (frameworks Hadoop/Spark) e o processamento simultâneo desses subconjuntos por múltiplos processadores (*multicore*, GPUs ou *clusters*)
-   - **Em lote (*batch*)**
-     - Alta latência
-   - **Em tempo real (*streaming*)**
-     - Baixa latência
    - **MapReduce**
      - **Map**: transforma os dados brutos em **pares chave-valor**
      - **Shuffle/Sort**: junta todos os pares por chave, ordena e os distribui para o Reduce
