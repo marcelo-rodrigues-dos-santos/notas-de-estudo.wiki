@@ -1,7 +1,13 @@
 ## Machine Learning
-- Tipos de aprendizado
-   - Supervisionado
-   - Não Supervisionado
-   - Semi Supervisionado
-   - Por Reforço
-   - Por Transferência
+- Tipos de Aprendizado
+   - **Supervisionado**
+     - Classificação
+     - Regressão
+   - **Não Supervisionado**
+     - Agrupamento
+     - Redução de Dimensionalidade
+     - Associação
+     - Sistemas de Recomendação
+   - **Semi Supervisionado**
+   - **Por Reforço**
+   - **Por Transferência**
