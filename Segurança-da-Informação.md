@@ -66,33 +66,34 @@
 ![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
 ## ISO 22301 (Gestão de Continuidade do Negócio)
-- **Processo de Gestão de Continuidade**
+- 1. **Processo de Gestão de Continuidade**
    - Documento que define diretrizes, responsabilidades e objetivos do programa de continuidade
-- **Análise de Impacto no Negócio** (BIA – Business Impact Analysis)
-   - Processos críticos
-   - Impactos da interrupção
-   - Tempo máximo tolerável de indisponibilidade (MTPD)
-   - Objetivos de recuperação:
-     - RTO (Recovery Time Objective): tempo para restaurar o serviço
-     - RPO (Recovery Point Objective): perda máxima de dados aceitável
+- 2. **Análise de Impacto no Negócio** (BIA – Business Impact Analysis)
+   - Identificação de Atividades Críticas
+   - Avaliação de Impactos
+   - Determinação de Requisitos de Continuidade:
+     - MTPD: tempo máximo tolerável de indisponibilidade
+     - RTO (Recovery Time Objective): tempo máximo tolerável para recuperação das atividades críticas
+     - RPO (Recovery Point Objective): quantidade máxima de dados que pode ser perdida em uma interrupção
+     - Requisitos de Recursos: Identificar recursos necessários para a continuidade (tecnológicos, humanos, financeiros)
    - Avaliação de Riscos (ISO 27005)
-- **Estratégias de Continuidade**
+- 3. **Estratégias de Continuidade**
    - Redundância de sistemas
    - Sites alternativos (quente, morno, frio)
    - Backup e replicação
    - Substituição de fornecedores
    - Trabalho remoto emergencial
-- **Planos de Continuidade do Negócio** (PCN)
-   - Plano de Resposta a Incidentes
+- 4. **Planos de Continuidade do Negócio** (PCN)
+   - Plano de Contingência
    - Plano de Recuperação de Desastres (DRP)
    - Plano de Comunicação
    - Plano de Continuidade Operacional
-- **Testes, Exercícios e Simulações**
+- 5. **Testes, Exercícios e Simulações**
    - Teste de mesa
    - Simulação parcial
    - Simulação completa
    - Teste técnico (ex.: failover)
-- **Melhoria Contínua**
+- 6. **Melhoria Contínua**
 
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
 - Ciclos:
