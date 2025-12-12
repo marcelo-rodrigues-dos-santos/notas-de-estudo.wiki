@@ -41,8 +41,7 @@
      - **Reduce**: aplica uma função de agregação, sumarização ou computação final
 
 ## **MLOps** (*Machine Learning Operations*)
-- **Versionamento de Modelos**
-   - **Objetivo**: garantir reprodutibilidade e rastreabilidade
+- **Versionamento de Modelos** (garantir reprodutibilidade e rastreabilidade)
    - **Model Registries** (repositório de modelos, rastreador de versões):
      - Ferramentas: MLflow Model Registry, Amazon SageMaker Model Registry, KServe, TFX Model Registry
    - **Metadados**:
@@ -69,8 +68,7 @@
 | **Blue/Green** | 100% do tráfego após testes em paralelo | Médio | Troca rápida entre dois ambientes completos |
 | **Shadow**     | 0% (tráfego duplicado, sem impacto) | Zero | Avaliação paralela sem impacto em produção    |
 
-- **Monitoramento de performance**
-   - **Objetivo**: identificar degradação do modelo
+- **Monitoramento de performance** (identificar degradação de performance do modelo)
    - **Performance** do modelo:
      - Accuracy, Precision, Recall, F1-score
      - RMSE, MAE
