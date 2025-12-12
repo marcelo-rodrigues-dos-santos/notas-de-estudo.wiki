@@ -305,8 +305,21 @@ Integra **múltiplas camadas** de segurança além dos endpoints
 
 ## Infraestrutura de Chaves Públicas (PKI) & Certificação Digital
 - **Componentes**
-   - (AC-Raiz) Autoridade Certificadora Raiz
-   - (AC) Autoridades Certificadoras
-   - (AR) Autoridades de Registro
-   - (ACT) Autoridades de Carimbo do Tempo
+   - **Autoridade Certificadora Raiz** (AC-Raiz)
+     - ITI: Credencia e audita as demais entidades
+   - **Autoridades Certificadoras** (AC)
+     - Emitem, renovam e revogam certificados
+   - **Autoridades de Registro** (AR)
+     - Fazem a identificação presencial ou remota do titular
+   - **Autoridades de Carimbo do Tempo** (ACT)
+     - Garantem a data e hora exata de uma assinatura digital
 - **Certificação Digital**
+   - Baseado em **criptografia assimétrica** (chave pública + chave privada)
+     - Permite autenticação, assinatura digital, sigilo e não repúdio
+   - Tipos:
+     - A1 (armazenado no computador, validade: **1 ano**)
+     - A3 (armazenado em *token* ou *smartcard*; validade: **até 5 anos**)
+     - Série S (sigilo)
+     - Série T (carimbo de tempo)
+   - Assinatura Digital:
+     - Utiliza a **chave privada** do titular para assinar documentos eletrônicos
