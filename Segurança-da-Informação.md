@@ -317,8 +317,8 @@ Integra **múltiplas camadas** de segurança além dos endpoints
    - Baseado em **criptografia assimétrica** (chave pública + chave privada)
      - Permite autenticação, assinatura digital, sigilo e não repúdio
    - Tipos:
-     - A1 (armazenado no software, validade: **1 ano**)
-     - A3 (armazenado em *token* ou *smartcard*; validade: **até 5 anos**)
+     - A1 (armazenado em software - validade: **1 ano**)
+     - A3 (armazenado em hardware: **token USB**, **smartcard** ou **HSM** - validade: **até 5 anos**)
      - Série S (sigilo)
      - Série T (carimbo de tempo)
    - Assinatura Digital:
