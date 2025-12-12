@@ -45,16 +45,10 @@
    - **Model Registries** (repositório de modelos, rastreador de versões):
      - Ferramentas: MLflow Model Registry, Amazon SageMaker Model Registry, KServe, TFX Model Registry
    - **Metadados**:
-     - Versão do modelo
-     - Hyperparâmetros
-     - Dataset usado
-     - Métricas obtidas
-     - Autor e data
+     -  | Versão do modelo | Hyperparâmetros |Dataset usado | Métricas obtidas | Autor e data |
 - **CI/CD para ML**
    - **CI**:
-     - Teste do **código**
-     - Teste dos **dados**
-     - Teste do **modelo**
+     - Teste do **código** => Teste dos **dados** => Teste do **modelo**
    - **CD**:
      - Empacotar o modelo
      - Validar o modelo em ambiente de ***staging***
