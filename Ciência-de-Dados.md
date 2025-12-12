@@ -24,15 +24,9 @@
      - Z-Score
      - Agregação (*Group-by*, média, soma, contagem, percentis)
 - **INGESTÃO DE DADOS**
-   - **Ingestão de dados em lote (*batch*)**
-     - Grandes volumes de dados em **intervalos regulares** (ciclos). Possui **alta latência**
-   - **Ingestão de dados em *streaming***
-     - Ingestão **contínua** de dados em tempo real. Possui **baixa latência**
-     - Apache Kafka e Amazon Kinesis
-   - **Ingestão de dados Full x Incremental**
-     - Ingestão Full: garante a **integridade** completa dos dados, mas exige alta largura de banda e **alto custo de armazenamento**
-     - Ingestão Incremental: Eficiente em recursos, mas exige complexidade extra para rastrear mudanças (CDC)
-   - **Ingestão de dados CDC (*change data capture*)**
+     - Ingestão **Full**: garante a **integridade** completa dos dados, mas exige alta largura de banda e **alto custo de armazenamento**
+     - Ingestão **Incremental**: Eficiente em recursos, mas exige complexidade extra para rastrear mudanças (CDC)
+   - **Ingestão **CDC** (*change data capture*)**
      - Identifica, rastreia e envia apenas as modificações feitas desde a última extração, otimizando o uso de rede e o tempo de processamento
        - *Log-based*
        - *Trigger-based*
@@ -41,7 +35,9 @@
    - **Processamento Massivo e Paralelo** (MPP - *Massively Parallel Processing*)
      - Divisão de um grande conjunto de dados em subconjuntos (nós) menores (frameworks Hadoop/Spark) e o processamento simultâneo desses subconjuntos por múltiplos processadores (*multicore*, GPUs ou *clusters*)
    - **Processamento em lote (*batch*)**
-   - **Processamento em tempo real (*real time*)**
+     - Alta latência
+   - **Processamento em tempo real (*streaming*)**
+     - Baixa latência
    - **Processamento MapReduce**
      - **Map**: transforma os dados brutos em **pares chave-valor**
      - **Shuffle/Sort**: junta todos os pares por chave, ordena e os distribui para o Reduce
