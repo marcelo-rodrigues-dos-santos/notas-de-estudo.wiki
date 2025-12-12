@@ -50,7 +50,6 @@
    - Teste do **código** => Teste dos **dados** => Teste do **modelo**
    - Empacotar / Validar o modelo em ambiente de ***staging***
    - Deployment
-   - 
 
 | Estratégia | Tráfego para o novo modelo | Risco | Uso |
 | --- | --- | --- | --- |
