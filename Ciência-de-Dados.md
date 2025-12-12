@@ -24,13 +24,12 @@
      - Z-Score
      - Agregação (*Group-by*, média, soma, contagem, percentis)
 - **INGESTÃO DE DADOS**
-     - Ingestão **Full**: garante a **integridade** completa dos dados, mas exige alta largura de banda e **alto custo de armazenamento**
-     - Ingestão **Incremental**: Eficiente em recursos, mas exige complexidade extra para rastrear mudanças (CDC)
-   - **Ingestão **CDC** (*change data capture*)**
-     - Identifica, rastreia e envia apenas as modificações feitas desde a última extração, otimizando o uso de rede e o tempo de processamento
-       - *Log-based*
-       - *Trigger-based*
-       - *Timestamp-based*
+   - **Full**: garante a **integridade** completa dos dados, mas exige alta largura de banda e **alto custo de armazenamento**
+   - **Incremental**: eficiente em recursos, mas exige complexidade extra para rastrear mudanças (CDC)
+   - **CDC** (*change data capture*)**: identifica, rastreia e envia apenas as modificações feitas desde a última extração
+     - *Log-based*
+     - *Trigger-based*
+     - *Timestamp-based*
 - **PROCESSAMENTO DE DADOS**
    - **Processamento Massivo e Paralelo** (MPP - *Massively Parallel Processing*)
      - Divisão de um grande conjunto de dados em subconjuntos (nós) menores (frameworks Hadoop/Spark) e o processamento simultâneo desses subconjuntos por múltiplos processadores (*multicore*, GPUs ou *clusters*)
