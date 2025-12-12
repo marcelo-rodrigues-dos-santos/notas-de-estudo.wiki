@@ -28,7 +28,7 @@
    - **Streaming (*tempo real*)**: ingestão contínua, com baixa latência
    - **Full load**: ingestão completa em que todos os dados da origem são carregados integralmente para o destino
    - **Incremental**: ingestão apenas de dados novos ou alterados desde a última execução
-   - **CDC** (*change data capture*)**: identifica, rastreia e envia apenas as modificações feitas desde a última extração
+   - **CDC** (*Change Data Capture*): identifica, rastreia e envia apenas as modificações feitas desde a última extração
      - *Log-based*
      - *Trigger-based*
      - *Timestamp-based*
