@@ -136,18 +136,23 @@
    - Implementações: *Agent-Based* (instalação de software no endpoint) e *Agent-less* (uso de protocolos de rede(SNMP ou SSH) e sem instalção de software)
 - LDAP, RADIUS e TACACS, Kerberos, OAuth 2.0/OpenID Connect, SAML, Keycloack
 
-## Identificação, análise e correção de "vulnerabilidades"
-- Identificação de Ativos e Vulnerabilidades (Descoberta)
-   - Inventário de ativos (CMDB - *Configuration Management Database*)
-   - Escaneamento de vulnerabilidades (Scanners de vulnerabilidade - Nessus, Qualys, OpenVAS)
-   - Testes de penetração (Metasploit, Burb Suite)
-   - Análise de arquitetura e código (SAST/DAST Tools)
-- Análise e Priorização (Avaliação de Riscos)
-   - Classificação de vulnerabilidades, análise de risco e priorização
-- Correção e Mitigação (Tratamento)
-   - Correção, mitigação e aceitação do risco
-- Verificação e Monitoramento
-   - Validação, monitoramento contínuo, documentação e relatórios
+## Identificação, Análise e Correção de "vulnerabilidades"
+- Identificação
+   - Inventário de ativos
+     - CMDB - *Configuration Management Database*
+   - Escaneamento/varredura
+     - Scanners de vulnerabilidade - Nessus, Qualys, OpenVAS
+   - Testes de penetração
+     - Metasploit, Burb Suite
+   - SAST/DAST
+- Análise
+   - Classificação de vulnerabilidades
+   - Existência de *exploits* conhecidos
+   - Exposição do ativo (interno, externo, crítico)
+   - Avaliação dos riscos: probabilidade x impacto, priorização
+- Correção
+   - Aplicação de *patches*
+   - *Hardening*
 
 ## Arquitetura "Zero Trust" (NIST 800-207)
 - **Conceito fundamental**: "*Never Trust, Always Verify*"
