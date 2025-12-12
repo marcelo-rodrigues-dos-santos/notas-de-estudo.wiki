@@ -97,6 +97,8 @@
 
 ![ISO 22301](/marcelo-d3v/documentation/blob/main/imgs/ISO_22301.png)
 
+![Benefícios GCN](/marcelo-d3v/documentation/blob/main/imgs/beneficios_GCN.png)
+
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
 - Ciclos:
    - Estratégico
