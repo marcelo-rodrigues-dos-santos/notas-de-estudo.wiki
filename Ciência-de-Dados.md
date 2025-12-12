@@ -55,7 +55,6 @@
      - Teste do **código**
      - Teste dos **dados**
      - Teste do **modelo**
-     - Reprodutibilidade com ambientes controlados (Poetry, Conda)
    - **CD**:
      - Empacotar o modelo
      - Validar o modelo em ambiente de ***staging***
