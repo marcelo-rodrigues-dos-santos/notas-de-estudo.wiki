@@ -46,32 +46,30 @@
      - Ferramentas: MLflow Model Registry, Amazon SageMaker Model Registry, KServe, TFX Model Registry
    - **Metadados**:
      -  | Versão do modelo | Hyperparâmetros | Dataset usado | Métricas obtidas | Autor e data |
-- **CI/CD para ML**
+- **CI/CD/CT (*Continuos Training*)**
    - Teste do **código** => Teste dos **dados** => Teste do **modelo**
    - Empacotar / Validar o modelo em ambiente de ***staging***
-   - Deployment:
+   - Deployment
+   - 
 
-| Estratégia | Tráfego para o novo modelo | Risco | Uso típico |
+| Estratégia | Tráfego para o novo modelo | Risco | Uso |
 | --- | --- | --- | --- |
 | **Canary** | Pequena % inicial, crescendo gradualmente | Baixo | Atualizações graduais com monitoramento |
 | **Blue/Green** | 100% do tráfego após testes em paralelo | Médio | Troca rápida entre dois ambientes completos |
 | **Shadow**     | 0% (tráfego duplicado, sem impacto) | Zero | Avaliação paralela sem impacto em produção    |
 
-- **Monitoramento de performance** (identificar degradação de performance do modelo)
+- **Monitoramento de Performance** (identificar degradação do modelo)
    - **Performance** do modelo:
      - Accuracy, Precision, Recall, F1-score
      - RMSE, MAE
      - Tempo de inferência
      - Throughput
-- **Drift de modelos** (O drift pode exigir retreinamento contínuo)
-   - **Data Drift** (*Covariate Shift*)
-     - Mudança na distribuição dos inputs ao longo do tempo
-     - **Training-Serving Skew**: distorção de cálculo de *features* nos modelos em treinamento e de produção
+   - Problemas de degradação:
+     - **Feature Skew**: distorção de cálculo de *features* nos modelos em treinamento e de produção
        - Solução: **Feature Store**
-   - **Concept Drift**
-     - Mudança na relação entre entrada → saída
-   - **Model Drift** (*Performance Drift*)
-     - Perda de performance por: data drift, novos padrões, envelhecimento do modelo
+     - **Data Drift** = mudança na distribuição dos *inputs* ao longo do tempo
+     - **Concept Drift** = mudança na relação X e Y (entrada → saída)
+     - **Model Drift** = mudança de padrões, envelhecimento do modelo
      - Monitoramento de drift:
        - KS Test (Kolmogorov-Smirnov)
        - PSI (Population Stability Index)
