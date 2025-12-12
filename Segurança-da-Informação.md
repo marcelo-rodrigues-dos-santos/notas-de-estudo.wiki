@@ -66,9 +66,9 @@
 ![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
 ## ISO 22301 (Gestão de Continuidade do Negócio)
-- 1. **Processo de Gestão de Continuidade**
+1. **Processo de Gestão de Continuidade**
    - Documento que define diretrizes, responsabilidades e objetivos do programa de continuidade
-- 2. **Análise de Impacto no Negócio** (BIA – Business Impact Analysis)
+2. **Análise de Impacto no Negócio** (BIA – Business Impact Analysis)
    - Identificação de Atividades Críticas
    - Avaliação de Impactos
    - Determinação de Requisitos de Continuidade:
@@ -77,23 +77,23 @@
      - RPO (Recovery Point Objective): quantidade máxima de dados que pode ser perdida em uma interrupção
      - Requisitos de Recursos: Identificar recursos necessários para a continuidade (tecnológicos, humanos, financeiros)
    - Avaliação de Riscos (ISO 27005)
-- 3. **Estratégias de Continuidade**
+3. **Estratégias de Continuidade**
    - Redundância de sistemas
    - Sites alternativos (quente, morno, frio)
    - Backup e replicação
    - Substituição de fornecedores
    - Trabalho remoto emergencial
-- 4. **Planos de Continuidade do Negócio** (PCN)
+4. **Planos de Continuidade do Negócio** (PCN)
    - Plano de Contingência
    - Plano de Recuperação de Desastres (DRP)
    - Plano de Comunicação
    - Plano de Continuidade Operacional
-- 5. **Testes, Exercícios e Simulações**
+5. **Testes, Exercícios e Simulações**
    - Teste de mesa
    - Simulação parcial
    - Simulação completa
    - Teste técnico (ex.: failover)
-- 6. **Melhoria Contínua**
+6. **Melhoria Contínua**
 
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
 - Ciclos:
