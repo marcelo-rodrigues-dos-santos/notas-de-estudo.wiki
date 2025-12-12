@@ -24,10 +24,10 @@
      - Z-Score
      - Agregação (*Group-by*, média, soma, contagem, percentis)
 - **INGESTÃO DE DADOS**
-   - **Em lote (*batch*)**: ingestão periódica (ciclos), com alta latência
-   - **Em tempo real (*streaming*)**: ingestão contínua, com baixa latência
-   - **Full**: garante a **integridade** completa dos dados, mas exige alta largura de banda e **alto custo de armazenamento**
-   - **Incremental**: eficiente em recursos, mas exige complexidade extra para rastrear mudanças (CDC)
+   - **Batch (*lote*)**: ingestão periódica (intervalos definidos), com alta latência
+   - **Streaming (*tempo real*)**: ingestão contínua, com baixa latência
+   - **Full load**: ingestão completa em que todos os dados da origem são carregados integralmente para o destino
+   - **Incremental**: ingestão apenas de dados novos ou alterados desde a última execução
    - **CDC** (*change data capture*)**: identifica, rastreia e envia apenas as modificações feitas desde a última extração
      - *Log-based*
      - *Trigger-based*
