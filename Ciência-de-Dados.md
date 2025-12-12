@@ -31,13 +31,13 @@
      - *Trigger-based*
      - *Timestamp-based*
 - **PROCESSAMENTO DE DADOS**
-   - **Processamento Massivo e Paralelo** (MPP - *Massively Parallel Processing*)
+   - **Massivo e Paralelo** (MPP - *Massively Parallel Processing*)
      - Divisão de um grande conjunto de dados em subconjuntos (nós) menores (frameworks Hadoop/Spark) e o processamento simultâneo desses subconjuntos por múltiplos processadores (*multicore*, GPUs ou *clusters*)
-   - **Processamento em lote (*batch*)**
+   - **Em lote (*batch*)**
      - Alta latência
-   - **Processamento em tempo real (*streaming*)**
+   - **Em tempo real (*streaming*)**
      - Baixa latência
-   - **Processamento MapReduce**
+   - **MapReduce**
      - **Map**: transforma os dados brutos em **pares chave-valor**
      - **Shuffle/Sort**: junta todos os pares por chave, ordena e os distribui para o Reduce
      - **Reduce**: aplica uma função de agregação, sumarização ou computação final
