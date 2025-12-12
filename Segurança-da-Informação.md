@@ -75,15 +75,23 @@
 - Operacional
 ### Processos:
 - **Definição do contexto**
+   - Objetivos do SGSI
+   - Escopo
+   - Critérios de risco
+   - Ambiente interno e externo
 - **Processo de avaliação de riscos da segurança da informação**
-   - Identificação dos riscos
+   - **Identificação dos riscos**
      - Abordagem baseada em **eventos**: identificação de **cenários estratégicos**
      - Abordagem baseada em **ativos**: identificação de **cenários operacionais**
-   - Análise dos riscos
-     - Abordagens das técnicas: **qualitativa**, **semi-quantitativa** e **quantitativa**
-   - Avaliação dos riscos
+       - Identificação de ativos, ameaças, vulnerabilidades, controles existentes e impactos
+   - **Análise dos riscos**
+     - Abordagens: **qualitativa**, **quantitativa** ou **semi-quantitativa** (híbrida)
+     - Determinação: probabilidade x impacto
+   - **Avaliação dos riscos**
+     - Comparação: riscos analisados x critérios definidos
+     - Determinação: riscos aceitáveis x riscos que exigem tratamento
 - **Tratamento do risco de segurança da informação**
-   - Evitar
+   - Evitar (descontinuar)
    - Modificar (mitigar)
    - Reter (aceitar)
    - Compartilhar (terceirizar)
