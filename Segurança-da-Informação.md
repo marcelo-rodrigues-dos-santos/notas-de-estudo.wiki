@@ -223,7 +223,6 @@
 | 16) Segurança de Aplicações | Gerenciar a segurança do ciclo de vida de desenvolvimento de aplicações (DevSecOps) |
 | 17) Gestão de Respostas a Incidentes | Desenvolver e manter um plano de resposta a incidentes |
 | 18) Testes de Invasão (*Penetration Testing*) | Realizar testes de segurança periódicos contra os ativos críticos |
-<br>
 
 ## Gerenciamento, análise e correlacionamento de *logs* e *eventos*
 O objetivo principal do **SIEM** (*Security Information and Event Management*) é centralizar **dados**, fornecer visibilidade em **tempo real** e permitir a detecção proativa de ameaças complexas por meio da **correlação**. Fornece dois resultados principais: **relatórios** e **alertas**.
@@ -305,6 +304,9 @@ Integra **múltiplas camadas** de segurança além dos endpoints
    - Simular um ataque real por um profissional (*pentester*)
 
 ## Infraestrutura de Chaves Públicas (PKI) & Certificação Digital
-- **Infraestrutura de Chaves Públicas (PKI)**
-
+- **Componentes**
+   - (AC-Raiz) Autoridade Certificadora Raiz
+   - (AC) Autoridades Certificadoras
+   - (AR) Autoridades de Registro
+   - (ACT) Autoridades de Carimbo do Tempo
 - **Certificação Digital**
