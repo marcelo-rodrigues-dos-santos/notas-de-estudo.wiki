@@ -53,71 +53,71 @@
 | APT (Advanced Persistent Threat) | Ataques avançados e persistentes, geralmente de grupos organizados | SOC 24/7, Threat Hunting, Zero Trust, Monitoramento contínuo |
 
 ## ABNT ISO/IEC 27001 (requisitos para um Sistema de Gestão de Segurança da Informação)
-### Cláusulas
-- Contexto da Organização
-- Liderança
-- Planejamento
-- Apoio
-- Operação
-- Avaliação de Desempenho
-- Melhoria
-### Controles da Segurança da Informação:
-- Controles **organizacionais**: Relacionados a políticas, processos e governança.
-- Controles **de pessoas**: Focados em pessoas e sua conscientização sobre segurança.
-- Controles **físicos**:  Envolvem proteção de infraestrutura e ambiente físico.
-- Controles **tecnológicos**: Relacionados a medidas técnicas, como criptografia e firewalls.
+- **Cláusulas**
+   - Contexto da Organização
+   - Liderança
+   - Planejamento
+   - Apoio
+   - Operação
+   - Avaliação de Desempenho
+   - Melhoria
+- **Controles da Segurança da Informação**
+   - Controles **organizacionais**: Relacionados a políticas, processos e governança.
+   - Controles **de pessoas**: Focados em pessoas e sua conscientização sobre segurança.
+   - Controles **físicos**:  Envolvem proteção de infraestrutura e ambiente físico.
+   - Controles **tecnológicos**: Relacionados a medidas técnicas, como criptografia e firewalls.
 
 ![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
 
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
-### Ciclos:
-- Estratégico
-- Operacional
-### Processos:
-- **Definição do contexto**
-   - Objetivos do SGSI
-   - Escopo
-   - Critérios de risco
-   - Ambiente interno e externo
-- **Processo de avaliação de riscos da segurança da informação**
-   - **Identificação dos riscos**
-     - Abordagem baseada em **eventos**: identificação de **cenários estratégicos**
-     - Abordagem baseada em **ativos**: identificação de **cenários operacionais**
-       - Identificação de ativos, ameaças, vulnerabilidades, controles existentes e impactos
-   - **Análise dos riscos**
-     - Abordagens: **qualitativa**, **quantitativa** ou **semi-quantitativa** (híbrida)
-     - Determinação: probabilidade x impacto
-   - **Avaliação dos riscos**
-     - Comparação: riscos analisados x critérios definidos
-     - Determinação: riscos aceitáveis x riscos que exigem tratamento
-- **Tratamento do risco de segurança da informação**
-   - Evitar (descontinuar)
-   - Modificar (mitigar)
-   - Reter (aceitar)
-   - Compartilhar (terceirizar)
-- **Aceitação do risco de segurança da informação**
-- **Comunicação e consulta do risco de segurança da informação**
-- **Monitoramento e análise crítica de riscos de segurança da informação**
+- Ciclos:
+   - Estratégico
+   - Operacional
+- Processos:
+   - **Definição do contexto**
+     - Objetivos do SGSI
+     - Escopo
+     - Critérios de risco
+     - Ambiente interno e externo
+   - **Processo de avaliação de riscos da segurança da informação**
+     - **Identificação dos riscos**
+       - Abordagem baseada em **eventos**: identificação de **cenários estratégicos**
+       - Abordagem baseada em **ativos**: identificação de **cenários operacionais**
+         - Identificação de ativos, ameaças, vulnerabilidades, controles existentes e impactos
+     - **Análise dos riscos**
+       - Abordagens: **qualitativa**, **quantitativa** ou **semi-quantitativa** (híbrida)
+       - Determinação: probabilidade x impacto
+     - **Avaliação dos riscos**
+       - Comparação: riscos analisados x critérios definidos
+       - Determinação: riscos aceitáveis x riscos que exigem tratamento
+   - **Tratamento do risco de segurança da informação**
+     - Evitar (descontinuar)
+     - Modificar (mitigar)
+     - Reter (aceitar)
+     - Compartilhar (terceirizar)
+   - **Aceitação do risco de segurança da informação**
+   - **Comunicação e consulta do risco de segurança da informação**
+   - **Monitoramento e análise crítica de riscos de segurança da informação**
 
 ![ISO 27005](/marcelo-d3v/documentation/blob/main/imgs/iso27005.webp)
 
 ## Gestão de Identidade e Acesso - IAM
-### Princípios
-- Menor privilégio
-- Separação de funções (controle dual)
-- Responsabilidade e rastreabilidade
-- *Just-In-Time Access*
-### Conceitos
-- **Identidade**: conjunto de atributos que distinguem um usuário
-- **Identificação**: processo de apresentar-se ao sistema
-- **Autenticação**: verifica se a identidade é verdadeira
-- **Autorização**: define o que o usuário pode fazer
-- **Auditoria**: registro das ações realizadas pelos usuários
-- **Token de acesso**: objeto que permite acesso controlado
-- **SSO** (*Single Sign-On*): login único para múltiplos sistemas
-- **Provimento**: criação/atribuição de contas e acessos
-- **Desprovimento**: revogação de acessos
-### Modelos
+- Princípios
+   - Menor privilégio
+   - Separação de funções (controle dual)
+   - Responsabilidade e rastreabilidade
+   - *Just-In-Time Access*
+- Conceitos
+   - **Identidade**: conjunto de atributos que distinguem um usuário
+   - **Identificação**: processo de apresentar-se ao sistema
+   - **Autenticação**: verifica se a identidade é verdadeira
+   - **Autorização**: define o que o usuário pode fazer
+   - **Auditoria**: registro das ações realizadas pelos usuários
+   - **Token de acesso**: objeto que permite acesso controlado
+   - **SSO** (*Single Sign-On*): login único para múltiplos sistemas
+   - **Provimento**: criação/atribuição de contas e acessos
+   - **Desprovimento**: revogação de acessos
+- Modelos
    - **DAC**: Controle de Acesso Discricionário
    - **MAC**: Controle de Acesso Obrigatório
    - **ABAC**: Controle de Acesso Baseado em atributos
@@ -126,17 +126,17 @@
       - RBAC 1: Adiciona hierarquias de papéis, permitindo que papéis herdem permissões
       - RBAC 2: Introduz restrições e relacionamentos dinâmicos baseados em eventos
       - RBAC 3: Combina hierarquias e restrições dos níveis RBAC 1 e 2
-### Mecanismos
-- **ACLs** (*Access Control List*): baseado em listas de permissão
-- **Firewall**: baseado em regras da rede
-- **Sistemas IAM** (Active Directory, Azure AD, Okta): gerenciam identidade, autenticações e permissões
-- **Autenticação Multifator** (MFA): algo que você sabe, que você tem e/ou o que você é
-### Tecnologias e protocolos
-- **NAC** (*Network Access Control*)
-   - Implementações: *Agent-Based* (instalação de software no endpoint) e *Agent-less* (uso de protocolos de rede(SNMP ou SSH) e sem instalção de software)
-- LDAP, RADIUS e TACACS, Kerberos, OAuth 2.0/OpenID Connect, SAML, Keycloack
+- Mecanismos
+   - **ACLs** (*Access Control List*): baseado em listas de permissão
+   - **Firewall**: baseado em regras da rede
+   - **Sistemas IAM** (Active Directory, Azure AD, Okta): gerenciam identidade, autenticações e permissões
+   - **Autenticação Multifator** (MFA): algo que você sabe, que você tem e/ou o que você é
+- Tecnologias e protocolos
+   - **NAC** (*Network Access Control*)
+     - Implementações: *Agent-Based* (instalação de software no endpoint) e *Agent-less* (uso de protocolos de rede(SNMP ou SSH) e sem instalção de software)
+   - LDAP, RADIUS e TACACS, Kerberos, OAuth 2.0/OpenID Connect, SAML, Keycloack
 
-## Identificação, Análise e Correção de "vulnerabilidades"
+## Identificação, Análise e Correção de "Vulnerabilidades"
 - Identificação
    - Inventário de ativos
      - CMDB - *Configuration Management Database*
@@ -175,7 +175,6 @@
 ![Arquitetura Zero Trust](/marcelo-d3v/documentation/blob/main/imgs/zerotrust.png)
 
 ## Monitoramento de Comportamento em Redes (NBA - *Network Behavior Analysis*)
-
 - **Conceitos fundamentais**:
    - **Linha de Base** (*Baseline*): **padrão normal de comportamento** (volume de tráfego, tipos de protocolo, conexões mais frequentes, horários de pico, etc.) para a rede. É o ponto de referência para identificar anomalias
    - **Anomalia**: qualquer desvio significativo da linha de base estabelecida. É um indicador primário de possível atividade maliciosa (ex: picos de tráfego incomuns, uso de portas atípicas, comunicação com IPs suspeitos)
@@ -199,7 +198,6 @@
    - **Zabbix**, **Nagios**, **PRTG**: ferramentas populares que utilizam SNMP, ICMP (Ping) e outras técnicas para monitorar a saúde e o desempenho dos ativos de TI<br>
 
 ## Controles de Segurança do CIS v8
-
 - ***Implementation Groups***:
    - **IG1**: Controles Essenciais (implementação básica - 56 medidas), chamado também de *Basic Cyber Hygiene*
    - **IG2**: Controles Avançados (proteção aprimorada - 74 medidas)
@@ -239,7 +237,6 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
 ![SIEM](/marcelo-d3v/documentation/blob/main/imgs/siem.png)
 
 ## Data Loss Prevention (DLP)
-
 - **Definição**: solução integrada que usa **classificação avançada** para proteger **dados sensíveis** ou **confidenciais**
 - **Conceitos**:
    - Dados sensíveis (**PII**: Informação de Identificação Pessoal)
@@ -264,7 +261,6 @@ O objetivo principal do **SIEM** (*Security Information and Event Management*) �
    - **DLP na nuvem**
 
 ## Segurança de *Endpoints*
-
 - **Conceitos tradicionais**:
    - Antivírus, Antimalware, Antispayware, Firewall de Host, Controle de Dispositivos, Patch Management
 - **EDR** (*Endpoint Detection and Response*)
@@ -281,7 +277,6 @@ Evolução da segurança tradicional → foco em **detecção avançada**, **tel
      - Redução de tempo de detecção (MTTD)
      - Resposta automatizada (MTTR)
      - Ampla visibilidade de endpoints
-
 - **XDR** (*Extended Detection and Response*)
 Integra **múltiplas camadas** de segurança além dos endpoints
    - **Fontes integradas**:
@@ -300,7 +295,6 @@ Integra **múltiplas camadas** de segurança além dos endpoints
 ![EDR XDR](/marcelo-d3v/documentation/blob/main/imgs/antivirus_EDR_XDR.webp)
 
 ## Técnicas de testes de segurança em aplicações e sistemas
-
 - **SAST** (*Static Application Security Testing*)
    - Analisar o código-fonte de forma estática (**sem executá-lo**) para identificar vulnerabilidades e padrões de codificação inseguros
 - **DAST** (*Dynamic Application Security Testing*)
@@ -311,7 +305,6 @@ Integra **múltiplas camadas** de segurança além dos endpoints
    - Simular um ataque real por um profissional (*pentester*)
 
 ## Infraestrutura de Chaves Públicas (PKI) & Certificação Digital
-
 - **Infraestrutura de Chaves Públicas (PKI)**
 
 - **Certificação Digital**
