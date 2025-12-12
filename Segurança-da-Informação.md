@@ -297,13 +297,13 @@ Integra **múltiplas camadas** de segurança além dos endpoints
 ## Técnicas de testes de segurança em aplicações e sistemas
 
 - **SAST** (*Static Application Security Testing*)
-   - Objetivo: Analisar o código-fonte de forma estática (sem executá-lo) para identificar padrões de codificação inseguros e vulnerabilidades conhecidas
+   - Analisar o código-fonte de forma estática (**sem executá-lo**) para identificar vulnerabilidades e padrões de codificação inseguros
 - **DAST** (*Dynamic Application Security Testing*)
-   - Objetivo: Testar o sistema ou aplicação em **tempo de execução**, simulando ataques de fora (como um invasor). Analisa a resposta da aplicação a entradas maliciosas
+   - Testar o sistema ou aplicação em **tempo de execução**, simulando ataques de fora (como um invasor). Analisa a resposta da aplicação a entradas maliciosas
 - **SCA** (*Software Composition Analysis*)
-   - Objetivo: Analisar o uso de componentes de código aberto (bibliotecas de terceiros) para verificar vulnerabilidades conhecidas e problemas de licença
+   - Analisar o uso de componentes de código aberto (bibliotecas de terceiros) para verificar vulnerabilidades conhecidas e problemas de licença
 - **Penetration Test** (*Pentest*)
-   - Objetivo: Simular um ataque real por um profissional (*pentester*)
+   - Simular um ataque real por um profissional (*pentester*)
 
 ## Infraestrutura de Chaves Públicas (PKI) & Certificação Digital
 
