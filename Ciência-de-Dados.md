@@ -41,10 +41,6 @@
      - **Reduce**: aplica uma função de agregação, sumarização ou computação final
 
 ## **MLOps** (*Machine Learning Operations*)
-
-- **Versionamento de Dados**
-   - **DVC** (*Data Version Control*)
-   - **LakeFS**
 - **Versionamento de Modelos**
    - **Objetivo**: garantir reprodutibilidade e rastreabilidade
    - **Model Registries** (repositório de modelos, rastreador de versões):
@@ -61,8 +57,11 @@
      - Teste dos **dados**
      - Teste do **modelo**
      - Reprodutibilidade com ambientes controlados (Poetry, Conda)
-   - **CD**: empacotar o modelo, validar o modelo em ambiente de ***staging***, promover para **produção**, testar contra regressões de performance
-     - Estratégias de Deployment:
+   - **CD**:
+     - Empacotar o modelo
+     - Validar o modelo em ambiente de ***staging***
+     - Promover para **produção**
+   - Estratégias de Deployment:
 
 | Estratégia | Tráfego para o novo modelo | Risco | Uso típico |
 | --- | --- | --- | --- |
