@@ -20,9 +20,8 @@
      - Flags de ausência
    - **Tratameto de *outliers* e agregações** (valores atípicos)
      - Winsorização
-     - Z-score
-     - IQR (*Interquartil Range*) Agregações
-       - Qualquer ponto de dados que esteja mais distante de 1,5 vezes o IQR acima do Q3 ou abaixo do Q1
+     - IQR (*Interquartil Range*)
+     - Z-Score
      - Agregação (*Group-by*, média, soma, contagem, percentis)
 - **INGESTÃO DE DADOS**
    - **Ingestão de dados em lote (*batch*)**
