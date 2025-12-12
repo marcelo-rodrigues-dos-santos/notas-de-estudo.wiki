@@ -6,8 +6,8 @@
      - Z-score (média ($\mu$) = 0 e desvio padrão ($\sigma$) = 1)
      - Normalização L1/L2
    - **Discretização**: Conversão de variáveis **contínuas** em **categorias**
-     - Binning uniforme: divide o intervalo de valores de uma variável contínua em faixas (bins)
-     - Binning por frequência (*quantis*)
+     - *Binning* uniforme: divide o intervalo de valores de uma variável contínua em faixas (bins)
+     - *Binning* por frequência (*quantis*)
      - Discretização supervisionada
    - **Tratamento de dados ausentes**
      - Remoção de linhas/colunas
