@@ -58,21 +58,19 @@
 | **Shadow**     | 0% (tráfego duplicado, sem impacto) | Zero | Avaliação paralela sem impacto em produção    |
 
 - **Monitoramento de Performance** (identificar degradação do modelo)
+   - Ferramenta:
+     - **Evidently AI**
    - **Feature Skew**: distorção de cálculo de *features* nos modelos em treinamento e de produção
      - Solução: **Feature Store**
    - **Data Drift** = mudança na distribuição dos *inputs* ao longo do tempo
    - **Concept Drift** = mudança na relação X e Y (entrada → saída)
    - **Model Drift** = mudança de padrões, envelhecimento do modelo
-   - Monitoramento de drift:
-     - Testes estatísticos, métricas de performance, importância de *features*, qualidade de dados, distribuição das previsões
-   - Ferramentas:
-     - Evidently AI
    - Métricas:
-     - Classificação: Acurácia, Precisão, Recall, F1, AUC‑ROC
-     - Regressão: MSE, RMSE, MAE, R²
-     - Clustering: Silhouette Score
-     - Séries temporais: MAE, RMSE, MAPE
-     - Ranqueamento: NDCG, MAP, MRR
+     - **Classificação**: Acurácia, Precisão, Recall, F1, AUC‑ROC
+     - **Regressão**: MSE, RMSE, MAE, R²
+     - ***Clustering***: Silhouette Score
+     - **Séries temporais**: MAE, RMSE, MAPE
+     - **Ranqueamento**: NDCG, MAP, MRR
 
 ## **Explainable AI - XAI**
 
