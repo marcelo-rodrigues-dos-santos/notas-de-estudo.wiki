@@ -95,6 +95,8 @@
    - Teste técnico (ex.: failover)
 6. **Melhoria Contínua**
 
+![ISO 22301](/marcelo-d3v/documentation/blob/main/imgs/ISO_22301.png)
+
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
 - Ciclos:
    - Estratégico
