@@ -1,10 +1,6 @@
 ## Princípios e Conceitos e Princípios de Segurança da Informação
 - **Princípios**:
-   - Autenticidade
-   - Confidencialidade
-   - Integridade
-   - Disponibilidade
-   - Irretratabilidade
+   - | Autenticidade | Confidencialidade | Integridade | Disponibilidade | Irretratabilidade |
 - **Conceitos**:
    - **Vulnerabilidade**: falha ou fraqueza em um sistema que pode ser explorada por ameaças para comprometer a segurança da informação
    - **Falha**: incidente onde as medidas de segurança falharam em proteger as informações de ameaças
@@ -12,8 +8,8 @@
    - **Risco**: é a combinação da probabilidade de um evento e seu impacto
    - **Incidente**: evento inesperado com probabilidade de ameaçar a segurança da informação; ocorre quando uma vulnerabilidade é explorada
    - **Ataque**: <br>
-     - **Ataque ativo**: tenta modificar ativos do sistema ou afetar sua operação
-     - **Ataque passivo**: tenta descobrir ou fazer uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
+     - **Ataque ativo**: modifica ativos do sistema ou afetar sua operação
+     - **Ataque passivo**: descobre ou faz uso de informações do sistema, mas não afeta ativos do sistema. Ou seja, esse tipo de ataque consiste em bisbilhotar ou monitorar transmissões <br>
    - **Privacy by Design** → privacidade desde a concepção e em todo o ciclo de vida do projeto
    - **Privacy by Default** → privacidade automática, no mais alto grau, já configurada por padrão sem depender do usuário
 
@@ -68,6 +64,37 @@
    - Controles **tecnológicos**: Relacionados a medidas técnicas, como criptografia e firewalls.
 
 ![Controles de Segurança da Informação](/marcelo-d3v/documentation/blob/main/imgs/controles_seguranca_informacao.png)
+
+## ISO 22301 (Gestão de Continuidade do Negócio)
+- **Política de Continuidade**
+   - Documento que define diretrizes, responsabilidades e objetivos do programa de continuidade
+- **Análise de Impacto no Negócio** (BIA – Business Impact Analysis)
+   - Processos críticos
+   - Impactos da interrupção
+   - Tempo máximo tolerável de indisponibilidade (MTPD)
+   - Objetivos de recuperação:
+     - RTO (Recovery Time Objective): tempo para restaurar o serviço
+     - RPO (Recovery Point Objective): perda máxima de dados aceitável
+- **Avaliação de Riscos**
+   - Iso 27005
+- **Estratégias de Continuidade**
+   - Redundância de sistemas
+   - Sites alternativos (quente, morno, frio)
+   - Backup e replicação
+   - Substituição de fornecedores
+   - Trabalho remoto emergencial
+- **Plano de Continuidade do Negócio** (PCN)
+   - Plano de Resposta a Incidentes
+   - Plano de Recuperação de Desastres (DRP)
+   - Plano de Comunicação
+   - Plano de Continuidade Operacional
+- **Testes, Exercícios e Simulações**
+   - Teste de mesa
+   - Simulação parcial
+   - Simulação completa
+   - Teste técnico (ex.: failover)
+- **Melhoria Contínua**
+   - Ciclo PDCA
 
 ## ABNT ISO/IEC 27005 (Gestão de Riscos)
 - Ciclos:
