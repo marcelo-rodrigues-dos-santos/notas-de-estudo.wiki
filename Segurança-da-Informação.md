@@ -373,3 +373,22 @@ Integra **múltiplas camadas** de segurança além dos endpoints
      - CIEM (Gestão de identidades cloud)
      - Segurança de **containers** e **Kubernetes**
      - Segurança de **pipeline** (*shift-left*)
+
+## Segurança em IA
+- **AI/ML Security**
+   - Proteção de dados de treinamento, modelos, *pipelines* e inferência em produção
+- **Ataques adversariais** (alterações sutis nos *inputs*)
+   - **Evasion attacks**: ataque na fase de inferência
+   - **Adversarial examples**: pequenas perturbações nos inputs
+   - **Targeted** vs. **untargeted attacks**
+- **Manipulação de modelos**
+   - **Model Poisoning**
+   - **Backdoor/Trojan attacks**
+   - **Model Stealing**
+- **Riscos específicos de IA**
+   - Perda de confiabilidade
+   - Decisões injustas (bias)
+   - Vazamento de dados sensíveis
+   - Uso indevido do modelo
+   - Ataques à explicabilidade
+   - Ddegradação silenciosa (drift explorado)
