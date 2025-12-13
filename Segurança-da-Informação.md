@@ -389,6 +389,9 @@ Integra **múltiplas camadas** de segurança além dos endpoints
    - **Model Stealing**
      - Roubo do modelo
 - **Riscos específicos de IA**
+   - Ataques relacionados a dados
+     - **Data Poisoning**: Inserção de dados enviesados ou maliciosos
+     - **Label Flipping**: Alteração intencional dos rótulos
    - Perda de confiabilidade
    - Decisões injustas (bias)
    - Vazamento de dados sensíveis
