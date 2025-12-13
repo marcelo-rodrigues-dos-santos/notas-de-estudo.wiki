@@ -367,9 +367,9 @@ Integra **múltiplas camadas** de segurança além dos endpoints
      - Detecção de malware
      - Controle de integridade
      - Análise de comportamento
-     - Proteção em tempo de execução (runtime protection)
+     - Proteção em tempo de execução (*runtime protection*)
 - **Cloud Native Application Protection Platform (CNAPP)**
    - Plataforma integrada que consolida **CSPM** + **CWPP** + outras camadas de segurança *cloud-native*
      - CIEM (Gestão de identidades cloud)
      - Segurança de **containers** e **Kubernetes**
-     - Segurança de pipeline (*shift-left*)
+     - Segurança de **pipeline** (*shift-left*)
