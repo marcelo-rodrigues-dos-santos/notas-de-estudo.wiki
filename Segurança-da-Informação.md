@@ -68,7 +68,7 @@
 ## ISO 22301 (Gestão de Continuidade do Negócio)
 1. **Processo de Gestão de Continuidade**
    - Documento que define diretrizes, responsabilidades e objetivos do programa de continuidade
-2. **Análise de Impacto no Negócio** (BIA – Business Impact Analysis)
+2. **Análise de Impacto no Negócio** (BIA – *Business Impact Analysis*)
    - Identificação de Atividades Críticas
    - Avaliação de Impactos
    - Determinação de Requisitos de Continuidade:
@@ -354,3 +354,22 @@ Integra **múltiplas camadas** de segurança além dos endpoints
      - Série T (carimbo de tempo)
    - Assinatura Digital:
      - Utiliza a **chave privada** do titular para assinar documentos eletrônicos
+
+## Segurança em Cloud-Native
+- **Cloud Security Posture Management (CSPM)**
+   - Ferramentas e práticas para avaliar e corrigir **configurações de segurança** da infraestrutura em nuvem
+     - Detecção de misconfigurations
+     - Verificação contínua de conformidade (CIS, NIST, ISO)
+     - Alertas de exposição pública
+     - Recomendações de correção
+- **Cloud Workload Protection Platform (CWPP)**
+   - Plataforma voltada à proteção das **cargas de trabalho** executadas na nuvem
+     - Detecção de malware
+     - Controle de integridade
+     - Análise de comportamento
+     - Proteção em tempo de execução (runtime protection)
+- **Cloud Native Application Protection Platform (CNAPP)**
+   - Plataforma integrada que consolida **CSPM** + **CWPP** + outras camadas de segurança *cloud-native*
+     - CIEM (Gestão de identidades cloud)
+     - Segurança de **containers** e **Kubernetes**
+     - Segurança de pipeline (*shift-left*)
