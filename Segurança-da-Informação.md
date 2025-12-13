@@ -357,7 +357,7 @@ Integra **múltiplas camadas** de segurança além dos endpoints
 
 ## Segurança em Cloud-Native
 - **Cloud Security Posture Management (CSPM)**
-   - Ferramentas e práticas para avaliar e corrigir **configurações de segurança** da infraestrutura em nuvem
+   - Ferramentas e práticas para avaliar e corrigir **configurações de segurança** e ***compliance***
      - Detecção de misconfigurations
      - Verificação contínua de conformidade (CIS, NIST, ISO)
      - Alertas de exposição pública
