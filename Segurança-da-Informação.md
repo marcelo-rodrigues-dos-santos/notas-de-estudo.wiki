@@ -383,8 +383,11 @@ Integra **múltiplas camadas** de segurança além dos endpoints
    - **Targeted** vs. **untargeted attacks**
 - **Manipulação de modelos**
    - **Model Poisoning**
+     - Injeção de dados maliciosos no treinamento
    - **Backdoor/Trojan attacks**
+     - Comportamento malicioso é ativado por gatilho específico
    - **Model Stealing**
+     - Roubo do modelo
 - **Riscos específicos de IA**
    - Perda de confiabilidade
    - Decisões injustas (bias)
