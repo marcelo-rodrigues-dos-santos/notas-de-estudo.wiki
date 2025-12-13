@@ -74,7 +74,7 @@
    - Determinação de Requisitos de Continuidade:
      - MTPD: tempo máximo tolerável de indisponibilidade
      - RTO (Recovery Time Objective): tempo máximo tolerável para recuperação das atividades críticas
-     - RPO (Recovery Point Objective): quantidade máxima de dados que pode ser perdida em uma interrupção
+     - RPO (Recovery Point Objective): tempo máximo de perda de dados em uma interrupção
      - Requisitos de Recursos: Identificar recursos necessários para a continuidade (tecnológicos, humanos, financeiros)
    - Avaliação de Riscos (ISO 27005)
 3. **Estratégias de Continuidade**
@@ -84,10 +84,11 @@
    - Substituição de fornecedores
    - Trabalho remoto emergencial
 4. **Planos de Continuidade do Negócio** (PCN)
-   - Plano de Contingência
-   - Plano de Recuperação de Desastres (DRP)
-   - Plano de Comunicação
-   - Plano de Continuidade Operacional
+   - Plano de Prevenção de Incidentes (PVI)
+   - Plano de Administração de Crises (PAC)
+   - Plano de Recuperação de Desastres (PRD)
+   - Plano de Comunicação (PC)
+   - Plano de Continuidade Operacional (PCO)
 5. **Testes, Exercícios e Simulações**
    - Teste de mesa
    - Simulação parcial
