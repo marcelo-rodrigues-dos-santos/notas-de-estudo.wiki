@@ -5,6 +5,6 @@
 ```
 GRANT <permissão> ON <tabela> TO <usuario>;
 ```
-Lista de privilégios desse comando: SELECT, INSERT, UPDATE, DELETE, PREFERENCES, USAGE, TRIGGER, EXECUTE
+Lista de privilégios aplicáveis: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, TRIGGER, EXECUTE
 - **DQL** (*Data Query Language*)
 - **TCL** (*Transactional Control Language*)
