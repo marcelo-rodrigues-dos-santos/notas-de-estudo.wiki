@@ -10,4 +10,4 @@ DENY <permissão> ON <tabela> TO <usuario>;
 WITH GRANT OPTION;
 ```
 Lista de privilégios aplicáveis: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, TRIGGER, EXECUTE
-- **DTL/TCL** (*Data Transactional Language*)
+- **DTL/TCL** (*Data Transaction Language*)
