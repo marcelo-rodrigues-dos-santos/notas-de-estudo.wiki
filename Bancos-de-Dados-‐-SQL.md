@@ -17,9 +17,9 @@ INSERT INTO tabela (coluna1, <coluna2...)
 VALUES (valor1, valor2...);
 ```
 ```
-UPDATE <tabela>
-SET <coluna>
-WHERE <condição>;
+UPDATE tabela
+SET coluna = valor
+WHERE condição;
 ```
 ```
 DELETE FROM <tabela>
