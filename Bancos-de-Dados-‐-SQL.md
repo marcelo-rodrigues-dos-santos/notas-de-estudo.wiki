@@ -4,6 +4,7 @@
 - **DCL** (*Data Control Language*)
 ```
 GRANT <permissão> ON <tabela> TO <usuario>;
+REVOKE <permissão> ON <tabela> **FROM** <usuário>;
 ```
 Lista de privilégios aplicáveis: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, TRIGGER, EXECUTE
 - **DQL** (*Data Query Language*)
