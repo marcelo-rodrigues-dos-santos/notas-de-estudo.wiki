@@ -19,3 +19,4 @@ SAVEPOINT <nome_ponto>;
 ```
 Níveis de isolamento:<br>
 -> **READ UNCOMMITED** (leitura não confirmada)
+=> **READ COMMITED** (leitura confirmada)
