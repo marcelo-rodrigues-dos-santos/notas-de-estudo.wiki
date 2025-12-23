@@ -13,11 +13,15 @@ VALUES (<valor1>, <valor2>...);
 ```
 UPDATE <tabela>
 SET <coluna>
-WHERE <condição>
+WHERE <condição>;
+```
+```
+DELETE FROM <tabela>
+WHERE <condição>;
 ```
 - **DQL** (*Data Query Language*)
 ```
-SELECT <atributos>
+SELECT <colunas>
 FROM <tabela>
 WHERE <condição>
 ```
