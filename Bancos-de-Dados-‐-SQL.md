@@ -1,6 +1,11 @@
 ### SQL (*Structured Query Language*)
 - **DDL** (*Data Definition Language*)
 - **DML** (*Data Manipulation Language*)
+```
+INSERT
+UPDATE
+DELETE
+```
 - **DQL** (*Data Query Language*)
 ```
 SELECT <atributos>
