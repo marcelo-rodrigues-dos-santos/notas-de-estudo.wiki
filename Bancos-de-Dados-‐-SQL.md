@@ -13,8 +13,8 @@ DROP TABLE <tabela>
 ```
 - **DML** (*Data Manipulation Language*)
 ```
-INSERT INTO tabela (coluna1, <coluna2>...)
-VALUES (valor1, <valor2...);
+INSERT INTO tabela (coluna1, <coluna2...)
+VALUES (valor1, valor2...);
 ```
 ```
 UPDATE <tabela>
