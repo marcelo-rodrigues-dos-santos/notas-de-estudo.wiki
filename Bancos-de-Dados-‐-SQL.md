@@ -18,7 +18,7 @@ ROLLBACK;
 SAVEPOINT <nome_ponto>;
 ```
 Níveis de isolamento:<br>
--> READ UNCOMMITED (leitura não confirmada)<br>
--> READ COMMITED (leitura confirmada)<br>
--> REPEATABLE READ (leitura repetível)<br>
--> SERIALIZABLE (serializable)<br>
+-> READ UNCOMMITED (leitura não confirmada): pode gerar leitura suja<br>
+-> READ COMMITED (leitura confirmada): não possibilita leitura repetível<br>
+-> REPEATABLE READ (leitura repetível): pode gerar leitura fantasma<br>
+-> SERIALIZABLE (serializable): maior seguranla, menor velocidade<br>
