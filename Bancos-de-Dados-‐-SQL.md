@@ -18,5 +18,6 @@ ROLLBACK;
 SAVEPOINT <nome_ponto>;
 ```
 Níveis de isolamento:<br>
---> **READ UNCOMMITED** (leitura não confirmada)<br>
---> **READ COMMITED** (leitura confirmada)
+-> **READ UNCOMMITED** (leitura não confirmada)<br>
+-> **READ COMMITED** (leitura confirmada)<br>
+-> **REPEATABLE READ** (leitura repetível)<br>
