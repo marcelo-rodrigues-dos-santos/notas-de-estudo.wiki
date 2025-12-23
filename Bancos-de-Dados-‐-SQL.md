@@ -11,3 +11,8 @@ WITH GRANT OPTION;
 ```
 Lista de privilégios aplicáveis: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, TRIGGER, EXECUTE
 - **DTL/TCL** (*Data Transaction Language*)
+```
+COMMIT;
+ROLLBACK;
+SAVEPOINT <nome_ponto>;
+```
