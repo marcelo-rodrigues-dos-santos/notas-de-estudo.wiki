@@ -1,15 +1,19 @@
 ### SQL (*Structured Query Language*)
 - **DDL** (*Data Definition Language*)
 ```
-CREATE
-ALTER
-DROP
+CREATE TABLE
+ALTER  TABLE
+DROP TABLE
 ```
 - **DML** (*Data Manipulation Language*)
 ```
-INSERT
-UPDATE
-DELETE
+INSERT INTO <tabela> (<coluna1>, <coluna2>...)
+VALUES (<valor1>, <valor2>...);
+```
+```
+UPDATE <tabela>
+SET <coluna>
+WHERE <condição>
 ```
 - **DQL** (*Data Query Language*)
 ```
