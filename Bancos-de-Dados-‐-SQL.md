@@ -1,4 +1,4 @@
-### SQL (*Structred Query Language*)
+### SQL (*Structured Query Language*)
 - **DDL** (*Data Definition Language*)
 - **DML** (*Data Manipulation Language*)
 - **DQL** (*Data Query Language*)
@@ -10,4 +10,4 @@ DENY <permissão> ON <tabela> TO <usuario>;
 WITH GRANT OPTION;
 ```
 Lista de privilégios aplicáveis: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, TRIGGER, EXECUTE
-- **TCL** (*Transactional Control Language*)
+- **DTL/TCL** (*Data Transactional Language*)
