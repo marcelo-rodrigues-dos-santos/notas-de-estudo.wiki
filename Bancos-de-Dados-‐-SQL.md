@@ -22,8 +22,8 @@ SET coluna = valor
 WHERE condição;
 ```
 ```
-DELETE FROM <tabela>
-WHERE <condição>;
+DELETE FROM tabela
+WHERE condição;
 ```
 - **DQL** (*Data Query Language*)
 ```
