@@ -6,6 +6,7 @@
 GRANT <permissão> ON <tabela> TO <usuario>;
 REVOKE <permissão> ON <tabela> FROM <usuário>;
 DENY <permissão> ON <tabela> TO <usuario>;
+WITH GRANT OPTION;
 ```
 Lista de privilégios aplicáveis: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, TRIGGER, EXECUTE
 - **DQL** (*Data Query Language*)
