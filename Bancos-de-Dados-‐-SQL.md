@@ -1,14 +1,20 @@
 ### SQL (*Structured Query Language*)
 - **DDL** (*Data Definition Language*)
 ```
-CREATE TABLE
-ALTER  TABLE
-DROP TABLE
+CREATE TABLE <tabela> (
+   coluna1 tipo1,
+   coluna2 tipo2 (tamanho),
+   coluna3 tipo3 (tamanho)
+);
+```
+```
+ALTER TABLE
+DROP TABLE <tabela>
 ```
 - **DML** (*Data Manipulation Language*)
 ```
-INSERT INTO <tabela> (<coluna1>, <coluna2>...)
-VALUES (<valor1>, <valor2>...);
+INSERT INTO tabela (coluna1, <coluna2>...)
+VALUES (valor1, <valor2...);
 ```
 ```
 UPDATE <tabela>
