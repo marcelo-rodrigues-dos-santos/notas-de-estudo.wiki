@@ -16,3 +16,5 @@ COMMIT;
 ROLLBACK;
 SAVEPOINT <nome_ponto>;
 ```
+Níveis de isolamento:
+-> **READ UNCOMMITED** (leitura não confirmada)
