@@ -21,6 +21,7 @@ SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, TRIGGER, EXECUTE
 COMMIT;
 ROLLBACK;
 SAVEPOINT <nome_ponto>;
+RELEASE SAVEPOINT <nome_ponto>;
 ```
 Níveis de isolamento:<br>
 -> READ UNCOMMITED (leitura não confirmada): pode gerar leitura suja<br>
