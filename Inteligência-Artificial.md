@@ -1,10 +1,19 @@
-## PLN (Processamento de Linguagem Natural)
-- Modelos
+## *Machine Learning* (Aprendizado de Máquina)
+
+### PLN (Processamento de Linguagem Natural)
+- Fases
+   - Análise Lexical
+   - Análise Sintática
+   - Análise Semântica
+   - Integração do Discurso
+   - Análise Pragmática
 - Pré-processamento
+   - Tokenização
+   - Stop words
+   - Normalização
+   - POS
 - Agentes Inteligentes
 - Sistemas Multiagentes
-
-## *Machine Learning* (Aprendizado de Máquina)
 
 ### *Federated Learning* (Aprendizado Federado)
 - **Motivações** para o aprendizado federado (FL)
