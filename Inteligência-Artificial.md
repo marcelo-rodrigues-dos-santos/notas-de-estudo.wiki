@@ -9,7 +9,7 @@
    - Análise Pragmática
 - Pré-processamento
    - Tokenização
-   - Stop words
+   - Remoção de stop words
    - Normalização
    - POS
 - Agentes Inteligentes
