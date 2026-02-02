@@ -1,13 +1,13 @@
 ## *Machine Learning* (Aprendizado de Máquina)
 
 ### PLN (Processamento de Linguagem Natural)
-- Fases do PLN
+- **Fases do PLN**
    - Análise Lexical
    - Análise Sintática
    - Análise Semântica
    - Integração do Discurso
    - Análise Pragmática
-- Pré-processamento
+- **Pré-processamento**
    - Tokenização
    - Remoção de *stop words* (presentes numa *stop list*)
    - Normalização
@@ -18,6 +18,10 @@
    - Remoção de números
    - Verificação e correção
    - Remoção de tags html
+- **Extração de características**
+   - Bag of words
+   - TF-IDF
+   - n-gram
 
 ### Agentes Inteligentes
 
