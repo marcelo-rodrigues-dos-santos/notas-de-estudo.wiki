@@ -9,8 +9,10 @@
    - Análise Pragmática
 - Pré-processamento
    - Tokenização
-   - Remoção de stop words
+   - Remoção de *stop words* (presentes numa *stop list*)
    - Normalização
+     - *Lemmatization*
+     - *Stemming*
    - POS
 - Agentes Inteligentes
 - Sistemas Multiagentes
