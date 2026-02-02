@@ -13,7 +13,7 @@
    - Normalização
      - *Lemmatization*
      - *Stemming*
-   - Etiquetagem morfossintática (*Part-of-Speech* - POS) ou *tagging*
+   - Etiquetagem morfossintática (*Part-Of-Speech* - POS) ou *tagging*
 - Agentes Inteligentes
 - Sistemas Multiagentes
 
