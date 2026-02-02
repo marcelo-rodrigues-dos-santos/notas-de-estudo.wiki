@@ -14,8 +14,14 @@
      - *Lemmatization*
      - *Stemming*
    - Etiquetagem morfossintática (*Part-Of-Speech* - POS) ou *tagging*
-- Agentes Inteligentes
-- Sistemas Multiagentes
+   - Remoção de pontuação
+   - Remoção de números
+   - Verificação e correção
+   - Remoção de tags html
+
+### Agentes Inteligentes
+
+### Sistemas Multiagentes
 
 ### *Federated Learning* (Aprendizado Federado)
 - **Motivações** para o aprendizado federado (FL)
