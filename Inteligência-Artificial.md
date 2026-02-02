@@ -1,4 +1,16 @@
 ## *Machine Learning* (Aprendizado de Máquina)
+### Tipos de Aprendizado
+   - **Supervisionado**
+     - Classificação
+     - Regressão
+   - **Não Supervisionado**
+     - Agrupamento
+     - Redução de Dimensionalidade
+     - Associação
+     - Sistemas de Recomendação
+   - **Semi Supervisionado**
+   - **Por Reforço**
+   - **Por Transferência**
 
 ### PLN (Processamento de Linguagem Natural)
 - **Fases do PLN**
