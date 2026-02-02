@@ -1,3 +1,9 @@
+## PLN (Processamento de Linguagem Natural)
+- Modelos
+- Pré-processamento
+- Agentes Inteligentes
+- Sistemas Multiagentes
+
 ## *Machine Learning* (Aprendizado de Máquina)
 
 ### *Federated Learning* (Aprendizado Federado)
