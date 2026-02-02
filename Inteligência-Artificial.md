@@ -19,9 +19,18 @@
    - Verificação e correção
    - Remoção de tags html
 - **Extração de características**
-   - Bag of words
-   - TF-IDF
-   - n-gram
+   - Bag of words (BoW)
+   - Term Frequency-Inverse Document Frequency (TF-IDF)
+   - N-gram
+   - One-hot encoding
+   - Word embedding
+   - GloVe (*Global Vectors for Wrod Representaion*)
+- **Modelos de Linguagem**
+   - N-gram
+   - Transformer
+   - Cabeça de Atenção
+   - LLMs (*Large Language Models*)
+   - RAG (*Retrieval-Augmented Generation*)
 
 ### Agentes Inteligentes
 
