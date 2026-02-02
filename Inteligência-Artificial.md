@@ -1,7 +1,7 @@
 ## *Machine Learning* (Aprendizado de Máquina)
 
 ### PLN (Processamento de Linguagem Natural)
-- Fases
+- Fases do PLN
    - Análise Lexical
    - Análise Sintática
    - Análise Semântica
@@ -13,7 +13,7 @@
    - Normalização
      - *Lemmatization*
      - *Stemming*
-   - POS
+   - Etiquetagem morfossintática (*Part-of-Speech* - POS)
 - Agentes Inteligentes
 - Sistemas Multiagentes
 
