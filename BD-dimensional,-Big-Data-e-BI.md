@@ -65,7 +65,7 @@
    - **Velocidade**: rapidez com o que os dados são produzidos
    - **Veracidade**: qualidade dos dados  
    - **Valor**: utilidade para agregar valor  
-- Tipos de análise:
+- Tipos de análise (*Analytics*):
    - **Análise Descritiva**: entender o cenário atual  
    - **Análise Diagnóstica**: encontrar as causas de um evento  
    - **Análise Preditiva**: prever cenários futuros  
