@@ -69,7 +69,7 @@
    - **Análise Descritiva**: entender o cenário atual  
    - **Análise Diagnóstica**: encontrar as causas de um evento  
    - **Análise Preditiva**: prever cenários futuros  
-   - **Análise Prescritiva**: encontrar as consequências de um evento  
+   - **Análise Prescritiva**: o que deve ser feito  
 - Ecossistema Hadoop:
    - **Hadoop HDFS** (unidade de armazenamento)
    - **Hadoop MapReduce** (unidade de processamento)
