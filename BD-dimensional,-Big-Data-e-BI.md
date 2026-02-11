@@ -99,7 +99,10 @@ Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar
 - **ARMAZENAMENTO DE DADOS**
    - **Data Lake** = repositório de dados **não estruturados**
    - **Data Warehouse** = repositório de dados **estruturados** e históricos
-   - **Data Mart** = subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
+      - **Data Mart** = subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
+         - Tipos: dependente, independente e híbrido
+      - **EDW** (*Enterprise Data Warehouse*)
+      - **ODW** (*Operational Data Warehouse*)
 
 - **ANÁLISE DE DADOS**
    - **Técnicas de OLAP**
