@@ -102,7 +102,7 @@ Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar
       - **Data Mart** = subconjunto de um *Data Warehouse* especializado em uma determinada **área** ou **departamento** do negócio
          - Tipos: dependente, independente e híbrido
       - **EDW** (*Enterprise Data Warehouse*)
-      - **ODW** (*Operational Data Warehouse*)
+      - **ODS** (*Operation Data Store*) => *staging area*
 
 - **ANÁLISE DE DADOS**
    - **Técnicas de OLAP**
