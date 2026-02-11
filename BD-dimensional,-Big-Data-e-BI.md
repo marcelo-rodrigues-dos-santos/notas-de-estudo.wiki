@@ -91,7 +91,7 @@ Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar
 - Tecnologias:  
    - **Power BI**, **Tableau**, **Qlik**
 
-- **ETL** (área de *staging*)
+- **ETL**
    - **Extração**: Identificação, conexão à fonte de dados, extração e tratamento inicial dos dados  
    - **Transformação**: Limpeza, padronização, formatação e conversão de tipos de dados, aplicação de regras de negócio, agregação dos dados  
    - **Carga**: Definição da estrutura de destino, mapeamento e carregamento **incremental**, validação do carregamento, monitoramento e log de carga
