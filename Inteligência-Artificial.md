@@ -1,4 +1,5 @@
 ## *Machine Learning* (Aprendizado de Máquina)
+![IA - História](/marcelo-d3v/documentation/blob/main/imgs/IA_historia.png)
 ### Tipos de Aprendizado
    - **Supervisionado**
      - Classificação
