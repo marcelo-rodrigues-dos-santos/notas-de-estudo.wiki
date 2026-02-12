@@ -2,10 +2,10 @@
 ## *Machine Learning* (Aprendizado de Máquina)
 ### Tipos de Aprendizado
    - **Supervisionado**
-     - Classificação: variáveis qualitativas
+     - **Classificação**: variáveis qualitativas
        - Nominal
        - Ordinal
-     - Regressão: variáveis quantitativas
+     - **Regressão**: variáveis quantitativas
        - Discreta
        - Contínua
    - **Não Supervisionado**
