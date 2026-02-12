@@ -13,7 +13,7 @@
      - Redução de dimensionalidade
      - Regras de associação
      - Detecção de anomalias (*outliers*)
-     - Aprendizado de representação
+     - Aprendizado de representação (*feature learning*)
      - Sistemas de recomendação
    - **Semi Supervisionado**
    - **Por Reforço**
