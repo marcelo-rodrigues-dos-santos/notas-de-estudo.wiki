@@ -9,10 +9,12 @@
        - Discreta
        - Contínua
    - **Não Supervisionado**
-     - Agrupamento
-     - Redução de Dimensionalidade
-     - Associação
-     - Sistemas de Recomendação
+     - Agrupamento (*clustering*)
+     - Redução de dimensionalidade
+     - Regras de associação
+     - Detecção de anomalias (*outliers*)
+     - Aprendizado de representação
+     - Sistemas de recomendação
    - **Semi Supervisionado**
    - **Por Reforço**
    - **Por Transferência**
