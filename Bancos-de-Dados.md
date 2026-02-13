@@ -47,6 +47,18 @@
    - **Algoritmos Ponderados**
    - **Baseado em Conteúdo ou Consulta**
 
+### Microsoft SQL Server
+- Linguagem: T-SQL (*Transact SQL*)
+- Edições: *Express*, *Standard*, *Enterprise*
+- Organização física:
+   - Arquivo primário: .mdf
+   - Arquivo secundário: .ndf
+   - Log de transações: .ldf
+- Componentes:
+
+### SQL Oracle
+- Linguagem: PL/SQL
+
 ## Bancos de Dados NoSQL
 
 - **Características**:
