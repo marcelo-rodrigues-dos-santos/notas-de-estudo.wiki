@@ -43,7 +43,13 @@
 
 ## Redes Neurais & Deep Learning
 - **Deep Learning** é um ramo de *Machine Learning* que utiliza redes neurais profundas para resolver problemas complexos. Funciona através de **aprendizado de representações**, pelo qual extrai as características mais importantes dos atributos (*features*)
-
+   - CNN (visão computacional)
+   - RNN / LSTM (séries temporais, NLP)
+   - Transformers (NLP moderno – BERT, GPT)
+   - Autoencoders (representações latentes, compressão)
+   - Embeddings (Word2Vec, GloVe, Node2Vec)
+   - Contrastive Learning (SimCLR, MoCo)
+   - Representation Learning em RL (features latentes para estados complexos)
 ## PLN (Processamento de Linguagem Natural)
 - **Fases do PLN**
    - Análise Lexical
