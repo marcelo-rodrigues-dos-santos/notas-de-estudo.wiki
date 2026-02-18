@@ -48,9 +48,8 @@
    - **FFNN** (*Feed-Forward Neural Network*)
      - MLP (*Multi-Layer Perceptron*)
      - CNN (*Convolutional Neural Network*)
+     - RNN (*Recurrent Neural Network*) / LSTM (séries temporais, NLP)
 - **Algoritmos**
-   - CNN (visão computacional)
-   - RNN / LSTM (séries temporais, NLP)
    - Transformers (NLP moderno – BERT, GPT)
    - Autoencoders (representações latentes, compressão)
    - Embeddings (Word2Vec, GloVe, Node2Vec)
