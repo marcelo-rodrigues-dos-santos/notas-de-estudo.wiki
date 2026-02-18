@@ -42,7 +42,7 @@
    - Actor-Critic Methods
 
 ## Redes Neurais & Deep Learning
-- **Deep Learning** é um ramo de *Machine Learning* que utiliza redes neurais profundas para resolver problemas complexos. Funciona através de **aprendizado de representações**, pelo qual extrai as características mais relevantes dos atributos (*features*). **Redes profundas** têm várias camadas ocultas que constroem hierarquias de aprendizado, com camadas iniciais aprendendo conceitos básicos e camadas profundas formando representações abstratas e complexas.
+- **Deep Learning** é um ramo de *Machine Learning* que utiliza **redes neurais profundas** para resolver problemas complexos. Funciona através do **Aprendizado de Representações**, pelo qual se extraem as características mais relevantes dos atributos (*features*) dos dados. **Redes profundas** têm várias camadas ocultas que constroem **hierarquias de aprendizado**, com camadas iniciais aprendendo conceitos básicos e camadas profundas formando representações abstratas e complexas.<br>
    - CNN (visão computacional)
    - RNN / LSTM (séries temporais, NLP)
    - Transformers (NLP moderno – BERT, GPT)
