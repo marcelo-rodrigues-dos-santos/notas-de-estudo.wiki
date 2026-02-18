@@ -10,17 +10,41 @@
        - Contínua
    - **Não Supervisionado**
      - Agrupamento (*clustering*)
+       - K-Means
+       - DBSCAN
+       - Hierarchical Clustering
+       - Mean Shift
+       - Gaussian Mixture Models (GMM)
      - Redução de dimensionalidade
+       - PCA (Principal Component Analysis)
+       - t-SNE (t-Distributed Stochastic Neighbor Embedding)
+       - UMAP (Uniform Manifold Approximation and Projection)
+       - Autoencoders (quando usados para compressão)
      - Regras de associação
+       - Apriori
+       - FP-Growth
+       - Eclat
      - Detecção de anomalias (*outliers*)
-     - Aprendizado de representação (*feature learning*)
-     - Sistemas de recomendação
-   - **Semi Supervisionado**
+       - Isolation Forest
+       - One-Class SVM
+       - Local Outlier Factor (LOF)
+       - Elliptic Envelope
+   - **Semissupervisionado**
+     - Label Propagation
+     - Self-training
+     - Co-training
+     - Graph-based methods
    - **Por Reforço**
+     - Q-Learning
+     - SARSA
+     - Deep Q-Networks (DQN)
+     - Policy Gradient
+     - Proximal Policy Optimization (PPO)
+     - Actor-Critic Methods
    - **Por Transferência**
 
 ## Redes Neurais & Deep Learning
-- **Deep Learning** é um ramo de *Machine Learning* que utiliza redes neurais profundas para resolver problemas complexos
+- **Deep Learning** é um ramo de *Machine Learning* que utiliza redes neurais profundas para resolver problemas complexos. Funciona através de **aprendizado de representações**, pelo qual extrai as características mais importantes dos atributos (*features*)
 
 ## PLN (Processamento de Linguagem Natural)
 - **Fases do PLN**
