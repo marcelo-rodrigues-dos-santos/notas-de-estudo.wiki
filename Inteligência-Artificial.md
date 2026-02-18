@@ -19,11 +19,10 @@
    - **Por Reforço**
    - **Por Transferência**
 
-## Redes Neurais
-- **Deep Learning**
-   - Ramo da IA e do *Machine Learning* que utiliza redes neurais profundas para resolver problemas complexos
+## Redes Neurais & Deep Learning
+- **Deep Learning** é um ramo de *Machine Learning* que utiliza redes neurais profundas para resolver problemas complexos
 
-### PLN (Processamento de Linguagem Natural)
+## PLN (Processamento de Linguagem Natural)
 - **Fases do PLN**
    - Análise Lexical
    - Análise Sintática
@@ -54,8 +53,6 @@
    - Cabeça de Atenção
    - LLMs (*Large Language Models*)
    - RAG (*Retrieval-Augmented Generation*)
-
-### Agentes Inteligentes & Sistemas Multiagentes
 
 ### *Federated Learning* (Aprendizado Federado)
 - **Motivações** para o aprendizado federado (FL)
