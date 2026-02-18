@@ -55,6 +55,12 @@
    - Embeddings (Word2Vec, GloVe, Node2Vec)
    - Contrastive Learning (SimCLR, MoCo)
    - Representation Learning em RL (features latentes para estados complexos)
+## IA Generativa
+- Técnicas
+   - GANs (Generative Adversarial Networks)
+   - VAEs (Variational Autoencoders)
+   - Transformers generativos (GPT, BERT adaptado, Diffusion Models)
+   - Modelos de Difusão (Stable Diffusion, DALL·E)
 ## PLN (Processamento de Linguagem Natural)
 - **Fases do PLN**
    - Análise Lexical
