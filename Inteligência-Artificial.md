@@ -1,13 +1,13 @@
 ![IA - História](/marcelo-d3v/documentation/blob/main/imgs/IA_historia.png)
 ## *Machine Learning* (Aprendizado de Máquina)
-- Aprendizado **Supervisionado**
+- **Aprendizado Supervisionado**
    - **Classificação**: variáveis qualitativas
       - Nominal
       - Ordinal
    - **Regressão**: variáveis quantitativas
       - Discreta
       - Contínua
-- Aprendizado **Não Supervisionado**
+- **Aprendizado Não Supervisionado**
    - Agrupamento (*clustering*)
       - K-Means
       - DBSCAN
@@ -28,12 +28,12 @@
        - One-Class SVM
        - Local Outlier Factor (LOF)
        - Elliptic Envelope
-- Aprendizado **Semissupervisionado**
+- **Aprendizado Semissupervisionado**
    - Label Propagation
    - Self-training
    - Co-training
    - Graph-based methods
-- Aprendizado **Por Reforço**
+- **Aprendizado Por Reforço**
    - Q-Learning
    - SARSA
    - Deep Q-Networks (DQN)
