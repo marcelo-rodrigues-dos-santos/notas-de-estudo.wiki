@@ -46,8 +46,8 @@
 - **Perceptron**: unidade básica de processamento em uma rede neural, similar a um neurônio artificial
 - Arquiteturas de Redes Neurais
    - **FFNN** (*Feed-Forward Neural Network*)
-     - Rede Neural Perceptron Multicamadas
-     - Rede Neural Convolucional
+     - MLP (*Multi-Layer Perceptron*)
+     - CNN (*Convolutional Neural Network*)
 - **Algoritmos**
    - CNN (visão computacional)
    - RNN / LSTM (séries temporais, NLP)
