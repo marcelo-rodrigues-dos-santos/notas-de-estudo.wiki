@@ -44,6 +44,10 @@
 ## Redes Neurais & Deep Learning
 - **Deep Learning** é um ramo de *Machine Learning* que utiliza **redes neurais profundas** para resolver problemas complexos. Funciona através do **Aprendizado de Representações**, pelo qual se extraem as características mais relevantes dos atributos (*features*) dos dados. **Redes profundas** têm várias camadas ocultas que constroem **hierarquias de aprendizado**, com camadas iniciais aprendendo conceitos básicos e camadas profundas formando representações abstratas e complexas.<br>
 - **Perceptron**: unidade básica de processamento em uma rede neural, similar a um neurônio artificial
+- Arquiteturas de Redes Neurais
+   - **FFNN** (*Feed-Forward Neural Network*)
+     - Rede Neural Perceptron Multicamadas
+     - Rede Neural Convolucional
 - **Algoritmos**
    - CNN (visão computacional)
    - RNN / LSTM (séries temporais, NLP)
