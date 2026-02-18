@@ -56,11 +56,14 @@
    - Contrastive Learning (SimCLR, MoCo)
    - Representation Learning em RL (features latentes para estados complexos)
 ## IA Generativa
-- Técnicas
-   - GANs (Generative Adversarial Networks)
-   - VAEs (Variational Autoencoders)
-   - Transformers generativos (GPT, BERT adaptado, Diffusion Models)
-   - Modelos de Difusão (Stable Diffusion, DALL·E)
+- Modelos
+   - Discriminativos: aprendem a probabilidade condicional
+   - Generativos: aprendem a distribuição conjunta
+- Arquiteturas
+   - GANs (*Generative Adversarial Networks*)
+   - Modelos de Difusão (*Stable Diffusion*, DALL-E 2)
+   - VAEs (*Variational Autoencoders*)
+   - Transformers generativos (GPT, BERT adaptado)
 ## PLN (Processamento de Linguagem Natural)
 - **Fases do PLN**
    - Análise Lexical
