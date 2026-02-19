@@ -70,12 +70,22 @@
    - **Disponibilidade** (*clustering*)
    - **Baixo custo** (*open source*)
    - **Recursos específicos** (Framework *Spark*)
+   - **Persistência poliglota**
+- **Princípios**
+   - **BASE**
+     - *Basically Available*
+     - *Soft State*
+     - *Eventually Consistent*
+   - **CAP**
+     - *Consistency*
+     - *Availability*
+     - *Partition Tolerance*
 
 | TIPOS | BD | APLICABILIDADE |
 | --- | --- | --- |
-| Key/Value | Amazon DynamoDB, Riak, REDIS | jogos, publicidade on-line, IoT |
+| Chave-Valor | REDIS, AWS DynamoDB, Riak | jogos, publicidade on-line, IoT |
 | Orientado a Documentos | MongoDB, CouchDB | Documentos, dados semiestruturados |
-| Orientado a Grafos | Property Graph, RDF, Neo4j, Giraph | redes sociais, detec. fraudes, gráficos de conhecimento |
+| Orientado a Grafos | Neo4j, Giraph, Property Graph, RDF | redes sociais, detec. fraudes, gráficos de conhecimento |
 | Orientado a Colunas | Cassandra, Hbase | consultas analíticas, otimização de leitura e gravação |
 | Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semiestruturados) |
 
