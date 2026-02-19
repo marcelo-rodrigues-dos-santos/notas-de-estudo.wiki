@@ -33,6 +33,60 @@
      - Cisco Webex Calling
      - Zoom Phone
 
+## Observabilidade e Monitoramento
+- **Os 3 Pilares**
+   - **Métricas** = **Valores numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
+   - **Logs** = **Registros** textuais e **estruturados** de eventos
+   - **Traces** = **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
+- **Protocolos**
+   - **SNMP** = Monitoramento de equipamentos de rede
+     - **Manager** – servidor de monitoramento.
+     - **Agent** – dispositivo monitorado.
+     - **MIB** (Management Information Base) – base de objetos gerenciados.
+     - **Versões**:
+        - v1 – básica, insegura
+        - v2c – performance melhor, ainda insegura (community strings)
+        - v3 – adiciona autenticação e criptografia (mais segura)
+     - **Comunicação**:
+        - Polling (ativo e periódico): GET, GET-NEXT, GET-BULK
+        - Notificações (reativo e imediato): TRAP (não confirmado), INFORM (confirmado)
+   - **NetFlow**/**sFlow**/**IPFix** = Monitoramento de fluxos de tráfego
+   - **ICMP** = Monitoramento de disponibilidade e latência (ping, tracerout)
+   - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
+   - **Syslog** = Registro centralizado de logs (porta **514/UDP**)
+     - Campo **Facility** (origem)
+     - Campo **Severity** (importância: Emergency, Error, Notice)
+- **Ferramentas**
+   - **Prometheus** = Coletor de métricas por **pull** (*scraping*), *time series*, **PromQL**, exporters, alertmanager
+   - **Grafana** = *Dashboards* multiplataforma para visualização (métricas, logs e traces)
+   - **Elastic Stack** = Manipulação centralizada de *logs* e métricas em **tempo real**
+   - **Loki** = Agregação eficiente e econômica de *logs*. Indexa apenas os **metadados** dos *logs*, chamados de ***labels***
+   - **Jaeger/Zipkin** = Tracing distribuído
+   - **OpenTelemetry** = **Padrão aberto** para coleta de dados de **telemetria** (métricas, logs e traces), usa o protocolo **OTLP**
+- **Monitoramento de Performance de Aplicações - APM**
+   - Monitorar internamente a aplicação, desde o código até a infraestrutura
+   - **Funcionalidades**:
+     - Tempo de resposta por endpoint
+     - Rastreamento de transações
+     - Monitoramento de queries SQL
+     - Distributed tracing
+     - Uso de CPU/memória por processo
+     - Detecção de gargalos no código
+     - Mapa de dependências
+     - Erros e exceções 
+   - **Ferramentas APM**:
+     - New Relic
+     - Dynatrace
+     - Datadog APM
+     - AppDynamics
+     - Elastic APM
+- **Métricas de SLI/SLO**
+   - **SLI** (*Service Level Indicator*) = É uma **métrica** quantitativa que mede um aspecto específico da qualidade do serviço
+   - **SLO** (*Service Level Object*) = É a **meta** ou o valor-alvo definido para um ou mais SLIs durante um período específico
+- **Alerting inteligente**
+   - Monitoramento avançado (baseado em **SLO**) que utiliza **automação**, **aprendizado de máquina** (ML) e **inteligência artificial** (IA) para reduzir o "ruído" de alertas irrelevantes, focar no impacto real ao usuário e prever problemas proativamente
+     - Taxa de erro, tendências (algoritmos), limiares dinâmicos, SLOs, anomalias detectadas por IA
+
 ## DevOps e DevSecOps
 - **Práticas DevOps**
    - Automação
@@ -149,60 +203,6 @@
      - Políticas de acesso por categorias
 
 ![Sase](/marcelo-d3v/documentation/blob/main/imgs/sase.png)
-
-## Observabilidade e Monitoramento
-- **Os 3 Pilares**
-   - **Métricas** = **Valores numéricos** que variam com o tempo (ex.: CPU, memória, requisições/seg)
-   - **Logs** = **Registros** textuais e **estruturados** de eventos
-   - **Traces** = **Rastreamento** de uma requisição de **ponta a ponta** (*end-to-end*) entre serviços e componentes
-- **Protocolos**
-   - **SNMP** = Monitoramento de equipamentos de rede
-     - **Manager** – servidor de monitoramento.
-     - **Agent** – dispositivo monitorado.
-     - **MIB** (Management Information Base) – base de objetos gerenciados.
-     - **Versões**:
-        - v1 – básica, insegura
-        - v2c – performance melhor, ainda insegura (community strings)
-        - v3 – adiciona autenticação e criptografia (mais segura)
-     - **Comunicação**:
-        - Polling (ativo e periódico): GET, GET-NEXT, GET-BULK
-        - Notificações (reativo e imediato): TRAP (não confirmado), INFORM (confirmado)
-   - **NetFlow**/**sFlow**/**IPFix** = Monitoramento de fluxos de tráfego
-   - **ICMP** = Monitoramento de disponibilidade e latência (ping, tracerout)
-   - **WMI**/**WinRM** = Monitoramento remoto de máquinas Windows
-   - **Syslog** = Registro centralizado de logs (porta **514/UDP**)
-     - Campo **Facility** (origem)
-     - Campo **Severity** (importância: Emergency, Error, Notice)
-- **Ferramentas**
-   - **Prometheus** = Coletor de métricas por **pull** (*scraping*), *time series*, **PromQL**, exporters, alertmanager
-   - **Grafana** = *Dashboards* multiplataforma para visualização (métricas, logs e traces)
-   - **Elastic Stack** = Manipulação centralizada de *logs* e métricas em **tempo real**
-   - **Loki** = Agregação eficiente e econômica de *logs*. Indexa apenas os **metadados** dos *logs*, chamados de ***labels***
-   - **Jaeger/Zipkin** = Tracing distribuído
-   - **OpenTelemetry** = **Padrão aberto** para coleta de dados de **telemetria** (métricas, logs e traces), usa o protocolo **OTLP**
-- **Monitoramento de Performance de Aplicações - APM**
-   - Monitorar internamente a aplicação, desde o código até a infraestrutura
-   - **Funcionalidades**:
-     - Tempo de resposta por endpoint
-     - Rastreamento de transações
-     - Monitoramento de queries SQL
-     - Distributed tracing
-     - Uso de CPU/memória por processo
-     - Detecção de gargalos no código
-     - Mapa de dependências
-     - Erros e exceções 
-   - **Ferramentas APM**:
-     - New Relic
-     - Dynatrace
-     - Datadog APM
-     - AppDynamics
-     - Elastic APM
-- **Métricas de SLI/SLO**
-   - **SLI** (*Service Level Indicator*) = É uma **métrica** quantitativa que mede um aspecto específico da qualidade do serviço
-   - **SLO** (*Service Level Object*) = É a **meta** ou o valor-alvo definido para um ou mais SLIs durante um período específico
-- **Alerting inteligente**
-   - Monitoramento avançado (baseado em **SLO**) que utiliza **automação**, **aprendizado de máquina** (ML) e **inteligência artificial** (IA) para reduzir o "ruído" de alertas irrelevantes, focar no impacto real ao usuário e prever problemas proativamente
-     - Taxa de erro, tendências (algoritmos), limiares dinâmicos, SLOs, anomalias detectadas por IA
 
 ## FinOps
 - **Fase 1: Informar**
