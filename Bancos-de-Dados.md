@@ -64,7 +64,7 @@
 - **Características**:
    - **Escalabilidade**
      - **Escalabilidade horizontal**
-       - *Sharding* (particionamento horizontal de tabelas)
+       - *Sharding* (particionamento horizontal de tabelas em nós distribuídos)
          - *Chunks*: menor unidade de distribuição em um *sharding*
    - **Flexibilidade** (*schemaless*)
    - **Disponibilidade** (*clustering*)
