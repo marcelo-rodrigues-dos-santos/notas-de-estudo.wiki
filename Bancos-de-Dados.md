@@ -77,9 +77,9 @@
      - *Soft State*
      - *Eventually Consistent*
    - **CAP**
-     - *Consistency*
-     - *Availability*
-     - *Partition Tolerance*
+     - *Consistency* (opcional)
+     - *Availability* (opcional)
+     - *Partition Tolerance* (obrigatório)
 
 | TIPOS | BD | APLICABILIDADE |
 | --- | --- | --- |
