@@ -62,7 +62,10 @@
 ## Bancos de Dados NoSQL
 
 - **Características**:
-   - **Escalabilidade** (*sharding*)
+   - **Escalabilidade**
+   - **Particionamento de tabelas**
+     - *Sharding* (particionamento horizontal)
+     - *Chunks*: menor unidade de distribuição em um *sharding*
    - **Flexibilidade** (*schemaless*)
    - **Disponibilidade** (*clustering*)
    - **Baixo custo** (*open source*)
