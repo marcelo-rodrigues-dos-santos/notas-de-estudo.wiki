@@ -137,10 +137,12 @@ Conjunto de processos e tecnologias para **coletar**, **armazenar**, **processar
 
 Principais tarefas de Data Mining:
 
-1 - **Associação**: buscam descobrir **padrões** de ocorrência em conjuntos de itens frequentes que guardam entre si uma relação de causa e efeito (X -> Y)  
+1 - **Classificação**: é a tarefa de gerar um modelo que descreve diferentes classes de dados, onde as classes são predefinidas. Como as classes são previamente conhecidas, essa tarefa também é chamada de **aprendizado supervisionado**  
+
+2 - **Regressão**
+
+3 - **Regras de Associação**: buscam descobrir **padrões** de ocorrência em conjuntos de itens frequentes que guardam entre si uma relação de causa e efeito (X -> Y)  
 - Medida de **suporte**: é calculado dividindo a quantidade de ocorrências que satisfazem a regra (X→Y) pela quantidade total de ocorrências  
 - Medida de **confiança**: é calculada dividindo a quantidade de ocorrências que satisfazem a regra (X→Y) pela quantidade de ocorrências de X  
 
-2 - **Classificação**: é a tarefa de gerar um modelo que descreve diferentes classes de dados, onde as classes são predefinidas. Como as classes são previamente conhecidas, essa tarefa também é chamada de **aprendizado supervisionado**  
-
-3 - **Agrupamento**: A ideia também é gerar um modelo que descreve diferentes classes de dados, mas sem conhecer previamente as classes. Justamente por isso, essa tarefa também é chamada de **aprendizado não supervisionado**  
+4 - **Agrupamento**: A ideia também é gerar um modelo que descreve diferentes classes de dados, mas sem conhecer previamente as classes. Justamente por isso, essa tarefa também é chamada de **aprendizado não supervisionado**  
