@@ -4,10 +4,10 @@
    - Isolamento entre programas e dados, e abstração de dados
    - Suporte a múltiplas visões de dados
    - Compartilhamento de dados e processamento de transações
-<br>
+
 - **Papéis**: <br>
-**DBA** (Administrador de Banco de Dados) <br>
-**AD** (Administrador de Dados) <br>
+   - **DBA** (Administrador de Banco de Dados) <br>
+   - **AD** (Administrador de Dados) <br>
 
 | **CONCEITOS / FERRAMENTAS** | **COMPONENTES** | **SGBDs RELACIONAIS** |
 | --- | --- | --- |
