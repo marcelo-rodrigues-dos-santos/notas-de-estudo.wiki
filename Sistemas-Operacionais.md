@@ -1,10 +1,10 @@
 ## Fundamentos de Sistemas Operacionais
 - **Kernel** X **Sistema Operacional**
-- **Modo usuário X **modo núcleo**
+- **Modo usuário** X **modo núcleo**
 - **Chamadas de sistema** (*system calls*)
-- **Estruturas** de SO
+- **Estruturas**
    - Monolítico | Microkernel | Híbrido
-- **Tipos** de SO
+- **Tipos**
    - Batch | Multiprogramação | Multitarefa | Tempo real (*hard* x *soft*) | Distribuídos | Embarcados
 ## Gerenciamento de Processos e fluxos de execução (*Threads*)
 - **Estados dos Processos**
@@ -38,21 +38,14 @@
       - Compartilhamento de memória
       - Menor *overhead*
 - **Concorrência e sincronização**
-   - Problemas clássicos
-      - Condição de corrida
-      - Região crítica
-      - Deadlock
-      - *Starvation*
-   - Mecanismos
-      - Mutex
-      - Semáforos (binário e contador)
-      - Monitores
-      - *Spinlock*
-   - Deadlock (condições necessárias)
-      - 1. Exclução mútua
-      - 2. Posse e espera
-      - 3. Não preempção
-      - 4. Espera circular
+
+| Problemas clássicos | Mecanismos | Deadlock (condições necessárias) |
+| --- | --- | --- |
+| Condição de corrida | Mutex | Exclusão mútua |
+| Região crítica | Semáforos (binário e contador) | Posse e espera |
+| Deadlock | Monitores | Não preempção |
+| *Starvation* | *Spinlock* | Espera circular |
+
 ## Gerenciamento de Memória
 ## Gerenciamento de sistemas de arquivos
 ## Sistemas de I/O
