@@ -20,7 +20,9 @@
    - Executando
    - Bloqueado
    - Finalizado
-<br>
+
+
+
 ![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 
 - **PCB** (*Process Control Block*)
