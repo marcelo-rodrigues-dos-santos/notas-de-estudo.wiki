@@ -19,10 +19,9 @@
    - Contador de Programa
    - Informações de Memória
 - **Escalonamento de CPU**
-   - **Conceitos**
-      - Preempção: É a capacidade do sistema operacional de interromper a execução de um processo antes que ele termine voluntariamente
-      - *Dispatcher*: É o módulo do sistema operacional responsável por entregar o controle da CPU a um processo selecionado pelo escalonador
-      - *Context switch*: É o processo de salvar o estado do processo atual (registradores, contador de programa, variáveis) e carregar o estado de outro processo
+   - **Preempção**: capacidade do SO de interromper a execução de um processo antes que ele termine voluntariamente
+   - **Dispatcher**: módulo do SO responsável por entregar o controle da CPU a um processo selecionado pelo escalonador
+   - **Context switch**: processo de salvar o estado do processo atual (registradores, contador de programa, variáveis) e carregar o estado de outro processo
    - **Algoritmos**
       - FCFS
       - SJF
