@@ -20,7 +20,7 @@
    - Executando
    - Bloqueado
    - Finalizado
-![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstado.png)
+![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 - **PCB** (*Process Control Block*)
    - PID
    - Estado
