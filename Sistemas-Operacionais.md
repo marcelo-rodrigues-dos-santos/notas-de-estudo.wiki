@@ -31,8 +31,8 @@
       - Multilevel Queue
       - Multilevel Feedback Queue
 - ***Threads***
-   - **Tipos**: *User-level threads* e *Kernel-level threads*
-   - **Vantagens**: Compartilhamento de memória e menor *overhead*
+   - Tipos: *User-level threads* e *Kernel-level threads*
+   - Vantagens: Compartilhamento de memória e menor *overhead*
 - **Concorrência e sincronização**
 
 | Problemas clássicos | Mecanismos | Deadlock (condições necessárias) |
