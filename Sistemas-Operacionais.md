@@ -1,12 +1,12 @@
 ## Fundamentos de Sistemas Operacionais
-- Kernel X Sistema Operacional
-- Modo usuário X Modo núcleo
-- Chamadas de sistema (*system calls*)
-- Estruturas de SO
+- **Kernel** X **Sistema Operacional**
+- **Modo usuário X **modo núcleo**
+- **Chamadas de sistema** (*system calls*)
+- **Estruturas** de SO
    - Monolítico
    - Microkernel
    - Híbrido
-- Tipos de SO
+- **Tipos** de SO
    - Batch
    - Multiprogramação
    - Multitarefa
@@ -14,6 +14,18 @@
    - Distribuídos
    - Embarcados
 ## Gerenciamento de Processos e fluxos de execução (*Threads*)
+- **Estados dos Processos**
+   - Novo
+   - Pronto
+   - Executando
+   - Bloqueado
+   - Finalizado
+- **PCB** (*Process Control Block*)
+   - PID
+   - Estado
+   - Registradores
+   - Contador de Programa
+   - Informações de Memória
 ## Gerenciamento de Memória
 ## Gerenciamento de sistemas de arquivos
 ## Sistemas de I/O
