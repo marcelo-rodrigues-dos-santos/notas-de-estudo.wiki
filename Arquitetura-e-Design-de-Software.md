@@ -7,7 +7,6 @@
 - Repositório
 - Cliente-Servidor
 - MVC (Model-View-Controller)
-- Hexágono
 - Orientada a Serviços (SOA)
 - Microsserviços
 - Orientada a Eventos
