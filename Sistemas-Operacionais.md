@@ -1,10 +1,4 @@
-# Linux
-
-## Instalações
-
-- Pacotes tar.gz
-
-
-## Browsers
-
-### Tor Bundle
+## Fundamentos de Sistemas Operacionais
+## Gerenciamento de Processos e fluxos de execução (*Threads*)
+## Gerenciamento de Memória
+## Sistemas de I/O
