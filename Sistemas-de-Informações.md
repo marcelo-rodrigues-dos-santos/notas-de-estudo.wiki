@@ -14,11 +14,11 @@
    - **Sistemas de Referência Geodésicos**
       - WGS84 (*World Geodetic System 1984*)
       - SIRGAS2000 (Sistema de Referência Geocêntrico para as Américas)
-   - Superfícies de Projeção Cartográfica**
+   - **Superfícies de Projeção Cartográfica**
       - Cilíndrica: regiões equatoriais
       - Cônica: médias latitudes
       - Plana/azimutal: áreas polares
-   - Propriedades das projeções
+   - **Propriedades das projeções**
       - Conformidade
       - Equivalência
       - Equidistância
