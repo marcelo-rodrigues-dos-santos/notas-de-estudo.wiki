@@ -31,10 +31,10 @@
 - **Características**
    - CPU-bound
    - I/O-bound
-- **Escalonamento de CPU**
-   - **Preempção**: capacidade do SO de interromper a execução de um processo antes que ele termine voluntariamente
-   - **Dispatcher**: módulo do SO responsável por entregar o controle da CPU a um processo selecionado pelo escalonador
-   - **Context switch**: processo de salvar o estado do processo atual (registradores, contador de programa, variáveis) e carregar o estado de outro processo
+- **Escalonamento**
+   - Categorias: preemptivo e não preemptivo
+   - **Despachante** (*Dispatcher*): armazena e recupera o contexto e atualiza as informações no PCB
+   - **Escalonador** (*Scheduler*): escolhe a próxima tarefa a receber o processador
    - **Algoritmos**
       - FCFS
       - SJF
