@@ -6,7 +6,7 @@
    - Monolítico | Microkernel | Híbrido
 - **Tipos**
    - **Monoprogramado**
-      - Estados: Novo ; Executando ; Terminado
+      - Estados: Novo -> Executando -> Terminado
    - **Multiprogramado**
       - Sistemas Batch
       - Sistemas de Tempo Compartilhado
