@@ -5,7 +5,12 @@
 - **Estruturas**
    - Monolítico | Microkernel | Híbrido
 - **Tipos**
-   - Batch | Multiprogramação | Multitarefa | Tempo real (*hard* x *soft*) | Distribuídos | Embarcados
+   - Batch (2ª geração, uso de Assembly e FORTRAN)
+   - Multiprogramação (3ª geração, circuitos integrados, time-sharing)
+   - Multitarefa
+   - Tempo real (*hard* x *soft*)
+   - Distribuídos
+   - Embarcados
 ## Gerenciamento de Processos
 - **Estados dos Processos**
    - Novo - Pronto - Executando - Bloqueado - Finalizado
