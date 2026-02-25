@@ -4,8 +4,10 @@
       - Estados: Novo -> Executando -> Terminado
    - **Multiprogramado**
       - Sistemas Batch
+      - Sistemas Interativos
       - Sistemas de Tempo Compartilhado
       - Sistemas de Tempo Real
+      - Sistemas Distribuídos
 - Estruturas
    - **Monolítico** | **Microkernel** | Camadas | Máquina Virtual
 - Modos de operação
