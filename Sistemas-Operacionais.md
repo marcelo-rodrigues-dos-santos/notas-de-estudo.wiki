@@ -43,8 +43,8 @@
 | --- | --- | --- |
 | FCFS (*First-Come First-Served*) | Round-Robin | Hard Real Time |
 | SJF (*Shortest Job First*) | Prioridade | Soft Real Time |
-| SRTN (*Shortest Remaining Time Next*) | Múltiplas filas |  |
-|  | SPN (*Shortest Process Next*) |  |
+| SRTN (*Shortest Remaining Time Next*) | Múltiplas filas | Estáticos |
+|  | SPN (*Shortest Process Next*) | Dinâmicos |
 |  | Garantido |  |
 |  | Lottery |  |
 |  | Faire-Share |  |
