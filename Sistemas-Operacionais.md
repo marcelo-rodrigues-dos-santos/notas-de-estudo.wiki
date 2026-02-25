@@ -22,11 +22,12 @@
 ![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 
 - **PCB** (*Process Control Block*)
-   - PID
-   - Estado
-   - Registradores
-   - Contador de Programa
-   - Informações de Memória
+   - Identificador do Processo (PID)
+   - Estado do Processo
+   - Contexto da CPU/Registradores (incluindo o Contador de Programa - PC)
+   - Informações de Escalonamento
+   - Gerenciamento de Memória
+   - Informações de I/O
 - **Escalonamento de CPU**
    - **Preempção**: capacidade do SO de interromper a execução de um processo antes que ele termine voluntariamente
    - **Dispatcher**: módulo do SO responsável por entregar o controle da CPU a um processo selecionado pelo escalonador
