@@ -5,12 +5,13 @@
 - **Estruturas**
    - Monolítico | Microkernel | Híbrido
 - **Tipos**
-   - Monoprogramado
-      - Estados: Novo -> Executando -> Terminado
-   - Multiprogramado
+   - **Monoprogramado**
+      - Estados: Novo ; Executando ; Terminado
+   - **Multiprogramado**
       - Sistemas Batch
       - Sistemas de Tempo Compartilhado
       - Sistemas de Tempo Real
+
 ## Gerenciamento de Processos
 - **Estados dos Processos**
    - Novo - Pronto - Executando - Bloqueado - Finalizado
