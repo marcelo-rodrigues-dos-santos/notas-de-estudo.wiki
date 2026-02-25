@@ -21,7 +21,7 @@
 
 ![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 
-- **Tabela de Processos** (**PCB** - *Process Control Block*)
+- **Tabela de Processos** (lista de **PCBs** - *Process Control Block*)
    - Identificador do Processo (PID)
    - Estado do Processo
    - Contexto da CPU/Registradores (incluindo o Contador de Programa - PC)
