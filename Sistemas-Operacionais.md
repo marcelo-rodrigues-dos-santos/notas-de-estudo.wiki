@@ -1,5 +1,4 @@
-## Fundamentos de Sistemas Operacionais
-
+## Fundamentos de SO
 - **Tipos**
    - **Monoprogramado**
       - Estados: Novo -> Executando -> Terminado
