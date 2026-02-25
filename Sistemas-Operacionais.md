@@ -32,13 +32,13 @@
    - CPU-bound
    - I/O-bound
 - **Escalonamento**
-   - Categorias: preemptivo e não preemptivo
+   - **Categorias**: preemptivo e não preemptivo
    - **Despachante** (*Dispatcher*): armazena e recupera o contexto e atualiza as informações no PCB
    - **Escalonador** (*Scheduler*): escolhe a próxima tarefa a receber o processador
    - **Algoritmos**
-      - FCFS
-      - SJF
-      - Prioridade
+      - FCFS (*First-Come First-Served*)
+      - SJF (*Shortest Job First*)
+      - SRTN (*Shortest Remaining Time Next*)
       - Round Robin
       - Multilevel Queue
       - Multilevel Feedback Queue
