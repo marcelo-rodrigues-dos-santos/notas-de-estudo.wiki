@@ -49,7 +49,6 @@
 |  | Lottery |  |
 |  | Faire-Share |  |
 
-      - Multilevel Feedback Queue 
 - ***Threads***
    - Tipos: *User-level threads* e *Kernel-level threads*
    - Vantagens: Compartilhamento de memória e menor *overhead*
