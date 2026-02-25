@@ -55,5 +55,16 @@
 | Fragmentação interna e externa | Tabela de páginas |  | Fragmentação |
 |  | TLB |  |  |
 
+- **Memória Virtual**
+   - Conceitos
+      - Demanda por paginação
+      - Page fault
+      - *Thrashing*
+   - Algoritmos de substituição
+      - FIFO
+      - LRU
+      - Ótimo
+      - *Clock*
+
 ## Gerenciamento de sistemas de arquivos
 ## Sistemas de I/O
