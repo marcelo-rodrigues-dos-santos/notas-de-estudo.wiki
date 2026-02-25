@@ -9,10 +9,10 @@
       - Sistemas de Tempo Real
 - **Estruturas**
    - **Monolítico** | **Microkernel** | Camadas | Máquina Virtual
-- **Chamadas de Sistema** (*system calls*) e Interrupção
+- **Chamadas de Sistema** (*syscalls*) e **Interrupção**
 - **Modos de operação**
-   - Modo Kernel
-   - Modo Usuário
+   - Modo **Kernel** (Núcleo/Supervisor)
+   - Modo **Usuário**
 
 ## Gerenciamento de Processos
 - **Estados dos Processos**
