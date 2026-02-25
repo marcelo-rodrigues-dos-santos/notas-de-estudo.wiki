@@ -1,9 +1,6 @@
 ## Fundamentos de Sistemas Operacionais
 - **Kernel** X **Sistema Operacional**
 - **Modo usuário** X **modo núcleo**
-- **Chamadas de sistema** (*system calls*)
-- **Estruturas**
-   - **Monolítico** | **Microkernel** | Híbrido | Camadas | Máquina Virtual
 - **Tipos**
    - **Monoprogramado**
       - Estados: Novo -> Executando -> Terminado
@@ -11,6 +8,9 @@
       - Sistemas Batch
       - Sistemas de Tempo Compartilhado
       - Sistemas de Tempo Real
+- **Estruturas**
+   - **Monolítico** | **Microkernel** | Camadas | Máquina Virtual
+- **Chamadas de Sistema** (*system calls*) e Interrupção
 
 ## Gerenciamento de Processos
 - **Estados dos Processos**
