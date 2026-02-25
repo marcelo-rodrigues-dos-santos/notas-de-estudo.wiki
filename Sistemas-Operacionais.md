@@ -6,7 +6,7 @@
    - Monolítico | Microkernel | Híbrido
 - **Tipos**
    - Batch | Multiprogramação | Multitarefa | Tempo real (*hard* x *soft*) | Distribuídos | Embarcados
-## Gerenciamento de Processos e fluxos de execução (*Threads*)
+## Gerenciamento de Processos
 - **Estados dos Processos**
    - Novo - Pronto - Executando - Bloqueado - Finalizado
 
