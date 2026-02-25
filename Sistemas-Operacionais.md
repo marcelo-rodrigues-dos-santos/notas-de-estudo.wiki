@@ -1,6 +1,5 @@
 ## Fundamentos de Sistemas Operacionais
 - **Kernel** X **Sistema Operacional**
-- **Modo usuário** X **modo núcleo**
 - **Tipos**
    - **Monoprogramado**
       - Estados: Novo -> Executando -> Terminado
@@ -11,6 +10,9 @@
 - **Estruturas**
    - **Monolítico** | **Microkernel** | Camadas | Máquina Virtual
 - **Chamadas de Sistema** (*system calls*) e Interrupção
+- **Modos de operação**
+   - Modo Kernel
+   - Modo Usuário
 
 ## Gerenciamento de Processos
 - **Estados dos Processos**
