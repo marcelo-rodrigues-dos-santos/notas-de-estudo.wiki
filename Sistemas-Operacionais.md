@@ -6,6 +6,7 @@
    - Monolítico | Microkernel | Híbrido
 - **Tipos**
    - Monoprogramado / monotarefa
+      - Estados: Novo -> Executando -> Terminado
    - Multiprogramado / multitarefa
    - Tempo real
    - Distribuídos
