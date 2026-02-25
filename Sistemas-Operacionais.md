@@ -42,5 +42,18 @@
 | *Starvation* | *Spinlock* | Espera circular |
 
 ## Gerenciamento de Memória
+- Conceitos básicos
+   - Endereço lógico X físico
+   - MMU (*Memory Management Unit*)
+   - Proteção de memória
+- **Técnicas de alocação**
+
+| Contígua | Paginação | Segmentação | Segmentação + Paginação |
+| --- | --- | --- | --- |
+| Partições fixas | Frames | Segmentos lógico | Tradução de endereços |
+| Partições variáveis | Páginas | Compartilhamento mais natural | Cálculo de número de páginas |
+| Fragmentação interna e externa | Tabela de páginas |  | Fragmentação |
+|  | TLB |  |  |
+
 ## Gerenciamento de sistemas de arquivos
 ## Sistemas de I/O
