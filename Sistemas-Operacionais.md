@@ -88,7 +88,7 @@
    - I/O programada
    - I/O por interrupção
    - DMA (Direct Memory Access)
-## Sistemas de arquivos
+## Gerenciamento de Sistemas de Arquivos
 - **Métodos de alocação**
    - Contígua
    - Encadeada
