@@ -13,7 +13,7 @@
    - Modo **Usuário**
    - Modo **Kernel** (Núcleo/Supervisor)
 - **Chamadas de Sistema** (*syscalls*) e **Interrupção**
-   - Instruções **Traps** (interrupção síncrona gerada por software)
+   - **Traps** (interrupção síncrona gerada por software)
    - Interrupções (interrupção assíncronas gerada por hardware)
 
 ## Gerenciamento de Processos
