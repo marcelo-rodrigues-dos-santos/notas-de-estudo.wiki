@@ -28,6 +28,9 @@
    - Informações de Escalonamento
    - Gerenciamento de Memória
    - Informações de I/O
+- **Características**
+   - CPU-bound
+   - I/O-bound
 - **Escalonamento de CPU**
    - **Preempção**: capacidade do SO de interromper a execução de um processo antes que ele termine voluntariamente
    - **Dispatcher**: módulo do SO responsável por entregar o controle da CPU a um processo selecionado pelo escalonador
