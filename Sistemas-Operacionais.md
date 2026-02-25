@@ -17,7 +17,7 @@
 
 ## Gerenciamento de Processos
 - **Estados dos Processos**
-   - Novo - Pronto - Executando - Bloqueado - Finalizado
+   - Novo - **Pronto** - **Executando** - **Bloqueado** - Finalizado
 
 ![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 
