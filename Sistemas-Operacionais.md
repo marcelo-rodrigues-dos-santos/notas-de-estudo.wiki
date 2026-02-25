@@ -54,7 +54,6 @@
 | Partições variáveis | Páginas | Compartilhamento mais natural | Cálculo de número de páginas |
 | Fragmentação interna e externa | Tabela de páginas |  | Fragmentação |
 |  | TLB |  |  |
-
 - **Memória Virtual**
    - Conceitos
       - Demanda por paginação
@@ -65,6 +64,21 @@
       - LRU
       - Ótimo
       - *Clock*
-
-## Gerenciamento de sistemas de arquivos
 ## Sistemas de I/O
+- **Conceitos**
+   - Dispositivos de bloco vs caractere
+   - Drivers
+   - *Buffering*
+   - *Spooling*
+   - Cache de disco
+- **Técnicas de I/O**
+   - I/O programada
+   - I/O por interrupção
+   - DMA (Direct Memory Access)
+## Sistemas de arquivos
+- **Métodos de alocação**
+   - Contígua
+   - Encadeada
+   - Indexada
+- Estrutura de diretórios
+- Controle de acesso
