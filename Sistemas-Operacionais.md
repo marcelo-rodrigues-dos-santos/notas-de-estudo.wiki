@@ -38,6 +38,7 @@
    - **Despachante** (*Dispatcher*): armazena e recupera o contexto e atualiza as informações no PCB
    - **Escalonador** (*Scheduler*): escolhe a próxima tarefa a receber o processador
    - **Algoritmos**
+
 | em Sistemas Batch | em Sistemas Interativos | em Sistemas de Tempo Real |
 | --- | --- | --- |
 | FCFS (*First-Come First-Served*) | Round-Robin |  |
