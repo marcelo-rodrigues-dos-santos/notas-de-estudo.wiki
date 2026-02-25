@@ -38,12 +38,17 @@
    - **Despachante** (*Dispatcher*): armazena e recupera o contexto e atualiza as informações no PCB
    - **Escalonador** (*Scheduler*): escolhe a próxima tarefa a receber o processador
    - **Algoritmos**
-      - FCFS (*First-Come First-Served*)
-      - SJF (*Shortest Job First*)
-      - SRTN (*Shortest Remaining Time Next*)
-      - Round Robin
-      - Multilevel Queue
-      - Multilevel Feedback Queue
+| em Sistemas Batch | em Sistemas Interativos | em Sistemas de Tempo Real |
+| --- | --- | --- |
+| FCFS (*First-Come First-Served*) | Round-Robin |  |
+| SJF (*Shortest Job First*) | Prioridade |  |
+| SRTN (*Shortest Remaining Time Next*) | Múltiplas filas |  |
+|  | SPN (*Shortest Process Next*) |  |
+|  | Garantido |  |
+|  | Lottery |  |
+|  | Faire-Share |  |
+
+      - Multilevel Feedback Queue 
 - ***Threads***
    - Tipos: *User-level threads* e *Kernel-level threads*
    - Vantagens: Compartilhamento de memória e menor *overhead*
