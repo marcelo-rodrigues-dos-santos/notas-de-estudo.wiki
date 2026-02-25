@@ -10,6 +10,7 @@
 - **Estruturas**
    - **Monolítico** | **Microkernel** | Camadas | Máquina Virtual
 - **Chamadas de Sistema** (*syscalls*) e **Interrupção**
+   - Instruções **Traps**
 - **Modos de operação**
    - Modo **Kernel** (Núcleo/Supervisor)
    - Modo **Usuário**
