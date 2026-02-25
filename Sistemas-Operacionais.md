@@ -3,7 +3,7 @@
 - **Modo usuário** X **modo núcleo**
 - **Chamadas de sistema** (*system calls*)
 - **Estruturas**
-   - Monolítico | Microkernel | Híbrido
+   - **Monolítico** | **Microkernel** | Híbrido | Camadas | Máquina Virtual
 - **Tipos**
    - **Monoprogramado**
       - Estados: Novo -> Executando -> Terminado
