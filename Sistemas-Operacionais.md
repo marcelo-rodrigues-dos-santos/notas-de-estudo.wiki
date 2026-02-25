@@ -64,7 +64,7 @@
       - LRU
       - Ótimo
       - *Clock*
-## Sistemas de I/O
+## Gerenciamento de E/S
 - **Conceitos**
    - Dispositivos de bloco vs caractere
    - Drivers
