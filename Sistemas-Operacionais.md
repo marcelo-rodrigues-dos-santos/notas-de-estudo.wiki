@@ -56,12 +56,12 @@
    - Característica: Compartilhamento de memória e menor *overhead*
 - **IPC (*Inter-Process Communication*)**
 
-| Problemas de sincronização | Soluções | Deadlock (condições necessárias) |
+| Problemas de sincronização | Conceito | Soluções |
 | --- | --- | --- |
-| Condição de corrida | Exclusão mútua (Mutex) |  |
-| Região crítica | Semáforos (binário e contador) | Posse e espera |
-| *Deadlock* | Monitores | Não preempção |
-| *Starvation* | *Spinlock* | Espera circular |
+| *Race Condition* | Acesso simultâneo ao recurso | Exclusão mútua (Mutex) |
+| Região crítica |  | Posse e espera Semáforos (binário e contador) |
+| *Deadlock* | Espera indefinida pelo recurso | Não preempção Monitores|
+| *Starvation* | Não consegue acesso ao recurso | *Spinlock* Espera circular |
 
 ## Gerenciamento de Memória
 - Conceitos básicos
