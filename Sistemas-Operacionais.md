@@ -60,7 +60,7 @@
 | --- | --- | --- |
 | Condição de corrida | Exclusão mútua (Mutex) |  |
 | Região crítica | Semáforos (binário e contador) | Posse e espera |
-| Deadlock | Monitores | Não preempção |
+| *Deadlock* | Monitores | Não preempção |
 | *Starvation* | *Spinlock* | Espera circular |
 
 ## Gerenciamento de Memória
