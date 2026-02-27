@@ -56,6 +56,7 @@
    - Característica: Compartilhamento de memória e menor *overhead*
 - **IPC (*Inter-Process Communication*)**
    - **Região crítica** = trecho de código que acessa um recurso compartilhado
+
 | Problema            | Descrição resumida | Soluções típicas |
 |---------------------|--------------------|------------------|
 | Race Condition (condição de corrida) | Dois ou mais processos acessam recurso compartilhado simultaneamente, gerando resultados incorretos. | Exclusão mútua (mutex, semáforos, monitores, algoritmos de software como Peterson, instruções atômicas) |
