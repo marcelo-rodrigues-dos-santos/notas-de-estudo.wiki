@@ -18,18 +18,18 @@
    - Interrupções (interrupção assíncronas gerada por hardware)
 
 ## Gerenciamento de Processos
-- **Estados dos Processos**
-   - Novo - **Pronto** - **Executando** - **Bloqueado** - Finalizado
+- **Tabela de Processos**
+   - **PCBs** - *Process Control Block*
+      - Identificador do Processo (PID)
+      - Estado do Processo
+         - Novo - **Pronto** - **Executando** - **Bloqueado** - Finalizado
+      - Contexto da CPU/Registradores (incluindo o Contador de Programa - PC)
+      - Informações de Escalonamento
+      - Gerenciamento de Memória
+      - Informações de I/O
 
 ![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 
-- **Tabela de Processos** (lista de **PCBs** - *Process Control Block*)
-   - Identificador do Processo (PID)
-   - Estado do Processo
-   - Contexto da CPU/Registradores (incluindo o Contador de Programa - PC)
-   - Informações de Escalonamento
-   - Gerenciamento de Memória
-   - Informações de I/O
 - **Características**
    - CPU-bound
    - I/O-bound
