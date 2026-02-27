@@ -58,10 +58,11 @@
 
 | Problemas de sincronização | Conceito | Soluções |
 | --- | --- | --- |
-| *Race Condition* | Acesso simultâneo ao recurso | Exclusão mútua (Mutex) |
-| Região crítica |  | Posse e espera Semáforos (binário e contador) |
-| *Deadlock* | Espera indefinida pelo recurso | Não preempção Monitores|
+| *Race Condition* | Acesso simultâneo ao recurso (região crítica) | Exclusão mútua (Mutex) |
+| *Deadlock* | Espera indefinida pelo recurso | Posse e espera Semáforos (binário e contador) |
 | *Starvation* | Não consegue acesso ao recurso | *Spinlock* Espera circular |
+| *Livelock* | Processos parados para evitar conflitos | Não preempção Monitores|
+
 
 ## Gerenciamento de Memória
 - Conceitos básicos
