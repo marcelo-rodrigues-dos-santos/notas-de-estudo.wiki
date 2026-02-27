@@ -22,7 +22,7 @@
    - **PCBs** - *Process Control Block*
       - Identificador do Processo (PID)
       - Estado do Processo
-         - Novo - **Pronto** - **Executando** - **Bloqueado** - Finalizado
+         - Novo → **Pronto** → **Executando** → **Bloqueado** → Finalizado
       - Contexto da CPU/Registradores (incluindo o Contador de Programa - PC)
       - Informações de Escalonamento
       - Gerenciamento de Memória
