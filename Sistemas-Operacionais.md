@@ -59,10 +59,10 @@
 
 | Problema            | Descrição resumida | Soluções típicas | Foco da solução |
 |---------------------|--------------------|------------------|------------------|
-| Race Condition (condição de corrida) | Dois ou mais processos acessam recurso compartilhado simultaneamente, gerando resultados incorretos. | Exclusão mútua (mutex, semáforos, monitores, algoritmos de software como Peterson, instruções atômicas) | Sincronização |
-| Deadlock (interbloqueio) | Processos ficam presos esperando recursos que nunca serão liberados. | Prevenção (evitar condições necessárias), Evitação (algoritmo do banqueiro), Detecção e recuperação (encerrar processos ou liberar recursos) | Gerência de recursos |
-| Starvation (inanição) | Um processo nunca consegue acesso ao recurso porque outros sempre passam na frente. | Políticas de escalonamento justas (round-robin, aging para aumentar prioridade de processos antigos) | Políticas de escalonamento
-| Livelock | Processos continuam ativos, mas não avançam porque ficam ocupados tentando evitar conflito. | Protocolos de retrocesso com espera aleatória, limitar tentativas de repetição, coordenação mais rígida para garantir progresso | Garantia de progresso |
+| **Race Condition** (Condição de Corrida) | Dois ou mais processos acessam recurso compartilhado simultaneamente, gerando resultados incorretos. | Exclusão mútua (mutex, semáforos, monitores, algoritmos de software como Peterson, instruções atômicas) | Sincronização |
+| **Deadlock** (Interbloqueio) | Processos ficam presos esperando recursos que nunca serão liberados. | Prevenção (evitar condições necessárias), Evitação (algoritmo do banqueiro), Detecção e recuperação (encerrar processos ou liberar recursos) | Gerência de recursos |
+| **Starvation** (Inanição) | Um processo nunca consegue acesso ao recurso porque outros sempre passam na frente. | Políticas de escalonamento justas (round-robin, aging para aumentar prioridade de processos antigos) | Políticas de escalonamento
+| **Livelock** | Processos continuam ativos, mas não avançam porque ficam ocupados tentando evitar conflito. | Protocolos de retrocesso com espera aleatória, limitar tentativas de repetição, coordenação mais rígida para garantir progresso | Garantia de progresso |
 
 - Regras para **programação concorrente** (requisitos para solução da região crítica)
    - [1] Apenas um processo pode estar na região crítica de cada recurso ao mesmo tempo
