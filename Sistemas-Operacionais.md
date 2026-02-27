@@ -58,7 +58,7 @@
 
 | Problemas de sincronização | Soluções | Deadlock (condições necessárias) |
 | --- | --- | --- |
-| Condição de corrida | Mutex | Exclusão mútua |
+| Condição de corrida | Exclusão mútua (Mutex) |  |
 | Região crítica | Semáforos (binário e contador) | Posse e espera |
 | Deadlock | Monitores | Não preempção |
 | *Starvation* | *Spinlock* | Espera circular |
