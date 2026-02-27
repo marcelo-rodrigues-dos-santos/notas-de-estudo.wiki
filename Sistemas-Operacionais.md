@@ -50,11 +50,10 @@
 |  | Faire-Share |  |
 
 - ***Threads***
-   - Tipos:
-      - *User-level threads* (Modelo N:1)
-      - *Kernel-level threads* (Modelo 1:1)
-      - Híbridas (Modelo N:M)
-   - Vantagens: Compartilhamento de memória e menor *overhead*
+   - *User-level threads* (Modelo N:1)
+   - *Kernel-level threads* (Modelo 1:1)
+   - Híbridas (Modelo N:M)
+   - Característica: Compartilhamento de memória e menor *overhead*
 - **IPC (*Interprocess Communication*), Concorrência e Sincronização**
 
 | Problemas clássicos | Mecanismos | Deadlock (condições necessárias) |
