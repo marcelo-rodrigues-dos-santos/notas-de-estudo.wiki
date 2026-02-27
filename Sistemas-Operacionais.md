@@ -50,7 +50,10 @@
 |  | Faire-Share |  |
 
 - ***Threads***
-   - Tipos: *User-level threads* e *Kernel-level threads*
+   - Tipos:
+      - *User-level threads* (Modelo N:1)
+      - *Kernel-level threads* (Modelo 1:1)
+      - Híbridas (Modelo N:M)
    - Vantagens: Compartilhamento de memória e menor *overhead*
 - **Concorrência e sincronização**
 
