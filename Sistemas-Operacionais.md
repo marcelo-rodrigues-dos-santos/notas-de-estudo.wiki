@@ -54,7 +54,7 @@
    - *Kernel-level threads* (Modelo 1:1)
    - Híbridas (Modelo N:M)
    - Característica: Compartilhamento de memória e menor *overhead*
-- **IPC (*Interprocess Communication*), Concorrência e Sincronização**
+- **IPC (*Interprocess Communication*)**
 
 | Problemas clássicos | Mecanismos | Deadlock (condições necessárias) |
 | --- | --- | --- |
