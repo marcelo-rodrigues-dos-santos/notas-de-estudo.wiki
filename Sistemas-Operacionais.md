@@ -64,10 +64,16 @@
 | Starvation (inanição) | Um processo nunca consegue acesso ao recurso porque outros sempre passam na frente. | Políticas de escalonamento justas (round-robin, aging para aumentar prioridade de processos antigos) |
 | Livelock | Processos continuam ativos, mas não avançam porque ficam ocupados tentando evitar conflito. | Protocolos de retrocesso com espera aleatória, limitar tentativas de repetição, coordenação mais rígida para garantir progresso |
 
-   - Race condition → foco em sincronização
-   - Deadlock → foco em gerência de recursos
-   - Starvation → foco em políticas de escalonamento
-   - Livelock → foco em garantia de progresso
+   - Race condition → foco em **sincronização**
+   - Deadlock → foco em **gerência de recursos**
+   - Starvation → foco em **políticas de escalonamento**
+   - Livelock → foco em **garantia de progresso**
+
+- Regras para programação concorrente (requisitos para solução da região crítica)
+[1] Apenas um processo pode estar na região crítica de cada recurso ao mesmo tempo
+[2] Um processo fora da região crítica não deve bloquear outro processo
+[3] Um processo não pode esperar eternamente para entrar em sua região crítica
+[4] Não se deve depender da velocidade ou do número de CPUs
 
 ## Gerenciamento de Memória
 - Conceitos básicos
