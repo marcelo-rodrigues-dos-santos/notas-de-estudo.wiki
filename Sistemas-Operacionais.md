@@ -55,7 +55,7 @@
       - *Kernel-level threads* (Modelo 1:1)
       - Híbridas (Modelo N:M)
    - Vantagens: Compartilhamento de memória e menor *overhead*
-- **Concorrência e sincronização**
+- **IPC (*Interprocess Communication*), Concorrência e Sincronização**
 
 | Problemas clássicos | Mecanismos | Deadlock (condições necessárias) |
 | --- | --- | --- |
