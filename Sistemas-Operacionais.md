@@ -56,7 +56,7 @@
    - Característica: Compartilhamento de memória e menor *overhead*
 - **IPC (*Inter-Process Communication*)**
 
-| Problemas clássicos | Mecanismos | Deadlock (condições necessárias) |
+| Problemas de sincronização | Soluções | Deadlock (condições necessárias) |
 | --- | --- | --- |
 | Condição de corrida | Mutex | Exclusão mútua |
 | Região crítica | Semáforos (binário e contador) | Posse e espera |
