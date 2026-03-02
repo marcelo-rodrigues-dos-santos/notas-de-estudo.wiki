@@ -18,6 +18,9 @@
    - Interrupções (interrupção assíncronas gerada por hardware)
 
 ## Gerenciamento de Processos
+- **Características/tipos**
+   - CPU-bound
+   - I/O-bound
 - **Tabela de Processos**
    - **PCBs** - *Process Control Block*
       - Identificador do Processo (PID)
@@ -30,9 +33,6 @@
 
 ![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 
-- **Características/tipos**
-   - CPU-bound
-   - I/O-bound
 - **Escalonamento**
    - **Categorias**: preemptivo e não preemptivo
    - **Despachante** (*Dispatcher*): armazena e recupera o contexto e atualiza as informações no PCB
@@ -72,8 +72,8 @@
 
 ## Gerenciamento de Memória
 - **Conceitos básicos**
-   - Endereço lógico X físico
    - MMU (*Memory Management Unit*)
+      - Endereço lógico -→ endereço físico
    - Proteção de memória
    - Hierarquia de memória
 
