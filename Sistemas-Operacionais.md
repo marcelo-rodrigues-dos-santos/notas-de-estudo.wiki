@@ -127,5 +127,21 @@
    - FAT (*File Allocation Table*)
    - i-nodes
    - Superbloco
-- **Estrutura de diretórios**
-- **Controle de acesso**
+- **Desempenho**
+   - *Buffering* e *caching*
+   - *Journaling*
+   - Fragmentação
+- **Gerenciamento de espaço livre**
+   - Lista encadeada
+   - Bitmap
+   - Contagem de blocos livres
+- **Segurança**
+   - Permissões de acesso
+   - Controles de usuários e grupos
+   - Listas de Controle de Acesso (ACLs)
+   - Criptografia
+- **Exemplos de Sistemas de Arquivos**
+   - FAT32, ex-FAT
+   - NTFS
+   - ext3, ext4
+   - APFS
