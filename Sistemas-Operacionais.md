@@ -76,6 +76,9 @@
    - Hierarquia de memória
    - MMU (*Memory Management Unit*)
    - Proteção de memória
+
+![Hierarquia de Memória](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.webp)
+
 - **Técnicas de alocação**
    - Partições
    - Paginação
