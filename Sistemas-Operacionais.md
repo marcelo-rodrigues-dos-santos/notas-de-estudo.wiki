@@ -102,7 +102,6 @@
 
 ## Gerenciamento de E/S
 - **Estruturas e mecanismos**
-   - Dispositivos de bloco vs caractere
    - *Drivers*
    - *Buffering*
    - *Spooling*
