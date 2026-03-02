@@ -49,11 +49,6 @@
 |  | Lottery |  |
 |  | Faire-Share |  |
 
-- ***Threads***
-   - *User-level threads* (Modelo N:1)
-   - *Kernel-level threads* (Modelo 1:1)
-   - Híbridas (Modelo N:M)
-   - Característica: Compartilhamento de memória e menor *overhead*
 - **IPC (*Inter-Process Communication*)**
    - **Região crítica** = trecho de código que acessa um recurso compartilhado
 
@@ -69,6 +64,11 @@
    - [2] Um processo fora da região crítica não deve bloquear outro processo
    - [3] Um processo não pode esperar eternamente para entrar em sua região crítica
    - [4] Não se deve depender da velocidade ou do número de CPUs
+- ***Threads***
+   - *User-level threads* (Modelo N:1)
+   - *Kernel-level threads* (Modelo 1:1)
+   - Híbridas (Modelo N:M)
+   - Característica: Compartilhamento de memória e menor *overhead*
 
 ## Gerenciamento de Memória
 - **Conceitos básicos**
@@ -76,8 +76,12 @@
    - Hierarquia de memória
    - MMU (*Memory Management Unit*)
    - Proteção de memória
-   - Swap
 - **Técnicas de alocação**
+   - Partições
+   - Paginação
+   - Segmentação
+   - Segmentação paginada
+   - Swapping
 
 | Contígua | Paginação | Segmentação | Segmentação + Paginação |
 | --- | --- | --- | --- |
