@@ -119,9 +119,9 @@
    - C-SCAN (*Circular SCAN*)
 
 ## Gerenciamento de Sistemas de Arquivos
-- **Métodos de alocação**
+- **Alocação**
    - Contígua, Encadeada, Indexada
-- **Estruturas de Sistemas de Arquivos**
+- **Estruturas**
    - FAT (*File Allocation Table*), Inode, Superbloco
 - **Gerenciamento de espaço livre**
    - Lista encadeada, Bitmap, Contagem de blocos livres
@@ -129,5 +129,5 @@
    - Create, Read, Delete, Open, Close
 - **Segurança**
    - *Journaling*, Permissões (ACLs), Criptografia
-- **Exemplos de Sistemas de Arquivos**
+- **Exemplos**
    - FAT32, ex-FAT, NTFS, ext3, ext4, APFS
