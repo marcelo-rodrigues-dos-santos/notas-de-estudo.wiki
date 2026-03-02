@@ -124,7 +124,7 @@
 - **Estruturas**
    - FAT (*File Allocation Table*), I-nodes
 - **Gerenciamento de blocos livres**
-   - Lista encadeada, Bitmap, Agrupamento, Contagem
+   - Lista encadeada, Mapa de bits, Agrupamento, Contagem
 - **Segurança**
    - *Journaling*, Permissões (ACLs), Criptografia
 - **Exemplos**
