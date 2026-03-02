@@ -94,7 +94,7 @@
    - Pior escolha
 - **Memória Virtual**
    - Técnicas de implementação
-      - Paginação sob demanda: Tabela de páginas, páginas (disco) → frames(RAM)
+      - Paginação sob demanda: Tabela de páginas, páginas(disco) → frames(RAM)
       - Algoritmos de substituição de páginas (FIFO, LRU, Ótimo, *Clock*)
    - *Page fault*
    - *Thrashing*
