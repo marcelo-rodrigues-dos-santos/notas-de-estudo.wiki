@@ -125,9 +125,9 @@
    - FAT (*File Allocation Table*), Inode, Superbloco
 - **Gerenciamento de espaço livre**
    - Lista encadeada, Bitmap, Contagem de blocos livres
-- **Operações**
-   - Create, Read, Delete, Open, Close
 - **Segurança**
    - *Journaling*, Permissões (ACLs), Criptografia
 - **Exemplos**
    - FAT32, ex-FAT, NTFS, ext3, ext4, APFS
+- **Operações**
+   - Create, Read, Delete, Open, Close, Write, Append, Seek, Get attributes, Set attributes, Rename
