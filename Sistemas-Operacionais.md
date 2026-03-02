@@ -37,6 +37,11 @@
    - **Categorias**: preemptivo e não preemptivo
    - **Despachante** (*Dispatcher*): armazena e recupera o contexto e atualiza as informações no PCB
    - **Escalonador** (*Scheduler*): escolhe a próxima tarefa a receber o processador
+   - **Métricas**
+      - Latência de despacho
+      - Quantum de despacho
+      - Tempo de preempção
+      - *Turnaround*
    - **Algoritmos de escalonamento**
 
 | Sistemas Batch | Sistemas Interativos | Sistemas de Tempo Real |
