@@ -121,24 +121,19 @@
 ## Gerenciamento de Sistemas de Arquivos
 - **Métodos de alocação**
    - Contígua
-   - Encadeada (*linked*)
+   - Encadeada
    - Indexada
 - **Estruturas de Sistemas de Arquivos**
    - FAT (*File Allocation Table*)
-   - i-nodes
+   - Inode
    - Superbloco
-- **Desempenho**
-   - *Buffering* e *caching*
-   - *Journaling*
-   - Fragmentação
 - **Gerenciamento de espaço livre**
    - Lista encadeada
    - Bitmap
    - Contagem de blocos livres
 - **Segurança**
-   - Permissões de acesso
-   - Controles de usuários e grupos
-   - Listas de Controle de Acesso (ACLs)
+   - *Journaling*
+   - Permissões (ACLs)
    - Criptografia
 - **Exemplos de Sistemas de Arquivos**
    - FAT32, ex-FAT
