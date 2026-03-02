@@ -116,11 +116,11 @@
    - Quanto ao tipo de compartilhamento de conexões
       - Ponto a Ponto
       - Multiponto
-- **Técnicas de E/S**
-   - *Polling* (consulta ativa)
-   - Interrupções
+- **Técnicas de operação de E/S**
+   - E/S Programada (*Polling*)
+   - E/S por Interrupções
    - DMA (*Direct Memory Access*)
-- **Modelos de I/O**
+- **Modelos de E/S**
    - Síncrono
    - Assíncrono
    - Bloqueante x Não Bloqueante
