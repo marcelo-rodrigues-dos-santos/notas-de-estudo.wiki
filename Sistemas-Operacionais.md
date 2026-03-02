@@ -101,16 +101,26 @@
    - Fragmentação interna
 
 ## Gerenciamento de E/S
-- **Conceitos**
+- **Estruturas e mecanismos**
    - Dispositivos de bloco vs caractere
-   - Drivers
+   - *Drivers*
    - *Buffering*
    - *Spooling*
-   - Cache de disco
+   - *Caching*
 - **Técnicas de I/O**
-   - I/O programada
-   - I/O por interrupção
-   - DMA (Direct Memory Access)
+   - *Polling* (consulta ativa)
+   - Interrupções
+   - DMA (*Direct Memory Access*)
+- **Modelos de I/O**
+   - Síncrono
+   - Assíncrono
+   - Bloqueante x Não Bloqueante
+- **Escalonamento de I/O**
+   - FCFS (*First-Come, First-Served*)
+   - SSTF (*Shortest Seek Time First*)
+   - SCAN (*Elevator Algorithm*)
+   - C-SCAN (*Circular SCAN*)
+
 ## Gerenciamento de Sistemas de Arquivos
 - **Métodos de alocação**
    - Contígua
