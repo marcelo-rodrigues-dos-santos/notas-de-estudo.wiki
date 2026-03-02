@@ -111,7 +111,11 @@
       - Serial
       - Paralela
    - Quanto ao tipo de transferência de dados
+      - Dispositivos de bloco
+      - Dispositivos de caractere
    - Quanto ao tipo de compartilhamento de conexões
+      - Ponto a Ponto
+      - Multiponto
 - **Técnicas de E/S**
    - *Polling* (consulta ativa)
    - Interrupções
