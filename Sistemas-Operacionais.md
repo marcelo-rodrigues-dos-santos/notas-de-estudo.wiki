@@ -118,7 +118,7 @@
    - SCAN (*Elevator Algorithm*)
    - C-SCAN (*Circular SCAN*)
 
-## Gerenciamento de Sistemas de Arquivos
+## Gerenciamento do Sistema de Arquivos
 - **Alocação**
    - Contígua, Encadeada, Indexada
 - **Estruturas**
