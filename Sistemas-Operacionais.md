@@ -123,8 +123,8 @@
    - Contínua, Encadeada, Indexada
 - **Estruturas**
    - FAT (*File Allocation Table*), I-nodes
-- **Gerenciamento de espaço livre**
-   - Lista encadeada, Bitmap, Contagem de blocos livres
+- **Gerenciamento de blocos livres**
+   - Lista encadeada, Bitmap, Agrupamento, Contagem
 - **Segurança**
    - *Journaling*, Permissões (ACLs), Criptografia
 - **Exemplos**
