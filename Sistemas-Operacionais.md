@@ -73,7 +73,7 @@
 ## Gerenciamento de Memória
 - **Conceitos básicos**
    - MMU (*Memory Management Unit*)
-      - Endereço lógico -→ endereço físico
+      - Endereço lógico → endereço físico
       - TLB (*Translation Lookaside Buffer*)
    - Proteção de memória
       - Limites de endereço (base e limite)
@@ -94,7 +94,7 @@
    - Pior escolha
 - **Memória Virtual**
    - Técnicas de implementação
-      - Paginação sob demanda
+      - Paginação sob demanda: Tabelas de páginas, páginas (disco) → frames(RAM)
       - Algoritmos de substituição de páginas (FIFO, LRU, Ótimo, *Clock*)
    - *Page fault*
    - *Thrashing*
