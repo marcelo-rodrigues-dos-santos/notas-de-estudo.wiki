@@ -103,9 +103,9 @@
 ## Gerenciamento de E/S
 - **Estruturas e mecanismos**: *Drivers*, *Buffering*, *Spooling*, *Caching*
 - **Classificação de E/S**
-   - Quanto ao tipo de conexão: Serial e Paralela
-   - Quanto ao tipo de transferência de dados: Dispositivos de bloco e Dispositivos de caractere
-   - Quanto ao tipo de compartilhamento de conexões: Ponto a Ponto e Multiponto
+   - Tipo de conexão: Serial e Paralela
+   - Tipo de transferência: Dispositivos de bloco e Dispositivos de caractere
+   - Tipo de compartilhamento de conexões: Ponto a Ponto e Multiponto
 - **Técnicas de operação de E/S**
    - E/S Programada (*Polling*)
    - E/S por Interrupções
