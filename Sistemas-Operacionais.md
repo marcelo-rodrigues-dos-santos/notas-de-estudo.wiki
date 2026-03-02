@@ -73,6 +73,7 @@
 ## Gerenciamento de Memória
 - **Conceitos básicos**
    - Endereço lógico X físico
+   - Hierarquia de memória
    - MMU (*Memory Management Unit*)
    - Proteção de memória
    - Swap
