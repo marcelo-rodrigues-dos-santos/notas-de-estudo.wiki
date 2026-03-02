@@ -74,14 +74,17 @@
 - **Conceitos básicos**
    - MMU (*Memory Management Unit*)
       - Endereço lógico -→ endereço físico
+      - TLB (*Translation Lookaside Buffer*)
    - Proteção de memória
+      - Limites de endereço (base e limite)
+      - Bits de proteção
    - Hierarquia de memória
 
 ![Hierarquia de Memória](/marcelo-d3v/documentation/blob/main/imgs/SO_HierarquiaDeMemoria.webp)
 
 - **Técnicas clássicas**
    - Partições (fixas e variáveis)
-   - Paginação (Frames, Páginas, TLB)
+   - Paginação 
    - Segmentação
    - Segmentação paginada
    - Swapping
@@ -90,15 +93,12 @@
    - Melhor escolha
    - Pior escolha
 - **Memória Virtual**
-   - Conceitos
-      - Demanda por paginação
-      - Page fault
-      - *Thrashing*
-   - Algoritmos de substituição
-      - FIFO
-      - LRU
-      - Ótimo
-      - *Clock*
+   - Técnicas de implementação
+      - Paginação sob demanda
+      - Algoritmos de substituição de páginas (FIFO, LRU, Ótimo, *Clock*)
+   - *Page fault*
+   - *Thrashing*
+
 ## Gerenciamento de E/S
 - **Conceitos**
    - Dispositivos de bloco vs caractere
