@@ -98,6 +98,7 @@
       - Algoritmos de substituição de páginas (FIFO, LRU, Ótimo, *Clock*)
    - *Page fault*
    - *Thrashing*
+   - Fragmentação interna
 
 ## Gerenciamento de E/S
 - **Conceitos**
