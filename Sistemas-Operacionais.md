@@ -101,7 +101,8 @@
    - Fragmentação interna
 
 ## Gerenciamento de E/S
-- **Estruturas e mecanismos**: *Drivers*, *Buffering*, *Spooling*, *Caching*
+- **Estruturas**: Controladoras, *Drivers*
+- **mecanismos**: *Buffering*, *Caching*, *Spooling*
 - **Classificação de E/S**
    - Tipo de conexão: Serial e Paralela
    - Tipo de transferência: Dispositivos de bloco e Dispositivos de caractere
