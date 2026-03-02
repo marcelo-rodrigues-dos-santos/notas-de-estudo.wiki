@@ -8,9 +8,9 @@
       - Sistemas de Tempo Compartilhado
       - Sistemas de Tempo Real
       - Sistemas Distribuídos
-- Estruturas
+- **Estruturas**
    - **Monolítico** | **Microkernel** | Camadas | Máquina Virtual
-- Modos de operação
+- **Modos de operação**
    - Modo **Usuário**
    - Modo **Kernel** (Núcleo/Supervisor)
 - **Chamadas de Sistema** (*syscalls*) e **Interrupção**
@@ -30,7 +30,7 @@
 
 ![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 
-- **Características**
+- **Características/tipos**
    - CPU-bound
    - I/O-bound
 - **Escalonamento**
@@ -71,10 +71,11 @@
    - [4] Não se deve depender da velocidade ou do número de CPUs
 
 ## Gerenciamento de Memória
-- Conceitos básicos
+- **Conceitos básicos**
    - Endereço lógico X físico
    - MMU (*Memory Management Unit*)
    - Proteção de memória
+   - Swap
 - **Técnicas de alocação**
 
 | Contígua | Paginação | Segmentação | Segmentação + Paginação |
