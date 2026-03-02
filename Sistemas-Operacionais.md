@@ -106,7 +106,13 @@
    - *Buffering*
    - *Spooling*
    - *Caching*
-- **Técnicas de I/O**
+- **Classificação de E/S**
+   - Quanto ao tipo de conexão
+      - Serial
+      - Paralela
+   - Quanto ao tipo de transferência de dados
+   - Quanto ao tipo de compartilhamento de conexões
+- **Técnicas de E/S**
    - *Polling* (consulta ativa)
    - Interrupções
    - DMA (*Direct Memory Access*)
