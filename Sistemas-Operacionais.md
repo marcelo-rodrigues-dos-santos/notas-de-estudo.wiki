@@ -88,7 +88,7 @@
    - Segmentação
    - Segmentação paginada
    - Swapping
-- Algoritmos de alocação
+- **Algoritmos de alocação**
    - Primeira escolha
    - Melhor escolha
    - Pior escolha
