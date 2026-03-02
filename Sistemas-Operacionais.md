@@ -121,7 +121,11 @@
 ## Gerenciamento de Sistemas de Arquivos
 - **Métodos de alocação**
    - Contígua
-   - Encadeada
+   - Encadeada (*linked*)
    - Indexada
-- Estrutura de diretórios
-- Controle de acesso
+- **Estruturas de Sistemas de Arquivos**
+   - FAT (*File Allocation Table*)
+   - i-nodes
+   - Superbloco
+- **Estrutura de diretórios**
+- **Controle de acesso**
