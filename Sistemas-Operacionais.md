@@ -120,9 +120,9 @@
 
 ## Gerenciamento do Sistema de Arquivos
 - **Alocação**
-   - Contígua, Encadeada, Indexada
+   - Contínua, Encadeada, Indexada
 - **Estruturas**
-   - FAT (*File Allocation Table*), Inode, Superbloco
+   - FAT (*File Allocation Table*), I-nodes
 - **Gerenciamento de espaço livre**
    - Lista encadeada, Bitmap, Contagem de blocos livres
 - **Segurança**
