@@ -80,18 +80,15 @@
 ![Hierarquia de Memória](/marcelo-d3v/documentation/blob/main/imgs/SO_HierarquiaDeMemoria.webp)
 
 - **Técnicas clássicas**
-   - Partições
-   - Paginação
+   - Partições (fixas e variáveis)
+   - Paginação (Frames, Páginas, TLB)
    - Segmentação
    - Segmentação paginada
    - Swapping
-
-| Contígua | Paginação | Segmentação | Segmentação + Paginação |
-| --- | --- | --- | --- |
-| Partições fixas | Frames | Segmentos lógico | Tradução de endereços |
-| Partições variáveis | Páginas | Compartilhamento mais natural | Cálculo de número de páginas |
-| Fragmentação interna e externa | Tabela de páginas |  | Fragmentação |
-|  | TLB |  |  |
+- Algoritmos de alocação
+   - Primeira escolha
+   - Melhor escolha
+   - Pior escolha
 - **Memória Virtual**
    - Conceitos
       - Demanda por paginação
