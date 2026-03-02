@@ -73,13 +73,13 @@
 ## Gerenciamento de Memória
 - **Conceitos básicos**
    - Endereço lógico X físico
-   - Hierarquia de memória
    - MMU (*Memory Management Unit*)
    - Proteção de memória
+   - Hierarquia de memória
 
 ![Hierarquia de Memória](/marcelo-d3v/documentation/blob/main/imgs/SO_HierarquiaDeMemoria.webp)
 
-- **Técnicas de alocação**
+- **Técnicas clássicas**
    - Partições
    - Paginação
    - Segmentação
