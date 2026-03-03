@@ -80,7 +80,10 @@
    - *User-level threads* (Modelo N:1)
    - *Kernel-level threads* (Modelo 1:1)
    - Híbridas (Modelo N:M)
-   - Característica: Compartilhamento de memória e menor *overhead*
+   - Características:
+      - Compartilhamento de endereçamento de memória
+      - Mais fáceis de criar e destruir
+      - Sobreposição com atividades de E/S
 
 ## Gerenciamento de Memória
 - **Conceitos básicos**
