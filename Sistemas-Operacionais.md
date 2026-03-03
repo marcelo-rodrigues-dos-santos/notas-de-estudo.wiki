@@ -102,6 +102,7 @@
    - Melhor escolha
    - Pior escolha
 - **Técnicas clássicas**
+   - Overlay
    - Partições (fixas e variáveis)
    - Paginação 
    - Segmentação
