@@ -97,6 +97,9 @@
 
 ![Hierarquia de Memória](/marcelo-d3v/documentation/blob/main/imgs/SO_HierarquiaDeMemoria.webp)
 
+- **Tipos de alocação**
+   - Estática
+   - Dinâmica
 - **Algoritmos de alocação**
    - Primeira escolha
    - Melhor escolha
