@@ -114,7 +114,7 @@
 
 ## Gerenciamento de E/S
 - **Estruturas**: Controladoras, *Drivers*
-- **Mecanismos**: Buffering, Caching, Spooling (*Simultaneous Peripheral Operations On-line*)
+- **Otimização das operações de E/S**: *Buffering*, *Caching*, *Spooling*
 - **Classificação de E/S**
    - Tipo de conexão: Serial e Paralela
    - Tipo de transferência: Dispositivos de bloco e Dispositivos de caractere
@@ -124,7 +124,7 @@
    - E/S por Interrupções
    - DMA (*Direct Memory Access*)
 - **Modelos de E/S**: Síncrono, Assíncrono, Bloqueante / Não Bloqueante
-- **Escalonamento de I/O**
+- **Escalonamento de E/S**
    - FCFS (*First-Come, First-Served*)
    - SSTF (*Shortest Seek Time First*)
    - SCAN (*Elevator Algorithm*)
