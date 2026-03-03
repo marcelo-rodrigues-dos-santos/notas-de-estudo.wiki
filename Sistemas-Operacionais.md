@@ -67,7 +67,7 @@
 | Problema            | Descrição resumida | Soluções típicas | Foco da solução |
 |---------------------|--------------------|------------------|------------------|
 | **Race Condition** (Condição de Corrida) | Dois ou mais processos acessam recurso compartilhado simultaneamente, gerando resultados incorretos. | **Exclusão mútua** (Mutex, Semáforos, Monitores, Algoritmo de Peterson, Espera Ocupada (*Busy Waiting*), Primitivas *Sleep/Wakeup*) | Sincronização |
-| **Deadlock** (Interbloqueio) | Processos ficam presos esperando recursos que nunca serão liberados. | Prevenção (evitar condições necessárias), **Evitação** (Algoritmo do banqueiro), Detecção e recuperação (encerrar processos ou liberar recursos) | Gerência de recursos |
+| **Deadlock** (Interbloqueio) | Processos ficam presos esperando recursos que nunca serão liberados. | Prevenção (evitar condições necessárias), Evitação (**Algoritmo do Banqueiro**), **Algoritmo do Avestruz** (ignora sua existência), Detecção e recuperação (encerrar processos ou liberar recursos) | Gerência de recursos |
 | **Starvation** (Inanição) | Um processo nunca consegue acesso ao recurso porque outros sempre passam na frente. | Políticas de escalonamento justas (round-robin, aging para aumentar prioridade de processos antigos) | Políticas de escalonamento
 | **Livelock** | Processos continuam ativos, mas não avançam porque ficam ocupados tentando evitar conflito. | Protocolos de retrocesso com espera aleatória, limitar tentativas de repetição, coordenação mais rígida para garantir progresso | Garantia de progresso |
 
