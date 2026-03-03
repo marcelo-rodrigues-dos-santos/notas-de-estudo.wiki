@@ -114,7 +114,7 @@
 
 ## Gerenciamento de E/S
 - **Estruturas**: Controladoras, *Drivers*
-- **mecanismos**: *Buffering*, *Caching*, *Spooling*
+- **Mecanismos**: Buffering, Caching, Spooling (*Simultaneous Peripheral Operations On-line*)
 - **Classificação de E/S**
    - Tipo de conexão: Serial e Paralela
    - Tipo de transferência: Dispositivos de bloco e Dispositivos de caractere
