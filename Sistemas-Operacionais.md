@@ -55,6 +55,7 @@
 |  | Faire-Share |  |
 
 - **IPC (*Inter-Process Communication*)**
+   - **Pipe** = comunicação unidirecional entre processos
    - **Região crítica** = trecho de código que acessa um recurso compartilhado
 
 | Problema            | Descrição resumida | Soluções típicas | Foco da solução |
