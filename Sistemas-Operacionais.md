@@ -97,23 +97,23 @@
 
 ![Hierarquia de Memória](/marcelo-d3v/documentation/blob/main/imgs/SO_HierarquiaDeMemoria.webp)
 
+- **Algoritmos de alocação**
+   - Primeira escolha
+   - Melhor escolha
+   - Pior escolha
 - **Técnicas clássicas**
    - Partições (fixas e variáveis)
    - Paginação 
    - Segmentação
    - Segmentação paginada
    - Swapping
-- **Algoritmos de alocação**
-   - Primeira escolha
-   - Melhor escolha
-   - Pior escolha
-- **Memória Virtual**
-   - Técnicas de implementação
-      - Paginação sob demanda: Tabela de páginas, páginas(disco) → frames(RAM)
-      - Algoritmos de substituição de páginas (FIFO, LRU, Ótimo, *Clock*)
-   - *Page fault*
-   - *Thrashing*
-   - Fragmentação interna
+   - **Memória Virtual**
+      - Técnicas de implementação
+         - Paginação sob demanda: Tabela de páginas, páginas(disco) → frames(RAM)
+         - Algoritmos de substituição de páginas (FIFO, LRU, Ótimo, *Clock*)
+      - *Page fault*
+      - *Thrashing*
+      - Fragmentação interna
 
 ## Gerenciamento de E/S
 - **Estruturas**: Controladoras, *Drivers*
