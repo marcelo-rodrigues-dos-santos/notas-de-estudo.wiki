@@ -117,15 +117,21 @@
 
 ## Gerenciamento de E/S
 - **Estruturas**: Controladoras, *Drivers*
-- **Otimização das operações de E/S**: *Buffering*, *Caching*, *Spooling*
 - **Classificação de E/S**
    - Tipo de conexão: Serial e Paralela
    - Tipo de transferência: Dispositivos de bloco e Dispositivos de caractere
    - Tipo de compartilhamento de conexões: Ponto a Ponto e Multiponto
-- **Técnicas de operação de E/S**
+- **Técnicas de acesso a dispositivos**
+   - PMIO (*Port-Mapped I/O*)
+   - MMIO (*Memory-Mapped I/O*)
+- **Técnicas de transferência de dados**
    - E/S Programada (*Polling*)
    - E/S por Interrupções
    - DMA (*Direct Memory Access*)
+- **Técnicas de otimização**:
+   - *Buffering* = sincronizar velocidades entre produtor e consumidor
+   - *Caching* = dados frequentemente acessados
+   - *Spooling* = enfileiramento de operações em disco/memória para dispositivos lentos
 - **Modelos de E/S**: Síncrono, Assíncrono, Bloqueante / Não Bloqueante
 - **Escalonamento de E/S**
    - FCFS (*First-Come, First-Served*)
