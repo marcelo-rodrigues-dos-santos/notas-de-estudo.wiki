@@ -33,6 +33,12 @@
 
 ![Diagrama de Estado](/marcelo-d3v/documentation/blob/main/imgs/SO_DiagramaDeEstados.png)
 
+- **Encerramento de processo**
+   - Saída normal (voluntária)
+   - Saída por erro (voluntária)
+   - Erro fatal (involuntária)
+   - Morto por outro processo (involuntária)
+
 - **Escalonamento**
    - **Categorias**: preemptivo e não preemptivo
    - **Despachante** (*Dispatcher*): armazena e recupera o contexto e atualiza as informações no PCB
