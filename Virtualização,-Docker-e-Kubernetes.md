@@ -22,6 +22,11 @@
    - SAN e NAS
 - **HCI** (Infraestrutura Hiperconvergente)
    - Nós hiperconvergentes: computação, rede e armazenamento
+- **Acesso remoto**
+   - VNC (*Virtual Network Computing*)
+      - Protocolo RFB (*Remote FrameBuffer*)
+      - VNC Server
+      - VNC Viewer
 
 ### VMWare e Hyper-V
 
