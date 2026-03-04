@@ -1,11 +1,10 @@
 ## GIT
-O **git** é um sistema para **controle de versionamento**, sendo caracterizado por colaboração, backup e ramificações dos projetos.
 
 - Instalação do Git:
-  ```
-  $ sudo apt-get install git
-  $ git --version
-  ```
+```
+$ sudo apt-get install git
+$ git --version
+```
 
 ## GCC
 
@@ -36,7 +35,6 @@ $ sudo update-alternatives --config java
 ```
 
 ## MAVEN
-O Apache **Maven** é uma ferramenta para o **gerenciamento de dependências** de projetos de software, especialmente com o Java, tendo como características a automatização da build, importação de bibliotecas, padronização de projetos e integração com outras ferramentas. Para tal, ele faz uso de um arquivo pom.xml.
 
 - Instalação do Maven:
   ```
