@@ -40,8 +40,8 @@
 | Disco Virtual | VMDK | VHD / VHDX |
 | Integração | Multiplataforma | Forte integração com Windows |
 
-- **cmdlets** do Hyper-V
-<br>
+- **cmdlets** do Hyper-V<br>
+
 Gerenciamento de Máquinas Virtuais
 ```
 New-VM     → cria uma nova VM
