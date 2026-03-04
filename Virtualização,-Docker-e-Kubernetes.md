@@ -60,6 +60,13 @@ Resize-VHD           → altera o tamanho de um disco virtual
 Convert-VHD          → converte o formato de um disco virtual
 ```
 **Redes**<br>
+**VMWare**
+```
+Get-VirtualSwitch    → lista switches virtuais
+New-VirtualSwitch    → cria um novo switch
+Get-NetworkAdapter   → mostra adaptadores de rede das VMs
+Set-NetworkAdapter   → configura adaptadores de rede
+```
 **Hyper-V**
 ```
 New-VMSwitch               → cria um switch virtual
