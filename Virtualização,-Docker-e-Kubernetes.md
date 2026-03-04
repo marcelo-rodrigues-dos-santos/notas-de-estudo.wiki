@@ -41,12 +41,21 @@
 | Integração | Multiplataforma | Forte integração com Windows |
 
 - **cmdlets** do Hyper-V
+Gerenciamento de Máquinas Virtuais
 ```
 New-VM     → cria uma nova VM
 Start-VM   → inicia uma VM
 Stop-VM    → desliga uma VM
+Remove-VM  → exclui uma VM
+Get-VM     → lista informações sobre VMs
 ```
-
+Discos e Armazenamentos
+```
+Add-VMHardDiskDrive  → adiciona um disco rígido a uma VM
+New-VHD              → cria um novo disco virtual
+Resize-VHD           → altera o tamanho de um disco virtual
+Convert-VHD          → converte o formato de um disco virtual
+```
 ## Docker
 
 ## Kubernetes
