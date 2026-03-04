@@ -14,6 +14,24 @@
    - Virtualização completa (*Full Virtualization*)
    - Paravirtualização (SO modificado, hypercalls)
    - Virtualização assistida por hardware
+- **Virtualização de rede**
+   - NFV (*Network Function Virtualization*)
+   - SDN (*Sofwtare Defined Networking*)
+- **Virtualização de armazenamento**
+   - Pool de armazenamento lógico
+   - SAN e NAS
+
+### VMWare e Hyper-V
+
+| Aspecto | VMWare Sphere | Hyper-V |
+| --- | --- | --- |
+| Hypervisor | ESXi | Hyper-V |
+| Gerenciamento | vCenter | Hyper-V Manager / System Center |
+| Migração ao vivo | vMotion | Live Migration |
+| Snapshot | Snapshot | Checkpoint |
+| Disco Virtual | VMDK | VHD / VHDX |
+| Integração | Multiplataforma | Forte integração com Windows |
+
 ## Docker
 
 ## Kubernetes
