@@ -51,27 +51,31 @@ Stop-VM    → desliga uma VM
 Remove-VM  → exclui uma VM
 Get-VM     → lista informações sobre VMs
 ```
-**Discos e Armazenamentos**
+**Discos e Armazenamentos**<br>
+**Hyper-V**
 ```
 Add-VMHardDiskDrive  → adiciona um disco rígido a uma VM
 New-VHD              → cria um novo disco virtual
 Resize-VHD           → altera o tamanho de um disco virtual
 Convert-VHD          → converte o formato de um disco virtual
 ```
-**Redes**
+**Redes**<br>
+**Hyper-V**
 ```
 New-VMSwitch               → cria um switch virtual
 Get-VMSwitch               → lista switches virtuais
 Connect-VMNetworkAdapter   → conecta adaptador de rede de uma VM a um switch
 Set-VMNetworkAdapter       → configura propriedades de adaptadores de rede
 ```
-**Migração e Backup**
+**Migração e Backup**<br>
+**Hyper-V**
 ```
 Move-VM             → migra uma VM para outro host
 Export-VM           → exporta uma VM para backup
 Import-VM           → importa uma VM previamente exportada
 ```
-**Configurações avançadas**
+**Configurações avançadas**<br>
+**Hyper-V**
 ```
 Add-VMAssignableDevice    → adiciona dispositivo físico a uma VM
 Set-VMProcessor           → configura número de núcleos e afinidade de CPU
