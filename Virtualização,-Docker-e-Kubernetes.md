@@ -42,9 +42,9 @@
 
 - **cmdlets** do Hyper-V
 ```
-New-VM
-Start-VM
-Stop-VM
+New-VM     → cria uma nova VM
+Start-VM   → inicia uma VM
+Stop-VM    → desliga uma VM
 ```
 
 ## Docker
