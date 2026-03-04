@@ -40,6 +40,11 @@
 | Disco Virtual | VMDK | VHD / VHDX |
 | Integração | Multiplataforma | Forte integração com Windows |
 
+- **cmdlets** do Hyper-V
+   - New-VM
+   - Start-VM
+   - Stop-VM
+
 ## Docker
 
 ## Kubernetes
