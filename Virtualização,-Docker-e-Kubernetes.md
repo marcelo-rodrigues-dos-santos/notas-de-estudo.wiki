@@ -42,7 +42,7 @@
 
 - **cmdlets** do Hyper-V<br>
 
-Gerenciamento de Máquinas Virtuais
+**Gerenciamento de Máquinas Virtuais**
 ```
 New-VM     → cria uma nova VM
 Start-VM   → inicia uma VM
@@ -50,13 +50,34 @@ Stop-VM    → desliga uma VM
 Remove-VM  → exclui uma VM
 Get-VM     → lista informações sobre VMs
 ```
-Discos e Armazenamentos
+**Discos e Armazenamentos**
 ```
 Add-VMHardDiskDrive  → adiciona um disco rígido a uma VM
 New-VHD              → cria um novo disco virtual
 Resize-VHD           → altera o tamanho de um disco virtual
 Convert-VHD          → converte o formato de um disco virtual
 ```
+**Redes**
+```
+New-VMSwitch               → cria um switch virtual
+Get-VMSwitch               → lista switches virtuais
+Connect-VMNetworkAdapter   → conecta adaptador de rede de uma VM a um switch
+Set-VMNetworkAdapter       → configura propriedades de adaptadores de rede
+```
+**Migração e Backup**
+```
+Move-VM             → migra uma VM para outro host
+Export-VM           → exporta uma VM para backup
+Import-VM           → importa uma VM previamente exportada
+```
+**Configurações avançadas**
+```
+Add-VMAssignableDevice    → adiciona dispositivo físico a uma VM
+Set-VMProcessor           → configura número de núcleos e afinidade de CPU
+Set-VMMemory              → ajusta memória dinâmica ou estática da VM
+Checkpoint-VM             → cria um ponto de verificação (snapshot)
+```
+
 ## Docker
 
 ## Kubernetes
