@@ -20,6 +20,8 @@
 - **Virtualização de armazenamento**
    - Pool de armazenamento lógico
    - SAN e NAS
+- **HCI** (Infraestrutura Hiperconvergente)
+   - Nós hiperconvergentes: computação, rede e armazenamento
 
 ### VMWare e Hyper-V
 
