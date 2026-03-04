@@ -41,6 +41,7 @@
 | Integração | Multiplataforma | Forte integração com Windows |
 
 - **cmdlets** do Hyper-V
+<br>
 Gerenciamento de Máquinas Virtuais
 ```
 New-VM     → cria uma nova VM
