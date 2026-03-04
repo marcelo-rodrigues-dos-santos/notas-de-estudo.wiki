@@ -37,7 +37,7 @@ $ sudo update-alternatives --config java
 ## MAVEN
 
 - Instalação do Maven:
-  ```
-  $ sudo apt-get -y install maven
-  $ mvn --version
-  ```
+```
+$ sudo apt-get -y install maven
+$ mvn --version
+```
