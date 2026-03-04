@@ -43,7 +43,7 @@
 - **cmdlets**<br>
 
 **Gerenciamento de Máquinas Virtuais** <br>
-**VMWare e Hyper-V**
+VMWare e Hyper-V
 ```
 New-VM     → cria uma nova VM
 Start-VM   → inicia uma VM
@@ -52,7 +52,7 @@ Remove-VM  → exclui uma VM
 Get-VM     → lista informações sobre VMs
 ```
 **Discos e Armazenamentos**<br>
-**Hyper-V**
+Hyper-V
 ```
 Add-VMHardDiskDrive  → adiciona um disco rígido a uma VM
 New-VHD              → cria um novo disco virtual
@@ -60,7 +60,7 @@ Resize-VHD           → altera o tamanho de um disco virtual
 Convert-VHD          → converte o formato de um disco virtual
 ```
 **Redes**<br>
-**VMWare**
+VMWare
 ```
 Get-VirtualSwitch    → lista switches virtuais
 New-VirtualSwitch    → cria um novo switch
@@ -75,14 +75,27 @@ Connect-VMNetworkAdapter   → conecta adaptador de rede de uma VM a um switch
 Set-VMNetworkAdapter       → configura propriedades de adaptadores de rede
 ```
 **Migração e Backup**<br>
-**Hyper-V**
+VMWare
+```
+Move-VM             → migra uma VM entre hosts ou datastores
+Export-VApp         → exporta aplicações virtuais
+Import-VApp         → importa aplicações virtuais
+```
+Hyper-V
 ```
 Move-VM             → migra uma VM para outro host
 Export-VM           → exporta uma VM para backup
 Import-VM           → importa uma VM previamente exportada
 ```
 **Configurações avançadas**<br>
-**Hyper-V**
+VMWare
+```
+Get-VMHost         → informações sobre hosts ESXi
+Set-VMHost         → altera configurações de host
+Get-Cluster        → consulta clusters vSphere
+New-Cluster        → cria um cluster
+```
+Hyper-V
 ```
 Add-VMAssignableDevice    → adiciona dispositivo físico a uma VM
 Set-VMProcessor           → configura número de núcleos e afinidade de CPU
