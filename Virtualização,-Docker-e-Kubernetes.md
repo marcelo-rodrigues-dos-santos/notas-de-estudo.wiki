@@ -25,6 +25,7 @@
 - **Acesso remoto**
    - VNC (*Virtual Network Computing*)
       - Protocolo RFB (*Remote FrameBuffer*)
+         - Porta TCP 5800 (navegador) e TCP 5900 (conexão direta)
       - VNC Server
       - VNC Viewer
 
