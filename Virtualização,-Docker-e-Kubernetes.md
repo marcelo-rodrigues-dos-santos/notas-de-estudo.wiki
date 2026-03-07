@@ -67,7 +67,7 @@ New-VirtualSwitch    → cria um novo switch
 Get-NetworkAdapter   → mostra adaptadores de rede das VMs
 Set-NetworkAdapter   → configura adaptadores de rede
 ```
-**Hyper-V**
+Hyper-V
 ```
 New-VMSwitch               → cria um switch virtual
 Get-VMSwitch               → lista switches virtuais
@@ -104,5 +104,7 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 ```
 
 ## Docker
+- cgroups
+- namespaces
 
 ## Kubernetes
