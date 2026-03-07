@@ -143,3 +143,6 @@ docker build         Gerar uma imagem a partir de um Dockerfile
       - StatefulSet: informações com estado (inicialização sequencial)
       - DaemonSet: um *pod* por nó do cluster
       - Job: recurso usado para executar tarefas pontuais
+         - CronJob
+         - Parallel Jobs
+   - **Liveness Probe**: checagem periódica de containers
