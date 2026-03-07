@@ -113,7 +113,10 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 - **Comandos**
 ```
 docker --version     Versão da instalação atual
-docker run           rodar uma imagem em um container
+docker ps            Listar os containers ativos
+docker run           Rodar uma imagem em um container
+docker start         Iniciar um container
+docker stop          Parar um container
 ```
 
 ## Kubernetes
