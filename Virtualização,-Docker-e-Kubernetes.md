@@ -106,5 +106,7 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 ## Docker
 - cgroups
 - namespaces
+- Dockerfiles
+- Registry
 
 ## Kubernetes
