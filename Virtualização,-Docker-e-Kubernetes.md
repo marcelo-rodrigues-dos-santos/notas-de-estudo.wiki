@@ -117,6 +117,7 @@ docker ps            Listar os containers ativos
 docker run           Rodar uma imagem em um container
 docker start         Iniciar um container
 docker stop          Parar um container
+docker build         Gerar uma imagem a partir de um Dockerfile
 ```
 
 ## Kubernetes
