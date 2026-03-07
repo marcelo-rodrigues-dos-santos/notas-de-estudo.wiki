@@ -110,9 +110,10 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
    - Dockerfiles
    - Registry
 
-| Comando | Descrição |
-| --- | --- |
-| docker --version | Versão da instalação atual |
-| docker run | rodar uma imagem em um container |
+- **Comandos**
+```
+docker --version     Versão da instalação atual
+docker run           rodar uma imagem em um container
+```
 
 ## Kubernetes
