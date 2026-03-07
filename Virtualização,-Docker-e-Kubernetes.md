@@ -139,7 +139,7 @@ docker build         Gerar uma imagem a partir de um Dockerfile
    - **Namespace**: divide o cluster em ambientes lógicos (desenvolvimento, teste, produção)
    - **Ingress**: controla acesso externo aos serviços via HTTP/HTTPS
    - **Controllers**: garantem que o estado desejado seja mantido
-      - **ReplicaSet**: número mínimo de *pods* em execução (inicialização em paralelo)
-      - **StatefulSet**: informações com estado (inicialização sequencial)
-      - **DaemonSet**: um *pod* por nó do cluster
-      - **Job**: recurso usado para executar tarefas pontuais
+      - ReplicaSet: número mínimo de *pods* em execução (inicialização em paralelo)
+      - StatefulSet: informações com estado (inicialização sequencial)
+      - DaemonSet: um *pod* por nó do cluster
+      - Job: recurso usado para executar tarefas pontuais
