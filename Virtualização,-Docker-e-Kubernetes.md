@@ -104,9 +104,15 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 ```
 
 ## Docker
-- cgroups
-- namespaces
-- Dockerfiles
-- Registry
+- Conceitos básicos
+   - cgroups
+   - namespaces
+   - Dockerfiles
+   - Registry
+
+| Comando | Descrição |
+| --- | --- |
+| docker --version | Versão da instalação atual |
+| docker run | rodar uma imagem em um container |
 
 ## Kubernetes
