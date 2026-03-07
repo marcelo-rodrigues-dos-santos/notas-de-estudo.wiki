@@ -136,6 +136,10 @@ docker build         Gerar uma imagem a partir de um Dockerfile
       - LoadBalancer: integra com balanceadores externos
    - **ConfigMap**: armazena configurações não sensíveis (variáveis de ambiente, arquivos)
    - **Secret**: armazena dados sensíveis (senhas, tokens, chaves)
-   - **ReplicaSet**: número mínimo de *pods* em execução (inicialização em paralelo)
-   - **StatefulSet**: informações com estado (inicialização sequencial)
-   - **DaemonSet**: um *pod* por nó do cluster
+   - **Namespace**: divide o cluster em ambientes lógicos (desenvolvimento, teste, produção)
+   - **Ingress**: controla acesso externo aos serviços via HTTP/HTTPS
+   - **Controllers**: garantem que o estado desejado seja mantido
+      - **ReplicaSet**: número mínimo de *pods* em execução (inicialização em paralelo)
+      - **StatefulSet**: informações com estado (inicialização sequencial)
+      - **DaemonSet**: um *pod* por nó do cluster
+      - **Job**: recurso usado para executar tarefas pontuais
