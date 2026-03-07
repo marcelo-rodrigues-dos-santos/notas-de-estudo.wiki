@@ -145,4 +145,5 @@ docker build         Gerar uma imagem a partir de um Dockerfile
       - Job: recurso usado para executar tarefas pontuais
          - CronJob
          - Parallel Jobs
-   - **Liveness Probe**: checagem periódica de containers
+   - **Liveness Probe**: verifica se o container está vivo; se falhar, o container é reiniciado
+   - **Readness Probe**: verifica se o container está pronto para receber tráfego, se não estiver é temporariamente removido do Service
