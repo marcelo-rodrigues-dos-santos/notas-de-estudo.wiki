@@ -104,11 +104,15 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 ```
 
 ## Docker
-- Conceitos básicos
-   - cgroups
-   - namespaces
-   - Dockerfiles
-   - Registry
+- **Conceitos básicos**
+   - cgroups: controle e eficiência dos recursos
+   - namespaces: recursos do kernel que isolam recursos entre processos
+   - Imagem: contém o sistema de arquivos, bibliotecas e dependências necessárias para rodar uma aplicação
+   - Container: instância em execução de uma imagem
+   - Dockerfile: arquivo de texto que descreve como construir uma imagem
+   - Docker Engine: motor que executa e gerencia containers
+   - Volumes: mecanismo para persistência de dados fora do ciclo de vida do container
+   - Registry: repositório de imagens Docker
 
 - **Comandos**
 ```
@@ -121,3 +125,7 @@ docker build         Gerar uma imagem a partir de um Dockerfile
 ```
 
 ## Kubernetes
+- **Conceitos básicos**
+   - ReplicaSet: número mínimo de *pods* em execução (inicialização em paralelo)
+   - StatefulSet: informações com estado (inicialização sequencial)
+   - DaemonSet: um *pod* por nó do cluster
