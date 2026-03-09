@@ -126,25 +126,24 @@ docker build         Gerar uma imagem a partir de um Dockerfile
 ```
 
 ## Kubernetes
-- **Conceitos básicos**
-   - **Cluster**: conjunto de máquinas (nós) que executam aplicações containerizadas
-      - *Master Node* (Plano de Controle): responsável por gerenciar o cluster
-      - *Worker Nodes*: executam os containers (Pods)
-   - **Pod**: menor unidade de execução
-   - **Service**: Abstração que expõe Pods para comunicação interna ou externa
-      - ClusterIP: comunicação interna
-      - NodePort: expôe serviço em uma porta
-      - LoadBalancer: integra com balanceadores externos
-   - **ConfigMap**: armazena configurações não sensíveis (variáveis de ambiente, arquivos)
-   - **Secret**: armazena dados sensíveis (senhas, tokens, chaves)
-   - **Namespace**: divide o cluster em ambientes lógicos (desenvolvimento, teste, produção)
-   - **Ingress**: controla acesso externo aos serviços via HTTP/HTTPS
-   - **Controllers**: garantem que o estado desejado seja mantido
-      - ReplicaSet: número mínimo de *pods* em execução (inicialização em paralelo)
-      - StatefulSet: informações com estado (inicialização sequencial)
-      - DaemonSet: um *pod* por nó do cluster
-      - Job: recurso usado para executar tarefas pontuais
-         - CronJob
-         - Parallel Jobs
-   - **Liveness Probe**: verifica se o container está vivo; se falhar, o container é reiniciado
-   - **Readness Probe**: verifica se o container está pronto para receber tráfego, se não estiver é temporariamente removido do Service
+- **Cluster**: conjunto de máquinas (nós) que executam aplicações containerizadas
+   - *Master Node* (Plano de Controle): responsável por gerenciar o cluster
+   - *Worker Nodes*: executam os containers (Pods)
+- **Pod**: menor unidade de execução
+- **Service**: Abstração que expõe Pods para comunicação interna ou externa
+   - ClusterIP: comunicação interna
+   - NodePort: expôe serviço em uma porta
+   - LoadBalancer: integra com balanceadores externos
+- **ConfigMap**: armazena configurações não sensíveis (variáveis de ambiente, arquivos)
+- **Secret**: armazena dados sensíveis (senhas, tokens, chaves)
+- **Namespace**: divide o cluster em ambientes lógicos (desenvolvimento, teste, produção)
+- **Ingress**: controla acesso externo aos serviços via HTTP/HTTPS
+- **Controllers**: garantem que o estado desejado seja mantido
+   - ReplicaSet: número mínimo de *pods* em execução (inicialização em paralelo)
+   - StatefulSet: informações com estado (inicialização sequencial)
+   - DaemonSet: um *pod* por nó do cluster
+   - Job: recurso usado para executar tarefas pontuais
+      - CronJob
+      - Parallel Jobs
+- **Liveness Probe**: verifica se o container está vivo; se falhar, o container é reiniciado
+- **Readness Probe**: verifica se o container está pronto para receber tráfego, se não estiver é temporariamente removido do Service
