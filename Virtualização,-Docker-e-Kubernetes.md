@@ -117,7 +117,6 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 
 - **Comandos**
 ```
-docker build         Gera uma imagem a partir de um Dockerfile
 docker ps            Lista os containers em execução (-a inclui os parados)
 docker run <imagem>  Cria e executa um container
 docker start <id>    Inicia um container
@@ -125,7 +124,17 @@ docker stop <id>     Para um container
 docker restart <id>  Reinicia um container
 docker rm <id>       Remove um container
 
-docker run -v        (Bind Mount) Mapeia um diretório no host para um diretório dentro do container
+docker build -t <nome>:<tag>  Cria uma imagem a partir de um Dockerfile
+docker pull <imagem>          Baixa uma imagem do Docker Hub
+docker images                 Lista imagens disponíveis localmente
+docker rmi <imagem>           Remove uma imagem
+docker run -v                 (Bind Mount) Mapeia um diretório no host para um diretório dentro do container
+
+docker compose up -d          Sobe os serviços definidos em docker-compose.yml
+docker compose down           Derruba todos os serviços
+docker compose ps             Lista serviços ativos
+docker compose logs           Mostra logs dos serviços
+docker compose build          Reconstrói imagens definidas no Compose
 ```
 
 ## Kubernetes
