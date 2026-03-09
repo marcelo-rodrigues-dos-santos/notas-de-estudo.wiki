@@ -110,7 +110,7 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 ```
 
 ## Docker
-- **Conceitos básicos**
+- **Conceitos e Recursos**
    - **cgroups**: controle e eficiência dos recursos
    - **namespaces**: recursos do kernel que isolam recursos entre processos
    - **Imagem**: contém o sistema de arquivos, bibliotecas e dependências necessárias para rodar uma aplicação
@@ -123,18 +123,27 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 
 - **Comandos**
 ```
-docker ps            Lista os containers em execução (-a inclui os parados)
-docker run <imagem>  Cria e executa um container
-docker start <id>    Inicia um container
-docker stop <id>     Para um container
-docker restart <id>  Reinicia um container
-docker rm <id>       Remove um container
+docker ps                     Lista os containers em execução (-a inclui os parados)
+docker run <imagem>           Cria e executa um container
+docker start <id>             Inicia um container
+docker stop <id>              Para um container
+docker restart <id>           Reinicia um container
+docker rm <id>                Remove um container
 
 docker build -t <nome>:<tag>  Cria uma imagem a partir de um Dockerfile
 docker pull <imagem>          Baixa uma imagem do Docker Hub
-docker images                 Lista imagens disponíveis localmente
+docker image ls               Lista imagens disponíveis localmente
 docker rmi <imagem>           Remove uma imagem
 docker run -v                 (Bind Mount) Mapeia um diretório no host para um diretório dentro do container
+
+docker exec -it <id> bash     Abre um terminal interativo dentro do container
+docker logs <id>              Mostra os logs de execução do container
+docker inspect <id>           Exibe informações detalhadas sobre o container
+
+docker volume ls              Lista volumes
+docker volume rm <nome>       Remove um volume
+docker network ls             Lista redes
+docker network create <nome>  Cria uma rede
 
 docker compose up -d          Sobe os serviços definidos em docker-compose.yml
 docker compose down           Derruba todos os serviços
