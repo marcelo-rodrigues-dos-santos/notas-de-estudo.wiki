@@ -1,6 +1,17 @@
 # Gestão de Projetos (PMBOK)
 
-![PMBOK Áreas de conhecimento](/marcelo-d3v/documentation/blob/main/imgs/PMBOK_areas.webp)
+|  | INICIAÇÃO | PLANEJAMENTO | EXECUÇÃO | MONITORAMENTO | ENCERRAMENTO |
+| --- | --- | --- | --- | --- | --- |
+| INTEGRAÇÃO |  |  |  |  |  |
+| ESCOPO |  |  |  |  |  |
+| TEMPO |  |  |  |  |  |
+| CUSTO |  |  |  |  |  |
+| QUALIDADE |  |  |  |  |  |
+| RECURSOS HUMANOS |  |  |  |  |  |
+| COMUNICAÇÕES |  |  |  |  |  |
+| RISCOS |  |  |  |  |  |
+| AQUISIÇÕES |  |  |  |  |  |
+| PARTES INTERESSADAS |  |  |  |  |  |
 
 # Governança de TI (COBIT)
 # Gestão de Serviços (ITIL 4)
