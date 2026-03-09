@@ -2,7 +2,7 @@
 
 |  | INICIAÇÃO | PLANEJAMENTO | EXECUÇÃO | MONITORAMENTO | ENCERRAMENTO |
 | --- | --- | --- | --- | --- | --- |
-| INTEGRAÇÃO |  |  |  |  |  |
+| INTEGRAÇÃO | 4.1 Desenvolver o Termo de Abertura |  |  |  |  |
 | ESCOPO |  |  |  |  |  |
 | TEMPO |  |  |  |  |  |
 | CUSTO |  |  |  |  |  |
@@ -11,7 +11,7 @@
 | COMUNICAÇÕES |  |  |  |  |  |
 | RISCOS |  |  |  |  |  |
 | AQUISIÇÕES |  |  |  |  |  |
-| PARTES INTERESSADAS |  |  |  |  |  |
+| PARTES INTERESSADAS | 13.1 Identificar as partes interessadas |  |  |  |  |
 
 # Governança de TI (COBIT)
 # Gestão de Serviços (ITIL 4)
