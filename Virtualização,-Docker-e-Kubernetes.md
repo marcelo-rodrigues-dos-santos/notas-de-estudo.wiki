@@ -126,6 +126,11 @@ docker build         Gerar uma imagem a partir de um Dockerfile
 ```
 
 ## Kubernetes
+- **Objetos** (Arquivo YAML)
+   - apiVersion
+   - kind
+   - metadata
+   - spec
 - **Cluster**: conjunto de máquinas (nós) que executam aplicações containerizadas
    - *Master Node* (Plano de Controle): responsável por gerenciar o cluster
    - *Worker Nodes*: executam os containers (Pods)
