@@ -75,14 +75,16 @@ Connect-VMNetworkAdapter   → conecta adaptador de rede de uma VM a um switch
 Set-VMNetworkAdapter       → configura propriedades de adaptadores de rede
 ```
 **Migração e Backup**<br>
-VMWare
+
 ```
+VMWare:
+
 Move-VM             → migra uma VM entre hosts ou datastores
 Export-VApp         → exporta aplicações virtuais
 Import-VApp         → importa aplicações virtuais
-```
-Hyper-V
-```
+
+Hyper-V:
+
 Move-VM             → migra uma VM para outro host
 Export-VM           → exporta uma VM para backup
 Import-VM           → importa uma VM previamente exportada
