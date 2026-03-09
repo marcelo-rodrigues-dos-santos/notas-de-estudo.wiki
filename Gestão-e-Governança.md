@@ -1,4 +1,7 @@
-# Gestão de Projetos (PMBOK 7)
+# Gestão de Projetos (PMBOK)
+
+![PMBOK Áreas de conhecimento](/marcelo-d3v/documentation/blob/main/imgs/PMBOK_areas.webp)
+
 # Governança de TI (COBIT)
 # Gestão de Serviços (ITIL 4)
 
