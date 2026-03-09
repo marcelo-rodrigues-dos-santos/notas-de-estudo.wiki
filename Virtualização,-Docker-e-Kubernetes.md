@@ -60,15 +60,17 @@ Resize-VHD           → altera o tamanho de um disco virtual
 Convert-VHD          → converte o formato de um disco virtual
 ```
 **Redes**<br>
-VMWare
+
 ```
+VMWare:
+
 Get-VirtualSwitch    → lista switches virtuais
 New-VirtualSwitch    → cria um novo switch
 Get-NetworkAdapter   → mostra adaptadores de rede das VMs
 Set-NetworkAdapter   → configura adaptadores de rede
-```
-Hyper-V
-```
+
+Hyper-V:
+
 New-VMSwitch               → cria um switch virtual
 Get-VMSwitch               → lista switches virtuais
 Connect-VMNetworkAdapter   → conecta adaptador de rede de uma VM a um switch
@@ -90,15 +92,17 @@ Export-VM           → exporta uma VM para backup
 Import-VM           → importa uma VM previamente exportada
 ```
 **Configurações avançadas**<br>
-VMWare
+
 ```
+VMWare:
+
 Get-VMHost         → informações sobre hosts ESXi
 Set-VMHost         → altera configurações de host
 Get-Cluster        → consulta clusters vSphere
 New-Cluster        → cria um cluster
-```
-Hyper-V
-```
+
+Hyper-V:
+
 Add-VMAssignableDevice    → adiciona dispositivo físico a uma VM
 Set-VMProcessor           → configura número de núcleos e afinidade de CPU
 Set-VMMemory              → ajusta memória dinâmica ou estática da VM
