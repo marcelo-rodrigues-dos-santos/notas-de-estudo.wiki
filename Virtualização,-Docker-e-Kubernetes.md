@@ -119,6 +119,7 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 docker --version     Versão da instalação atual
 docker ps            Listar os containers ativos
 docker run           Rodar uma imagem em um container
+docker run -v        (*Bind Mount*) Mapear um diretório no host para um diretório dentro do container
 docker start         Iniciar um container
 docker stop          Parar um container
 docker build         Gerar uma imagem a partir de um Dockerfile
