@@ -117,13 +117,15 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
 
 - **Comandos**
 ```
-docker --version     Versão da instalação atual
-docker ps            Listar os containers ativos
-docker run           Rodar uma imagem em um container
-docker run -v        (Bind Mount) Mapear um diretório no host para um diretório dentro do container
-docker start         Iniciar um container
-docker stop          Parar um container
-docker build         Gerar uma imagem a partir de um Dockerfile
+docker build         Gera uma imagem a partir de um Dockerfile
+docker ps            Lista os containers em execução (-a inclui os parados)
+docker run <imagem>  Cria e executa um container
+docker start <id>    Inicia um container
+docker stop <id>     Para um container
+docker restart <id>  Reinicia um container
+docker rm <id>       Remove um container
+
+docker run -v        (Bind Mount) Mapeia um diretório no host para um diretório dentro do container
 ```
 
 ## Kubernetes
