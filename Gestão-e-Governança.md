@@ -33,6 +33,8 @@
 - **Objetivos de controle**
 - **Habilitadores**
 
+![COBIT](/marcelo-d3v/documentation/blob/main/imgs/COBIT_2019.png)
+
 # ISO/IEC 38500
 - **Princípios**
    - Responsabilidade
