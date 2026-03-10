@@ -11,8 +11,8 @@
       - Pessoas ou Recursos Humanos (RH)
    - **Ferramentas do PETI**
       - (Qualidade)   Ciclo PDCA
-      - (Diagnóstico) Análise SWOT
-      - (Diagnóstico) Análise de Cenários
+      - (Diagnóstica) Análise SWOT
+      - (Prognóstica) Análise de Cenários
       - (Desempenho)  BSC - *Balanced ScoreCard*
       - (Priorização) Matriz GUT
 - **PDTIC** (Plano Diretor)
