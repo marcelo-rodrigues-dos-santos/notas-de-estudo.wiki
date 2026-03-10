@@ -7,7 +7,7 @@
 
 ![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
 
-### PMBOK 6ª Edição – Processos e ITTOs (Resumo)
+- Processos e ITTOs (Resumo)
 
 | Área de Conhecimento | Processos | Entradas Principais | Ferramentas/Técnicas | Saídas Principais |
 |----------------------|-----------|---------------------|----------------------|-------------------|
