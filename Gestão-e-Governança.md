@@ -45,14 +45,17 @@
    - Avaliar (estratégia, portfólios e relacionamentos)
    - Direcionar (responsabilidades e implementação de estratégias)
    - Monitorar (desempenho)
-- **Cadeia de Valor de Serviço (CVS)**: Atividades interconectadas para realizar a entrega de um produto ou serviço
+- **CVS - Cadeia de Valor de Serviço**
    - Engajar
    - Planejar
    - Desenho e Transição
    - Obter / Construir
    - Entregar e Suportar
    - Melhorar
-- **Práticas**: Recursos organizacionais usados para trabalhar ou alcançar um objetivo
+- **Práticas**
+   - Gerenciamento Geral
+   - Gerenciamento de Serviços
+   - Gerenciamento Técnico
 - **Melhoria Contínua**
    - Qual é a visão? <-> Visão, missão, metas, objeitos
    - Onde estamos agora? <-> Linha de base atual
@@ -65,6 +68,8 @@
 
 ![SVS](/marcelo-d3v/documentation/blob/main/imgs/itil_svs.jpg)
 
+- **Atividades** interconectadas para realizar a entrega de um produto ou serviço
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
+- **Recursos organizacionais** usados para trabalhar ou alcançar um objetivo
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
