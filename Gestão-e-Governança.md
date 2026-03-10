@@ -1,8 +1,8 @@
-# Gestão de Projetos (PMBOK)
+# Gestão de Projetos (PMBok 6ª edição)
 
 |  | INICIAÇÃO | PLANEJAMENTO | EXECUÇÃO | MONITORAMENTO | ENCERRAMENTO |
 | --- | --- | --- | --- | --- | --- |
-| INTEGRAÇÃO | Desenvolver o Termo de Abertura |  |  |  |  |
+| INTEGRAÇÃO | Desenvolver o termo de abertura do projeto | Desenvolver o plano de gerenciamento do projeto | Orientar e gerenciar o trabalho do projeto | Monitorar e controlar o projeto | Encerrar o projeto |
 | ESCOPO |  |  |  |  |  |
 | TEMPO |  |  |  |  |  |
 | CUSTO |  |  |  |  |  |
