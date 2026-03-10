@@ -1,4 +1,9 @@
 # Gestão de Projetos (PMBok 6ª edição)
+- **Ciclo de vida** de um projeto
+   - Início do projeto
+   - Organização e preparação
+   - Execução do trabalho do projeto
+   - Encerramento do projeto
 
 ![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
 
