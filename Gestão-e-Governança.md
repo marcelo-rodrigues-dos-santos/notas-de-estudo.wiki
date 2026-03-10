@@ -55,10 +55,13 @@
    - Nós chegamos lá? <-> Avaliar indicadores
 
 ### **CVS - Cadeia de Valor de Serviços**
-   - O CVS representa as *atividades* interconectadas para realizar a entrega de um produto ou serviço
+
+- Conceito: *atividades* interconectadas para realizar a entrega de um produto ou serviço
+
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
 ### **Práticas da ITIL**
 
-   -  As práticas são um conjunto de *recursos organizacionais* usados para trabalhar ou alcançar um objetivo
+- Conceito: conjunto de *recursos organizacionais* usados para trabalhar ou alcançar um objetivo
+
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
