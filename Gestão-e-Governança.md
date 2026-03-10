@@ -1,18 +1,5 @@
 # Gestão de Projetos (PMBok 6ª edição)
 
-|  | INICIAÇÃO | PLANEJAMENTO | EXECUÇÃO | MONITORAMENTO | ENCERRAMENTO |
-| --- | --- | --- | --- | --- | --- |
-| INTEGRAÇÃO | Desenvolver o termo de abertura do projeto | Desenvolver o plano de gerenciamento do projeto | Orientar e gerenciar o trabalho do projeto; Gerenciar o conhecimento do projeto | Monitorar e controlar o projeto; Realizar o controle integrado de mudanças | Encerrar o projeto |
-| ESCOPO |  |  |  |  |  |
-| CRONOGRAMA |  |  |  |  |  |
-| CUSTO |  |  |  |  |  |
-| QUALIDADE |  | Planejar o gerenciamento da qualidade | Gerenciar a qualidade | Controlar a qualidade |  |
-| RECURSOS |  |  |  |  |  |
-| COMUNICAÇÕES |  | Planejar o gerenciamento das comunicações | Gerenciar as comunicações | Controlar as comunicações |  |
-| RISCO |  |  |  |  |  |
-| AQUISIÇÕES |  | Planejar o gerenciamento das aquisições | Conduzir as aquisições | Controlar as aquisições |  |
-| PARTES INTERESSADAS | Identificar as partes interessadas | Planejar o engajamento das partes interessadas | Gerenciar o engajamento das partes interessadas | Controlar o engajamento das partes interessadas |  |
-
 ![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
 
 # Governança de TI (COBIT)
