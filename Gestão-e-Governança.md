@@ -68,8 +68,8 @@
 
 ![SVS](/marcelo-d3v/documentation/blob/main/imgs/itil_svs.jpg)
 
-- **Atividades** interconectadas para realizar a entrega de um produto ou serviço
+- **Atividades** interconectadas para realizar a entrega de um produto ou serviço <br>
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
-- **Recursos organizacionais** usados para trabalhar ou alcançar um objetivo
+- **Recursos organizacionais** usados para trabalhar ou alcançar um objetivo <br>
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
