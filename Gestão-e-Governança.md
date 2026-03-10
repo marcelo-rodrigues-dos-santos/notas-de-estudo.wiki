@@ -33,48 +33,38 @@
 - Fluxos de valor e Processos
 
 ### **SVS - Sistema de Valor de Serviços**
-- Princípios de orientação
-- Governança 
-- Cadeia de Valor de Serviço
-- Práticas
-- Melhoria Contínua
-
-### **CVS - Cadeia de Valor de Serviços**
-- Engajar
-- Planejar
-- Desenho e Transição
-- Obter / Construir
-- Entregar e Suportar
-- Melhorar
-
-### **Princípios orientadores da ITIL**
-- Foque no valor
-- Comece onde você está
-- Progrida iterativamente com feedback
-- Colabore e promova a visibilidade
-- Pense e trabalhe de forma holística
-- Mantenha a simplicidade e praticidade
-- Otimize e automatize
-
-### **Atividades de Governança**
-- Avaliar (estratégia, portfólios e relacionamentos)
-- Direcionar (responsabilidades e implementação de estratégias)
-- Monitorar (desempenho)
-
-### **Processo de Melhoria Contínua**
-- Qual é a visão? <-> Visão, missão, metas, objeitos
-- Onde estamos agora? <-> Linha de base atual
-- Onde queremos estar? <-> Definir metas
-- Como chegaremos lá? <-> Definir planos
-- Fazer as ações <-> Executar ações
-- Nós chegamos lá? <-> Avaliar indicadores
+- **Princípios de orientação**
+   - Foque no valor
+   - Comece onde você está
+   - Progrida iterativamente com feedback
+   - Colabore e promova a visibilidade
+   - Pense e trabalhe de forma holística
+   - Mantenha a simplicidade e praticidade
+   - Otimize e automatize
+- **Governança**
+   - Avaliar (estratégia, portfólios e relacionamentos)
+   - Direcionar (responsabilidades e implementação de estratégias)
+   - Monitorar (desempenho)
+- **Cadeia de Valor de Serviço (CVS)**: Atividades interconectadas para realizar a entrega de um produto ou serviço
+   - Engajar
+   - Planejar
+   - Desenho e Transição
+   - Obter / Construir
+   - Entregar e Suportar
+   - Melhorar
+- **Práticas**: Recursos organizacionais usados para trabalhar ou alcançar um objetivo
+- **Melhoria Contínua**
+   - Qual é a visão? <-> Visão, missão, metas, objeitos
+   - Onde estamos agora? <-> Linha de base atual
+   - Onde queremos estar? <-> Definir metas
+   - Como chegaremos lá? <-> Definir planos
+   - Fazer as ações <-> Executar ações
+   - Nós chegamos lá? <-> Avaliar indicadores
 
 ![4 dimensões](/marcelo-d3v/documentation/blob/main/imgs/itil_4dimensoes.jpg)
 
 ![SVS](/marcelo-d3v/documentation/blob/main/imgs/itil_svs.jpg)
 
-- **Cadeia de Valor de Serviço**: *atividades* interconectadas para realizar a entrega de um produto ou serviço
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
-- **Práticas da ITIL**: conjunto de *recursos organizacionais* usados para trabalhar ou alcançar um objetivo
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
