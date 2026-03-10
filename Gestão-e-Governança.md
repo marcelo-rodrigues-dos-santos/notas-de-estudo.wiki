@@ -25,37 +25,32 @@
 # Governança de TI (COBIT)
 
 # Gestão de Serviços (ITIL 4)
-
-### **Modelo de 4 dimensões**
-- Organizações e Pessoas
-- Informação e Tecnologia
-- Parceiros e Fornecedores
-- Fluxos de valor e Processos
-
-### **SVS - Sistema de Valor de Serviços**
-- **Princípios de orientação**
-   - Foque no valor
-   - Comece onde você está
-   - Progrida iterativamente com feedback
-   - Colabore e promova a visibilidade
-   - Pense e trabalhe de forma holística
-   - Mantenha a simplicidade e praticidade
-   - Otimize e automatize
-- **Governança**
-   - Avaliar (estratégia, portfólios e relacionamentos)
-   - Direcionar (responsabilidades e implementação de estratégias)
-   - Monitorar (desempenho)
-- **CVS - Cadeia de Valor de Serviço**
-   - Engajar - Planejar - Desenho e Transição - Obter/Construir - Entregar e Suportar - Melhorar
-- **Práticas**
-   - Gerenciamento Geral | Gerenciamento de Serviços | Gerenciamento Técnico
-- **Melhoria Contínua**
-   - Qual é a visão? <-> Visão, missão, metas, objeitos
-   - Onde estamos agora? <-> Linha de base atual
-   - Onde queremos estar? <-> Definir metas
-   - Como chegaremos lá? <-> Definir planos
-   - Fazer as ações <-> Executar ações
-   - Nós chegamos lá? <-> Avaliar indicadores
+- **Modelo de 4 dimensões**
+   - Organizações e Pessoas <> Informação e Tecnologia <> Parceiros e Fornecedores <> Fluxos de valor e Processos
+- **SVS - Sistema de Valor de Serviços**
+   - **Princípios de orientação**
+      - Foque no valor
+      - Comece onde você está
+      - Progrida iterativamente com feedback
+      - Colabore e promova a visibilidade
+      - Pense e trabalhe de forma holística
+      - Mantenha a simplicidade e praticidade
+      - Otimize e automatize
+   - **Governança**
+      - Avaliar (estratégia, portfólios e relacionamentos)
+      - Direcionar (responsabilidades e implementação de estratégias)
+      - Monitorar (desempenho)
+   - **CVS - Cadeia de Valor de Serviço**
+      - Engajar - Planejar - Desenho e Transição - Obter/Construir - Entregar e Suportar - Melhorar
+   - **Práticas**
+      - Gerenciamento Geral | Gerenciamento de Serviços | Gerenciamento Técnico
+   - **Melhoria Contínua**
+      - Qual é a visão? <-> Visão, missão, metas, objetivos
+      - Onde estamos agora? <-> Linha de base atual
+      - Onde queremos estar? <-> Definir metas
+      - Como chegaremos lá? <-> Definir planos
+      - Fazer as ações <-> Executar ações
+      - Nós chegamos lá? <-> Avaliar indicadores
 
 ![4 dimensões](/marcelo-d3v/documentation/blob/main/imgs/itil_4dimensoes.jpg)
 
