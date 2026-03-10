@@ -1,7 +1,7 @@
 # Planejamento Estratégico (PETI)
 - **Níveis de execução**
    - Estratégico
-      - PETI: Define objetivos, metas, recursos e infraestrutura
+      - PETI
    - Tático
       - PDTI
    - Operacional
