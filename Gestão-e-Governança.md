@@ -12,6 +12,7 @@
    - **Ferramentas do PETI**
       - (Qualidade)   Ciclo PDCA
       - (Diagnóstica) Análise SWOT
+      - (Análise de Portfólio) Matriz BCG
       - (Prognóstica) Análise de Cenários
       - (Desempenho)  BSC - *Balanced ScoreCard*
       - (Priorização) Matriz GUT
