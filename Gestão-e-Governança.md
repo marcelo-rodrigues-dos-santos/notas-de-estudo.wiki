@@ -1,10 +1,13 @@
 # Planejamento Estratégico (PETI)
 - **Níveis de execução**
-   - Estratégico
-      - PETI (4 anos)
-   - Tático
-      - PDTIC (2 anos)
+   - Estratégico - PETI (4 anos)
+   - Tático - PDTIC (2 anos)
    - Operacional
+- **Recursos sustentadores**
+   - Tecnologia da Informação (TI)
+   - Sistemas de Informação e do Conhecimento (SI)
+   - Contexto Organizacional (CO)
+   - Pessoas ou Recursos Humanos (RH)
 - **Ferramentas do PETI**
    - Ciclo PDCA
    - Análise SWOT
