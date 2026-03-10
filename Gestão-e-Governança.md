@@ -1,8 +1,10 @@
-# Planejamento Estratégico (PETI)
+# Planejamento de TI
 - **Níveis de execução**
    - Estratégico - PETI (4 anos)
    - Tático - PDTIC (2 anos)
    - Operacional
+
+## PETI
 - **Recursos sustentadores**
    - Tecnologia da Informação (TI)
    - Sistemas de Informação e do Conhecimento (SI)
@@ -14,6 +16,13 @@
    - Análise de Cenários
    - BSC (*Balanced ScoreCard*)
    - Matriz GUT
+
+## PDTIC
+- **Etapas**
+   - Levantamento das Necessidades
+   - Análise de Custo-Benefício das Soluções
+   - Priorização de Projetos
+   - Acompanhamento dos Resultados
 
 # ISO/IEC 38500
 - **Princípios**
