@@ -2,7 +2,7 @@
 
 |  | INICIAÇÃO | PLANEJAMENTO | EXECUÇÃO | MONITORAMENTO | ENCERRAMENTO |
 | --- | --- | --- | --- | --- | --- |
-| INTEGRAÇÃO | Desenvolver o termo de abertura do projeto | Desenvolver o plano de gerenciamento do projeto | Orientar e gerenciar o trabalho do projeto | Monitorar e controlar o projeto | Encerrar o projeto |
+| INTEGRAÇÃO | Desenvolver o termo de abertura do projeto | Desenvolver o plano de gerenciamento do projeto | Orientar e gerenciar o trabalho do projeto; Gerenciar o conhecimento do projeto | Monitorar e controlar o projeto; Realizar o controle integrado de mudanças | Encerrar o projeto |
 | ESCOPO |  |  |  |  |  |
 | TEMPO |  |  |  |  |  |
 | CUSTO |  |  |  |  |  |
