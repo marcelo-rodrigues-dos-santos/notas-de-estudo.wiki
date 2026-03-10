@@ -31,6 +31,11 @@
    - Separar governança de gestão
    - Adaptar-se às necessidades da empresa
 - **Objetivos de controle**
+   - Alinhamento estratégico
+   - Entrega de valor
+   - Gestão de riscos
+   - Gestão de recursos
+   - Medição de desempenho
 - **Habilitadores**
 
 ![COBIT](/marcelo-d3v/documentation/blob/main/imgs/COBIT_2019.png)
