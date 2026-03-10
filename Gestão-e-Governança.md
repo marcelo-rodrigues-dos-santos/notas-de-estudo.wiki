@@ -26,13 +26,13 @@
 
 # Gestão de Serviços (ITIL 4)
 
-- **Modelo de 4 dimensões**<br>
+### **Modelo de 4 dimensões**
 ![4 dimensões](/marcelo-d3v/documentation/blob/main/imgs/itil_4dimensoes.jpg)
 
-- **SVS - Sistema de Valor de Serviços**<br>
+### **SVS - Sistema de Valor de Serviços**
 ![SVS](/marcelo-d3v/documentation/blob/main/imgs/itil_svs.jpg)
 
-- **Princípios orientadores da ITIL**
+### **Princípios orientadores da ITIL**
    - Foque no valor
    - Comece onde você está
    - Progrida iterativamente com feedback
@@ -41,12 +41,12 @@
    - Mantenha a simplicidade e praticidade
    - Otimize e automatize
 
-- **Atividades de Governança**
+### **Atividades de Governança**
    - Avaliar (estratégia, portfólios e relacionamentos)
    - Direcionar (responsabilidades e implementação de estratégias)
    - Monitorar (desempenho)
 
-- **Processo de Melhoria Contínua**
+### **Processo de Melhoria Contínua**
    - Qual é a visão? <-> Visão, missão, metas, objeitos
    - Onde estamos agora? <-> Linha de base atual
    - Onde queremos estar? <-> Definir metas
@@ -54,10 +54,11 @@
    - Fazer as ações <-> Executar ações
    - Nós chegamos lá? <-> Avaliar indicadores
 
-- **CVS - Cadeia de Valor de Serviços**<br>
+### **CVS - Cadeia de Valor de Serviços**
    - O CVS representa as *atividades* interconectadas para realizar a entrega de um produto ou serviço
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
-- **Práticas da ITIL**<br>
+### **Práticas da ITIL**
+
    -  As práticas são um conjunto de *recursos organizacionais* usados para trabalhar ou alcançar um objetivo
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
