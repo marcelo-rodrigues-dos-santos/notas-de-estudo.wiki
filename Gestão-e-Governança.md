@@ -1,28 +1,8 @@
-# Gestão de Projetos (PMBok 6ª edição)
-- **Ciclo de vida** de um projeto
-   - Início do projeto
-   - Organização e preparação
-   - Execução do trabalho do projeto
-   - Encerramento do projeto
+# Planejamento Estratégico (PETI)
 
-![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
-
-- Processos e ITTOs (Resumo)
-
-| Área de Conhecimento | Processos | Entradas Principais | Ferramentas/Técnicas | Saídas Principais |
-|----------------------|-----------|---------------------|----------------------|-------------------|
-| **Integração (7)** | Termo de abertura, Plano de gerenciamento, Orientar trabalho, Gerenciar conhecimento, Monitorar trabalho, Controle integrado de mudanças, Encerrar projeto | Termo de abertura, planos, solicitações de mudança | Reuniões, opinião especializada, sistemas de informação | Plano de gerenciamento, entregas, relatórios, atualizações |
-| **Escopo (6)** | Planejar escopo, Coletar requisitos, Definir escopo, Criar EAP, Validar escopo, Controlar escopo | Termo de abertura, requisitos, plano de escopo | Entrevistas, oficinas, análise de dados | EAP, requisitos documentados, entregas aceitas |
-| **Cronograma (6)** | Planejar cronograma, Definir atividades, Sequenciar, Estimar duração, Desenvolver cronograma, Controlar cronograma | Plano de escopo, atividades, recursos | Diagramas de rede, estimativas, software de cronograma | Cronograma, linha de base, atualizações |
-| **Custos (4)** | Planejar custos, Estimar custos, Determinar orçamento, Controlar custos | Plano de cronograma, estimativas | Estimativas paramétricas, análise de reservas | Linha de base de custos, relatórios |
-| **Qualidade (3)** | Planejar qualidade, Gerenciar qualidade, Controlar qualidade | Plano de qualidade, métricas | Auditorias, inspeções, análise de dados | Relatórios de qualidade, entregas verificadas |
-| **Recursos (6)** | Planejar recursos, Estimar recursos, Adquirir, Desenvolver equipe, Gerenciar equipe, Controlar recursos | Plano de recursos, cronograma | Negociação, treinamento, avaliação de desempenho | Atribuições, relatórios, atualizações |
-| **Comunicações (3)** | Planejar comunicações, Gerenciar comunicações, Monitorar comunicações | Plano de comunicações, stakeholders | Tecnologia, reuniões, relatórios | Relatórios de desempenho, feedback |
-| **Riscos (7)** | Planejar riscos, Identificar, Análise qualitativa, Análise quantitativa, Planejar respostas, Implementar respostas, Monitorar riscos | Plano de riscos, registro de riscos | Brainstorming, análise SWOT, simulações | Planos de resposta, atualizações |
-| **Aquisições (3)** | Planejar aquisições, Conduzir aquisições, Controlar aquisições | Plano de aquisições, propostas | Licitação, negociação, análise de contratos | Contratos, acordos, atualizações |
-| **Stakeholders (4)** | Identificar stakeholders, Planejar engajamento, Gerenciar engajamento, Monitorar engajamento | Registro de stakeholders, planos | Análise de poder/interesse, reuniões | Plano de engajamento, atualizações |
-
-# Governança de TI (COBIT 2019)
+# Governança e Gestão de TI (COBIT)
+- **Versão**
+   - 2019
 - **Princípios**
    - Fornecer valor às partes interessadas
    - Cobrir a organização de ponta a ponta
@@ -93,3 +73,29 @@
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
+
+# Gestão de Projetos (PMBok)
+- **Versão**
+   - 6ª edição
+- **Ciclo de vida** de um projeto
+   - Início do projeto
+   - Organização e preparação
+   - Execução do trabalho do projeto
+   - Encerramento do projeto
+
+![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
+
+- Processos e ITTOs (Resumo)
+
+| Área de Conhecimento | Processos | Entradas Principais | Ferramentas/Técnicas | Saídas Principais |
+|----------------------|-----------|---------------------|----------------------|-------------------|
+| **Integração (7)** | Termo de abertura, Plano de gerenciamento, Orientar trabalho, Gerenciar conhecimento, Monitorar trabalho, Controle integrado de mudanças, Encerrar projeto | Termo de abertura, planos, solicitações de mudança | Reuniões, opinião especializada, sistemas de informação | Plano de gerenciamento, entregas, relatórios, atualizações |
+| **Escopo (6)** | Planejar escopo, Coletar requisitos, Definir escopo, Criar EAP, Validar escopo, Controlar escopo | Termo de abertura, requisitos, plano de escopo | Entrevistas, oficinas, análise de dados | EAP, requisitos documentados, entregas aceitas |
+| **Cronograma (6)** | Planejar cronograma, Definir atividades, Sequenciar, Estimar duração, Desenvolver cronograma, Controlar cronograma | Plano de escopo, atividades, recursos | Diagramas de rede, estimativas, software de cronograma | Cronograma, linha de base, atualizações |
+| **Custos (4)** | Planejar custos, Estimar custos, Determinar orçamento, Controlar custos | Plano de cronograma, estimativas | Estimativas paramétricas, análise de reservas | Linha de base de custos, relatórios |
+| **Qualidade (3)** | Planejar qualidade, Gerenciar qualidade, Controlar qualidade | Plano de qualidade, métricas | Auditorias, inspeções, análise de dados | Relatórios de qualidade, entregas verificadas |
+| **Recursos (6)** | Planejar recursos, Estimar recursos, Adquirir, Desenvolver equipe, Gerenciar equipe, Controlar recursos | Plano de recursos, cronograma | Negociação, treinamento, avaliação de desempenho | Atribuições, relatórios, atualizações |
+| **Comunicações (3)** | Planejar comunicações, Gerenciar comunicações, Monitorar comunicações | Plano de comunicações, stakeholders | Tecnologia, reuniões, relatórios | Relatórios de desempenho, feedback |
+| **Riscos (7)** | Planejar riscos, Identificar, Análise qualitativa, Análise quantitativa, Planejar respostas, Implementar respostas, Monitorar riscos | Plano de riscos, registro de riscos | Brainstorming, análise SWOT, simulações | Planos de resposta, atualizações |
+| **Aquisições (3)** | Planejar aquisições, Conduzir aquisições, Controlar aquisições | Plano de aquisições, propostas | Licitação, negociação, análise de contratos | Contratos, acordos, atualizações |
+| **Stakeholders (4)** | Identificar stakeholders, Planejar engajamento, Gerenciar engajamento, Monitorar engajamento | Registro de stakeholders, planos | Análise de poder/interesse, reuniões | Plano de engajamento, atualizações |
