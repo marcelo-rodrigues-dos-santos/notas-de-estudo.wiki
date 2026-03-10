@@ -46,16 +46,9 @@
    - Direcionar (responsabilidades e implementação de estratégias)
    - Monitorar (desempenho)
 - **CVS - Cadeia de Valor de Serviço**
-   - Engajar
-   - Planejar
-   - Desenho e Transição
-   - Obter / Construir
-   - Entregar e Suportar
-   - Melhorar
+   - Engajar - Planejar - Desenho e Transição - Obter/Construir - Entregar e Suportar - Melhorar
 - **Práticas**
-   - Gerenciamento Geral
-   - Gerenciamento de Serviços
-   - Gerenciamento Técnico
+   - Gerenciamento Geral | Gerenciamento de Serviços | Gerenciamento Técnico
 - **Melhoria Contínua**
    - Qual é a visão? <-> Visão, missão, metas, objeitos
    - Onde estamos agora? <-> Linha de base atual
