@@ -13,7 +13,10 @@
 | AQUISIÇÕES |  | Planejar o gerenciamento das aquisições | Conduzir as aquisições | Controlar as aquisições |  |
 | PARTES INTERESSADAS | Identificar as partes interessadas | Planejar o engajamento das partes interessadas | Gerenciar o engajamento das partes interessadas | Controlar o engajamento das partes interessadas |  |
 
+![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
+
 # Governança de TI (COBIT)
+
 # Gestão de Serviços (ITIL 4)
 
 - **Modelo de 4 dimensões**<br>
