@@ -4,7 +4,7 @@
    - Tático - PDTIC (2 anos)
    - Operacional
 
-## PETI
+### PETI
 - **Recursos sustentadores**
    - Tecnologia da Informação (TI)
    - Sistemas de Informação e do Conhecimento (SI)
@@ -17,7 +17,7 @@
    - BSC (*Balanced ScoreCard*)
    - Matriz GUT
 
-## PDTIC
+### PDTIC
 - **Etapas**
    - Levantamento das Necessidades
    - Análise de Custo-Benefício das Soluções
