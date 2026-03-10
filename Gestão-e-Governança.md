@@ -1,14 +1,16 @@
 # Planejamento Estratégico (PETI)
 - **Níveis de execução**
-   - Estratégico (PETI)
-      - Processo: Define objetivos, metas, recursos e infraestrutura
-   - Tático (PDTI)
+   - Estratégico
+      - PETI: Define objetivos, metas, recursos e infraestrutura
+   - Tático
+      - PDTI
    - Operacional
 - **Ferramentas do PETI**
    - Ciclo PDCA
    - Análise SWOT
-   - *Balanced Scorecard*
+   - BSC (*Balanced Scorecard*)
    - Matriz GUT
+   - Forças de Potter
 
 # ISO/IEC 38500
 - **Princípios**
