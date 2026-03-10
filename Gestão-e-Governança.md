@@ -10,11 +10,11 @@
       - Infraestrutura ou Contexto Organizacional (CO)
       - Pessoas ou Recursos Humanos (RH)
    - **Ferramentas do PETI**
-      - Ciclo PDCA
-      - Análise SWOT
-      - Análise de Cenários
-      - BSC (*Balanced ScoreCard*)
-      - Matriz GUT
+      - (Qualidade)   Ciclo PDCA
+      - (Diagnóstico) Análise SWOT
+      - (Desempenho)  BSC - *Balanced ScoreCard*
+      - (Priorização) Matriz GUT
+      - (Diagnóstico) Análise de Cenários
 - **PDTIC** (Plano Diretor)
    - Levantamento das Necessidades
    - Análise de Custo-Benefício das Soluções
