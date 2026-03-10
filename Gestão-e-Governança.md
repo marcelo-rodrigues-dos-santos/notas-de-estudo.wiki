@@ -3,26 +3,24 @@
    - Estratégico - PETI (4 anos)
    - Tático - PDTIC (2 anos)
    - Operacional
-
-### PETI
-- **Recursos sustentadores**
-   - Tecnologia da Informação (TI)
-   - Sistemas de Informação e do Conhecimento (SI)
-   - Infraestrutura ou Contexto Organizacional (CO)
-   - Pessoas ou Recursos Humanos (RH)
-- **Ferramentas do PETI**
-   - Ciclo PDCA
-   - Análise SWOT
-   - Análise de Cenários
-   - BSC (*Balanced ScoreCard*)
-   - Matriz GUT
-
-### PDTIC
-- **Etapas**
-   - Levantamento das Necessidades
-   - Análise de Custo-Benefício das Soluções
-   - Priorização de Projetos
-   - Acompanhamento de Resultados
+- Planejamento Estratégico (PETI)
+   - **Recursos sustentadores**
+      - Tecnologia da Informação (TI)
+      - Sistemas de Informação e do Conhecimento (SI)
+      - Infraestrutura ou Contexto Organizacional (CO)
+      - Pessoas ou Recursos Humanos (RH)
+   - **Ferramentas do PETI**
+      - Ciclo PDCA
+      - Análise SWOT
+      - Análise de Cenários
+      - BSC (*Balanced ScoreCard*)
+      - Matriz GUT
+- Plano Diretor (PDTIC)
+   - **Etapas**
+      - Levantamento das Necessidades
+      - Análise de Custo-Benefício das Soluções
+      - Priorização de Projetos
+      - Acompanhamento de Resultados
 
 # ISO/IEC 38500
 - **Princípios**
