@@ -22,7 +22,24 @@
 | **Aquisições (3)** | Planejar aquisições, Conduzir aquisições, Controlar aquisições | Plano de aquisições, propostas | Licitação, negociação, análise de contratos | Contratos, acordos, atualizações |
 | **Stakeholders (4)** | Identificar stakeholders, Planejar engajamento, Gerenciar engajamento, Monitorar engajamento | Registro de stakeholders, planos | Análise de poder/interesse, reuniões | Plano de engajamento, atualizações |
 
-# Governança de TI (COBIT)
+# Governança de TI (COBIT 5)
+- **Princípios**
+- **Objetivos de controle**
+- **Habilitadores**
+
+# Comparativo: COBIT vs ISO/IEC 38500
+
+| Aspecto                  | COBIT (ISACA)                                                                 | ISO/IEC 38500 (ISO/IEC)                                   |
+|---------------------------|-------------------------------------------------------------------------------|-----------------------------------------------------------|
+| **Objetivo**              | Framework para governança e gestão de TI, com foco em processos e controles. | Norma internacional para orientar a governança corporativa de TI. |
+| **Escopo**                | Abrange governança e gestão de TI, incluindo processos, práticas e objetivos. | Foca na alta direção e conselhos, orientando princípios de governança. |
+| **Estrutura**             | Domínios e processos (ex.: Avaliar, Dirigir, Monitorar; Alinhar, Planejar, Organizar). | Seis princípios de governança de TI. |
+| **Princípios/Componentes**| - Alinhamento estratégico<br>- Entrega de valor<br>- Gestão de riscos<br>- Recursos<br>- Medição de desempenho | - Responsabilidade<br>- Estratégia<br>- Aquisição<br>- Desempenho<br>- Conformidade<br>- Comportamento humano |
+| **Nível de aplicação**    | Operacional e gerencial (processos detalhados, métricas, práticas).           | Estratégico (orientação para conselhos e alta gestão).     |
+| **Versão atual**          | COBIT 2019 (sucessor do COBIT 5).                                            | ISO/IEC 38500:2024 (versão mais recente).                 |
+| **Disponibilidade**       | Documentos introdutórios gratuitos no site da ISACA; guias completos pagos.  | Norma paga, disponível na loja da ISO/IEC.                |
+| **Uso em concursos**      | Frequentemente cobrado em provas de TI e governança, junto com ITIL e PMBOK. | Mais cobrado em questões conceituais sobre princípios de governança. |
+
 
 # Gestão de Serviços (ITIL 4)
 - **Modelo de 4 dimensões**
