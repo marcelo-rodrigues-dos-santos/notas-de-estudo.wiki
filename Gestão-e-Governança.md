@@ -1,7 +1,7 @@
 # Planejamento Estratégico (PETI)
 - **Níveis de execução**
-   - Estratégico
-   - Tático
+   - Estratégico (PETI)
+   - Tático (PDTI)
    - Operacional
 
 # ISO/IEC 38500
