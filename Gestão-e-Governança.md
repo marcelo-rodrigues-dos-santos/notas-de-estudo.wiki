@@ -1,6 +1,19 @@
 # Planejamento Estratégico (PETI)
+- **Níveis de execução**
+   - Estratégico
+   - Tático
+   - Operacional
 
-# Governança e Gestão de TI (COBIT)
+# ISO/IEC 38500
+- **Princípios**
+   - Responsabilidade
+   - Estratégia
+   - Aquisição
+   - Desempenho
+   - Conformidade
+   - Comportamento humano
+
+# Gestão e Governança de TI (COBIT)
 - **Versão**
    - 2019
 - **Princípios**
@@ -26,15 +39,6 @@
    - **Pessoas, habilidades e competências** = Profissionais com conhecimento e experiência para executar processos
 
 ![COBIT](/marcelo-d3v/documentation/blob/main/imgs/COBIT_2019.png)
-
-# ISO/IEC 38500
-- **Princípios**
-   - Responsabilidade
-   - Estratégia
-   - Aquisição
-   - Desempenho
-   - Conformidade
-   - Comportamento humano
 
 # Gestão de Serviços (ITIL 4)
 - **Modelo de 4 dimensões**
