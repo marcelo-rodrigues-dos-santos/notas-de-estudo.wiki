@@ -49,22 +49,12 @@
 
 # ISO/IEC 38500
 - **Princípios**
-   - Responsabilidade
-   - Estratégia
-   - Aquisição
-   - Desempenho
-   - Conformidade
-   - Comportamento humano
-
-| Aspecto                  | COBIT (ISACA)                                                                 | ISO/IEC 38500 (ISO/IEC)                                   |
-|---------------------------|-------------------------------------------------------------------------------|-----------------------------------------------------------|
-| **Objetivo**              | Framework para governança e gestão de TI, com foco em processos e controles. | Norma internacional para orientar a governança corporativa de TI. |
-| **Escopo**                | Abrange governança e gestão de TI, incluindo processos, práticas e objetivos. | Foca na alta direção e conselhos, orientando princípios de governança. |
-| **Estrutura**             | Domínios e processos (ex.: Avaliar, Dirigir, Monitorar; Alinhar, Planejar, Organizar). | Seis princípios de governança de TI. |
-| **Princípios/Componentes**| - Alinhamento estratégico<br>- Entrega de valor<br>- Gestão de riscos<br>- Recursos<br>- Medição de desempenho | - Responsabilidade<br>- Estratégia<br>- Aquisição<br>- Desempenho<br>- Conformidade<br>- Comportamento humano |
-| **Nível de aplicação**    | Operacional e gerencial (processos detalhados, métricas, práticas).           | Estratégico (orientação para conselhos e alta gestão).     |
-| **Versão atual**          | COBIT 2019                                            | ISO/IEC 38500:2024                 |
-
+   - **Responsabilidade**
+   - **Estratégia**
+   - **Aquisição**
+   - **Desempenho**
+   - **Conformidade**
+   - **Comportamento humano**
 
 # Gestão de Serviços (ITIL 4)
 - **Modelo de 4 dimensões**
