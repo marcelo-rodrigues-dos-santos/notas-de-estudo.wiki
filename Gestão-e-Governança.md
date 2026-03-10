@@ -3,7 +3,7 @@
    - Estratégico - PETI (4 anos)
    - Tático - PDTIC (2 anos)
    - Operacional
-- PETI (Planejamento Estratégico)
+- **PETI** (Planejamento Estratégico)
    - **Recursos sustentadores**
       - Tecnologia da Informação (TI)
       - Sistemas de Informação e do Conhecimento (SI)
@@ -15,7 +15,7 @@
       - Análise de Cenários
       - BSC (*Balanced ScoreCard*)
       - Matriz GUT
-- PDTIC (Plano Diretor)
+- **PDTIC** (Plano Diretor)
    - Levantamento das Necessidades
    - Análise de Custo-Benefício das Soluções
    - Priorização de Projetos
