@@ -24,18 +24,18 @@
 
 # Governança de TI (COBIT 2019)
 - **Princípios**
-   - **Fornecer valor às partes interessadas**
-   - **Cobrir a organização de ponta a ponta**
-   - **Aplicar um único framework integrado**
-   - **Permitir um abordagem holística**
-   - **Separar governança de gestão**
+   - Fornecer valor às partes interessadas
+   - Cobrir a organização de ponta a ponta
+   - Aplicar um único framework integrado
+   - Permitir um abordagem holística
+   - Separar governança de gestão
    - Adaptar-se às necessidades da empresa
 - **Objetivos de controle**
-   - **Alinhamento estratégico**
-   - **Entrega de valor**
-   - **Gestão de riscos**
-   - **Gestão de recursos**
-   - **Medição de desempenho**
+   - Alinhamento estratégico
+   - Entrega de valor
+   - Gestão de riscos
+   - Gestão de recursos
+   - Medição de desempenho
 - **Habilitadores**
    - **Princípios, políticas e frameworks** = Direcionam e orientam decisões e comportamentos
    - **Processos** = Conjunto estruturado de práticas e atividades para atingir objetivos
@@ -49,12 +49,12 @@
 
 # ISO/IEC 38500
 - **Princípios**
-   - **Responsabilidade**
-   - **Estratégia**
-   - **Aquisição**
-   - **Desempenho**
-   - **Conformidade**
-   - **Comportamento humano**
+   - Responsabilidade
+   - Estratégia
+   - Aquisição
+   - Desempenho
+   - Conformidade
+   - Comportamento humano
 
 # Gestão de Serviços (ITIL 4)
 - **Modelo de 4 dimensões**
