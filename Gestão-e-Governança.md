@@ -22,7 +22,7 @@
    - Levantamento das Necessidades
    - Análise de Custo-Benefício das Soluções
    - Priorização de Projetos
-   - Acompanhamento dos Resultados
+   - Acompanhamento de Resultados
 
 # ISO/IEC 38500
 - **Princípios**
