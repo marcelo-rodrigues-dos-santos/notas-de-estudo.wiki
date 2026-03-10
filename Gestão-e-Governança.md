@@ -12,9 +12,9 @@
    - **Ferramentas do PETI**
       - (Qualidade)   Ciclo PDCA
       - (Diagnóstico) Análise SWOT
+      - (Diagnóstico) Análise de Cenários
       - (Desempenho)  BSC - *Balanced ScoreCard*
       - (Priorização) Matriz GUT
-      - (Diagnóstico) Análise de Cenários
 - **PDTIC** (Plano Diretor)
    - Levantamento das Necessidades
    - Análise de Custo-Benefício das Soluções
