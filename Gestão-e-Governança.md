@@ -40,7 +40,9 @@
 
 ![COBIT](/marcelo-d3v/documentation/blob/main/imgs/COBIT_2019.png)
 
-# Gestão de Serviços (ITIL 4)
+# Gestão de Serviços (ITIL)
+- **Versão**
+   - ITIL v4
 - **Modelo de 4 dimensões**
    - Organizações e Pessoas <> Informação e Tecnologia <> Parceiros e Fornecedores <> Fluxos de valor e Processos
 - **SVS - Sistema de Valor de Serviços**
