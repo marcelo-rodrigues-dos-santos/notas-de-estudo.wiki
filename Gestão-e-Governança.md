@@ -8,9 +8,9 @@
 - **Ferramentas do PETI**
    - Ciclo PDCA
    - Análise SWOT
+   - Análise de Cenários
    - BSC (*Balanced Scorecard*)
    - Matriz GUT
-   - Forças de Potter
 
 # ISO/IEC 38500
 - **Princípios**
