@@ -24,19 +24,26 @@
 
 # Governança de TI (COBIT 2019)
 - **Princípios**
-   - Fornecer valor às partes interessadas
-   - Cobrir a organização de ponta a ponta
-   - Aplicar um único framework integrado
-   - Permitir um abordagem holística
-   - Separar governança de gestão
+   - **Fornecer valor às partes interessadas**
+   - **Cobrir a organização de ponta a ponta**
+   - **Aplicar um único framework integrado**
+   - **Permitir um abordagem holística**
+   - **Separar governança de gestão**
    - Adaptar-se às necessidades da empresa
 - **Objetivos de controle**
-   - Alinhamento estratégico
-   - Entrega de valor
-   - Gestão de riscos
-   - Gestão de recursos
-   - Medição de desempenho
+   - **Alinhamento estratégico**
+   - **Entrega de valor**
+   - **Gestão de riscos**
+   - **Gestão de recursos**
+   - **Medição de desempenho**
 - **Habilitadores**
+   - **Princípios, políticas e frameworks** = Direcionam e orientam decisões e comportamentos
+   - **Processos** = Conjunto estruturado de práticas e atividades para atingir objetivos
+   - **Estruturas organizacionais** = Papéis e responsabilidades formais (ex.: comitês, PMO, diretoria)
+   - **Cultura, ética e comportamento** = Valores e atitudes que influenciam como a TI é usada e gerida
+   - **Informação** = Dados e relatórios necessários para suportar decisões e operações
+   - **Serviços, infraestrutura e aplicações** = Recursos tecnológicos que suportam os processos de negócio
+   - **Pessoas, habilidades e competências** = Profissionais com conhecimento e experiência para executar processos
 
 ![COBIT](/marcelo-d3v/documentation/blob/main/imgs/COBIT_2019.png)
 
