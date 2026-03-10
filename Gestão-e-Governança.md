@@ -3,7 +3,7 @@
    - Estratégico - PETI (4 anos)
    - Tático - PDTIC (2 anos)
    - Operacional
-- Planejamento Estratégico (PETI)
+- PETI (Planejamento Estratégico)
    - **Recursos sustentadores**
       - Tecnologia da Informação (TI)
       - Sistemas de Informação e do Conhecimento (SI)
@@ -15,12 +15,11 @@
       - Análise de Cenários
       - BSC (*Balanced ScoreCard*)
       - Matriz GUT
-- Plano Diretor (PDTIC)
-   - **Etapas**
-      - Levantamento das Necessidades
-      - Análise de Custo-Benefício das Soluções
-      - Priorização de Projetos
-      - Acompanhamento de Resultados
+- PDTIC (Plano Diretor)
+   - Levantamento das Necessidades
+   - Análise de Custo-Benefício das Soluções
+   - Priorização de Projetos
+   - Acompanhamento de Resultados
 
 # ISO/IEC 38500
 - **Princípios**
