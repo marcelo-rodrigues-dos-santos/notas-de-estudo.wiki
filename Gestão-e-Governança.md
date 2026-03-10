@@ -6,13 +6,13 @@
 - **Recursos sustentadores**
    - Tecnologia da Informação (TI)
    - Sistemas de Informação e do Conhecimento (SI)
-   - Contexto Organizacional (CO)
+   - Infraestrutura ou Contexto Organizacional (CO)
    - Pessoas ou Recursos Humanos (RH)
 - **Ferramentas do PETI**
    - Ciclo PDCA
    - Análise SWOT
    - Análise de Cenários
-   - BSC (*Balanced Scorecard*)
+   - BSC (*Balanced ScoreCard*)
    - Matriz GUT
 
 # ISO/IEC 38500
