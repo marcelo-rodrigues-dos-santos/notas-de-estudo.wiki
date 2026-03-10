@@ -1,9 +1,9 @@
 # Planejamento Estratégico (PETI)
 - **Níveis de execução**
    - Estratégico
-      - PETI
+      - PETI (4 anos)
    - Tático
-      - PDTI
+      - PDTIC (2 anos)
    - Operacional
 - **Ferramentas do PETI**
    - Ciclo PDCA
