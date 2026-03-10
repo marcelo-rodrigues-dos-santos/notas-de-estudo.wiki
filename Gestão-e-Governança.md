@@ -22,8 +22,14 @@
 | **Aquisições (3)** | Planejar aquisições, Conduzir aquisições, Controlar aquisições | Plano de aquisições, propostas | Licitação, negociação, análise de contratos | Contratos, acordos, atualizações |
 | **Stakeholders (4)** | Identificar stakeholders, Planejar engajamento, Gerenciar engajamento, Monitorar engajamento | Registro de stakeholders, planos | Análise de poder/interesse, reuniões | Plano de engajamento, atualizações |
 
-# Governança de TI (COBIT 5)
+# Governança de TI (COBIT 2019)
 - **Princípios**
+   - Fornecer valor às partes interessadas
+   - Cobrir a organização de ponta a ponta
+   - Aplicar um único framework integrado
+   - Permitir um abordagem holística
+   - Separar governança de gestão
+   - Adaptar-se às necessidades da empresa
 - **Objetivos de controle**
 - **Habilitadores**
 
