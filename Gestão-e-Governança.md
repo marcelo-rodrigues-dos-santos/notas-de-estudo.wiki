@@ -41,9 +41,11 @@
       - Direcionar (responsabilidades e implementação de estratégias)
       - Monitorar (desempenho)
    - **CVS - Cadeia de Valor de Serviço**
-      - Engajar - Planejar - Desenho e Transição - Obter/Construir - Entregar e Suportar - Melhorar
+      - Conceito: Atividades interconectadas para realizar a entrega de um produto ou serviço
+      - Componentes: Engajar - Planejar - Desenho e Transição - Obter/Construir - Entregar e Suportar - Melhorar
    - **Práticas**
-      - Gerenciamento Geral | Gerenciamento de Serviços | Gerenciamento Técnico
+      - Conceito: Recursos organizacionais usados para trabalhar ou alcançar um objetivo
+      - Tipos: Gerenciamento Geral | Gerenciamento de Serviços | Gerenciamento Técnico
    - **Melhoria Contínua**
       - Qual é a visão? <-> Visão, missão, metas, objetivos
       - Onde estamos agora? <-> Linha de base atual
@@ -56,8 +58,6 @@
 
 ![SVS](/marcelo-d3v/documentation/blob/main/imgs/itil_svs.jpg)
 
-- **Atividades** interconectadas para realizar a entrega de um produto ou serviço <br>
 ![CVS](/marcelo-d3v/documentation/blob/main/imgs/itil_cvs.png)
 
-- **Recursos organizacionais** usados para trabalhar ou alcançar um objetivo <br>
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
