@@ -16,11 +16,6 @@
       - (Prognóstica) Análise de Cenários
       - (Desempenho)  BSC - *Balanced ScoreCard*
       - (Priorização) Matriz GUT
-- **PDTIC** (Plano Diretor)
-   - Levantamento das Necessidades
-   - Análise de Custo-Benefício das Soluções
-   - Priorização de Projetos
-   - Acompanhamento de Resultados
 
 # ISO/IEC 38500
 - **Princípios**
