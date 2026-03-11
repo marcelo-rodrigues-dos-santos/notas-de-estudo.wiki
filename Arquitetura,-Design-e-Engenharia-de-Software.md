@@ -58,17 +58,11 @@
 - **XP**
 - **SCRUM**
    - Valores
-   - Scrum Team
-      - Product Owner (PO)
-      - Scrum Master
-      - Developers
-   - Eventos
-      - Daily Scrum
-      - Sprint
-      - Sprint Planning
-      - Sprint Review
-      - Sptrint Retrospective
-   - Artefatos
-      - Product Backlog
-      - Sprint Backlog
-      - Increment
+
+| Scrum Team | Eventos | Artefatos |
+| --- | --- | --- |
+| Product Owner (PO) | Daily Scrum | Product Backlog |
+| Scrum Master | Sprint | Sprint Backlog |
+| Developers | Sprint Planning | Increment |
+| | Sprint Review | |
+| | Sptrint Retrospective | |
