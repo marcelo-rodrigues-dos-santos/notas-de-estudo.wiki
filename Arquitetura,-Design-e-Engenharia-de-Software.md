@@ -62,7 +62,7 @@
 - **XP**
 - **SCRUM**
    - Pilares empíricos
-      - Transparência, Inspeção, Adaptação
+      - Transparência → Inspeção → Adaptação
    - Valores
 
 | SCRUM TEAM | EVENTOS | ARTEFATOS |
