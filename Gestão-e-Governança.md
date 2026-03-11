@@ -103,9 +103,9 @@
    - Encerramento do projeto
 - **Escritório de Projetos** (*Project Management Office* - PMO)
    - Tipos de PMO
-      - **Diretivo**: Gerencia os projetos diretamente. Os gerentes de projeto respondem ao PMO. O controle é **alto**
-      - **Controle**: Exige conformidade. Define frameworks (como o Scrum ou Waterfall) e audita o uso das ferramentas. O controle é **médio**
-      - **Suporte**: Papel consultivo. Fornece modelos (templates), melhores práticas e lições aprendidas. O controle é **baixo**
+      - **Diretivo**: gerencia os projetos diretamente. O controle é **alto**
+      - **Controle**: exige conformidade, define *frameworks* e audita o uso das ferramentas. O controle é **médio**
+      - **Suporte**: (consultivo), fornece *templates*, boas práticas e lições aprendidas. O controle é **baixo**
 
 ![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
 
