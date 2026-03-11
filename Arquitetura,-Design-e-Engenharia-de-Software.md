@@ -68,8 +68,8 @@
 
 | SCRUM TEAM<br>(10 pessoas) | EVENTOS | ARTEFATOS |
 | --- | --- | --- |
-| Product Owner (PO) | - Sprint (1 mês) | Product Backlog (Product Goal) |
-| Scrum Master | - Sprint Planning (8 horas) | Sprint Backlog (Sprint Goal) |
-| Developers | - Daily Scrum (15 minutos) | Increment (Definition of Done) |
+| Product Owner (PO) | - Sprint (1 mês) | Product Backlog → Product Goal |
+| Scrum Master | - Sprint Planning (8 horas) | Sprint Backlog → Sprint Goal |
+| Developers | - Daily Scrum (15 minutos) | Increment → Definition of Done |
 | | - Sprint Review (4 horas) | |
 | | - Sptrint Retrospective (3 horas) | |
