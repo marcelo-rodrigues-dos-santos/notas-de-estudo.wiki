@@ -126,4 +126,7 @@
       - **Diretivo**: Gerencia os projetos diretamente. Os gerentes de projeto respondem ao PMO. O controle é **alto**
 
 - **Gerência de Portfólios**
-   - 
+   - Atividades
+      - Priorização
+      - Balanceamento
+      - Autorização
