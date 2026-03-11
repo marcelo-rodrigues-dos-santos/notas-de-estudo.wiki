@@ -12,8 +12,8 @@
 - CQRS (Command Query Responsibility Segregation)
 - Nuvem
 
-## Design de Software
-- Princípios de Design
+# Design de Software
+- Princípios
    - **DRY** (Don't Repeat Yourself)
    - **KISS** (Keep It Simple, Stupid)
    - **YAGNI** (You Ain't Gonna Need It)
