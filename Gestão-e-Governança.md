@@ -124,5 +124,6 @@
       - **Suporte**: Papel consultivo. Fornece modelos (templates), melhores práticas e lições aprendidas. O controle é **baixo**
       - **Controle**: Exige conformidade. Define frameworks (como o Scrum ou Waterfall) e audita o uso das ferramentas. O controle é **médio**
       - **Diretivo**: Gerencia os projetos diretamente. Os gerentes de projeto respondem ao PMO. O controle é **alto**
+
 - **Gerência de Portfólios**
    - 
