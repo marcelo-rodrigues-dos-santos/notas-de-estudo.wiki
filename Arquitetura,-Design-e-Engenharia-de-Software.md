@@ -52,7 +52,6 @@
    - Protected Variations
 
 # Engenharia de Software
-
 ### Metodologias de Desenvolvimento
 - **XP**
 - **SCRUM**
