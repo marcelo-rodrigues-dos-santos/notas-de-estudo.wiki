@@ -117,6 +117,7 @@
    - Rastreabilidade
    - Auditabilidade
    - Visibilidade
+- **Ciclo DevOps**
 
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
 
