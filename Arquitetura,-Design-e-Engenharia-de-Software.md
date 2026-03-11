@@ -1,4 +1,4 @@
-# Arquiteturas de Software
+# Arquitetura de Software
 - Monolítica
 - Camadas (Layers)
 - Hexágono
