@@ -68,3 +68,7 @@
       - Sprint Planning
       - Sprint Review
       - Sptrint Retrospective
+   - Artefatos
+      - Product Backlog
+      - Sprint Backlog
+      - Increment
