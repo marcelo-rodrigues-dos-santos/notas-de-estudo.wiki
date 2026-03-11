@@ -66,10 +66,10 @@
    - Valores
       - Compromisso, Foco, Abertura, Respeito, Coragem
 
-| SCRUM TEAM | EVENTOS | ARTEFATOS |
+| SCRUM TEAM<br>(10 pessoas) | EVENTOS | ARTEFATOS |
 | --- | --- | --- |
-| Product Owner (PO) | Daily Scrum | Product Backlog (Product Goal) |
-| Scrum Master | Sprint<br>- Até 1 mês | Sprint Backlog (sprint Goal) |
-| Developers | Sprint Planning | Increment (Definition of Done) |
-| | Sprint Review | |
-| | Sptrint Retrospective | |
+| Product Owner (PO) | - Daily Scrum | Product Backlog (Product Goal) |
+| Scrum Master | - Sprint<br>(1 mês) | Sprint Backlog (sprint Goal) |
+| Developers | - Sprint Planning | Increment (Definition of Done) |
+| | - Sprint Review | |
+| | - Sptrint Retrospective | |
