@@ -112,6 +112,8 @@
       - **Controle**: exige conformidade, padroniza metodologias e usa ferramentas específicas. O controle é **médio**
       - **Suporte**: (consultivo), fornece boas práticas, lições aprendidas, treinamentos. Atua como repositório. O controle é **baixo**
 
+![PMO](/marcelo-d3v/documentation/blob/main/imgs/PMO_implantacao.jpeg)
+
 ![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
 
 - Processos e ITTOs (Resumo)
