@@ -1,9 +1,9 @@
-## **Design Patterns**
+# **Design Patterns** (GoF)
 
 ![GoF](/marcelo-d3v/documentation/blob/main/imgs/GoF.png)
 ![GoF 2](/marcelo-d3v/documentation/blob/main/imgs/GoF2.png)
 
-## Teste de Software
+# Teste de Software
 - **Testes unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
 - **Teste de integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
 - **Teste de validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
@@ -19,7 +19,7 @@
 - **Teste de Capacidade**: Determina o **número máximo de usuários ou transações** que o sistema consegue suportar
 - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
 
-## Qualidade de Software
+# Qualidade de Software
 
 - Métricas **estáticas** de qualidade
    - Tamanho do código
@@ -60,7 +60,7 @@
      -  **Manutenibilidade**: facilidade para fazer alterações
      -  **Portabilidade**: facilidade de ser portado para outro ambiente
 
-## Segurança no Desenvolvimento (*Secure SLDC*)
+# Segurança no Desenvolvimento (*Secure SLDC*)
 
 - **Programação Segura**: Conjunto de práticas e técnicas usadas durante a codificação para prevenir que o software introduza vulnerabilidades conhecidas
 - **Práticas de programação segura**
