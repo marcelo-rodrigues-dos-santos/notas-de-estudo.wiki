@@ -66,7 +66,7 @@
    - Valores
       - Compromisso, Foco, Abertura, Respeito, Coragem
 
-| SCRUM TEAM<br>(10 pessoas) | EVENTOS | ARTEFATOS |
+| SCRUM TEAM (10 pessoas) | EVENTOS | ARTEFATOS |
 | --- | --- | --- |
 | Product Owner (PO) | - Sprint (1 mês) | Product Backlog → Product Goal |
 | Scrum Master | - Sprint Planning (8 horas) | Sprint Backlog → Sprint Goal |
