@@ -101,6 +101,11 @@
    - Organização e preparação
    - Execução do trabalho do projeto
    - Encerramento do projeto
+- **Escritório de Projetos** (*Project Management Office* - PMO)
+   - Tipos de PMO
+      - **Suporte**: Papel consultivo. Fornece modelos (templates), melhores práticas e lições aprendidas. O controle é **baixo**
+      - **Controle**: Exige conformidade. Define frameworks (como o Scrum ou Waterfall) e audita o uso das ferramentas. O controle é **médio**
+      - **Diretivo**: Gerencia os projetos diretamente. Os gerentes de projeto respondem ao PMO. O controle é **alto**
 
 ![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
 
@@ -119,11 +124,6 @@
 | **Aquisições (3)** | Planejar aquisições, Conduzir aquisições, Controlar aquisições | Plano de aquisições, propostas | Licitação, negociação, análise de contratos | Contratos, acordos, atualizações |
 | **Stakeholders (4)** | Identificar stakeholders, Planejar engajamento, Gerenciar engajamento, Monitorar engajamento | Registro de stakeholders, planos | Análise de poder/interesse, reuniões | Plano de engajamento, atualizações |
 
-- **Escritório de Projetos** (*Project Management Office* - PMO)
-   - Tipos de PMO
-      - **Suporte**: Papel consultivo. Fornece modelos (templates), melhores práticas e lições aprendidas. O controle é **baixo**
-      - **Controle**: Exige conformidade. Define frameworks (como o Scrum ou Waterfall) e audita o uso das ferramentas. O controle é **médio**
-      - **Diretivo**: Gerencia os projetos diretamente. Os gerentes de projeto respondem ao PMO. O controle é **alto**
 - **Gerência de Portfólios**
    - Atividades
       - Priorização
