@@ -61,8 +61,8 @@
 
 | Scrum Team | Eventos | Artefatos |
 | --- | --- | --- |
-| Product Owner (PO) | Daily Scrum | Product Backlog |
-| Scrum Master | Sprint | Sprint Backlog |
-| Developers | Sprint Planning | Increment |
+| Product Owner (PO) | Daily Scrum | Product Backlog (Product Goal) |
+| Scrum Master | Sprint | Sprint Backlog (sprint Goal) |
+| Developers | Sprint Planning | Increment (definition of Done) |
 | | Sprint Review | |
 | | Sptrint Retrospective | |
