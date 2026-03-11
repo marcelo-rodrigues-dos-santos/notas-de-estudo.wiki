@@ -59,9 +59,9 @@
 ### Metodologias de Desenvolvimento
 - **LEAN**
 
-| Princípios | Desperdícios |
-| --- | --- |
-| 1 - Valor<br>2 - Fluxo de Valor<br>3 - Fluxo Contínuo<br>4 - Produção Puxada<br>5 - Perfeição | Trabalho parcialmente feito<br>Processamento extra<br>Troca de contexto<br>Espera<br>Movimentação<br>Defeitos<br>Entrega abaixo da capacidade |
+| Conceitos chave | Princípios | Desperdícios |
+| --- | --- | --- |
+| Kaisen<br>Just-in-Time (JIT)<br>Jidoka<br>Poka-Yoke | 1 - Valor<br>2 - Fluxo de Valor<br>3 - Fluxo Contínuo<br>4 - Produção Puxada<br>5 - Perfeição | Trabalho parcialmente feito<br>Processamento extra<br>Troca de contexto<br>Espera<br>Movimentação<br>Defeitos<br>Entrega abaixo da capacidade |
 
 - **KANBAN**
 
