@@ -50,3 +50,11 @@
    - Pure Fabrication
    - Indirection
    - Protected Variations
+
+# Engenharia de Software
+
+### Metodologias de Desenvolvimento
+- **XP**
+- **SCRUM**
+- **LEAN**
+- **KANBAN**
