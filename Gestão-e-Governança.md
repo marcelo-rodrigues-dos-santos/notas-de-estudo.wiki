@@ -110,7 +110,14 @@
    - Estruturas de PMO
       - **Diretivo**: gerencia os projetos diretamente. O controle é **alto**
       - **Controle**: exige conformidade, padroniza metodologias e usa ferramentas específicas. O controle é **médio**
-      - **Suporte**: (consultivo), fornece boas práticas, lições aprendidas, treinamentos. Atua como repositório. O controle é **baixo**
+      - **Suporte**: (consultivo), fornece boas práticas, lições aprendidas, treinamentos e repositório. O controle é **baixo**
+   - Tipos de EGP
+      - EGP para um Único Projeto
+      - EGP para Monitoramento e Controle de Projetos
+      - EGP de Apoio a Projetos
+      - EGP como Centro de Excelência
+      - EGP para Gestão de Programas
+   - Implantação
 
 ![PMO](/marcelo-d3v/documentation/blob/main/imgs/PMO_implantacao.jfif)
 
