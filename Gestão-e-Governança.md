@@ -109,8 +109,8 @@
 - **Escritório de Projetos** (*Project Management Office* - PMO)
    - Estruturas de PMO
       - **Diretivo**: gerencia os projetos diretamente. O controle é **alto**
-      - **Controle**: exige conformidade, define *frameworks* e ferramentas específicas. O controle é **médio**
-      - **Suporte**: (consultivo), fornece modelos, boas práticas, lições aprendidas. Atua como repositório. O controle é **baixo**
+      - **Controle**: exige conformidade, padroniza metodologias e usa ferramentas específicas. O controle é **médio**
+      - **Suporte**: (consultivo), fornece boas práticas, lições aprendidas, treinamentos. Atua como repositório. O controle é **baixo**
 
 ![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
 
