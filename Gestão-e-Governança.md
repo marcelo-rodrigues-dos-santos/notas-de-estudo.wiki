@@ -101,6 +101,11 @@
    - Organização e preparação
    - Execução do trabalho do projeto
    - Encerramento do projeto
+- **Gerência de Portfólios**
+   - Atividades
+      - Priorização
+      - Balanceamento
+      - Autorização
 - **Escritório de Projetos** (*Project Management Office* - PMO)
    - Estruturas de PMO
       - **Diretivo**: gerencia os projetos diretamente. O controle é **alto**
@@ -123,9 +128,3 @@
 | **Riscos (7)** | Planejar riscos, Identificar, Análise qualitativa, Análise quantitativa, Planejar respostas, Implementar respostas, Monitorar riscos | Plano de riscos, registro de riscos | Brainstorming, análise SWOT, simulações | Planos de resposta, atualizações |
 | **Aquisições (3)** | Planejar aquisições, Conduzir aquisições, Controlar aquisições | Plano de aquisições, propostas | Licitação, negociação, análise de contratos | Contratos, acordos, atualizações |
 | **Stakeholders (4)** | Identificar stakeholders, Planejar engajamento, Gerenciar engajamento, Monitorar engajamento | Registro de stakeholders, planos | Análise de poder/interesse, reuniões | Plano de engajamento, atualizações |
-
-- **Gerência de Portfólios**
-   - Atividades
-      - Priorização
-      - Balanceamento
-      - Autorização
