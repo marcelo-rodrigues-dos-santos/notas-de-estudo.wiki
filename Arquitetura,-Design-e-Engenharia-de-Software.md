@@ -59,6 +59,9 @@
 ### Metodologias de Desenvolvimento
 - **LEAN**
 - **KANBAN**
+
+![Kanban](/marcelo-d3v/documentation/blob/main/imgs/Kanban.png)
+
 - **XP**
 - **SCRUM**
    - Pilares empíricos
