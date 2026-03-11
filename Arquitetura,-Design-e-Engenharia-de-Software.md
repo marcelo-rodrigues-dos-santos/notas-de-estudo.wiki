@@ -63,6 +63,6 @@
 | --- | --- | --- |
 | Product Owner (PO) | Daily Scrum | Product Backlog (Product Goal) |
 | Scrum Master | Sprint | Sprint Backlog (sprint Goal) |
-| Developers | Sprint Planning | Increment (definition of Done) |
+| Developers | Sprint Planning | Increment (Definition of Done) |
 | | Sprint Review | |
 | | Sptrint Retrospective | |
