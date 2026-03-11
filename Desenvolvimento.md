@@ -4,7 +4,6 @@
 - **Teste de validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
 - **Teste de sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
 - **Teste de aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
-
 - **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
 - **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
 - **Teste de Volume**: Verifica a performance do software ao processar **grandes volumes de dados**
@@ -15,7 +14,6 @@
 - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
 
 # Qualidade de Software
-
 - Métricas **estáticas** de qualidade
    - Tamanho do código
    - Complexidade ciclomática
