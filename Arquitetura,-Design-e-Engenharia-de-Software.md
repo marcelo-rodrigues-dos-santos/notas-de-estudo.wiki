@@ -53,7 +53,18 @@
 
 # Engenharia de Software
 ### Metodologias de Desenvolvimento
-- **XP**
-- **SCRUM**
 - **LEAN**
 - **KANBAN**
+- **XP**
+- **SCRUM**
+   - Valores
+   - Scrum Team
+      - Product Owner (PO)
+      - Scrum Master
+      - Developers
+   - Eventos
+      - Daily Scrum
+      - Sprint
+      - Sprint Planning
+      - Sprint Review
+      - Sptrint Retrospective
