@@ -61,9 +61,11 @@
 - **KANBAN**
 - **XP**
 - **SCRUM**
+   - Pilares empíricos
+      - Transparência, Inspeção, Adaptação
    - Valores
 
-| Scrum Team | Eventos | Artefatos |
+| SCRUM TEAM | EVENTOS | ARTEFATOS |
 | --- | --- | --- |
 | Product Owner (PO) | Daily Scrum | Product Backlog (Product Goal) |
 | Scrum Master | Sprint | Sprint Backlog (sprint Goal) |
