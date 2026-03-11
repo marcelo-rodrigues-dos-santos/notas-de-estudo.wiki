@@ -64,6 +64,7 @@
    - Pilares empíricos
       - Transparência → Inspeção → Adaptação
    - Valores
+      - Compromisso, Foco, Abertura, Respeito, Coragem
 
 | SCRUM TEAM | EVENTOS | ARTEFATOS |
 | --- | --- | --- |
