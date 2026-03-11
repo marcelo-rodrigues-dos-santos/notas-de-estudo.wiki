@@ -58,6 +58,12 @@
 # Engenharia de Software
 ### Metodologias de Desenvolvimento
 - **LEAN**
+   - Princípios
+      1 - Valor
+      2 - Fluxo de Valor
+      3 - Fluxo Contínuo
+      4 - Produção Puxada
+      5 - Perfeição
 - **KANBAN**
 
 ![Kanban](/marcelo-d3v/documentation/blob/main/imgs/Kanban.png)
