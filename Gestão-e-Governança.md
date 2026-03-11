@@ -102,10 +102,10 @@
    - Execução do trabalho do projeto
    - Encerramento do projeto
 - **Escritório de Projetos** (*Project Management Office* - PMO)
-   - Tipos de PMO
+   - Estruturas de PMO
       - **Diretivo**: gerencia os projetos diretamente. O controle é **alto**
       - **Controle**: exige conformidade, define *frameworks* e audita o uso das ferramentas. O controle é **médio**
-      - **Suporte**: (consultivo), fornece *templates*, boas práticas e lições aprendidas. O controle é **baixo**
+      - **Suporte**: (consultivo), fornece modelos, boas práticas, lições aprendidas e atua como repositório. O controle é **baixo**
 
 ![PMBok](/marcelo-d3v/documentation/blob/main/imgs/PMBok_areas.png)
 
