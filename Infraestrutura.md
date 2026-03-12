@@ -89,23 +89,22 @@
 
 ## DevOps e DevSecOps
 - **Práticas DevOps**
-   - Automação
-   - Ação centrada no cliente (*feedback*)
    - Comunicação e colaboração
    - Microsserviços
-   - Monitoramento e registro em log
-   - CI/CD (*Continus Integration* / *Continuous Delivery*)
-     - Pipeline (fluxo)
-       - Obtenção do código-fonte
-       - Compilação e *build*
-       - Execução de testes
-       - Geração de artefatos
-       - Implantação
-     - Pipeline (fases)
+   - Monitoramento e Observabilidade
+   - Automação de testes
        - Componente: certificação por revisões de código, testes e analisadores de código
        - Subsistema: certificação no ambiente de **testing**
        - Sistema: certificação no ambiente de **staging**
        - Produção: certificação no ambiente de **produção**
+   - CI (*Continous Integration*)
+     - Pipeline
+       - Obtenção do código-fonte
+       - Compilação e *build*
+       - Execução de testes
+       - Geração de artefatos
+       - Integração
+   - CD (*Continous Delivery*)
    - **IaC** (*Infrastructure as Code*)
      - **Declarativa**: define o **estado** desejado do sistema
        - Terraform
