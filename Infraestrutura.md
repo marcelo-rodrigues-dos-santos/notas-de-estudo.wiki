@@ -97,15 +97,14 @@
        - Subsistema: certificação no ambiente de **testing**
        - Sistema: certificação no ambiente de **staging**
        - Produção: certificação no ambiente de **produção**
-   - CI (*Continous Integration*)
+   - CI/CD (*Continuous Integration/Continuous Delivery*)
      - Pipeline
        - Obtenção do código-fonte
        - Compilação e *build*
        - Execução de testes
        - Geração de artefatos
        - Integração
-   - CD (*Continous Delivery*)
-   - **IaC** (*Infrastructure as Code*)
+   - IaC (*Infrastructure as Code*)
      - **Declarativa**: define o **estado** desejado do sistema
        - Terraform
      - **Imperativa**: define os **comandos** específicos necessários para a configuração desejada
