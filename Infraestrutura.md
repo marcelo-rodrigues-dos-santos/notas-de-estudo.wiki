@@ -90,10 +90,10 @@
 ## DevOps e DevSecOps
 - **Práticas DevOps**
    - Automação
-   - Comunicação e colaboração
-   - Monitoramento e registro em log
    - Ação centrada no cliente (*feedback*)
+   - Comunicação e colaboração
    - Microsserviços
+   - Monitoramento e registro em log
    - CI/CD (*Continus Integration* / *Continuous Delivery*)
      - Pipeline (fluxo)
        - Obtenção do código-fonte
