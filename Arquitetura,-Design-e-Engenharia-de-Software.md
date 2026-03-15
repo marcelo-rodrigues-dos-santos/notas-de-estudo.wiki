@@ -31,7 +31,7 @@
 | Singleton | Adapter | Chain of Responsability |
 | Prototype | Bridge | Command |
 | Builder | Composite | Interpreter |
-| Abstract Factory | Decorator | Interator |
+| Abstract Factory | Decorator | Iterator |
 | Factory Method | Facade | Mediator |
 | | Flyweight | Memento | 
 | | Proxy | Observer | 
