@@ -54,7 +54,7 @@
    - Pure Fabrication
    - Indirection
    - Protected Variations
-- Acoplamento e coesão
+- **Acoplamento & Coesão**
    - Acoplamento de Conteúdo
    - Acoplamento de Controle
    - Acoplamento de Comunicação
