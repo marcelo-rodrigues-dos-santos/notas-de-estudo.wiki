@@ -54,7 +54,17 @@
    - Pure Fabrication
    - Indirection
    - Protected Variations
-
+- Acoplamento e coesão
+   - Acoplamento de Conteúdo
+   - Acoplamento de Controle
+   - Acoplamento de Comunicação
+   - Acoplamento de Dados
+   - Acoplamento Estrutural
+   - Acoplamento Externo
+   - Coesão Comunicacional
+   - Coesão Funcional
+   - Coesão Procedural
+   - Coesão Temporal
 # Engenharia de Software
 ### Metodologias de Desenvolvimento
 - **LEAN**
