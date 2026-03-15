@@ -72,7 +72,7 @@
 
 | Padrões de Mapeamento de Objetivos | Padrões de Coordenação e Transação | Padrões de Camada de Abstração |
 | --- | --- | --- |
-| Active Record<br>Data Mapper<br><br>Row Data Gateway<br>Table Data Gateway| Unit of Work<br> Identity Map<br> Lazy Load | Repository<br>Service Layer |
+| Active Record<br>Data Mapper<br>Row Data Gateway<br>Table Data Gateway| Unit of Work<br> Identity Map<br> Lazy Load | Repository<br>Service Layer |
 
 # Engenharia de Software
 ### Metodologias de Desenvolvimento
