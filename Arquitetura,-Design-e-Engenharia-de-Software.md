@@ -54,6 +54,10 @@
    - Pure Fabrication
    - Indirection
    - Protected Variations
+- **Circuit Breaker**
+   - *Closed*
+   - *Open*
+   - *Half-Open*
 - **Acoplamento & Coesão**
    - Acoplamento de Conteúdo
    - Acoplamento de Controle
@@ -65,6 +69,7 @@
    - Coesão Funcional
    - Coesão Procedural
    - Coesão Temporal
+
 # Engenharia de Software
 ### Metodologias de Desenvolvimento
 - **LEAN**
