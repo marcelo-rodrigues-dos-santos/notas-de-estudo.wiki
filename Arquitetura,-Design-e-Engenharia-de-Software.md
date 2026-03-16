@@ -57,7 +57,7 @@
 
 - **CORE J2EE PATTERNS**
 
-| APRESENTAÇÃO | NEGÓCIO | INTEGRAÇÃO |
+| Camada de Apresentação | Camada de Negócio | Camada de Integração |
 | --- | --- | --- |
 | Intercepting Filter<br>Front Controller<br>Application Controller<br>View Helper<br>Composite View<br>Dispatcher View<br>Service to Worker<br>Context Object | Business Delegate<br>Service Locator<br>Session Facade<br>Application Service<br>Business Object<br>Composite Entity<br>Transfer Object (DTO)<br>Transfer Object Assembler<br>Value List Handler | Data Access Object (DAO)<br>Service Activator<br>Domain Store<br>Web Service Broker |
 
