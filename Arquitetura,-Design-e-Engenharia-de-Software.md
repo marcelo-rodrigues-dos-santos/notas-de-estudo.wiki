@@ -50,12 +50,12 @@
 - **PADRÕES GRASP**
    - **Creator**: define o responsável pela criação de um objeto
    - **Controller**: define quem lida com eventos e controla o fluxo de tarefas
-   - **Information Expert**: atribui responsabilidades à classe que possui as informações
    - **Low Coupling**: reduz a dependência entre classes
    - **High Cohesion**: classes focadas em tarefas específicas e relacionadas
+   - **Information Expert**: atribui responsabilidades à classe que possui as informações
+   - **Indirection**: introduz uma classe intermediária para reduzir dependências diretas
    - **Polymorphism**: utiliza polimorfismo para design flexível
    - **Pure Fabrication**: cria classes não diretamente ligadas ao domínio
-   - **Indirection**: introduz uma classe intermediária para reduzir dependências diretas
    - **Protected Variations**: protege o sistema de mudanças em elementos variáveis
 
 - **CORE J2EE PATTERNS**
