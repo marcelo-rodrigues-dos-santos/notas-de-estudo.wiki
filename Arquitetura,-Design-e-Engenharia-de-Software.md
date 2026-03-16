@@ -28,11 +28,11 @@
 
 | Padrões criacionais | Padrões estruturais | Padrões comportamentais
 | --- | --- | --- |
-| Singleton<br>*Premite apenas uma instância da classe* | Adapter<br>*Interfaces incompatíveis* | Chain of Responsability |
-| Prototype<br>Criação de objetos a partir de outros (clone) | Bridge | Command |
-| Builder | Composite | Interpreter |
-| Abstract Factory | Decorator | Iterator |
-| Factory Method | Facade | Mediator |
+| Abstract Factory<br>*Criação de famílias de objetos relacionados* | Adapter<br>*Interfaces incompatíveis* | Chain of Responsability |
+| Prototype<br>*Criação de objetos a partir de outros (clone)* | Bridge | Command |
+| Factory Method<br>*Subclasses implementação o tipo de objeto* | Composite | Interpreter |
+| Singleton<br>*Premite apenas uma instância da classe* | Decorator | Iterator |
+| Builder | Facade | Mediator |
 | | Flyweight | Memento | 
 | | Proxy | Observer | 
 | | | State | 
