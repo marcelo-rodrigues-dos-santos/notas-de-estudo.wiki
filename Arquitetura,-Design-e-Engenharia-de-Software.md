@@ -31,7 +31,7 @@
 | **Abstract Factory**<br>*Criação de famílias de objetos relacionados* | **Adapter**<br>*Interfaces incompatíveis* | Chain of Responsability |
 | **Factory Method**<br>*Subclasses decidem qual objeto instanciar* | Bridge | Command |
 | **Builder**<br>*Separa a construção de um objeto complexo de sua representação* | **Composite**<br>*Estruturas de árvores para representar hierarquia parte-todo* | Interpreter |
-| **Prototype**<br>*Criação de objetos a partir de outros (clone)* | Decorator | **Iterator**<br>*Percorre sequencialmente uma coleção de objetos* |
+| **Prototype**<br>*Criação de objetos a partir de outros (clone)* | **Decorator**<br>*Responsabilidades adicionais e extensão de funcionalidades* | **Iterator**<br>*Percorre sequencialmente uma coleção de objetos* |
 | **Singleton**<br>*Premite apenas uma instância da classe* | **Facade**<br>*Interface única para um conjunto de interfaces de um subsistema* | **Mediator**<br>*Gerencia a interação de objetos* |
 | | Flyweight | **Memento**<br>*Salva e restaura o estado anterior de um objeto* | 
 | | Proxy | Observer | 
