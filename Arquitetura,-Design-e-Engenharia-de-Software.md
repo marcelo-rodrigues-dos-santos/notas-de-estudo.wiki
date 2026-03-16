@@ -13,7 +13,7 @@
 - Nuvem
 
 # Design de Software
-- Princípios
+- **PRINCÍPIOS**
    - **DRY** (Don't Repeat Yourself)
    - **KISS** (Keep It Simple, Stupid)
    - **YAGNI** (You Ain't Gonna Need It)
@@ -24,7 +24,7 @@
      - Interface Segregation  
      - Dependency Invertion  
 
-- **Design Patterns**
+- **PADRÕES GOF**
 
 | Padrões criacionais | Padrões estruturais | Padrões comportamentais
 | --- | --- | --- |
@@ -44,7 +44,7 @@
 
 ![GoF 2](/marcelo-d3v/documentation/blob/main/imgs/GoF2.png)
 
-- **Padrões GRASP de Design**
+- **PADRÕES GRASP**
    - Information Expert
    - Creator
    - Controller
@@ -54,21 +54,20 @@
    - Pure Fabrication
    - Indirection
    - Protected Variations
-- **Circuit Breaker**
+
+- **CORE J2EE PATTERNS**
+
+| APRESENTAÇÃO | NEGÓCIO | INTEGRAÇÃO |
+| --- | --- | --- |
+| Intercepting Filter<br>Front Controller<br>Application Controller<br>View Helper<br>Composite View<br>Dispatcher View<br>Service to Worker<br>Context Object | Business Delegate<br>Service Locator<br>Session Facade<br>Application Service<br>Business Object<br>Composite Entity<br>Transfer Object (DTO)<br>Transfer Object Assembler<br>Value List Handler | Data Access Object (DAO)<br>Service Activator<br>Domain Store<br>Web Service Broker |
+
+- **PADRÃO CIRCUIT BREAKER**
    - *Closed*
    - *Open*
    - *Half-Open*
 - **Acoplamento & Coesão**
-   - Acoplamento de Conteúdo
-   - Acoplamento de Controle
-   - Acoplamento de Comunicação
-   - Acoplamento de Dados
-   - Acoplamento Estrutural
-   - Acoplamento Externo
-   - Coesão Comunicacional
-   - Coesão Funcional
-   - Coesão Procedural
-   - Coesão Temporal
+   - Acoplamento: de Conteúdo, de Controle, de Comunicação, de Dados, Estrutural, Externo
+   - Coesão: Comunicacional, Funcional, Procedural, Temporal
 
 | Padrões de Mapeamento de Objetivos | Padrões de Coordenação e Transação | Padrões de Camada de Abstração |
 | --- | --- | --- |
