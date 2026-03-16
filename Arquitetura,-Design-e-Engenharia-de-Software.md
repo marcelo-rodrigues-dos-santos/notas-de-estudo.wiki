@@ -48,13 +48,13 @@
 ![GoF 2](/marcelo-d3v/documentation/blob/main/imgs/GoF2.png)
 
 - **PADRÕES GRASP**
-   - **Creator**: define o responsável pela criação de um objeto
+   - **Creator**: define o responsável pela criação dos objetos
    - **Controller**: define quem lida com eventos e controla o fluxo de tarefas
-   - **Low Coupling**: reduz a dependência entre classes
-   - **High Cohesion**: classes focadas em tarefas específicas e relacionadas
-   - **Information Expert**: atribui responsabilidades à classe que possui as informações
-   - **Indirection**: introduz uma classe intermediária para reduzir dependências diretas
-   - **Polymorphism**: utiliza polimorfismo para design flexível
+   - **Low Coupling**: define que a dependência entre as classes devem ser a mínima possível
+   - **High Cohesion**: define que uma classe deve possuir uma, e somente uma, responsabilidade
+   - **Information Expert**: atribui responsabilidade à classe que possui as informações
+   - **Indirection**: define um objeto intermediário como mediador entre outros componentes
+   - **Polymorphism**: utiliza polimorfismo para permitir que objetos possam variar conforme necessário
    - **Pure Fabrication**: cria classes não diretamente ligadas ao domínio
    - **Protected Variations**: protege o sistema de mudanças em elementos variáveis
 
