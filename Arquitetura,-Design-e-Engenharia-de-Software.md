@@ -35,7 +35,7 @@
 | **Factory Method**<br>*Subclasses decidem qual objeto instanciar* | **Bridge**<br>*Desacopla uma abstração da sua implementação, de modo que as duas possam variar independentemente* | Command |
 | **Builder**<br>*Separa a construção de um objeto complexo de sua representação* | **Composite**<br>*Compõe objetos em estruturas de árvore para representarem hierarquias partes-todo* | Interpreter |
 | **Prototype**<br>*Criação de objetos a partir de outros (clone)* | **Decorator**<br>*Atribui responsabilidades adicionais dinamicamente; extensão de funcionalidades* | **Iterator**<br>*Percorre sequencialmente uma coleção de objetos* |
-| **Singleton**<br>*Premite apenas uma instância da classe e um ponto de acesso global* | **Facade**<br>*Interface única para um conjunto de interfaces de um subsistema* | **Mediator**<br>*Gerencia a interação de objetos* |
+| **Singleton**<br>*Premite apenas uma instância da classe e ponto de acesso global* | **Facade**<br>*Interface única para um conjunto de interfaces de um subsistema* | **Mediator**<br>*Gerencia a interação de objetos* |
 | | Flyweight | **Memento**<br>*Salva e restaura o estado anterior de um objeto* | 
 | | **Proxy**<br>*Controla o acesso a um objeto* | Observer | 
 | | | State | 
