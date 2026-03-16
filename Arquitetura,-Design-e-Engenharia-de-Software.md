@@ -37,7 +37,7 @@
 | **Prototype**<br>*Criação de objetos a partir de outros (clone)* | **Decorator**<br>*Atribui responsabilidades adicionais dinamicamente; extensão de funcionalidades* | **Iterator**<br>*Percorre sequencialmente uma coleção de objetos* |
 | **Singleton**<br>*Premite apenas uma instância da classe* | **Facade**<br>*Interface única para um conjunto de interfaces de um subsistema* | **Mediator**<br>*Gerencia a interação de objetos* |
 | | Flyweight | **Memento**<br>*Salva e restaura o estado anterior de um objeto* | 
-| | Proxy | Observer | 
+| | **Proxy**<br>*Controla o acesso a um objeto* | Observer | 
 | | | State | 
 | | | Strategy | 
 | | | **Template Method**<br>*Subclasses decidem qual algoritmo implementar* | 
