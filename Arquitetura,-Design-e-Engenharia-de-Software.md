@@ -32,7 +32,7 @@
 | Padrões criacionais | Padrões estruturais | Padrões comportamentais
 | --- | --- | --- |
 | **Abstract Factory**<br>*Criação de famílias de objetos relacionados* | **Adapter**<br>*Interfaces incompatíveis* | Chain of Responsability |
-| **Factory Method**<br>*Subclasses decidem qual objeto instanciar* | **Bridge**<br>*Desacopla uma abstração da sua implementação, de modo que as duas possam variar independentemente* | Command |
+| **Factory Method**<br>*Cria uma interface, mas permite suas subclasses decidirem qual classe instanciar* | **Bridge**<br>*Desacopla uma abstração da sua implementação, de modo que as duas possam variar independentemente* | Command |
 | **Builder**<br>*Separa a construção de um objeto complexo de sua representação* | **Composite**<br>*Compõe objetos em estruturas de árvore para representarem hierarquias partes-todo* | Interpreter |
 | **Prototype**<br>*Criação de objetos a partir da cópia de outro existente (clone)* | **Decorator**<br>*Atribui responsabilidades adicionais dinamicamente; extensão de funcionalidades* | **Iterator**<br>*Percorre sequencialmente uma coleção de objetos* |
 | **Singleton**<br>*Premite apenas uma instância da classe e ponto de acesso global* | **Facade**<br>*Fornece uma interface mais simplificada para um conjunto de classes complexas* | **Mediator**<br>*Gerencia a interação de objetos* |
