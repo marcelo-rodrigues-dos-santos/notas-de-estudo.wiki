@@ -43,10 +43,6 @@
 | | | **Template Method**<br>*Subclasses decidem qual algoritmo implementar* | 
 | | | Visitor | 
 
-![GoF](/marcelo-d3v/documentation/blob/main/imgs/GoF.png)
-
-![GoF 2](/marcelo-d3v/documentation/blob/main/imgs/GoF2.png)
-
 - **PADRÕES GRASP**
    - **Creator**: define o responsável pela criação dos objetos
    - **Controller**: define quem lida com eventos e controla o fluxo de tarefas
