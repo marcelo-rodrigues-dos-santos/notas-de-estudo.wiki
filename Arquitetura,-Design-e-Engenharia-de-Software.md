@@ -29,8 +29,8 @@
 | Padrões criacionais | Padrões estruturais | Padrões comportamentais
 | --- | --- | --- |
 | Abstract Factory<br>*Criação de famílias de objetos relacionados* | Adapter<br>*Interfaces incompatíveis* | Chain of Responsability |
-| Factory Method<br>*Subclasses implementação o tipo de objeto* | Bridge | Command |
-| Builder<br>  | Composite | Interpreter |
+| Factory Method<br>*Subclasses decidem qual objeto instanciar* | Bridge | Command |
+| Builder<br> | Composite | Interpreter |
 | Prototype<br>*Criação de objetos a partir de outros (clone)* | Decorator | Iterator |
 | Singleton<br>*Premite apenas uma instância da classe* | Facade | Mediator |
 | | Flyweight | Memento | 
