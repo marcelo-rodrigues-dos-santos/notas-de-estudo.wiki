@@ -28,16 +28,16 @@
 
 | Padrões criacionais | Padrões estruturais | Padrões comportamentais
 | --- | --- | --- |
-| Abstract Factory<br>*Criação de famílias de objetos relacionados* | Adapter<br>*Interfaces incompatíveis* | Chain of Responsability |
-| Factory Method<br>*Subclasses decidem qual objeto instanciar* | Bridge | Command |
+| **Abstract Factory**<br>*Criação de famílias de objetos relacionados* | **Adapter**<br>*Interfaces incompatíveis* | Chain of Responsability |
+| **Factory Method**<br>*Subclasses decidem qual objeto instanciar* | Bridge | Command |
 | Builder<br> | Composite | Interpreter |
-| Prototype<br>*Criação de objetos a partir de outros (clone)* | Decorator | Iterator |
-| Singleton<br>*Premite apenas uma instância da classe* | Facade | Mediator |
-| | Flyweight | Memento | 
+| **Prototype**<br>*Criação de objetos a partir de outros (clone)* | Decorator | **Iterator**<br>*Percorre sequencialmente uma coleção de objetos* |
+| **Singleton**<br>*Premite apenas uma instância da classe* | **Facade**<br>*Interface única para um conjunto de interfaces de um subsistema* | Mediator |
+| | Flyweight | **Memento**<br>*Salva e restaura o estado anterior de um objeto* | 
 | | Proxy | Observer | 
 | | | State | 
 | | | Strategy | 
-| | | Template Method | 
+| | | **Template Method**<br>*Subclasses decidem qual algoritmo implementar* | 
 | | | Visitor | 
 
 ![GoF](/marcelo-d3v/documentation/blob/main/imgs/GoF.png)
