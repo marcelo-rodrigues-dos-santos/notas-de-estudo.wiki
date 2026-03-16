@@ -13,6 +13,9 @@
 - Nuvem
 
 # Design de Software
+- **Acoplamento & Coesão**
+   - Acoplamento: de Conteúdo, de Controle, de Comunicação, de Dados, Estrutural, Externo
+   - Coesão: Comunicacional, Funcional, Procedural, Temporal
 - **PRINCÍPIOS**
    - **DRY** (Don't Repeat Yourself)
    - **KISS** (Keep It Simple, Stupid)
@@ -65,10 +68,6 @@
    - *Closed*
    - *Open*
    - *Half-Open*
-- **Acoplamento & Coesão**
-   - Acoplamento: de Conteúdo, de Controle, de Comunicação, de Dados, Estrutural, Externo
-   - Coesão: Comunicacional, Funcional, Procedural, Temporal
-
 - **PADRÕES RELACIONADOS A BANCOS DE DADOS**
 
 | Padrões de Mapeamento de Objetos | Padrões de Coordenação e Transação | Padrões de Camada de Abstração |
