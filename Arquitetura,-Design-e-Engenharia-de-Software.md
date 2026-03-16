@@ -70,6 +70,7 @@
    - Coesão: Comunicacional, Funcional, Procedural, Temporal
 
 - **PADRÕES RELACIONADOS A BANCOS DE DADOS**
+
 | Padrões de Mapeamento de Objetos | Padrões de Coordenação e Transação | Padrões de Camada de Abstração |
 | --- | --- | --- |
 | Active Record<br>Data Mapper<br>Row Data Gateway<br>Table Data Gateway| Unit of Work<br> Identity Map<br> Lazy Load | Repository<br>Service Layer |
