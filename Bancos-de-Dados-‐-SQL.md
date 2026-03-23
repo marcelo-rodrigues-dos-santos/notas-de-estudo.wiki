@@ -54,6 +54,7 @@ Níveis de isolamento:<br>
 -> SERIALIZABLE (serializable): maior seguranla, menor velocidade<br>
 
 ## PL/SQL
+- **SQLPlus**: ferramenta de linha de comando fornecida pela Oracle para interagir com bancos de dados Oracle
 - **Comentários**
 ```
 -- Comentário
