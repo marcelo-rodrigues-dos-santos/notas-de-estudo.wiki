@@ -108,3 +108,13 @@ WHEN TOO_MANY_ROWS THEN...
 WHEN ZERO_DIVIDE THEN...
 WHEN OTHERS THEN...
 ```
+- **Diretivas**
+```
+PRAGMA AUTONOMOUS_TRANSACTION        → Permite que um bloco PL/SQL execute transações independentes (commit/rollback sem afetar a transação principal)
+PRAGMA EXCEPTION_INIT                → Associa um código de erro Oracle a uma exceção nomeada
+PRAGMA INLINE                        → Sugere ao compilador que insira o corpo de uma função/procedimento diretamente no ponto de chamada (otimização)
+PRAGMA RESTRICT_REFERENCES           → Usada em funções dentro de packages para indicar restrições de acesso a variáveis/tabelas (garantindo pureza)
+PRAGMA SERIALLY_REUSABLE             → Indica que variáveis globais de um package podem ser reutilizadas entre chamadas, liberando memória após cada execução
+PRAGMA UDF                           → Marca uma função como “User Defined Function” para otimização em consultas SQL
+PRAGMA EXCEPTION_INIT                → Muito usado em concursos, pois permite mapear erros específicos para exceções personalizadas
+```
