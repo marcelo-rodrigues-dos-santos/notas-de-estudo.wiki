@@ -54,3 +54,11 @@ Níveis de isolamento:<br>
 -> SERIALIZABLE (serializable): maior seguranla, menor velocidade<br>
 
 ## PL/SQL
+- **Controle de fluxo**
+``
+IF ... THEN ... ELSE ... END IF;     → Estruturas condicionais
+CASE ... WHEN ... THEN ... END CASE; → Alternativa ao IF
+LOOP ... END LOOP;                   → Laço genérico
+WHILE ... LOOP ... END LOOP;         → Laço com condição
+FOR i IN 1..10 LOOP ... END LOOP;    → Laço controlado por contador
+``
