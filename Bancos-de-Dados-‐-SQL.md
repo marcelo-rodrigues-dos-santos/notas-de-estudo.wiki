@@ -75,7 +75,7 @@ OPEN, FETCH, CLOSE                   → Operações sobre cursores
 ```
 - **Tratamento de exceções**
 ```
-EXCEPTION                            → Bloco para capturar erros
+EXCEPTION             → Bloco para capturar erros
 NO_DATA_FOUND
 TOO_MANY_ROWS
 ZERO_DIVIDE
