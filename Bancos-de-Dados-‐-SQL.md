@@ -55,10 +55,25 @@ Níveis de isolamento:<br>
 
 ## PL/SQL
 - **Controle de fluxo**
-``
+```
 IF ... THEN ... ELSE ... END IF;     → Estruturas condicionais
 CASE ... WHEN ... THEN ... END CASE; → Alternativa ao IF
 LOOP ... END LOOP;                   → Laço genérico
 WHILE ... LOOP ... END LOOP;         → Laço com condição
 FOR i IN 1..10 LOOP ... END LOOP;    → Laço controlado por contador
-``
+```
+- **Manipulação de dados**
+```
+SELECT ... INTO                      → Atribui valores de consulta a variáveis
+INSERT, UPDATE, DELETE               → Usados dentro do bloco PL/SQL
+CURSOR                               → Declara e manipula conjuntos de registros
+OPEN, FETCH, CLOSE                   → Operações sobre cursores
+```
+- **Tratamento de exceções**
+```
+EXCEPTION                            → Bloco para capturar erros
+NO_DATA_FOUND
+TOO_MANY_ROWS
+ZERO_DIVIDE
+OTHERS (genérica)
+```
