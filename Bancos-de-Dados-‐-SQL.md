@@ -116,5 +116,6 @@ PRAGMA INLINE                        → Sugere ao compilador que insira o corpo
 PRAGMA RESTRICT_REFERENCES           → Usada em funções dentro de packages para indicar restrições de acesso a variáveis/tabelas (garantindo pureza)
 PRAGMA SERIALLY_REUSABLE             → Indica que variáveis globais de um package podem ser reutilizadas entre chamadas, liberando memória após cada execução
 PRAGMA UDF                           → Marca uma função como “User Defined Function” para otimização em consultas SQL
-PRAGMA EXCEPTION_INIT                → Muito usado em concursos, pois permite mapear erros específicos para exceções personalizadas
+PRAGMA EXCEPTION_INIT                → Permite mapear erros específicos para exceções personalizadas
+NOCOPY                               → Otimiza a passagem de variáveis grandes (passagem por referência)
 ```
