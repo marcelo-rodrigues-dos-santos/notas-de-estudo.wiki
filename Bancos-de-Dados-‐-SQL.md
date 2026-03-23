@@ -70,7 +70,7 @@ END;                                 → Finalização do bloco
 ```
 :=                                   → Operador de atribuição
 CONSTANT                             → Declara constantes
-TYPE                                 → Declara tipos de dados personalizados
+TYPE/SUBTYPE nome IS tipo();         → Declara tipos e subtipos de dados personalizados
 ```
 - **Controle de fluxo**
 ```
