@@ -1,4 +1,4 @@
-### SQL (*Structured Query Language*)
+## SQL (*Structured Query Language*)
 - **DDL** (*Data Definition Language*)
 ```
 CREATE TABLE <tabela> (
@@ -52,3 +52,5 @@ Níveis de isolamento:<br>
 -> READ COMMITED (leitura confirmada): não possibilita leitura repetível<br>
 -> REPEATABLE READ (leitura repetível): pode gerar leitura fantasma<br>
 -> SERIALIZABLE (serializable): maior seguranla, menor velocidade<br>
+
+## PL/SQL
