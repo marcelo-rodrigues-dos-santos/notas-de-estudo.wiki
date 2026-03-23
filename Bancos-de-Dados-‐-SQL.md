@@ -54,6 +54,10 @@ Níveis de isolamento:<br>
 -> SERIALIZABLE (serializable): maior seguranla, menor velocidade<br>
 
 ## PL/SQL
+- **Comentários**
+```
+-- Comentário
+```
 - **Controle de fluxo**
 ```
 IF ... THEN ... ELSE ... END IF;     → Estruturas condicionais
@@ -76,4 +80,11 @@ NO_DATA_FOUND
 TOO_MANY_ROWS
 ZERO_DIVIDE
 OTHERS (genérica)
+```
+- **Programação modular**
+```
+PROCEDURE             → Criação de procedimentos armazenados
+FUNCTION              → Criação de funções que retornam valores
+PACKAGE               → Agrupamento de procedimentos, funções e variáveis
+TRIGGER               → Executa automaticamente em resposta a eventos (INSERT, UPDATE, DELETE)
 ```
