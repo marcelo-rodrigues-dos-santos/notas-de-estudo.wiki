@@ -65,6 +65,12 @@ BEGIN                                → Parte executável (comandos SQL e PL/SQ
 EXCEPTION                            → Tratamento de erros e exceções
 END;                                 → Finalização do bloco
 ```
+- **Atribuição e variáveis**
+```
+:=                                   → Operador de atribuição
+CONSTANT                             → Declara constantes
+TYPE                                 → Declara tipos de dados personalizados
+```
 - **Controle de fluxo**
 ```
 IF ... THEN ... ELSE ... END IF;     → Estruturas condicionais
@@ -72,26 +78,26 @@ CASE ... WHEN ... THEN ... END CASE; → Alternativa ao IF
 LOOP ... END LOOP;                   → Laço genérico
 WHILE ... LOOP ... END LOOP;         → Laço com condição
 FOR i IN 1..10 LOOP ... END LOOP;    → Laço controlado por contador
+EXIT / EXIT WHEN                     → Sai de loops
+GOTO                                 → Desvio incondicional (pouco usado)
 ```
 - **Manipulação de dados**
 ```
 SELECT ... INTO                      → Atribui valores de consulta a variáveis
-INSERT, UPDATE, DELETE               → Usados dentro do bloco PL/SQL
 CURSOR                               → Declara e manipula conjuntos de registros
 OPEN, FETCH, CLOSE                   → Operações sobre cursores
 ```
-- **Tratamento de exceções**
-```
-EXCEPTION             → Bloco para capturar erros
-NO_DATA_FOUND
-TOO_MANY_ROWS
-ZERO_DIVIDE
-OTHERS (genérica)
-```
 - **Programação modular**
 ```
-PROCEDURE             → Criação de procedimentos armazenados
-FUNCTION              → Criação de funções que retornam valores
-PACKAGE               → Agrupamento de procedimentos, funções e variáveis
-TRIGGER               → Executa automaticamente em resposta a eventos (INSERT, UPDATE, DELETE)
+PROCEDURE                            → Criação de procedimentos armazenados
+FUNCTION                             → Criação de funções que retornam valores
+PACKAGE                              → Agrupamento de procedimentos, funções e variáveis
+TRIGGER                              → Executa automaticamente em resposta a eventos (INSERT, UPDATE, DELETE)
+```
+- **Tratamento de exceções**
+```
+WHEN NO_DATA_FOUND THEN...
+WHEN TOO_MANY_ROWS THEN...
+WHEN ZERO_DIVIDE THEN...
+WHEN OTHERS THEN...
 ```
