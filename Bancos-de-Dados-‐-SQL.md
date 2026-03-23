@@ -94,6 +94,11 @@ FUNCTION                             → Criação de funções que retornam val
 PACKAGE                              → Agrupamento de procedimentos, funções e variáveis
 TRIGGER                              → Executa automaticamente em resposta a eventos (INSERT, UPDATE, DELETE)
 ```
+**Utilitários internos**
+```
+DBMS_OUTPUT.PUT_LINE                 → Exibe mensagens no console
+RAISE                                → Lança exceções definidas pelo usuário
+```
 - **Tratamento de exceções**
 ```
 WHEN NO_DATA_FOUND THEN...
