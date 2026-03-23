@@ -79,6 +79,7 @@ LOOP ... END LOOP;                   → Laço genérico
 WHILE ... LOOP ... END LOOP;         → Laço com condição
 FOR i IN 1..10 LOOP ... END LOOP;    → Laço controlado por contador
 EXIT / EXIT WHEN                     → Sai de loops
+NULL;                                → Não executa nenhuma ação
 GOTO                                 → Desvio incondicional (pouco usado)
 ```
 - **Manipulação de dados**
