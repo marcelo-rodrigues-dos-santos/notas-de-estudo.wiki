@@ -58,6 +58,13 @@ Níveis de isolamento:<br>
 ```
 -- Comentário
 ```
+- **Estrutura básica**
+```
+DECLARE                              → Declaração de variáveis, constantes, cursores
+BEGIN                                → Parte executável (comandos SQL e PL/SQL)
+EXCEPTION                            → Tratamento de erros e exceções
+END;                                 → Finalização do bloco
+```
 - **Controle de fluxo**
 ```
 IF ... THEN ... ELSE ... END IF;     → Estruturas condicionais
