@@ -46,11 +46,14 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - Nomeação (*Naming*)
       - Alcançabilidade (*Reachability*)
 - **Bancos de Dados Distribuídos**
-   - Tipos de **fragmentação/armazenamento**
-      - Horizontal = separação por **linhas** (aumenta o número de nós)
-      - Vertical = separação por **colunas** (aumenta a performance)
-   - Níveis de **distribuição** = homogênea e heterogênea
-   - Tipos de **transparência** = localização, fragmentação, replicação, falhas, concorrência, desempenho
+   - **Fragmentação**
+      - Horizontal: separação por **linhas** (aumenta o número de nós)
+      - Vertical: separação por **colunas** (aumenta a performance)
+   - **Distribuição**
+      - Homogênea: mesmo SGBD
+      - Heterogênea: diferentes SGBDs
+   - **Transparência de dados**
+      - Localização, fragmentação, replicação, falhas, concorrência, desempenho
    - Modelo **Strict Consistency** = sempre retorna valores atualizados
    - **Teorema CAP** (Teorema de Brewer)
       - **C**onsistency
