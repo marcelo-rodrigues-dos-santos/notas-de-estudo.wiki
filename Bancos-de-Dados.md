@@ -162,11 +162,10 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
    - Homogênea: mesmo SGBD
    - Heterogênea: diferentes SGBDs
 - **Replicação**
-   - Síncrona
+   - Síncrona (**Strict Consistency*)
    - Assíncrona
 - **Transparência de dados**
    - Localização, fragmentação, replicação, falhas, concorrência, desempenho
-- **Strict Consistency** = sempre retorna valores atualizados
 - **Teorema CAP** (Teorema de Brewer)
    - **C**onsistency
    - **A**vailability
