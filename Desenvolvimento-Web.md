@@ -10,6 +10,20 @@
    - Tomcat
    - Jetty
 - **Arquitetura de Componentes**
-   - Camada de Apresentação
-   - Camada de Negócio
-   - Camada de Persistência
+   - Camada Web (*Web Components*)
+      - Servlet
+      - JSP
+      - Filters
+      - Listeners
+   - Camada de Negócio (*Business Components*)
+      - EJB (*Enterprise Java Beans*)
+      - CDI (*Contexts and Dependency Injection*)
+      - *Managed Beans*
+   - Camada de Persistência (*Persistence Components*)
+      - JDBC (*Java Database Connectivity*)
+      - JPA (*Java Persistence API*)
+   - Camada de Integração (*Integration Components*)
+      - JMS (*Java Message Service*) 
+      - JavaMail API
+      - JCA (Java Connector Architecture)
+      - JAX-WS / JAX-RS
