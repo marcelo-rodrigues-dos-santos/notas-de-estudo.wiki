@@ -27,3 +27,8 @@
       - JavaMail API
       - JCA (Java Connector Architecture)
       - JAX-WS / JAX-RS
+   - **Serviços Transversais (*Platform Services*)**
+      - JAAS (declarativa e programática) → autenticação e autorização
+      - JTA (*Java Transaction API*) → controle de transações distribuídas
+      - JNDI (*Java Naming and Directory Interface*) → localização de recursos
+      - Concurrency Utilities → gerenciamento de threads e tarefas assíncronas
