@@ -12,21 +12,21 @@
 
 **Linguagem de Definição de Dados - DDL**
 ```
-CREATE RECORD → define um tipo de registro com seus campos
-CREATE SET → define um conjunto (relacionamento) entre registros
-ALTER RECORD/SET → modifica definições
-DROP RECORD/SET → remove tipos de registros ou conjuntos
+CREATE RECORD      → define um tipo de registro com seus campos
+CREATE SET         → define um conjunto (relacionamento) entre registros
+ALTER RECORD/SET   → modifica definições
+DROP RECORD/SET    → remove tipos de registros ou conjuntos
 ```
 **Linguagem de Manipulação de Dados - DML**
 ```
-FIND → localiza uma ocorrência de registro
-GET → recupera o registro atual
-INSERT → insere um novo registro em um conjunto
-DELETE → remove um registro de um conjunto
-MODIFY → altera campos de um registro
-CONNECT → conecta um registro membro a um conjunto
-DISCONNECT → desconecta um registro membro de um conjunto
-NAVIGATE → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND NEXT, FIND PRIOR)
+FIND               → localiza uma ocorrência de registro
+GET                → recupera o registro atual
+INSERT             → insere um novo registro em um conjunto
+DELETE             → remove um registro de um conjunto
+MODIFY             → altera campos de um registro
+CONNECT            → conecta um registro membro a um conjunto
+DISCONNECT         → desconecta um registro membro de um conjunto
+NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND NEXT, FIND PRIOR)
 ```
 
 ## SGBDs
