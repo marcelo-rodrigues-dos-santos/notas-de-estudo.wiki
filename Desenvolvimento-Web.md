@@ -17,3 +17,13 @@
          - Tomcat, Jetty
       - **Application Server**
          - JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE
+- **JSP** (*Java Server Page*)
+   - Sintaxe básica
+
+```
+<%--   --%>        → Comentários
+<% @     %>        → Diretivas
+<%!      %>        → Declaração;
+<%=      %>        → Expressão
+<%       %>        → Scriplet;
+```
