@@ -12,14 +12,10 @@
 
 | Linguagem de Definição de Dados - DDL | Linguagem de Manipulação de Dados - DML |
 | --- | --- |
-|
-```
-CREATE RECORD → define um tipo de registro com seus campos
-```
-| FIND → localiza uma ocorrência de registro |
-| CREATE SET → define um conjunto (relacionamento) entre registros | GET → recupera o registro atual |
-| ALTER RECORD/SET → modifica definições | INSERT → insere um novo registro em um conjunto |
-| DROP RECORD/SET → remove tipos de registros ou conjuntos | DELETE → remove um registro de um conjunto |
+| CREATE RECORD → define um tipo de registro com seus campos<br>CREATE SET → define um conjunto (relacionamento) entre registros<br>ALTER RECORD/SET → modifica definições<br>DROP RECORD/SET → remove tipos de registros ou conjuntos | FIND → localiza uma ocorrência de registro |
+|  | GET → recupera o registro atual |
+|  | INSERT → insere um novo registro em um conjunto |
+|  | DELETE → remove um registro de um conjunto |
 |  | MODIFY → altera campos de um registro |
 |  |CONNECT → conecta um registro membro a um conjunto |
 |  | DISCONNECT → desconecta um registro membro de um conjunto |
