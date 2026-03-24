@@ -35,6 +35,8 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - Identificador
       - Nome
       - Tempo de vida
+         - Persistente
+         - Transiente
       - Estrutura
       - Criação
 
