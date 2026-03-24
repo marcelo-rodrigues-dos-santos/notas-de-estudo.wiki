@@ -23,13 +23,15 @@
       - JNDI (*Java Naming and Directory Interface*) → localização de recursos
       - Concurrency Utilities → gerenciamento de threads e tarefas assíncronas
    - **Containers**
-      - **Servidores de Aplicação** (AS - *Application Server*)
+      - **Web Container**
+      - **EJB Container**
+      - **Containers Servlet**
+         - Tomcat
+         - Jetty
+      - **Application Server**
          - JBoss AS/Wildfly (Red Hat)
          - JEUS (TmaxSoft)
          - GlassFish (Oracle)
          - WebLogic Server (Oracle)
          - WebSphere (IBM)
          - TomEE (Apache)
-      - **Containers Servlet**
-         - Tomcat
-         - Jetty
