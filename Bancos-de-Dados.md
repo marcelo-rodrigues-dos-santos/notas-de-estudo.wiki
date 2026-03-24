@@ -46,35 +46,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - Nomeação (*Naming*)
       - Alcançabilidade (*Reachability*)
 - **Bancos de Dados Distribuídos**
-   - **Fragmentação**
-      - Horizontal: separação por **linhas** (aumenta o número de nós)
-      - Vertical: separação por **colunas** (aumenta a performance)
-   - **Distribuição**
-      - Homogênea: mesmo SGBD
-      - Heterogênea: diferentes SGBDs
-   - **Transparência de dados**
-      - Localização, fragmentação, replicação, falhas, concorrência, desempenho
-   - Modelo **Strict Consistency** = sempre retorna valores atualizados
-   - **Teorema CAP** (Teorema de Brewer)
-      - **C**onsistency
-      - **A**vailability
-      - **P**artition Tolerance
-   - **Princípios BASE**
-      - **B**asic **A**vailability (Disponibilidade Básica)
-      - **S**oft State (Estado Flexível)
-      - **E**ventual Consistency (Consistência Eventual)
-   - **Consenso Distribuído**
-      - 3 Pilares
-         - Acordo, Validade, Terminação
-      - Protocolos de Consenso
-         - Paxos (*Proposers, Acceptors, Learners*)
-         - Raft (Líder, Seguidores, Candidatos)
-         - PBFT
-   - Tipos de falhas
-      - Falha de Crash: o componente para (falha abruptamente) e permanece indisponível
-      - Falha de Omissão: o componente não responde a algumas entradas
-      - Falha de Temporização: o componente responde muito cedo ou muito tarde
-      - Falha Bizantina: o componente se comporta de forma arbitrária
+
 
 ## SGBDs
 - **Características básicas**:
@@ -186,6 +158,81 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 | Integrações nativas | Ecossistema AWS | Ecossistema Microsoft | Ecossistema Google Cloud |
 | Diferencial principal | Variedade de BDs e facilidade de uso | Automação, segurança (TDE, MFA) e integração com soluções MS | Escala global (TrueTime), consistência forte |
 
+## Bancos de Dados Distribuídos
+- **Fragmentação**
+   - Horizontal: separação por **linhas** (aumenta o número de nós)
+   - Vertical: separação por **colunas** (aumenta a performance)
+- **Distribuição**
+   - Homogênea: mesmo SGBD
+   - Heterogênea: diferentes SGBDs
+- **Replicação**
+   - Síncrona
+   - Assíncrona
+- **Transparência de dados**
+   - Localização, fragmentação, replicação, falhas, concorrência, desempenho
+- **Strict Consistency** = sempre retorna valores atualizados
+- **Teorema CAP** (Teorema de Brewer)
+   - **C**onsistency
+   - **A**vailability
+   - **P**artition Tolerance
+- **Princípios BASE**
+   - **B**asic **A**vailability (Disponibilidade Básica)
+   - **S**oft State (Estado Flexível)
+   - **E**ventual Consistency (Consistência Eventual)
+- **Consenso Distribuído**
+   - 3 Pilares
+      - Acordo, Validade, Terminação
+   - Protocolos de Consenso
+      - Paxos (*Proposers, Acceptors, Learners*)
+      - Raft (Líder, Seguidores, Candidatos)
+      - PBFT
+- Tipos de falhas
+   - Falha de Crash: o componente para (falha abruptamente) e permanece indisponível
+   - Falha de Omissão: o componente não responde a algumas entradas
+   - Falha de Temporização: o componente responde muito cedo ou muito tarde
+   - Falha Bizantina: o componente se comporta de forma arbitrária
+
+## DataOps
+- **Definição**: Metodologia para a **governança** dos dados através da criação e **automação** de **pipelines de dados**
+- **Características**: Rastreabilidade, Reprodutibilidade, Observabilidade, Colaboração, Autoatendimento, Democratização
+- **Automação e Governança de *pipelines* de dados**
+   - **Orquestração**:
+     - Agendamento, paralelismo, *retries* e *checkpoints*
+     - Apache Airflow, Dagster, Prefect
+   - **Versionamento de dados**
+     - Implementação: o versionamento armazena metadados (como hashes e ponteiros) que representam o estado dos arquivos em um determinado momento
+     - DVC (*Data Version Control*), Delta Lake, Apache Hudi
+   - **Testes automatizados**:
+     - Teste de **Schema** (visa a garantir que o esquema de entrada e saída esteja conforme o esperado)
+     - Teste de **Qualidade/Integridade** (aplica regras de qualidade de dados (QD) no código de transfomação)
+     - Teste de **Distribuição** (verifica se a distribuição estatística dos dados mudou drasticamente)
+   - **Monitoramento contínuo**:
+     - Monitoramento **Técnico** (desempenho da *pipeline*)
+     - Monitoramento de **Qualidade** (*drifts* e anomalias)
+     - Prometeus, Grafana
+
+## Data Mesh / Data Fabric
+- **Data Mesh**
+   - Conceitos:
+     - Orientação ao **domínio**
+     - Dado como **produto**
+     - Plataforma **self-service**
+     - **Governança federada**
+   - Benefícios:
+     - Democratização dos dados
+     - Interoperabilidade
+     - Segurança e conformidade
+- **Data Fabric**
+   - Conceitos:
+     - **Integração**
+     - **Virtualização de Dados**
+     - **Catálogo Unificado**
+     - **Acesso Unificado**
+     - **Governança Unificada**
+     - **Automação inteligente**
+       - Metadados ativos
+       - Machine Learning
+
 ## Governança de Dados (DAMA DMBOK)
 - **Arquitetura de Dados**
    - Define **modelos** de dados (conceitual, lógico e físico)
@@ -231,44 +278,3 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
      - **Data Owner** -> **Data Steward** -> **Data Custodian**
 
 ![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
-
-## DataOps
-- **Definição**: Metodologia para a **governança** dos dados através da criação e **automação** de **pipelines de dados**
-- **Características**: Rastreabilidade, Reprodutibilidade, Observabilidade, Colaboração, Autoatendimento, Democratização
-- **Automação e Governança de *pipelines* de dados**
-   - **Orquestração**:
-     - Agendamento, paralelismo, *retries* e *checkpoints*
-     - Apache Airflow, Dagster, Prefect
-   - **Versionamento de dados**
-     - Implementação: o versionamento armazena metadados (como hashes e ponteiros) que representam o estado dos arquivos em um determinado momento
-     - DVC (*Data Version Control*), Delta Lake, Apache Hudi
-   - **Testes automatizados**:
-     - Teste de **Schema** (visa a garantir que o esquema de entrada e saída esteja conforme o esperado)
-     - Teste de **Qualidade/Integridade** (aplica regras de qualidade de dados (QD) no código de transfomação)
-     - Teste de **Distribuição** (verifica se a distribuição estatística dos dados mudou drasticamente)
-   - **Monitoramento contínuo**:
-     - Monitoramento **Técnico** (desempenho da *pipeline*)
-     - Monitoramento de **Qualidade** (*drifts* e anomalias)
-     - Prometeus, Grafana
-
-## Data Mesh / Data Fabric
-- **Data Mesh**
-   - Conceitos:
-     - Orientação ao **domínio**
-     - Dado como **produto**
-     - Plataforma **self-service**
-     - **Governança federada**
-   - Benefícios:
-     - Democratização dos dados
-     - Interoperabilidade
-     - Segurança e conformidade
-- **Data Fabric**
-   - Conceitos:
-     - **Integração**
-     - **Virtualização de Dados**
-     - **Catálogo Unificado**
-     - **Acesso Unificado**
-     - **Governança Unificada**
-     - **Automação inteligente**
-       - Metadados ativos
-       - Machine Learning
