@@ -5,7 +5,7 @@
    - Os registros são conectados por ligações
    - Um registro-pai pode ter vários filhos, mas cada registro-filho só pode ter um pai
    - Permite representar relacionamentos do tipo 1:1 e 1:N, mas não consegue representar relacionamentos N:M
-- **Modelo em Rede**
+- **Modelo em Rede (Modelo CODASYL)**
    - Mesma ideia do modelo hierárquico, só que elimina o conceito de hierarquia
    - Um registro-pai pode ter vários filhos e um registro-filho pode ter mais de um pai
    - Permite representar relacionamentos N:M
