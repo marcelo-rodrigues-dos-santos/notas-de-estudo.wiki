@@ -46,7 +46,9 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - Nomeação (*Naming*)
       - Alcançabilidade (*Reachability*)
 - **Bancos de Dados Distribuídos**
-   - Tipos de **fragmentação/armazenamento** = Horizontal e Vertical
+   - Tipos de **fragmentação/armazenamento**
+      - Horizontal = separação por **linhas**
+      - Vertical = separação por **colunas**
    - Níveis de **distribuição** = homogênea e heterogênea
    - Tipos de **transparência** = localização, fragmentação, replicação, falhas, concorrência, desempenho
    - **Teorema CAP** (Teorema de Brewer)
