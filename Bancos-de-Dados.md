@@ -10,15 +10,14 @@
    - Um registro-pai pode ter vários filhos e um registro-filho pode ter mais de um pai
    - Permite representar relacionamentos N:M
 
-. **Linguagem de Definição de Dados - DDL**
+**Linguagem de Definição de Dados - DDL**
 ```
 CREATE RECORD → define um tipo de registro com seus campos
 CREATE SET → define um conjunto (relacionamento) entre registros
 ALTER RECORD/SET → modifica definições
 DROP RECORD/SET → remove tipos de registros ou conjuntos
 ```
-
-** Linguagem de Manipulação de Dados - DML**
+ - ** Linguagem de Manipulação de Dados - DML**
 ```
 FIND → localiza uma ocorrência de registro
 GET → recupera o registro atual
