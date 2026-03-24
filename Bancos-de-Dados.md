@@ -46,8 +46,9 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - Nomeação (*Naming*)
       - Alcançabilidade (*Reachability*)
 - **Bancos de Dados Distribuídos**
-   - Fragmentação/armazenamento
-      - Horizontal e Vertical
+   - Tipos de **fragmentação/armazenamento** = Horizontal e Vertical
+   - Níveis de **distribuição** = homogênea e heterogênea
+   - Tipos de **transparência** = localização, fragmentação, replicação, falhas, concorrência, desempenho
    - **Teorema CAP** (Teorema de Brewer)
       - **C**onsistency
       - **A**vailability
@@ -56,6 +57,13 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - **B**asic **A**vailability (Disponibilidade Básica)
       - **S**oft State (Estado Flexível)
       - **E**ventual Consistency (Consistência Eventual)
+   - **Consenso Distribuído**
+      - 3 Pilares
+         - Acordo, Validade, Terminação
+      - Protocolos de Consenso
+         - Paxos (*Proposers, Acceptors, Learners*)
+         - Raft (Líder, Seguidores, Candidatos)
+         - PBFT (falhas bizantinas)
 
 ## SGBDs
 - **Características básicas**:
