@@ -1,37 +1,19 @@
 ## J2EE / Java EE
 - **Arquitetura de Componentes**
    - **Camada de Apresentação** (*Web Components*)
-      - Servlet
-      - JSP
-      - Filters
-      - Listeners
+      - Servlet, JSP, Filters, Listeners
    - **Camada de Negócio** (*Business Components*)
-      - EJB (*Enterprise Java Beans*)
-      - CDI (*Contexts and Dependency Injection*)
-      - *Managed Beans*
+      - EJB, CDI, *Managed Beans*
    - **Camada de Persistência** (*Persistence Components*)
-      - JDBC (*Java Database Connectivity*)
-      - JPA (*Java Persistence API*)
+      - JDBC, JPA
    - **Camada de Integração** (*Integration Components*)
-      - JMS (*Java Message Service*) 
-      - JavaMail API
-      - JCA (Java Connector Architecture)
-      - JAX-WS / JAX-RS
+      - JMS. JavaMail API, JCA, JAX-WS / JAX-RS
    - **Serviços Transversais** (*Platform Services*)
-      - JAAS (declarativa e programática) → autenticação e autorização
-      - JTA (*Java Transaction API*) → controle de transações distribuídas
-      - JNDI (*Java Naming and Directory Interface*) → localização de recursos
-      - Concurrency Utilities → gerenciamento de threads e tarefas assíncronas
+      - JAAS, JTA, JNDI, *Concurrency Utilities*
    - **Containers**
       - **Web Container**
       - **EJB Container**
       - **Containers Servlet**
-         - Tomcat
-         - Jetty
+         - Tomcat, Jetty
       - **Application Server**
-         - JBoss AS/Wildfly (Red Hat)
-         - JEUS (TmaxSoft)
-         - GlassFish (Oracle)
-         - WebLogic Server (Oracle)
-         - WebSphere (IBM)
-         - TomEE (Apache)
+         - JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE
