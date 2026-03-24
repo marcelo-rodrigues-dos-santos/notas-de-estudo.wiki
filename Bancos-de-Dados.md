@@ -33,7 +33,8 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 - **Modelo Orientado a Objetos (ODMS)**
    - **OQL** (*Object Query Language*)
    - Um objeto é composto por 5 aspectos
-      - Identificador
+      - Identificador (*Object Identifier - OID*)
+         - Gerado pelo sistema
       - Nome
       - Tempo de vida
          - Persistente
