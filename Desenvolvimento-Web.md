@@ -1,4 +1,4 @@
-## Java EE
+## J2EE / Java EE
 - **Arquitetura de Componentes**
    - **Camada de Apresentação** (*Web Components*)
       - Servlet
