@@ -6,3 +6,10 @@
    - WebLogic Server (Oracle)
    - WebSphere (IBM)
    - TomEE (Apache)
+- **Containers Servlet**
+   - Tomcat
+   - Jetty
+- **Arquitetura de Componentes**
+   - Camada de Apresentação
+   - Camada de Negócio
+   - Camada de Persistência
