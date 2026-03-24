@@ -1,34 +1,35 @@
 ## Java EE
-- **Servidores de Aplicação (AS - *Application Server*) JavaEE**
-   - JBoss AS/Wildfly (Red Hat)
-   - JEUS (TmaxSoft)
-   - GlassFish (Oracle)
-   - WebLogic Server (Oracle)
-   - WebSphere (IBM)
-   - TomEE (Apache)
-- **Containers Servlet**
-   - Tomcat
-   - Jetty
 - **Arquitetura de Componentes**
-   - Camada Web (*Web Components*)
+   - **Camada de Apresentação** (*Web Components*)
       - Servlet
       - JSP
       - Filters
       - Listeners
-   - Camada de Negócio (*Business Components*)
+   - **Camada de Negócio** (*Business Components*)
       - EJB (*Enterprise Java Beans*)
       - CDI (*Contexts and Dependency Injection*)
       - *Managed Beans*
-   - Camada de Persistência (*Persistence Components*)
+   - **Camada de Persistência** (*Persistence Components*)
       - JDBC (*Java Database Connectivity*)
       - JPA (*Java Persistence API*)
-   - Camada de Integração (*Integration Components*)
+   - **Camada de Integração** (*Integration Components*)
       - JMS (*Java Message Service*) 
       - JavaMail API
       - JCA (Java Connector Architecture)
       - JAX-WS / JAX-RS
-   - **Serviços Transversais (*Platform Services*)**
+   - **Serviços Transversais** (*Platform Services*)
       - JAAS (declarativa e programática) → autenticação e autorização
       - JTA (*Java Transaction API*) → controle de transações distribuídas
       - JNDI (*Java Naming and Directory Interface*) → localização de recursos
       - Concurrency Utilities → gerenciamento de threads e tarefas assíncronas
+   - **Containers**
+      - **Servidores de Aplicação** (AS - *Application Server*)
+         - JBoss AS/Wildfly (Red Hat)
+         - JEUS (TmaxSoft)
+         - GlassFish (Oracle)
+         - WebLogic Server (Oracle)
+         - WebSphere (IBM)
+         - TomEE (Apache)
+      - **Containers Servlet**
+         - Tomcat
+         - Jetty
