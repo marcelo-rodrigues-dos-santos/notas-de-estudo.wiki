@@ -161,7 +161,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
    - Híbrida
 - **Distribuição**
    - Homogênea: mesmo SGBD
-   - Heterogênea: diferentes SGBDs
+   - Heterogênea: diferentes SGBDs (federados)
 - **Replicação**
    - Síncrona (*strict consistency*)
    - Assíncrona (*lazy propagation*)
