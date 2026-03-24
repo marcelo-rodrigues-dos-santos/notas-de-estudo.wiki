@@ -1,5 +1,5 @@
 ## Modelos
-- **Modelo hierárquico**
+- **Modelo Hierárquico**
    - Dados são armazenados em **registros**
       - **Registro Proprietário**: é o registro pai
       - **Registro Membro**: são os registros filhos
@@ -7,7 +7,7 @@
    - Os registros são conectados por ligações
    - Um registro-pai pode ter vários filhos, mas cada registro-filho só pode ter um pai
    - Permite representar relacionamentos do tipo 1:1 e 1:N, mas não consegue representar relacionamentos N:M
-- **Modelo em Rede (Modelo CODASYL)**
+- **Modelo Em Rede (Modelo CODASYL)**
    - Mesma ideia do modelo hierárquico, só que elimina o conceito de hierarquia
    - Um registro-pai pode ter vários filhos e um registro-filho pode ter mais de um pai
    - Permite representar relacionamentos N:M
@@ -30,6 +30,13 @@ CONNECT            → conecta um registro membro a um conjunto
 DISCONNECT         → desconecta um registro membro de um conjunto
 NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND NEXT, FIND PRIOR)
 ```
+- **Modelo Orientado a Objetos**
+   - Um objeto é composto por 5 aspectos
+      - Identificador
+      - Nome
+      - Tempo de vida
+      - Estrutura
+      - Criação
 
 ## SGBDs
 - **Características básicas**:
