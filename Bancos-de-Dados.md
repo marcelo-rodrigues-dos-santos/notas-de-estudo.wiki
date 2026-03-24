@@ -10,16 +10,24 @@
    - Um registro-pai pode ter vários filhos e um registro-filho pode ter mais de um pai
    - Permite representar relacionamentos N:M
 
-| Linguagem de Definição de Dados - DDL | Linguagem de Manipulação de Dados - DML |
-| --- | --- |
-| CREATE RECORD → define um tipo de registro com seus campos<br>CREATE SET → define um conjunto (relacionamento) entre registros<br>ALTER RECORD/SET → modifica definições<br>DROP RECORD/SET → remove tipos de registros ou conjuntos | FIND → localiza uma ocorrência de registro |
-|  | GET → recupera o registro atual |
-|  | INSERT → insere um novo registro em um conjunto |
-|  | DELETE → remove um registro de um conjunto |
-|  | MODIFY → altera campos de um registro |
-|  |CONNECT → conecta um registro membro a um conjunto |
-|  | DISCONNECT → desconecta um registro membro de um conjunto |
-|  | NAVIGATE → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND NEXT, FIND PRIOR) |
+**Linguagem de Definição de Dados - DDL**
+```
+CREATE RECORD → define um tipo de registro com seus campos
+CREATE SET → define um conjunto (relacionamento) entre registros
+ALTER RECORD/SET → modifica definições
+DROP RECORD/SET → remove tipos de registros ou conjuntos
+```
+** Linguagem de Manipulação de Dados - DML**
+```
+FIND → localiza uma ocorrência de registro
+GET → recupera o registro atual
+INSERT → insere um novo registro em um conjunto
+DELETE → remove um registro de um conjunto
+MODIFY → altera campos de um registro
+CONNECT → conecta um registro membro a um conjunto
+DISCONNECT → desconecta um registro membro de um conjunto
+NAVIGATE → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND NEXT, FIND PRIOR)
+```
 
 ## SGBDs
 - **Características básicas**:
