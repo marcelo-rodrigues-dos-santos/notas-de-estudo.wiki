@@ -21,9 +21,9 @@
    - Sintaxe básica
 
 ```
-<%--   --%>        → Comentários
-<% @     %>        → Diretivas
-<%!      %>        → Declaração;
-<%=      %>        → Expressão
-<%       %>        → Scriplet;
+<%--  --%>        → Comentários
+<%@     %>        → Diretivas
+<%!     %>        → Declaração;
+<%=     %>        → Expressão
+<%      %>        → Scriplet;
 ```
