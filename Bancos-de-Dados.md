@@ -53,9 +53,9 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - **A**vailability
       - **P**artition Tolerance
    - **Princípios BASE**
-      - *Basic Availability* (Disponibilidade Básica)
-      - *Soft State* (Estado Flexível)
-      - *Eventual Consistency* (Consistência Eventual)
+      - **B**asic **A**vailability (Disponibilidade Básica)
+      - **S**oft State (Estado Flexível)
+      - **E**ventual Consistency (Consistência Eventual)
 
 ## SGBDs
 - **Características básicas**:
