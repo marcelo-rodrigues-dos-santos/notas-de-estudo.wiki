@@ -48,6 +48,14 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 - **Bancos de Dados Distribuídos**
    - Fragmentação/armazenamento
       - Horizontal e Vertical
+   - **Teorema CAP** (Teorema de Brewer)
+      - **C**onsistency
+      - **A**vailability
+      - **P**artition Tolerance
+   - **Princípios BASE**
+      - *Basic Availability* (Disponibilidade Básica)
+      - *Soft State* (Estado Flexível)
+      - *Eventual Consistency* (Consistência Eventual)
 
 ## SGBDs
 - **Características básicas**:
