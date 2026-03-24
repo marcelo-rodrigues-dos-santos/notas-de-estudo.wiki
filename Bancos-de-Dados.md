@@ -158,6 +158,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 - **Fragmentação**
    - Horizontal: separação por **linhas** (aumenta o número de nós)
    - Vertical: separação por **colunas** (aumenta a performance)
+   - Híbrida
 - **Distribuição**
    - Homogênea: mesmo SGBD
    - Heterogênea: diferentes SGBDs
