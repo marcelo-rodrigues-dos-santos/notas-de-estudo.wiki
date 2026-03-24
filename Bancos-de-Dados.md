@@ -45,6 +45,9 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
    - **Mecanismos de Persistência**
       - Nomeação (*Naming*)
       - Alcançabilidade (*Reachability*)
+- **Bancos de Dados Distribuídos**
+   - Fragmentação/armazenamento
+      - Horizontal e Vertical
 
 ## SGBDs
 - **Características básicas**:
