@@ -45,19 +45,15 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
    - **Mecanismos de Persistência**
       - Nomeação (*Naming*)
       - Alcançabilidade (*Reachability*)
-- **Bancos de Dados Distribuídos**
-
-
 ## SGBDs
-- **Características básicas**:
+- **Características básicas**
    - Natureza autodescritiva de um sistema de banco de dados, i.e, os metadados
    - Isolamento entre programas e dados, e abstração de dados
    - Suporte a múltiplas visões de dados
    - Compartilhamento de dados e processamento de transações
-
-- **Papéis**: <br>
-   - **DBA** (Administrador de Banco de Dados) <br>
-   - **AD** (Administrador de Dados) <br>
+- **Papéis**
+   - **DBA** (Administrador de Banco de Dados)
+   - **AD** (Administrador de Dados)
 
 | **CONCEITOS / FERRAMENTAS** | **COMPONENTES** | **SGBDs RELACIONAIS** |
 | --- | --- | --- |
