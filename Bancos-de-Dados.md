@@ -35,6 +35,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
    - Um objeto é composto por 5 aspectos
       - Identificador (*Object Identifier - OID*)
          - Gerado pelo sistema
+         - **Swizzling** = troca do OID por um endereço na memória principal e viceversa
       - Nome
       - Tempo de vida
          - Persistente
