@@ -167,6 +167,8 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
    - Assíncrona (*lazy propagation*)
    - Unidirecional (*master-slave*)
    - Bidirecional (multimaster ou *update-anywhere*)
+   - *Full-volume Mirroring*
+   - *Pointer-based Virtual Replication*
 - **Transparência de dados**
    - Localização, fragmentação, replicação, falhas, concorrência, desempenho
 - **Teorema CAP** (Teorema de Brewer)
