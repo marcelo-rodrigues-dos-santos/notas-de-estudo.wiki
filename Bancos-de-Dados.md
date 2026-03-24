@@ -32,7 +32,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 ```
 - **Modelo Orientado a Objetos (ODMS)**
    - **OQL** (*Object Query Language*)
-   - Um objeto é composto por 5 aspectos
+   - Um objeto é composto por **5 aspectos**
       - Identificador (*Object Identifier - OID*)
          - Gerado pelo sistema
          - **Swizzling** = troca do OID por um endereço na memória principal e viceversa
