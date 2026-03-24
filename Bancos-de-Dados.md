@@ -17,6 +17,7 @@ CREATE SET → define um conjunto (relacionamento) entre registros
 ALTER RECORD/SET → modifica definições
 DROP RECORD/SET → remove tipos de registros ou conjuntos
 ```
+
 ** Linguagem de Manipulação de Dados - DML**
 ```
 FIND → localiza uma ocorrência de registro
