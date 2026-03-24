@@ -30,7 +30,8 @@ CONNECT            → conecta um registro membro a um conjunto
 DISCONNECT         → desconecta um registro membro de um conjunto
 NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND NEXT, FIND PRIOR)
 ```
-- **Modelo Orientado a Objetos**
+- **Modelo Orientado a Objetos (ODMS)**
+   - **OQL** (*Object Query Language*)
    - Um objeto é composto por 5 aspectos
       - Identificador
       - Nome
@@ -39,6 +40,9 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
          - Transiente
       - Estrutura
       - Criação
+   - **Mecanismos de Persistência**
+      - Nomeação (*Naming*)
+      - Alcançabilidade (*Reachability*)
 
 ## SGBDs
 - **Características básicas**:
