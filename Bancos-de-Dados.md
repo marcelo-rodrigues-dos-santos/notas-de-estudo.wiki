@@ -1,6 +1,8 @@
 ## Modelos
 - **Modelo hierárquico**
    - Dados são armazenados em **registros**
+      - **Registro Proprietário**: é o registro pai
+      - **Registro Membro**: são os registros filhos
    - Cada registro é formado por **campos**
    - Os registros são conectados por ligações
    - Um registro-pai pode ter vários filhos, mas cada registro-filho só pode ter um pai
