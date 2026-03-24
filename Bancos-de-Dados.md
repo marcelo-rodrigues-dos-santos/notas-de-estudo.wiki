@@ -162,10 +162,10 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
    - Homogênea: mesmo SGBD
    - Heterogênea: diferentes SGBDs
 - **Replicação**
-   - Síncrona (**Strict Consistency**)
-   - Assíncrona
+   - Síncrona (*strict consistency*)
+   - Assíncrona (*lazy propagation*)
    - Unidirecional (*master-slave*)
-   - Bidirecional (*multimaster*)
+   - Bidirecional (multimaster ou *update-anywhere*)
 - **Transparência de dados**
    - Localização, fragmentação, replicação, falhas, concorrência, desempenho
 - **Teorema CAP** (Teorema de Brewer)
@@ -183,7 +183,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - Paxos (*Proposers, Acceptors, Learners*)
       - Raft (Líder, Seguidores, Candidatos)
       - PBFT
-- Tipos de falhas
+- **Tipos de falhas**
    - Falha de Crash: o componente para (falha abruptamente) e permanece indisponível
    - Falha de Omissão: o componente não responde a algumas entradas
    - Falha de Temporização: o componente responde muito cedo ou muito tarde
