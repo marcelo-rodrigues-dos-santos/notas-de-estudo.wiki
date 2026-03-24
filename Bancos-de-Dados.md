@@ -69,7 +69,12 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - Protocolos de Consenso
          - Paxos (*Proposers, Acceptors, Learners*)
          - Raft (Líder, Seguidores, Candidatos)
-         - PBFT (falhas bizantinas)
+         - PBFT
+   - Tipos de falhas
+      - Falha de Crash: o componente para (falha abruptamente) e permanece indisponível
+      - Falha de Omissão: o componente não responde a algumas entradas
+      - Falha de Temporização: o componente responde muito cedo ou muito tarde
+      - Falha Bizantina: o componente se comporta de forma arbitrária
 
 ## SGBDs
 - **Características básicas**:
