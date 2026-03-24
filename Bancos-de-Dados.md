@@ -51,6 +51,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
       - Vertical = separação por **colunas**
    - Níveis de **distribuição** = homogênea e heterogênea
    - Tipos de **transparência** = localização, fragmentação, replicação, falhas, concorrência, desempenho
+   - Modelo **Strict Consistency** = sempre retorna valores atualizados
    - **Teorema CAP** (Teorema de Brewer)
       - **C**onsistency
       - **A**vailability
