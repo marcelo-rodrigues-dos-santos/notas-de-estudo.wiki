@@ -80,7 +80,8 @@
    - RPC
    - RMI
    - CORBA
-
+### XML
+### SOAP
 ### REST
 - Anotações
 ```
