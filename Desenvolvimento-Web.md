@@ -23,9 +23,9 @@
    - Descritor de implantação: arquivo **web.xml**
    - Formato de empacotamento: arquivo **.ear** (módulos .jar, .war, .rar integrados)
 - **JSP** (*Java Server Page*)
-   - Sintaxe básica
-
 ```
+# Sintaxe básica
+
 <%--  --%>        → Comentários
 <%@     %>        → Diretivas
 <%!     %>        → Declaração;
