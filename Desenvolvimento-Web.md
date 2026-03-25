@@ -1,7 +1,7 @@
 ## J2EE / Java EE
 - **Arquitetura de Componentes**
    - **Camada de Apresentação** (*Web Components*)
-      - Servlet, JSP, Filters, Listeners
+      - Servlet, JSP, JSF, Filters, Listeners
    - **Camada de Negócio** (*Business Components*)
       - EJB, CDI, *Managed Beans*
    - **Camada de Persistência** (*Persistence Components*)
