@@ -19,6 +19,13 @@
          - **Containers Servlet** (Tomcat, Jetty)
          - **Application Server** (JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE)
       - **EJB Container**
+- **Papéis**
+   - Desenvolvedor de componentes (*Application Component Provider*)
+   - Montador da aplicação (*Application Assembler*)
+   - Responsável pela implantação (*Deployer*)
+   - Administrador do sistema (*System Administrator*)
+   - Fornecedor de ferramentas (*Tool Privider*)
+   - Fornecedor da plataforma (*Plattform Provider*)
 - **Deployment**
    - Descritor de implantação: arquivo **web.xml**
    - Formato de empacotamento: arquivo **.ear** (módulos .jar, .war, .rar integrados)
