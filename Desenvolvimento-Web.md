@@ -3,7 +3,7 @@
    - **Camada Cliente** (*Client Components*)
       - Web Browsers, Applets
    - **Camada Web** (*Web Components*)
-      - Servlet, JSP, JSF, , Portlets, Filters, Listeners
+      - Servlet, JSP, JSF, Portlets, Filters, Listeners
    - **Camada de Negócio** (*Business Components*)
       - EJB
       - CDI (@RequestScoped, @ApplicationScoped, @SessionScoped, @ConversationScoped e @Dependent)
