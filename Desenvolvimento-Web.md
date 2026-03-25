@@ -31,6 +31,7 @@
    - Formato de empacotamento: **EAR** (*Enterprise Archive*): módulos .jar, .war, .rar integrados
 - **Ferramentas**
    - BIRT: visualização de dados e relatórios
+   - IReport: designer para relatórios a JasperReports, layouts sofisticados
 - **JSP** (*Java Server Page*)
 ```
 # Sintaxe básica
