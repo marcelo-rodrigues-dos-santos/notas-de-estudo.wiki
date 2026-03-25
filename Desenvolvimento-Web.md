@@ -15,6 +15,7 @@
    - **Camada de Infraestrutura** (*Platform Services*)
       - JAAS, JTA, JNDI, *Concurrency Utilities*
    - **Containers**
+      - **Application Client Container**
       - **Web Container**
          - **Containers Servlet** (Tomcat, Jetty)
          - **Application Server** (JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE)
