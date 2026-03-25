@@ -29,6 +29,9 @@
 - **Deployment**
    - Descritor de implantação: arquivo **web.xml**
    - Formato de empacotamento: arquivo **.ear** (módulos .jar, .war, .rar integrados)
+- **Ferramentas**
+   - BIRT: visualização de dados e relatórios
+
 - **JSP** (*Java Server Page*)
 ```
 # Sintaxe básica
