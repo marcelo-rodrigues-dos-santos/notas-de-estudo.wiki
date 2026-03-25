@@ -33,6 +33,7 @@
    - BIRT: visualização de dados e relatórios
    - IReport: designer para relatórios a JasperReports, layouts sofisticados
    - StAx E JAXP: processamento de XML pelo Java
+   - JSTL (*JavaServer Pages Standard Tag Library*): biblioteca de tags padrão para JSP
    - JMX: monitoramento e gerenciamento aplicações Java
       - Camada de Instrumentação
       - Camada do Agente
