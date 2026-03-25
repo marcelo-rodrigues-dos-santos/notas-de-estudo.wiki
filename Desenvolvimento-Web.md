@@ -12,11 +12,9 @@
       - JAAS, JTA, JNDI, *Concurrency Utilities*
    - **Containers**
       - **Web Container**
+         - **Containers Servlet** (Tomcat, Jetty)
+         - **Application Server** (JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE)
       - **EJB Container**
-      - **Containers Servlet**
-         - Tomcat, Jetty
-      - **Application Server**
-         - JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE
 - **Deployment**
    - Empacotamento em arquivos .ear (módulos .jar, .war, .rar integrados)
 - **JSP** (*Java Server Page*)
