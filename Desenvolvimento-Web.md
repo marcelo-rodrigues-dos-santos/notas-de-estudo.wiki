@@ -30,10 +30,11 @@
 - **Deployment**
    - Descritor de implantação: arquivo **web.xml**
    - Formato de empacotamento: **EAR** (*Enterprise Archive*): módulos .jar, .war, .rar integrados
-- **Ferramentas**
+- **Ferramentas/Tecnologias**
    - BIRT: visualização de dados e relatórios
    - IReport: designer para relatórios a JasperReports, layouts sofisticados
-   - StAx E JAXP: processamento de XML pelo Java
+   - StAx e JAXP: processamento de XML
+   - JSON-P: processamento de JSON
    - JSTL (*JavaServer Pages Standard Tag Library*): biblioteca de tags padrão para JSP
    - JMX: monitoramento e gerenciamento aplicações Java
       - Camada de Instrumentação
