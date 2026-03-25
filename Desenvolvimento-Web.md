@@ -12,7 +12,7 @@
       - JDBC, JPA
    - **Camada de Integração** (*Integration Components*)
       - JMS. JavaMail API, JCA, JAX-WS / JAX-RS
-   - **Serviços Transversais** (*Platform Services*)
+   - **Camada de Infraestrutura** (*Platform Services*)
       - JAAS, JTA, JNDI, *Concurrency Utilities*
    - **Containers**
       - **Web Container**
