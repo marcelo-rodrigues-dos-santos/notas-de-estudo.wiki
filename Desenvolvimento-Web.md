@@ -32,7 +32,7 @@
 <%=     %>        → Expressão
 <%      %>        → Scriplet;
 ```
-### Java EE Design Patterns
+### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
 |-----------------------------|--------------------------------|--------------------------------------------------------|
 | Arquitetural                | MVC                            | Separa aplicação em Model, View e Controller           |
