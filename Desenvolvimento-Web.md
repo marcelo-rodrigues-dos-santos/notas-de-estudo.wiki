@@ -20,12 +20,12 @@
          - **Application Server** (JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE)
       - **EJB Container**
 - **Papéis**
-   - Desenvolvedor de componentes (*Application Component Provider*)
-   - Montador da aplicação (*Application Assembler*)
-   - Responsável pela implantação (*Deployer*)
-   - Administrador do sistema (*System Administrator*)
-   - Fornecedor de ferramentas (*Tool Privider*)
-   - Fornecedor da plataforma (*Plattform Provider*)
+   - Provedor de Componente de Aplicativo (*Application Component Provider*)
+   - Montador de Aplicativo (*Application Assembler*)
+   - Implementador (*Deployer*)
+   - Administrador de Sistema (*System Administrator*)
+   - Provedor de Ferramentas (*Tool Privider*)
+   - Provedor da Plataforma (*Plattform Provider*)
 - **Deployment**
    - Descritor de implantação: arquivo **web.xml**
    - Formato de empacotamento: arquivo **.ear** (módulos .jar, .war, .rar integrados)
