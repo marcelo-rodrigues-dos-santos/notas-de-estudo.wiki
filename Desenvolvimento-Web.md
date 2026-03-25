@@ -20,7 +20,8 @@
          - **Application Server** (JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE)
       - **EJB Container**
 - **Deployment**
-   - Empacotamento em arquivos .ear (módulos .jar, .war, .rar integrados)
+   - Descritor de implantação: arquivo **web.xml**
+   - Formato de empacotamento: arquivo **.ear** (módulos .jar, .war, .rar integrados)
 - **JSP** (*Java Server Page*)
    - Sintaxe básica
 
