@@ -31,3 +31,27 @@
 <%=     %>        → Expressão
 <%      %>        → Scriplet;
 ```
+### Java EE Design Patterns
+| Categoria                   | Design Pattern                 | Descrição resumida                                     |
+|-----------------------------|--------------------------------|--------------------------------------------------------|
+| Arquitetural                | MVC                            | Separa aplicação em Model, View e Controller           |
+| Apresentação (Web Tier)     | Front Controller               | Centraliza requisições em um único controller          |
+| Apresentação (Web Tier)     | View Helper                    | Auxilia a View com lógica de apresentação              |
+| Apresentação (Web Tier)     | Composite View                 | Monta páginas com componentes reutilizáveis            |
+| Apresentação (Web Tier)     | Service to Worker              | Controller processa e encaminha para View              |
+| Apresentação (Web Tier)     | Dispatcher View                | View processa a requisição após encaminhamento         |
+| Negócio (Business Tier)     | Business Delegate              | Abstrai acesso à lógica de negócio                     |
+| Negócio (Business Tier)     | Session Facade                 | Interface simplificada para EJBs                       |
+| Negócio (Business Tier)     | Application Service            | Centraliza casos de uso da aplicação                   |
+| Negócio (Business Tier)     | Intercepting Filter            | Filtra requisições/respostas (ex: autenticação, log)   |
+| Integração                  | Data Transfer Object (DTO)     | Transporta dados entre camadas                         |
+| Integração                  | Transfer Object Assembler      | Monta DTOs a partir de múltiplas fontes                |
+| Integração                  | Service Locator                | Localiza serviços via JNDI                             |
+| Persistência                | Data Access Object (DAO)       | Abstrai acesso a dados (JDBC/JPA)                      |
+| Persistência                | Repository                     | Variante moderna do DAO                                |
+| Persistência                | Unit of Work                   | Controla transações e mudanças                         |
+| Persistência                | Identity Map                   | Garante uma única instância por entidade               |
+| Persistência                | Lazy Loading                   | Carregamento sob demanda                               |
+| Plataforma / Infraestrutura | Dependency Injection (DI)      | Injeta dependências automaticamente                    |
+| Plataforma / Infraestrutura | Inversion of Control (IoC)     | Container gerencia ciclo de vida dos objetos           |
+| Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
