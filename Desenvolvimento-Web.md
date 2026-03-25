@@ -3,7 +3,9 @@
    - **Camada de Apresentação** (*Web Components*)
       - Servlet, JSP, JSF, , Portlets, Filters, Listeners
    - **Camada de Negócio** (*Business Components*)
-      - EJB, CDI, *Managed Beans*
+      - EJB
+      - CDI (@RequestScoped, @ApplicationScoped, @SessionScoped, @ConversationScoped e @Dependent)
+      - *Managed Beans*
    - **Camada de Persistência** (*Persistence Components*)
       - JDBC, JPA
    - **Camada de Integração** (*Integration Components*)
