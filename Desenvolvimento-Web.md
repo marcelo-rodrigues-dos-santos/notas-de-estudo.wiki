@@ -68,6 +68,11 @@
 | Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
 
 # Web Services
+- Tecnologias e protocolos antigos para integração
+   - RPC
+   - RMI
+   - CORBA
+
 ### REST
 - Anotações
 ```
