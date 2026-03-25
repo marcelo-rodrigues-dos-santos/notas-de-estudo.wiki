@@ -17,6 +17,8 @@
          - Tomcat, Jetty
       - **Application Server**
          - JBoss AS/Wildfly, JEUS, GlassFish, WebLogic Server, WebSphere, TomEE
+- **Deployment**
+   - Empacotamento em arquivos .ear (módulos .jar, .war, .rar integrados)
 - **JSP** (*Java Server Page*)
    - Sintaxe básica
 
