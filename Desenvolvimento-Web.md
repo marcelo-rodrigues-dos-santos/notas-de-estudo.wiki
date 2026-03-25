@@ -68,11 +68,11 @@
 ### REST
 - Anotações
 ```
-MAPEAMENTO DE RECURSOS
+-- MAPEAMENTO DE RECURSOS
 @Path              → Define o caminho do recurso (endpoint)
 @ApplicationPath   → Define o path base da aplicação REST
 
-MÉTODOS HTTP
+-- MÉTODOS HTTP
 @GET               → Recuperar recurso
 @POST              → Criar recurso
 @PUT               → Atualizar recurso (completo)
@@ -81,11 +81,11 @@ MÉTODOS HTTP
 @HEAD              → Retorna apenas headers
 @OPTIONS           → Retorna métodos suportados
 
-**CONSUMO E PRODUÇÃO:**
+-- CONSUMO E PRODUÇÃO
 @Consumes          → Define o formato de entrada (ex: JSON, XML)
 @Produces          → Define o formato de saída
 
-**PARÂMETROS:**
+-- PARÂMETROS
 @PathParam         → Parâmetro vindo da URL
 @QueryParam        → Parâmetro da query string
 @HeaderParam       → Parâmetro do header HTTP
