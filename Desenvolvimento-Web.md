@@ -81,6 +81,7 @@
    - RMI
    - CORBA
 ### XML
+### JSON
 ### SOAP
 ### REST
 - Anotações
