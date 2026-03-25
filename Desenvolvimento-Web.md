@@ -11,7 +11,7 @@
    - **Camada de Persistência** (*Persistence Components*)
       - JDBC, JPA
    - **Camada de Integração** (*Integration Components*)
-      - JMS. JavaMail API, JCA, JAX-WS, JAX-RS
+      - JMS, JavaMail API, JCA, JAX-WS, JAX-RS
    - **Camada de Infraestrutura** (*Platform Services*)
       - JAAS, JTA, JNDI, *Concurrency Utilities*
    - **Containers**
