@@ -1,6 +1,6 @@
 ## J2EE / Java EE
 - **Arquitetura de Componentes**
-   - **Camada Cliente**
+   - **Camada Cliente** (*Client Components*)
       - Applets
    - **Camada Web** (*Web Components*)
       - Servlet, JSP, JSF, , Portlets, Filters, Listeners
