@@ -25,7 +25,7 @@
    - *Deployer*
    - *System Administrator*
    - *Tool Provider*
-   - *Plattform Provider*
+   - *Platform Provider*
 - **Deployment**
    - Descritor de implantação: arquivo **web.xml**
    - Formato de empacotamento: arquivo **.ear** (módulos .jar, .war, .rar integrados)
