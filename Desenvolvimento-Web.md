@@ -81,11 +81,11 @@ MÉTODOS HTTP
 @HEAD              → Retorna apenas headers
 @OPTIONS           → Retorna métodos suportados
 
-CONSUMO E PRODUÇÃO:
+**CONSUMO E PRODUÇÃO:**
 @Consumes          → Define o formato de entrada (ex: JSON, XML)
 @Produces          → Define o formato de saída
 
-PARÂMETROS:
+**PARÂMETROS:**
 @PathParam         → Parâmetro vindo da URL
 @QueryParam        → Parâmetro da query string
 @HeaderParam       → Parâmetro do header HTTP
