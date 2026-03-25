@@ -32,6 +32,7 @@
 - **Ferramentas**
    - BIRT: visualização de dados e relatórios
    - IReport: designer para relatórios a JasperReports, layouts sofisticados
+   - StAx E JAXP: processamento de XML pelo Java
    - JMX: monitoramento e gerenciamento aplicações Java
       - Camada de Instrumentação
       - Camada do Agente
