@@ -63,3 +63,29 @@
 | Plataforma / Infraestrutura | Dependency Injection (DI)      | Injeta dependências automaticamente                    |
 | Plataforma / Infraestrutura | Inversion of Control (IoC)     | Container gerencia ciclo de vida dos objetos           |
 | Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
+
+# Web Services
+### REST
+- Anotações
+```
+@Path              → Define o caminho do recurso (endpoint)
+@ApplicationPath   → Define o path base da aplicação REST
+
+@GET               → Recuperar recurso
+@POST              → Criar recurso
+@PUT               → Atualizar recurso (completo)
+@PATCH             → Atualização parcial
+@DELETE            → Remover recurso
+@HEAD              → Retorna apenas headers
+@OPTIONS           → Retorna métodos suportados
+
+@Consumes          → Define o formato de entrada (ex: JSON, XML)
+@Produces          → Define o formato de saída
+
+@PathParam         → Parâmetro vindo da URL
+@QueryParam        → Parâmetro da query string
+@HeaderParam       → Parâmetro do header HTTP
+@FormParam         → Dados de formulário
+@CookieParam       → Cookie
+@MatrixParam       → Parâmetros de matriz na URL
+```
