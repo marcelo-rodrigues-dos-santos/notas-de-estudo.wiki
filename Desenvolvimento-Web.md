@@ -11,7 +11,7 @@
    - **Camada de Persistência** (*Persistence Components*)
       - JDBC, JPA
    - **Camada de Integração** (*Integration Components*)
-      - JMS. JavaMail API, JCA, JAX-WS / JAX-RS
+      - JMS. JavaMail API, JCA, JAX-WS, JAX-RS
    - **Camada de Infraestrutura** (*Platform Services*)
       - JAAS, JTA, JNDI, *Concurrency Utilities*
    - **Containers**
@@ -32,6 +32,10 @@
 - **Ferramentas**
    - BIRT: visualização de dados e relatórios
    - IReport: designer para relatórios a JasperReports, layouts sofisticados
+   - JMX: monitoramento e gerenciamento aplicações Java
+      - Camada de Instrumentação
+      - Camada do Agente
+      - Camada de Gerenciamento
 - **JSP** (*Java Server Page*)
 ```
 # Sintaxe básica
