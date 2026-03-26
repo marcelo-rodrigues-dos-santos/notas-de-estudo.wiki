@@ -53,9 +53,23 @@
 ```
 Servlets
 
-Classe HTTPServlet
-extends     →  GenericServlet [Classe Abstrata]
-implements  →  Servlet        [Interface]
+Class HTTPServlet
+  extends     →  GenericServlet [Classe Abstrata]
+  implements  →  Servlet        [Interface]
+
+Métodos
+  init()
+  service()
+  destroy()
+
+  doGet     (HttpServletRequest req, HttpServletResponse res)
+  doPost    (HttpServletRequest req, HttpServletResponse res)
+  doPut     (HttpServletRequest req, HttpServletResponse res)
+  doDelete  (HttpServletRequest req, HttpServletResponse res)
+
+  getServletInfo()
+  getLastModified()
+  doTrace()
 ```
 
 ### Design Patterns
