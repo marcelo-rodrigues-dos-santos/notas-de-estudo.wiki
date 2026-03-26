@@ -42,16 +42,16 @@
       - Camada de Gerenciamento
 ### **JSP** e Servlets
 ```
-# Sintaxe do JSP
+-- JSP
 
 <%--  --%>        → Comentários
 <%@     %>        → Diretivas
 <%!     %>        → Declaração;
 <%=     %>        → Expressão
-<%      %>        → Scriplet;
+<%      %>        → Scriptlet;
 ```
 ```
-Servlets
+-- Servlets
 
 Class HTTPServlet
   extends     →  GenericServlet [Classe Abstrata]
