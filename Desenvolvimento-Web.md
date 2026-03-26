@@ -40,7 +40,7 @@
       - Camada de Instrumentação
       - Camada do Agente
       - Camada de Gerenciamento
-### **JSP** (*Java Server Page*)
+### **JSP** e Servlets
 ```
 # Sintaxe do JSP
 
@@ -50,8 +50,8 @@
 <%=     %>        → Expressão
 <%      %>        → Scriplet;
 ```
-- **SERVLETS**
-   - Classe HTTPServlet
+- **Servlets**
+   - Classe **HTTPServlet**
       - *extends* → classe abstrata **GenericServlet**
       - *implements* → interface **Servlet**
 
