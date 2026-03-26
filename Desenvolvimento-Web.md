@@ -28,7 +28,7 @@
    - *Tool Provider*
    - *Platform Provider*
 - **Deployment**
-   - Descritor de implantação: arquivo **web.xml**
+   - Descritor de implantação: **web.xml**
    - Formato de empacotamento: **EAR** (*Enterprise Archive*): módulos .jar, .war, .rar integrados
 - **Ferramentas/Tecnologias**
    - BIRT: visualização de dados e relatórios
