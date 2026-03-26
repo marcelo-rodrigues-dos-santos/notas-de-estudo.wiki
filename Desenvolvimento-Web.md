@@ -71,6 +71,11 @@ Métodos
   getLastModified()
   doTrace()
 ```
+- **Escopos em Servlets/JSP**
+   - Page → Dura apenas enquanto a página JSP está sendo processada
+   - Request → Dura durante uma requisição HTTP
+   - Session → Dura enquanto a sessão do usuário estiver ativa
+   - Application → Dura enquanto a aplicação estiver rodando no servidor
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
