@@ -42,7 +42,7 @@
       - Camada de Gerenciamento
 ### **JSP** (*Java Server Page*)
 ```
-# Sintaxe básica
+# Sintaxe do JSP
 
 <%--  --%>        → Comentários
 <%@     %>        → Diretivas
@@ -50,6 +50,11 @@
 <%=     %>        → Expressão
 <%      %>        → Scriplet;
 ```
+- **SERVLETS**
+   - Classe HTTPServlet
+      - *extends* → classe abstrata **GenericServlet**
+      - *implements* → interface **Servlet**
+
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
 |-----------------------------|--------------------------------|--------------------------------------------------------|
