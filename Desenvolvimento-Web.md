@@ -6,7 +6,7 @@
       - Servlet, JSP, JSF, Portlets, Filters, Listeners
    - **Camada de Negócio** (*Business Components*)
       - EJB
-      - CDI (@RequestScoped, @ApplicationScoped, @SessionScoped, @ConversationScoped e @Dependent)
+      - CDI
       - *Managed Beans*
    - **Camada de Persistência** (*Persistence Components*)
       - JDBC, JPA
@@ -72,10 +72,16 @@ Métodos
   doTrace()
 ```
 - **Escopos em Servlets/JSP**
-   - Page → Dura apenas enquanto a página JSP está sendo processada
-   - Request → Dura durante uma requisição HTTP
-   - Session → Dura enquanto a sessão do usuário estiver ativa
-   - Application → Dura enquanto a aplicação estiver rodando no servidor
+   - Page = Dura apenas enquanto a página JSP está sendo processada
+   - Request = Dura durante uma requisição HTTP
+   - Session = Dura enquanto a sessão do usuário estiver ativa
+   - Application = Dura enquanto a aplicação estiver rodando no servidor
+- **Escopos em Servlets/JSP**
+   - @RequestScoped = O bean vive durante uma requisição HTTP
+   - @SessionScoped = O bean vive durante a sessão de um usuário
+   - @ConversationScoed = Um escopo intermediário entre request e session
+   - @ApplicationScoped = O bean vive durante todo o ciclo da aplicação
+   - @Dependent = Não tem ciclo de vida próprio; o bean vive e morre junto com o objeto que o consome
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
