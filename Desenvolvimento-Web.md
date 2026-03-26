@@ -50,10 +50,13 @@
 <%=     %>        → Expressão
 <%      %>        → Scriplet;
 ```
-- **Servlets**
-   - Classe **HTTPServlet**
-      - *extends* → classe abstrata **GenericServlet**
-      - *implements* → interface **Servlet**
+```
+Servlets
+
+Classe HTTPServlet
+extends     →  GenericServlet [Classe Abstrata]
+implements  →  Servlet        [Interface]
+```
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
