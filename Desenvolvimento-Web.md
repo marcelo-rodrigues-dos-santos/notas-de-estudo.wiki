@@ -59,7 +59,7 @@ Class HTTPServlet
 
 Métodos
   init()
-  service()
+  service()  Ciclo de vida do Servlet
   destroy()
 
   doGet     (HttpServletRequest req, HttpServletResponse res)
