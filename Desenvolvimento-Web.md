@@ -1,11 +1,11 @@
 # J2EE / Java EE
 - **Arquitetura de Componentes**
-   - **Camada Cliente** (*Client Components*): Web Browsers, Applets
-   - **Camada Web** (*Web Components*):Servlet, JSP, JSF, Portlets, Filters, Listeners
-   - **Camada de Negócio** (*Business Components*): EJB, CDI, *Managed Beans*
-   - **Camada de Persistência** (*Persistence Components*): JDBC, JPA
-   - **Camada de Integração** (*Integration Components*): JMS, JavaMail API, JCA, JAX-WS, JAX-RS
-   - **Camada de Infraestrutura** (*Platform Services*): JAAS, JTA, JNDI, *Concurrency Utilities*
+   - **Camada Cliente**: Web Browsers, Applets
+   - **Camada Web**: Servlet, JSP, JSF, Portlets, Filters, Listeners
+   - **Camada de Negócio**: EJB, CDI, *Managed Beans*
+   - **Camada de Persistência**: JDBC, JPA
+   - **Camada de Integração**: JMS, JavaMail API, JCA, JAX-WS, JAX-RS
+   - **Camada de Infraestrutura**: JAAS, JTA, JNDI, *Concurrency Utilities*
    - **Containers**
       - **Application Client Container**
       - **Web Container**
