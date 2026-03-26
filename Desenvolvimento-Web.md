@@ -44,8 +44,8 @@
 ```
 -- JSP
 
-<%--  --%>        → Comentários
 <%@     %>        → Diretivas
+<%--  --%>        → Comentários
 <%!     %>        → Declaração;
 <%=     %>        → Expressão
 <%      %>        → Scriptlet;
