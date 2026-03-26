@@ -1,19 +1,11 @@
 # J2EE / Java EE
 - **Arquitetura de Componentes**
-   - **Camada Cliente** (*Client Components*)
-      - Web Browsers, Applets
-   - **Camada Web** (*Web Components*)
-      - Servlet, JSP, JSF, Portlets, Filters, Listeners
-   - **Camada de Negócio** (*Business Components*)
-      - EJB
-      - CDI
-      - *Managed Beans*
-   - **Camada de Persistência** (*Persistence Components*)
-      - JDBC, JPA
-   - **Camada de Integração** (*Integration Components*)
-      - JMS, JavaMail API, JCA, JAX-WS, JAX-RS
-   - **Camada de Infraestrutura** (*Platform Services*)
-      - JAAS, JTA, JNDI, *Concurrency Utilities*
+   - **Camada Cliente** (*Client Components*): Web Browsers, Applets
+   - **Camada Web** (*Web Components*):Servlet, JSP, JSF, Portlets, Filters, Listeners
+   - **Camada de Negócio** (*Business Components*): EJB, CDI, *Managed Beans*
+   - **Camada de Persistência** (*Persistence Components*): JDBC, JPA
+   - **Camada de Integração** (*Integration Components*): JMS, JavaMail API, JCA, JAX-WS, JAX-RS
+   - **Camada de Infraestrutura** (*Platform Services*): JAAS, JTA, JNDI, *Concurrency Utilities*
    - **Containers**
       - **Application Client Container**
       - **Web Container**
@@ -77,11 +69,11 @@ Métodos
    - Session = Dura enquanto a sessão do usuário estiver ativa
    - Application = Dura enquanto a aplicação estiver rodando no servidor
 - **Escopos em Servlets/JSP**
+   - @Dependent = Sem ciclo de vida próprio; o bean vive e morre junto com o objeto que o consome
    - @RequestScoped = O bean vive durante uma requisição HTTP
-   - @SessionScoped = O bean vive durante a sessão de um usuário
    - @ConversationScoed = Um escopo intermediário entre request e session
+   - @SessionScoped = O bean vive durante a sessão de um usuário
    - @ApplicationScoped = O bean vive durante todo o ciclo da aplicação
-   - @Dependent = Não tem ciclo de vida próprio; o bean vive e morre junto com o objeto que o consome
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
