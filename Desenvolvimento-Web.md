@@ -33,6 +33,8 @@
       - Camada do Agente
       - Camada de Gerenciamento
 ### **JSP** e Servlets
+- **Objetos implícitos** em JSP
+   - request | response | out | session | applcation | config | pageContext | page | Exception
 ```
 -------
 | JSP |
