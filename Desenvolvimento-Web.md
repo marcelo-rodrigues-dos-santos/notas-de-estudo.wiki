@@ -109,7 +109,7 @@ entityManager.remove(u);     // agora é deletado
 @Entity
 @MapperSuperclass
 @Table
-@Id. @GeneratedValue(strategy = GenenerationType.)  → (AUTO, IDENTITY, SEQUENCE, TABLE)
+@Id  @GeneratedValue(strategy = GenenerationType.)  → (AUTO, IDENTITY, SEQUENCE, TABLE)
 @Column          →  configura coluna (nome, tamanho, null, unique)
 precision/scale  →  números decimais
 
@@ -235,3 +235,7 @@ fetch            →  LAZY ou EAGER
    - **template**: Criação de modelos dinâmicos de páginas JSP que compartilham de um formato comum
 ### Spring
 ### Hibernate
+- Hibernate Envers
+```
+@Audited  =  Auditoria da Classe
+```
