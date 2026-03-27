@@ -39,16 +39,16 @@
 -------
 | JSP |
 -------
-<%@ page language %>     =  linguagem usada, normalmente "java"
-<%@ page import %>       =  classes a importar
-<%@ page contentType %>  =  tipo MIME e charset
-<%@ page errorPage %>    =  página de erro
-<%@ page isErrorPage %>  =  define se a página é de erro
-<%@ page session %>      =  habilita/desabilita sessão
-<%@ page isThreadSafe %> =  controle de concorrência
-<%@ page buffer %>       =  tamanho do buffer de saída
-<%@ page autoFlush %>    =  se o buffer deve ser liberado automaticamente
-<% include file %>       =  caminho do arquivo a ser incluído
+<%@ page language %>     = linguagem usada, normalmente "java"
+<%@ page import %>       = classes a importar
+<%@ page contentType %>  = tipo MIME e charset
+<%@ page errorPage %>    = página de erro
+<%@ page isErrorPage %>  = define se a página é de erro
+<%@ page session %>      = habilita/desabilita sessão
+<%@ page isThreadSafe %> = controle de concorrência
+<%@ page buffer %>       = tamanho do buffer de saída
+<%@ page autoFlush %>    = se o buffer deve ser liberado automaticamente
+<% include file %>       = caminho do arquivo a ser incluído
 <% taglib uri %>         = localização da biblioteca (Arquivo TLD) de tags
 <% taglib prefix %>      = prefixo usado para chamar as tags
 <%--  --%>               = Comentários
