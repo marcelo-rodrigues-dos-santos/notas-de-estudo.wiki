@@ -58,6 +58,7 @@ Comentários  <%--  --%>
 Declaração;  <%!     %>
 Expressão    <%=     %>
 Scriptlet;   <%      %>
+Expression Language (EL)  ${  }
 ```
 ```
 ------------
