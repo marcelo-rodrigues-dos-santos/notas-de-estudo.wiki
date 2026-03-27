@@ -93,6 +93,18 @@ Métodos
    - @SessionScoped = O bean vive durante a sessão de um usuário
    - @ApplicationScoped = O bean vive durante todo o ciclo da aplicação
 
+### JPA
+
+```
+@Entity                       →  Entidade
+@Id + estratégia de geração   →  Identificador (Primary Key)
+@Column                       →  Mapeamento Objeto-Relacional
+@OneToOne                     →  Relacionamento 1:1
+@OneToMany                    →  Relacionamento 1:N
+@ManyToOne                    →  Relacionamento N:1
+@ManyToMany                   →  Relacionamento N:N
+```
+
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
 |-----------------------------|--------------------------------|--------------------------------------------------------|
