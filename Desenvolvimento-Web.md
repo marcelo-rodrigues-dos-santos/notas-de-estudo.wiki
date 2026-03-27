@@ -36,11 +36,20 @@
 ```
 -- JSP
 
-<%@     %>        → Diretivas
-<%--  --%>        → Comentários
-<%!     %>        → Declaração;
-<%=     %>        → Expressão
-<%      %>        → Scriptlet;
+Diretivas        →  <%@ language %>     =  linguagem usada, normalmente "java"
+                 →  <%@ import %>       =  classes a importar
+                 →  <%@ contentType %>  =  tipo MIME e charset
+                 →  <%@ errorPage %>    =  página de erro
+                 →  <%@ isErrorPage %>  =  define se a página é de erro
+                 →  <%@ session %>      =  habilita/desabilita sessão
+                 →  <%@ isThreadSafe %> =  controle de concorrência
+                 →  <%@ buffer %>       =  tamanho do buffer de saída
+                 →  <%@ autoFlush %>    =  se o buffer deve ser liberado automaticamente
+
+Comentários      →  <%--  --%>
+Declaração;      →  <%!     %>
+Expressão        →  <%=     %>
+Scriptlet;       →  <%      %>
 ```
 ```
 -- Servlets
