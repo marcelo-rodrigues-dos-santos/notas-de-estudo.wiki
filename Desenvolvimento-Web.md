@@ -106,10 +106,10 @@ entityManager.remove(u);     // agora é deletado
 ```
 - **Anotações**
 ```
-@Entity          →  marca como entidade JPA
-@Table           →  nome da tabela
-@Id              →  Primary Key
-@GeneratedValue  →  estratégia de geração
+@Entity
+@Table
+@Id
+@GeneratedValue(strategy = " ")  →  geração de IDs (AUTO, IDENTITY, SEQUENCE, TABLE)
 @Column          →  configura coluna (nome, tamanho, null, unique)
 precision/scale  →  números decimais
 
