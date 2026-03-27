@@ -108,8 +108,7 @@ entityManager.remove(u);     // agora é deletado
 ```
 @Entity
 @Table
-@Id
-@GeneratedValue(strategy = " ")  →  geração de IDs (AUTO, IDENTITY, SEQUENCE, TABLE)
+@Id. @GeneratedValue(strategy = GenenerationType.)  → (AUTO, IDENTITY, SEQUENCE, TABLE)
 @Column          →  configura coluna (nome, tamanho, null, unique)
 precision/scale  →  números decimais
 
