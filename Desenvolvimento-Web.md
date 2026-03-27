@@ -34,8 +34,9 @@
       - Camada de Gerenciamento
 ### **JSP** e Servlets
 ```
--- JSP
-
+-------
+| JSP |
+-------
 Diretivas    <%@ language %>     =  linguagem usada, normalmente "java"
              <%@ import %>       =  classes a importar
              <%@ contentType %>  =  tipo MIME e charset
@@ -52,7 +53,9 @@ Expressão    <%=     %>
 Scriptlet;   <%      %>
 ```
 ```
--- Servlets
+------------
+| SERVLETS |
+------------
 
 Class HTTPServlet
   extends     →  GenericServlet [Classe Abstrata]
