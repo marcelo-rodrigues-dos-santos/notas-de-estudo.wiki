@@ -63,12 +63,12 @@ Métodos
   getLastModified()
   doTrace()
 ```
-- **Escopos em Servlets/JSP**
+- **Escopos em Servlets/JSP (Objetos implícitos)**
    - Page = Dura apenas enquanto a página JSP está sendo processada
    - Request = Dura durante uma requisição HTTP
    - Session = Dura enquanto a sessão do usuário estiver ativa
    - Application = Dura enquanto a aplicação estiver rodando no servidor
-- **Escopos em Servlets/JSP**
+- **Escopos em CDI**
    - @Dependent = Sem ciclo de vida próprio; o bean vive e morre junto com o objeto que o consome
    - @RequestScoped = O bean vive durante uma requisição HTTP
    - @ConversationScoed = Um escopo intermediário entre request e session
