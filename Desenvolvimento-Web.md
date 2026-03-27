@@ -132,7 +132,7 @@ precision/scale  →  números decimais
 @Version         →  controle de versão (optimistic locking)
 
 - Controle e comportamento:
-cascade          →  propaga operações
+CascadeType.     →  propaga operações (ALL, PERSIST, MERGE, REMOVE, REFRESH, DETACH)
 orphanRemoval    →  remove filhos órfãos
 fetch            →  LAZY ou EAGER
 ```
