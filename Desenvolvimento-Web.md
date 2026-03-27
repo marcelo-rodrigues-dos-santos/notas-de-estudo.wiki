@@ -96,6 +96,7 @@ Métodos
 ### JPA
 - **POJO** (Plain Old Java Object)
 - **Estados do Ciclo de vida da Entidade**
+   - **Dirty Checking**
    - Transient → Managed → Detached → (merge) → Managed → Removed
 ```
 Usuario u = new Usuario();   // Transient
@@ -103,7 +104,6 @@ entityManager.persist(u);    // agora é Managed
 entityManager.detach(u);     // agora Detached
 entityManager.remove(u);     // agora é deletado
 ```
-   - **Dirty Checking**
 - **Anotações**
    - @Entity                       →  Entidade
    - @Id + estratégia de geração   →  Identificador (Primary Key)
