@@ -94,7 +94,7 @@ Métodos
    - @ApplicationScoped = O bean vive durante todo o ciclo da aplicação
 
 ### JPA
-- **POJO** (Plain Old Java Object)
+- **Entidade** = POJO (*Plain Old Java Object*) + anotação
 - **Estados do Ciclo de vida da Entidade**
    - **Dirty Checking**
    - Transient → Managed → Detached → (merge) → Managed → Removed
