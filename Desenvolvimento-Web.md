@@ -142,6 +142,11 @@ fetch            →  LAZY ou EAGER
    - FetchType.LAZY = carregamento sob demanda
       - @OneToMAny e @ManyToMany
 - **JPQL** (*Java Persistence Query Language*)
+- **CriteriaAPI** (alternativa ao JPQL)
+   - CriteriaBuilder = “Fábrica” de consultas e condições (where, like, equal, etc.)
+   - CriteriaQuery = A consulta em si
+   - Root<T> = A entidade principal da query (tipo o FROM Cliente)
+   - Predicates = As condições (WHERE)
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
