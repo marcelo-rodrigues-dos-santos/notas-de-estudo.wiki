@@ -39,15 +39,20 @@
 -------
 | JSP |
 -------
-Diretivas    <%@ language %>     =  linguagem usada, normalmente "java"
-             <%@ import %>       =  classes a importar
-             <%@ contentType %>  =  tipo MIME e charset
-             <%@ errorPage %>    =  página de erro
-             <%@ isErrorPage %>  =  define se a página é de erro
-             <%@ session %>      =  habilita/desabilita sessão
-             <%@ isThreadSafe %> =  controle de concorrência
-             <%@ buffer %>       =  tamanho do buffer de saída
-             <%@ autoFlush %>    =  se o buffer deve ser liberado automaticamente
+Diretivas    <%@ page language %>     =  linguagem usada, normalmente "java"
+             <%@ page import %>       =  classes a importar
+             <%@ page contentType %>  =  tipo MIME e charset
+             <%@ page errorPage %>    =  página de erro
+             <%@ page isErrorPage %>  =  define se a página é de erro
+             <%@ page session %>      =  habilita/desabilita sessão
+             <%@ page isThreadSafe %> =  controle de concorrência
+             <%@ page buffer %>       =  tamanho do buffer de saída
+             <%@ page autoFlush %>    =  se o buffer deve ser liberado automaticamente
+
+             <% include file %>       =  caminho do arquivo a ser incluído
+
+             <% taglib uri %>         = localização da biblioteca de tags
+             <% taglib prefix %>      = prefixo usado para chamar as tags
 
 Comentários  <%--  --%>
 Declaração;  <%!     %>
