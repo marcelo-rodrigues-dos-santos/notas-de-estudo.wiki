@@ -94,7 +94,7 @@ Métodos
    - @ApplicationScoped = O bean vive durante todo o ciclo da aplicação
 
 ### JPA
-- Anotações
+- **Anotações**
    - @Entity                       →  Entidade
    - @Id + estratégia de geração   →  Identificador (Primary Key)
    - @Column                       →  Mapeamento Objeto-Relacional
@@ -102,6 +102,11 @@ Métodos
    - @OneToMany                    →  Relacionamento 1:N
    - @ManyToOne                    →  Relacionamento N:1
    - @ManyToMany                   →  Relacionamento N:N
+- **Entity Manager**
+   - *persist*
+   - *find*
+   - *remove*
+   - *merge*
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
