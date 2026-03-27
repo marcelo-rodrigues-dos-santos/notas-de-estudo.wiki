@@ -54,11 +54,11 @@ Diretivas    <%@ page language %>     =  linguagem usada, normalmente "java"
              <% taglib uri %>         = localização da biblioteca (Arquivo TLD) de tags
              <% taglib prefix %>      = prefixo usado para chamar as tags
 
-Comentários  <%--  --%>
-Declaração;  <%!     %>
-Expressão    <%=     %>
-Scriptlet;   <%      %>
-Expression Language (EL)  ${  }
+Scripts      <%--  --%>               = Comentários
+             <%!     %>               = Declaração;
+             <%=     %>               = Expressão
+             <%      %>               = Scriptlet;
+             ${  }                    = Expression Language (EL)  
 ```
 ```
 ------------
