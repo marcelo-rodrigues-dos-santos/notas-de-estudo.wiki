@@ -164,5 +164,19 @@ Métodos
 ```
 # FRAMEWORKS
 ### Struts
+- Classes
+   - **ActionServlet**: Controlador principal, intercepta requisições e direciona para Actions
+   - **Action**: Contém a lógica de negócio associada a uma requisição
+   - **ActionForm**: Bean usado para encapsular dados de formulários HTML
+   - **ActionMapping**: Mapeamento entre requisições e classes Action
+   - **ActionForward**: Representa o destino (view) para onde a requisição será encaminhada
+   - **ActionController**: Envelopar uma Action na camada de controle
+   - **RequestProcessor**: Processa requisições, aplicando validações e chamando Actions
+- Custom tag's
+   - **html**: Criação e manipulação integrada de formulários HTML
+   - **logic**: Criação de estruturas de condição e repetição, além da administração do fluxo da aplicação
+   - **bean**: Criação e manipulação de JavaBeans dentro da página
+   - **nested**: Definição de modelos de objetos aninhados e a capacidade de representá-los e administrá-los
+   - **template**: Criação de modelos dinâmicos de páginas JSP que compartilham de um formato comum
 ### Spring
 ### Hibernate
