@@ -165,7 +165,7 @@ Métodos
 # FRAMEWORKS
 ### Struts
 - Classes
-   - **ActionServlet**: Controlador principal, intercepta requisições e direciona para Actions
+   - **ActionServlet**: Trata requisições e direciona para *Actions*
    - **Action**: Contém a lógica de negócio associada a uma requisição
    - **ActionForm**: Bean usado para encapsular dados de formulários HTML
    - **ActionMapping**: Mapeamento entre requisições e classes Action
