@@ -145,7 +145,7 @@ fetch            →  LAZY ou EAGER
 - **CriteriaAPI** (alternativa ao JPQL)
    - CriteriaBuilder = “Fábrica” de consultas e condições (where, like, equal, etc.)
    - CriteriaQuery = A consulta em si
-   - Root<T> = A entidade principal da query (tipo o FROM Cliente)
+   - Root <T> = A entidade principal da query (tipo o FROM Cliente)
    - Predicates = As condições (WHERE)
 
 ### Design Patterns
