@@ -107,6 +107,7 @@ entityManager.remove(u);     // agora é deletado
 - **Anotações**
 ```
 @Entity
+@MapperSuperclass
 @Table
 @Id. @GeneratedValue(strategy = GenenerationType.)  → (AUTO, IDENTITY, SEQUENCE, TABLE)
 @Column          →  configura coluna (nome, tamanho, null, unique)
