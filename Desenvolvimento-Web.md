@@ -112,11 +112,11 @@ entityManager.remove(u);     // agora é deletado
    - @OneToMany                    →  Relacionamento 1:N
    - @ManyToOne                    →  Relacionamento N:1
    - @ManyToMany                   →  Relacionamento N:N
-- **Entity Manager**
-   - *persist*
-   - *find*
-   - *remove*
-   - *merge*
+- **Estratégias de carregamento** (*fetching*)
+   - FetchType.EAGER = carregamento imediato
+      - @OneToOne e @ManyToOne
+   - FetchType.LAZY = carregamento sob demanda
+      - @OneToMAny e @ManyToMany
 - **JPQL** (*Java Persistence Query Language*)
 
 ### Design Patterns
