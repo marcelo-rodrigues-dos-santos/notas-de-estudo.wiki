@@ -105,13 +105,37 @@ entityManager.detach(u);     // agora Detached
 entityManager.remove(u);     // agora é deletado
 ```
 - **Anotações**
-   - @Entity                       →  Entidade
-   - @Id + estratégia de geração   →  Identificador (Primary Key)
-   - @Column                       →  Mapeamento Objeto-Relacional
-   - @OneToOne                     →  Relacionamento 1:1
-   - @OneToMany                    →  Relacionamento 1:N
-   - @ManyToOne                    →  Relacionamento N:1
-   - @ManyToMany                   →  Relacionamento N:N
+```
+@Entity          →  marca como entidade JPA
+@Table           →  nome da tabela
+@Id              →  Primary Key
+@GeneratedValue  →  estratégia de geração
+@Column          →  configura coluna (nome, tamanho, null, unique)
+precision/scale  →  números decimais
+
+- Relacionamentos:
+@OneToOne        →  Relacionamento 1:1
+@OneToMany       →  Relacionamento 1:N   (mappedBy → indica o dono do relacionamento)
+@ManyToOne       →  Relacionamento N:1
+@ManyToMany      →  Relacionamento N:N   (@JoinTable → define a tabela de junção)
+
+- Tipos especiais:
+@Enumerated      →  enum (STRING ou ORDINAL)
+@Lob             →  grandes volumes (texto/binário)
+@Transient       →  não persiste
+
+- Objetos compostos:
+@Embedded        →  inclui objeto dentro da tabela
+@Embeddable      →  classe reutilizável
+
+- Concorrência:
+@Version         →  controle de versão (optimistic locking)
+
+- Controle e comportamento:
+cascade          →  propaga operações
+orphanRemoval    →  remove filhos órfãos
+fetch            →  LAZY ou EAGER
+```
 - **Estratégias de carregamento** (*fetching*)
    - FetchType.EAGER = carregamento imediato
       - @OneToOne e @ManyToOne
