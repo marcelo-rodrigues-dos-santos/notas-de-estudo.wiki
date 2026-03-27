@@ -39,24 +39,24 @@
 -------
 | JSP |
 -------
-<%@ page language %>     = linguagem usada, normalmente "java"
-<%@ page import %>       = classes a importar
-<%@ page contentType %>  = tipo MIME e charset
-<%@ page errorPage %>    = página de erro
-<%@ page isErrorPage %>  = define se a página é de erro
-<%@ page session %>      = habilita/desabilita sessão
-<%@ page isThreadSafe %> = controle de concorrência
-<%@ page buffer %>       = tamanho do buffer de saída
-<%@ page autoFlush %>    = se o buffer deve ser liberado automaticamente
-<% include file %>       = caminho do arquivo a ser incluído
-<% taglib uri %>         = localização da biblioteca (Arquivo TLD) de tags
-<% taglib prefix %>      = prefixo usado para chamar as tags
-<%--  --%>               = Comentários
-<%!     %>               = Declaração;
-<%=     %>               = Expressão
-<%      %>               = Scriptlet;
-<jsp:actionName />       = Ação
-${  }                    = Expression Language (EL)  
+<%@ page language %>       = linguagem usada, normalmente "java"
+<%@ page import %>         = classes a importar
+<%@ page contentType %>    = tipo MIME e charset
+<%@ page errorPage %>      = página de erro
+<%@ page isErrorPage %>    = define se a página é de erro
+<%@ page session %>        = habilita/desabilita sessão
+<%@ page isThreadSafe %>   = controle de concorrência
+<%@ page buffer %>         = tamanho do buffer de saída
+<%@ page autoFlush %>      = se o buffer deve ser liberado automaticamente
+<%@ include file %>        = caminho do arquivo a ser incluído
+<%@ taglib uri prefix %>   = localização da biblioteca (arquivo TLD) de tags e prefixo usado para chamá-las
+
+<%--  --%>                 = Comentários
+<%!     %>                 = Declaração;
+<%=     %>                 = Expressão
+<%      %>                 = Scriptlet;
+<jsp:actionName />         = Ação
+${  }                      = Expression Language (EL)
 ```
 ```
 ------------
@@ -94,16 +94,14 @@ Métodos
    - @ApplicationScoped = O bean vive durante todo o ciclo da aplicação
 
 ### JPA
-
-```
-@Entity                       →  Entidade
-@Id + estratégia de geração   →  Identificador (Primary Key)
-@Column                       →  Mapeamento Objeto-Relacional
-@OneToOne                     →  Relacionamento 1:1
-@OneToMany                    →  Relacionamento 1:N
-@ManyToOne                    →  Relacionamento N:1
-@ManyToMany                   →  Relacionamento N:N
-```
+- Anotações
+   - @Entity                       →  Entidade
+   - @Id + estratégia de geração   →  Identificador (Primary Key)
+   - @Column                       →  Mapeamento Objeto-Relacional
+   - @OneToOne                     →  Relacionamento 1:1
+   - @OneToMany                    →  Relacionamento 1:N
+   - @ManyToOne                    →  Relacionamento N:1
+   - @ManyToMany                   →  Relacionamento N:N
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
