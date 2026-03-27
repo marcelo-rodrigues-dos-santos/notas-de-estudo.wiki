@@ -51,7 +51,7 @@ Diretivas    <%@ page language %>     =  linguagem usada, normalmente "java"
 
              <% include file %>       =  caminho do arquivo a ser incluído
 
-             <% taglib uri %>         = localização da biblioteca de tags
+             <% taglib uri %>         = localização da biblioteca (Arquivo TLD) de tags
              <% taglib prefix %>      = prefixo usado para chamar as tags
 
 Comentários  <%--  --%>
