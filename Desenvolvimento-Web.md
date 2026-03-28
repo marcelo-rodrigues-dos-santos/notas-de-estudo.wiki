@@ -108,11 +108,10 @@ entityManager.remove(u);     → Removed
 @Entity
 @MapperSuperclass
 @Table
-@Id  @GeneratedValue(strategy = GenenerationType.)  → (AUTO, IDENTITY, SEQUENCE, TABLE)
-@Column          →  configura coluna (nome, tamanho, null, unique)
-precision/scale  →  números decimais
-
-- Relacionamentos:
+@Column
+@Id
+@GeneratedValue(strategy = GenenerationType.)  → (AUTO, IDENTITY, SEQUENCE, TABLE)
+                                               → (UUID, increment, sequence-style, Hi/Lo) = Estratégias adicionais do Hibernate
 @OneToOne        →  Relacionamento 1:1
 @OneToMany       →  Relacionamento 1:N   (mappedBy → indica o dono do relacionamento)
 @ManyToOne       →  Relacionamento N:1
