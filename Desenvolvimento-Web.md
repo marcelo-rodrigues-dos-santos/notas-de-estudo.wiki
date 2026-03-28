@@ -101,7 +101,7 @@ Métodos
 Usuario u = new Usuario();   → Transient
 entityManager.persist(u);    → Managed
 entityManager.detach(u);     → Detached
-entityManager.remove(u);     → deletado
+entityManager.remove(u);     → Removed
 ```
 - **Anotações**
 ```
