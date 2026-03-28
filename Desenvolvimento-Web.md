@@ -148,7 +148,8 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
       - 1º nível (automático)
       - 2º nível (configurável)
    - **Dirty checking** (atualização automática do banco)
-   - **Herança**: @Inheritance
+   - @Inheritance = Herança
+   - @Audited  =  Auditoria da Classe
 ```
 << Classe Session >>
 
@@ -268,9 +269,5 @@ session.isOpen();          → Verifica se a sessão está aberta
    - **bean**: Criação e manipulação de JavaBeans dentro da página
    - **nested**: Definição de modelos de objetos aninhados e a capacidade de representá-los e administrá-los
    - **template**: Criação de modelos dinâmicos de páginas JSP que compartilham de um formato comum
+
 ### Spring
-### Hibernate
-- Hibernate Envers
-```
-@Audited  =  Auditoria da Classe
-```
