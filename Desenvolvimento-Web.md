@@ -97,13 +97,11 @@ Métodos
 - **Entidade** = POJO (*Plain Old Java Object*) + anotação
 - **Configurações avançadas**: persistence.xml
 - **Estados do Ciclo de vida da Entidade**
-   - **Dirty Checking**
-   - Transient → Managed → Detached → (merge) → Managed → Removed
 ```
-Usuario u = new Usuario();   // Transient
-entityManager.persist(u);    // agora é Managed
-entityManager.detach(u);     // agora Detached
-entityManager.remove(u);     // agora é deletado
+Usuario u = new Usuario();   → Transient
+entityManager.persist(u);    → Managed
+entityManager.detach(u);     → Detached
+entityManager.remove(u);     → deletado
 ```
 - **Anotações**
 ```
@@ -144,6 +142,14 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - CriteriaQuery = A consulta em si
    - Root&lt;T&gt; = A entidade principal da query (tipo o FROM Cliente)
    - Predicates = As condições
+- **Hibernate**
+   - Session (API nativa, alternativa ao EntityManager)
+   - **HQL** (*Hibernate Query Language*)
+   - **Cache**
+      - 1º nível (automático)
+      - 2º nível (configurável)
+   - **Dirty checking** (atualização automática do banco)
+   - **Herança**: @Inheritance
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
