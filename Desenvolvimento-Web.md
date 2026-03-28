@@ -110,8 +110,8 @@ entityManager.remove(u);     → Removed
 @Table
 @Column
 @Id
-@GeneratedValue(strategy = GenenerationType.)  → (AUTO, IDENTITY, SEQUENCE, TABLE)
-                                               → (UUID, increment, sequence-style, Hi/Lo) = Estratégias do Hibernate
+@GeneratedValue(strategy = GenenerationType.) → (AUTO, IDENTITY, SEQUENCE, TABLE)
+                                              → (UUID, increment, sequence-style, Hi/Lo) = Estratégias do Hibernate
 @OneToOne        →  Relacionamento 1:1
 @OneToMany       →  Relacionamento 1:N   (mappedBy → indica o dono do relacionamento)
 @ManyToOne       →  Relacionamento N:1
@@ -152,25 +152,29 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
 ```
 << Classe Session >>
 
-session.save(usuario);
-session.persist(usuario);
-session.update(usuario);
-Usuario u2 = (Usuario) session.merge(usuario);
-session.saveOrUpdate(usuario);
-session.delete(usuario);
-Usuario u = session.get(Usuario.class, 1L);
-Usuario u = session.load(Usuario.class, 1L);
-session.evict(usuario);
-session.clear();
-session.contains(usuario);
-session.flush();
-session.beginTransaction();
-session.getTransaction().commit();
-session.createQuery("FROM Usuario", Usuario.class);
-session.createNativeQuery("SELECT * FROM usuarios");
-createCriteria()
-session.close();
-session.isOpen();
+session.save();            → Inserção
+session.persist();         → Inserção
+session.update();          → Atualização (usa o próprio objeto)
+session.merge();           → Atualização (cria outro objeto)
+session.saveOrUpdate();    → INSERT ou UPDATE (decisão automática)
+session.delete();          → Remoção
+
+session.get();             → Busca
+session.load();            → Retorna proxy (lazy)
+session.evict();           → Remove do contexto (vira Detached)
+session.clear();           → Remove todas as entidades do contexto
+session.contains();        → Verifica se está Managed (Persistent)
+session.flush();           → Sincroniza com o banco (executa SQL)
+
+session.beginTransaction();          → Transação
+session.getTransaction().commit();   → Transação
+
+session.createQuery();               → (HQL/JPQL)
+session.createNativeQuery();         → Consulta nativa 
+createCriteria();                    → Consulta legada
+
+session.close();           → Fecha a sessão (Entidades viram Detached)
+session.isOpen();          → Verifica se a sessão está aberta
 ```
 
 ### Design Patterns
