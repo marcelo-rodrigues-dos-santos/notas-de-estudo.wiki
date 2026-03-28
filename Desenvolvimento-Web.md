@@ -95,6 +95,7 @@ Métodos
 
 ### JPA e Hibernate
 - **Entidade** = POJO (*Plain Old Java Object*) + anotação
+- **Configurações avançadas**: persistence.xml
 - **Estados do Ciclo de vida da Entidade**
    - **Dirty Checking**
    - Transient → Managed → Detached → (merge) → Managed → Removed
