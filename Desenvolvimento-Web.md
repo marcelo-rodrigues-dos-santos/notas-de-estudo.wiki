@@ -111,7 +111,7 @@ entityManager.remove(u);     → Removed
 @Column
 @Id
 @GeneratedValue(strategy = GenenerationType.)  → (AUTO, IDENTITY, SEQUENCE, TABLE)
-                                               → (UUID, increment, sequence-style, Hi/Lo) = Estratégias adicionais do Hibernate
+                                               → (UUID, increment, sequence-style, Hi/Lo) = Estratégias do Hibernate
 @OneToOne        →  Relacionamento 1:1
 @OneToMany       →  Relacionamento 1:N   (mappedBy → indica o dono do relacionamento)
 @ManyToOne       →  Relacionamento N:1
@@ -149,6 +149,29 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
       - 2º nível (configurável)
    - **Dirty checking** (atualização automática do banco)
    - **Herança**: @Inheritance
+```
+<< Classe Session >>
+
+session.save(usuario);
+session.persist(usuario);
+session.update(usuario);
+Usuario u2 = (Usuario) session.merge(usuario);
+session.saveOrUpdate(usuario);
+session.delete(usuario);
+Usuario u = session.get(Usuario.class, 1L);
+Usuario u = session.load(Usuario.class, 1L);
+session.evict(usuario);
+session.clear();
+session.contains(usuario);
+session.flush();
+session.beginTransaction();
+session.getTransaction().commit();
+session.createQuery("FROM Usuario", Usuario.class);
+session.createNativeQuery("SELECT * FROM usuarios");
+createCriteria()
+session.close();
+session.isOpen();
+```
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
