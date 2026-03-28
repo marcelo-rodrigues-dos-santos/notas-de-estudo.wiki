@@ -93,7 +93,7 @@ Métodos
    - @SessionScoped = O bean vive durante a sessão de um usuário
    - @ApplicationScoped = O bean vive durante todo o ciclo da aplicação
 
-### JPA
+### JPA e Hibernate
 - **Entidade** = POJO (*Plain Old Java Object*) + anotação
 - **Estados do Ciclo de vida da Entidade**
    - **Dirty Checking**
