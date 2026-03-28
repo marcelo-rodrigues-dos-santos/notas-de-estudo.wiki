@@ -134,19 +134,15 @@ precision/scale  →  números decimais
 - Controle e comportamento:
 CascadeType.     →  propaga operações (ALL, PERSIST, MERGE, REMOVE, REFRESH, DETACH)
 orphanRemoval    →  remove filhos órfãos
-fetch            →  LAZY ou EAGER
+fetchType.EAGER  →  estratégia de carregamento imediato (@OneToOne e @ManyToOne)
+fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @ManyToMany)
 ```
-- **Estratégias de carregamento** (*fetching*)
-   - FetchType.EAGER = carregamento imediato
-      - @OneToOne e @ManyToOne
-   - FetchType.LAZY = carregamento sob demanda
-      - @OneToMAny e @ManyToMany
 - **JPQL** (*Java Persistence Query Language*)
 - **CriteriaAPI** (alternativa ao JPQL)
    - CriteriaBuilder = “Fábrica” de consultas e condições (where, like, equal, etc.)
    - CriteriaQuery = A consulta em si
    - Root&lt;T&gt; = A entidade principal da query (tipo o FROM Cliente)
-   - Predicates = As condições (WHERE)
+   - Predicates = As condições
 
 ### Design Patterns
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
