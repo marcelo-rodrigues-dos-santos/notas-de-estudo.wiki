@@ -171,7 +171,7 @@ session.getTransaction().begin();            → Início da Transação (alterna
 session.getTransaction().commit();           → Confirmação da Transação
 session.getTransaction().rollback();         → Desfaz todas as transações
 session.getTransaction().isActive();         → Verifica se a transação está ativa
-session.getTransaction().getStatus();        → Retorna o status da transação (ACTIVE, COMMITED, ROLLED_BACK, NOT_ACTIVE)
+session.getTransaction().getStatus();        → Retorna o status (ACTIVE, COMMITED, ROLLED_BACK, NOT_ACTIVE)
 session.getTransaction().setRollbackOnly();  → Marca a transação para rollback (depois do commit)
 session.getTransaction().getRollbackOnly();  → Verifica se foi marcado para rollback
 
