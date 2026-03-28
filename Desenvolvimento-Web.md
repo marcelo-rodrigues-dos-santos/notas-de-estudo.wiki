@@ -152,8 +152,8 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
 ```
 << Classe Session >>
 
-session.save();            → Inserção
-session.persist();         → Inserção
+session.persist();         → Inserção (JPA)
+session.save();            → Inserção (Hibernate, retorna ID)
 session.update();          → Atualização (usa o próprio objeto)
 session.merge();           → Atualização (cria outro objeto)
 session.saveOrUpdate();    → INSERT ou UPDATE (decisão automática)
