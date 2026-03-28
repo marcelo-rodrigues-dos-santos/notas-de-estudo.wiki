@@ -143,7 +143,7 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - Root&lt;T&gt; = A entidade principal da query (tipo o FROM Cliente)
    - Predicates = As condições
 - **Hibernate**
-   - Session (API nativa, alternativa ao EntityManager)
+   - **Session**: API nativa, alternativa ao EntityManager
    - **HQL** (*Hibernate Query Language*)
    - **Cache**
       - 1º nível (automático)
