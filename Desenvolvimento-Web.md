@@ -149,7 +149,8 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
       - 2º nível (configurável)
    - **Dirty checking** (atualização automática do banco)
    - @Inheritance = Herança
-   - @Audited  =  Auditoria da Classe
+   - **Hibernate Envers** (módulo para auditoria e versionamento)
+      - @Audited: Auditoria da Classe
 ```
 << Classe Session >>
 
