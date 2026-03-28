@@ -166,8 +166,14 @@ session.clear();           → Remove todas as entidades do contexto
 session.contains();        → Verifica se está Managed (Persistent)
 session.flush();           → Sincroniza com o banco (executa SQL)
 
-session.beginTransaction();          → Transação
-session.getTransaction().commit();   → Transação
+session.beginTransaction();                  → Início da Transação
+session.getTransaction().begin();            → Início da Transação (alternativa)
+session.getTransaction().commit();           → Confirmação da Transação
+session.getTransaction().rollback();         → Desfaz todas as transações
+session.getTransaction().isActive();         → Verifica se a transação está ativa
+session.getTransaction().getStatus();        → Retorna o status da transação (ACTIVE, COMMITED, ROLLED_BACK, NOT_ACTIVE)
+session.getTransaction().setRollbackOnly();  → Marca a transação para rollback (depois do commit)
+session.getTransaction().getRollbackOnly();  → Verifica se foi marcado para rollback
 
 session.createQuery();               → (HQL/JPQL)
 session.createNativeQuery();         → Consulta nativa 
