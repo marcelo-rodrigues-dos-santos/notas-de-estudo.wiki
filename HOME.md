@@ -49,19 +49,19 @@ $ mvn site      → executa o Ciclo Site
     <scope> </scope>
 </dependency>
 
-<distributionManagement>
-    <repository>                     <!-- Repositório de releases -->
-        <id>releases</id>
-        <url>https://repo.exemplo.com/releases</url>
+<distributionManagement>         <!-- configuração de distribuição do artefato -->
+    <repository>                 <!-- Repositório de releases -->
+        <id> </id>
+        <url> </url>
     </repository>
 
-    <snapshotRepository>             <!-- Repositório de snapshots -->
-        <id>snapshots</id>
-        <url>https://repo.exemplo.com/snapshots</url>
+    <snapshotRepository>         <!-- Repositório de snapshots -->
+        <id> </id>
+        <url> </url>
     </snapshotRepository>
 </distributionManagement>
 
-<site>                               <!-- Site (Documentação) -->
+<site>                           <!-- Site (Documentação) -->
     <id>  </id>
     <url> </url>
 </site>
