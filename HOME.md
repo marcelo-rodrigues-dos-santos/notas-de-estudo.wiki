@@ -4,7 +4,7 @@
       - pre clean → executa tarefas antes da limpeza
       - clean → remove o diretório target/
       - post-clean → executa tarefas após a limpeza
-   - **Padrão (Default)**
+   - **Padrão (Default - Build LifeCycle)**
       - validate → valida o projeto (pom.xml, estrutura)
       - compile → compila o código-fonte
       - test → executa testes unitários
