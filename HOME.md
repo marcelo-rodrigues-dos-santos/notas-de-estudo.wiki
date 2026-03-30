@@ -1,37 +1,37 @@
 ## MAVEN
 - **Ciclo de vida (fases) do Build**
    - **Limpo (Clean)**
-      - pre clean → executa tarefas antes da limpeza
-      - clean → remove o diretório **target/**
-      - post-clean → executa tarefas após a limpeza
+      - pre-clean
+      - clean (remove o diretório **target/**)
+      - post-clean
    - **Padrão (Default - Build LifeCycle)**
       - validate → valida o projeto (pom.xml, estrutura)
-         - initialize
-         - generate-sources
-         - process-sources
-         - generate-resources
-         - process-resources
+         - *initialize*
+         - *generate-sources*
+         - *process-sources*
+         - *generate-resources*
+         - *process-resources*
       - compile → compila o código-fonte
-         - process-classes
-         - generate-test-sources
-         - process-test-sources
-         - generate-test-resources
-         - process-test-resources
-         - test-compile
-         - process-test-classes
+         - *process-classes*
+         - *generate-test-sources*
+         - *process-test-sources*
+         - *generate-test-resources*
+         - *process-test-resources*
+         - *test-compile*
+         - *process-test-classes*
       - test → executa testes unitários
-         - prepare-package
+         - *prepare-package*
       - package → gera o artefato (JAR, WAR, etc.)
-         - pre-integration-test
-         - integration-test
-         - post-integration-test
+         - *pre-integration-test*
+         - *integration-test*
+         - *post-integration-test*
       - verify → valida qualidade do pacote
       - install → instala no repositório local **.m2**
       - deploy → envia para repositório remoto
    - **Site**
-      - pre-site → preparação
-      - site → gera documentação (HTML)
-      - post-site → pós-processamento
+      - pre-site
+      - site (gera documentação - HTML)
+      - post-site
       - site-deploy → publica o site
 - **Escopos de dependência**
    - **compile** = escopo padrão
