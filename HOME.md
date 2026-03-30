@@ -45,6 +45,7 @@ $ mvn site      → executa o Ciclo Site
     <groupId </groupId>
     <artifactId> </artifactId>
     <version> </version>
+    <scope> </scope>
 </dependency>
 
 ---------------------------------------
