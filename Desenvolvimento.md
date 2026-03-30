@@ -38,9 +38,7 @@
 ### JUnit
 - **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
 - **Dependências no Maven**:
-   - junit-jupiter-api
-   - junit-jupiter-engine
-   - junit-jupiter-params
+   - maven-surefire-plugin
 
 # Qualidade de Software
 - Métricas **estáticas** de qualidade
