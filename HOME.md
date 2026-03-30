@@ -1,11 +1,28 @@
 ## MAVEN
 - **Ciclo de vida (fases) do Build**
-   - **validate** = valida estrutura do projeto
-   - **compile** = compila código fonte
-   - **test** = executa testes unitários
-   - **package** = gera artefato (JAR/WAR)
-   - **install** = instala no repositório local
-   - **deploy** = publica em repositório remoto
+   - Clean: *$ mvn clean*
+      - 1. pre clean → executa tarefas antes da limpeza
+      - 2. clean → remove o diretório target/
+      - 3. post-clean → executa tarefas após a limpeza
+   - Build (Default): *$ mvn install*
+      - validate → valida o projeto (pom.xml, estrutura)
+      - compile → compila o código-fonte
+      - test → executa testes unitários
+      - package → gera o artefato (JAR, WAR, etc.)
+      - verify → valida qualidade do pacote
+      - install → instala no repositório local (.m2)
+      - deploy → envia para repositório remoto
+      - generate-sources
+      - process-sources
+      - process-resources
+      - test-compile
+      - integration-test
+      - pre/post-integration-test
+   - Site: *$ mvn site*
+      - pre-site → preparação
+      - site → gera documentação (HTML)
+      - post-site → pós-processamento
+      - site-deploy → publica o site
 - **Escopos de dependência**
    - **compile** = escopo padrão
    - **test** = fases de compilação e execução de teste
