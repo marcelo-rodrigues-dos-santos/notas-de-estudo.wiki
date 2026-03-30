@@ -103,10 +103,10 @@ entityManager.persist(u);    → Managed
 entityManager.detach(u);     → Detached
 entityManager.remove(u);     → Removed
 ```
-- **Anotações**
+- **Anotações**: Pacote javax.persistence.*
 ```
 @Entity
-@MapperSuperclass
+@MappedSuperclass
 @Table
 @Column
 @Id
