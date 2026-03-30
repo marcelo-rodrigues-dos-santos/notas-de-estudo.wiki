@@ -49,7 +49,7 @@ $ mvn site      → executa o Ciclo Site
     <scope> </scope>
 </dependency>
 
-<distributionManagement>         <!-- configuração de distribuição do artefato -->
+<distributionManagement>         <!-- Configuração de distribuição do artefato -->
     <repository>                 <!-- Repositório de releases -->
         <id> </id>
         <url> </url>
