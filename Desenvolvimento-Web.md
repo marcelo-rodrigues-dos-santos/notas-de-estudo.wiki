@@ -142,15 +142,20 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - Root&lt;T&gt; = A entidade principal da query (tipo o FROM Cliente)
    - Predicates = As condições
 - **Hibernate**
-   - **Session**: API nativa, alternativa ao EntityManager
-   - **HQL** (*Hibernate Query Language*)
+   - **Session**: Interface principal
+   - **Transaction**: Gerenciamento de transações
+   - **HQL** (*Hibernate Query Language*): Linguagem de consulta orientada a objetos
+   - **Hibernate Core**: ORM e persistência
+   - **Hibernate Validator**: validação de dados de entidades
+   - **Hibernate Search**: indexação e busca de texto (@Audited)
+   - **Hibernate Envers**: auditoria e versionamento automatizados de classes/entidades
+   - **Hibernate OGM**: persistência em bancos NoSQL
+   - **Hibernate Spatial**: suporte a dados geoespaciais
    - **Cache**
       - 1º nível (automático)
       - 2º nível (configurável)
    - **Dirty checking** (atualização automática do banco)
    - @Inheritance = Herança
-   - **Hibernate Envers** (módulo para auditoria e versionamento)
-      - @Audited: Auditoria da Classe
 ```
 << Classe Session >>
 
