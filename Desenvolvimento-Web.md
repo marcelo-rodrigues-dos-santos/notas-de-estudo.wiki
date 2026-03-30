@@ -148,8 +148,10 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - **Criteria API**: construção de consultas programáticas
    - **Hibernate Core**: ORM e persistência
    - **Hibernate Validator**: validação de dados de entidades
-   - **Hibernate Search**: indexação e busca de texto (@Audited)
+   - **Hibernate Search**: indexação e busca de texto
    - **Hibernate Envers**: auditoria e versionamento automatizados de classes/entidades
+      - Usa anotação @Audited na classe
+      - Necessário adicionar a dependência hibernate-envers ao classpath
    - **Hibernate OGM**: persistência em bancos NoSQL
    - **Hibernate Spatial**: suporte a dados geoespaciais
    - **Cache**: otimizaação de desempenho
