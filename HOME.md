@@ -6,18 +6,28 @@
       - post-clean → executa tarefas após a limpeza
    - **Padrão (Default - Build LifeCycle)**
       - validate → valida o projeto (pom.xml, estrutura)
+         - initialize
+         - generate-sources
+         - process-sources
+         - generate-resources
+         - process-resources
       - compile → compila o código-fonte
+         - process-classes
+         - generate-test-sources
+         - process-test-sources
+         - generate-test-resources
+         - process-test-resources
+         - test-compile
+         - process-test-classes
       - test → executa testes unitários
+         - prepare-package
       - package → gera o artefato (JAR, WAR, etc.)
+         - pre-integration-test
+         - integration-test
+         - post-integration-test
       - verify → valida qualidade do pacote
       - install → instala no repositório local **.m2**
       - deploy → envia para repositório remoto
-      - generate-sources
-      - process-sources
-      - process-resources
-      - test-compile
-      - integration-test
-      - pre/post-integration-test
    - **Site**
       - pre-site → preparação
       - site → gera documentação (HTML)
