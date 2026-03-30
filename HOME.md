@@ -66,9 +66,9 @@ $ mvn site      → executa o Ciclo Site
     <url> </url>
 </site>
 
-----------------------
-| ~/.m2/settings.xml |
-----------------------
+--------------------
+| .m2/settings.xml |
+--------------------
 
 <servers>
     <server>
