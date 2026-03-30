@@ -36,8 +36,19 @@ $ sudo update-alternatives --config java
 
 ## MAVEN
 
-- Instalação do Maven:
 ```
+------------------------------
+| Instalação do Apache Maven |
+------------------------------
 $ sudo apt-get -y install maven
-$ mvn --version
+
+---------------------------------------
+| Instalação de Arquivos de terceiros |
+---------------------------------------
+mvn install:install-file \
+   -Dfile=<caminho-para-o-seu-jar> \
+   -DgroupId=<seu-group-id> \
+   -DartifactId=<seu-artifact-id> \
+   -Dversion=<sua-versao> \
+   -Dpackaging=jar
 ```
