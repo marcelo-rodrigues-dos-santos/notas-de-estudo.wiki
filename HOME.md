@@ -41,29 +41,47 @@ $ mvn site      → executa o Ciclo Site
 -----------
 | pom.xml |
 -----------
-Declaração de dependência:
 
-<dependency>
+<dependency>                     <!-- Declaração de dependência -->
     <groupId </groupId>
     <artifactId> </artifactId>
     <version> </version>
     <scope> </scope>
 </dependency>
 
-<repository>           // Repositório de releases
-    <id> </id>
-    <url> </url>
-</repository>
+<distributionManagement>
+    <repository>                     <!-- Repositório de releases -->
+        <id>releases</id>
+        <url>https://repo.exemplo.com/releases</url>
+    </repository>
 
-<snapshotRepository>   // Repositório de snapshots
-    <id> </id>
+    <snapshotRepository>             <!-- Repositório de snapshots -->
+        <id>snapshots</id>
+        <url>https://repo.exemplo.com/snapshots</url>
+    </snapshotRepository>
+</distributionManagement>
+
+<site>                               <!-- Site (Documentação) -->
+    <id>  </id>
     <url> </url>
-</snapshotRepository>
+</site>
+
+----------------------
+| ~/.m2/settings.xml |
+----------------------
+
+<servers>
+    <server>
+        <id>releases</id>
+        <username>user</username>
+        <password>pass</password>
+    </server>
+</servers>
 
 ---------------------------------------
 | Instalação de Arquivos de terceiros |
 ---------------------------------------
-mvn install:install-file -Dfile=<caminho-para-o-seu-jar> -DgroupId=<seu-group-id> -DartifactId=<seu-artifact-id> -Dversion=<sua-versao> -Dpackaging=jar
+mvn install:install-file -Dfile= -DgroupId= -DartifactId= -Dversion= -Dpackaging=jar
 ```
 
 ## GCC
