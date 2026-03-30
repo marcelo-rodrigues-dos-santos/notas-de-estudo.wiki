@@ -1,10 +1,10 @@
 ## MAVEN
 - **Ciclo de vida (fases) do Build**
-   - Clean: *$ mvn clean*
+   - Clean
       - 1. pre clean → executa tarefas antes da limpeza
       - 2. clean → remove o diretório target/
       - 3. post-clean → executa tarefas após a limpeza
-   - Build (Default): *$ mvn install*
+   - Build (Default)
       - validate → valida o projeto (pom.xml, estrutura)
       - compile → compila o código-fonte
       - test → executa testes unitários
@@ -18,7 +18,7 @@
       - test-compile
       - integration-test
       - pre/post-integration-test
-   - Site: *$ mvn site*
+   - Site
       - pre-site → preparação
       - site → gera documentação (HTML)
       - post-site → pós-processamento
@@ -31,6 +31,13 @@
    - **system** = similar a *provide* dexceto que você tem que fornecer o JAR que o contém explicitamente
    - **import** = suportado somente em uma dependência do tipo pom na \<dependencyManagement\>
 ```
+------------
+| Comandos |
+------------
+$ mvn clean     → executa o Ciclo Clean
+$ mvn install   → executa o Ciclo Build (Default)
+$ mvn site      → executa o Ciclo Site
+
 -----------------------------
 | Declaração de dependência |   pom.xml
 -----------------------------
