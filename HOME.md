@@ -28,7 +28,7 @@
    - **test** = fases de compilação e execução de teste
    - **provided** = parecido com compile, mas o JDK ou contêiner fornece a dependência no tempo de execução
    - **runtime** = fase de execução
-   - **system** = similar a *provide* dexceto que você tem que fornecer o JAR que o contém explicitamente
+   - **system** = dependência externa local
    - **import** = suportado somente em uma dependência do tipo pom na \<dependencyManagement\>
 ```
 ------------
@@ -38,9 +38,11 @@ $ mvn clean     → executa o Ciclo Clean
 $ mvn install   → executa o Ciclo Build (Default)
 $ mvn site      → executa o Ciclo Site
 
------------------------------
-| Declaração de dependência |   pom.xml
------------------------------
+-----------
+| pom.xml |
+-----------
+Declaração de dependência:
+
 <dependency>
     <groupId </groupId>
     <artifactId> </artifactId>
@@ -48,15 +50,20 @@ $ mvn site      → executa o Ciclo Site
     <scope> </scope>
 </dependency>
 
+<repository>           // Repositório de releases
+    <id> </id>
+    <url> </url>
+</repository>
+
+<snapshotRepository>   // Repositório de snapshots
+    <id> </id>
+    <url> </url>
+</snapshotRepository>
+
 ---------------------------------------
 | Instalação de Arquivos de terceiros |
 ---------------------------------------
-mvn install:install-file \
-   -Dfile=<caminho-para-o-seu-jar> \
-   -DgroupId=<seu-group-id> \
-   -DartifactId=<seu-artifact-id> \
-   -Dversion=<sua-versao> \
-   -Dpackaging=jar
+mvn install:install-file -Dfile=<caminho-para-o-seu-jar> -DgroupId=<seu-group-id> -DartifactId=<seu-artifact-id> -Dversion=<sua-versao> -Dpackaging=jar
 ```
 
 ## GCC
