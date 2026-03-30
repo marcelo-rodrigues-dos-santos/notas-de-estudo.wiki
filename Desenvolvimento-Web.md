@@ -152,6 +152,7 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - **Hibernate Envers**: auditoria e versionamento automatizados de classes/entidades
       - Usa anotação @Audited na classe
       - Necessário adicionar a dependência hibernate-envers ao classpath
+      - Tipos de operação: REVTYPE = 0 (inserção), REVTYPE = 1(atualização), REVTYPE = 2(remoção)
    - **Hibernate OGM**: persistência em bancos NoSQL
    - **Hibernate Spatial**: suporte a dados geoespaciais
    - **Cache**: otimizaação de desempenho
