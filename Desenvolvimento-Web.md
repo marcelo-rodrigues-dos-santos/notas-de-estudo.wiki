@@ -145,6 +145,7 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - **Session**: Interface principal
    - **Transaction**: Gerenciamento de transações
    - **HQL** (*Hibernate Query Language*): Linguagem de consulta orientada a objetos
+   - **Criteria API**: construção de consultas programáticas
    - **Hibernate Core**: ORM e persistência
    - **Hibernate Validator**: validação de dados de entidades
    - **Hibernate Search**: indexação e busca de texto (@Audited)
