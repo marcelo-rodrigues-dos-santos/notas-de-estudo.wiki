@@ -146,7 +146,7 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - **Transaction**: Gerenciamento de transações
    - **HQL** (*Hibernate Query Language*): Linguagem de consulta orientada a objetos
    - **Criteria API**: construção de consultas programáticas
-   - **Hibernate Native Query**: interface para consultas SQL em bancos de dados
+   - **Hibernate Native SQLQuery**: interface para consultas SQL em bancos de dados
    - **Hibernate Core**: ORM e persistência
    - **Hibernate Validator**: validação de dados de entidades
    - **Hibernate Search**: indexação e busca de texto
@@ -156,7 +156,7 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
       - Tipos de operação: REVTYPE = 0 (inserção), REVTYPE = 1(atualização), REVTYPE = 2(remoção)
    - **Hibernate OGM**: persistência em bancos NoSQL
    - **Hibernate Spatial**: suporte a dados geoespaciais
-   - **Cache**: otimizaação de desempenho
+   - **Cache**: otimização de desempenho
       - 1º nível (automático)
       - 2º nível (configurável)
    - **Dirty checking** (atualização automática do banco)
