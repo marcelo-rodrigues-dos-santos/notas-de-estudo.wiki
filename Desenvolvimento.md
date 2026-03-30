@@ -36,9 +36,11 @@
 - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
 
 ### JUnit
-- **JUnit Platform**: Plataforma principal dos testes
-- **JUnit Jupiter API**: Novo modelo de programação e extensão
-- **JUnit Vintage**: TestEngine de backward compatibility para JUnit 3 e 4
+- **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
+- **Dependências no Maven**:
+   - junit-jupiter-api
+   - junit-jupiter-engine
+   - junit-jupiter-params
 
 # Qualidade de Software
 - Métricas **estáticas** de qualidade
