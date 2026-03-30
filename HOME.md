@@ -45,7 +45,7 @@ $ sudo update-alternatives --config java
 - **Escopos de dependência**
    - **compile** = escopo padrão
    - **test** = fases de compilação e execução de teste
-   - **provided** = adicionada ao *classpath* usado para compilação e teste, mas não ao *classpath* do tempo de execução
+   - **provided** = parecido com compile, mas o JDK ou contêiner fornece a dependência no tempo de execução
    - **runtime** = fase de execução
    - **system** = similar a *provide* dexceto que você tem que fornecer o JAR que o contém explicitamente
    - **import** = suportado somente em uma dependência do tipo pom na \<dependencyManagement\>
