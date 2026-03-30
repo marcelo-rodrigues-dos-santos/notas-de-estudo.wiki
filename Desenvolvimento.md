@@ -3,7 +3,7 @@
 
 | Objetivo/Foco | Conceitos chave | Princípios | Desperdícios |
 | --- | --- | --- | --- |
-| ➔ Maximizar o valor<br>➔Minimizar o desperdício | ✓ Kaisen<br>✓ Just-in-Time (JIT)<br>✓ Jidoka<br>✓ Poka-Yoke | • Valor<br>- Fluxo de Valor<br>• Fluxo Contínuo<br>• Produção Puxada<br>• Perfeição | ▪ Trabalho parcialmente feito<br>▪ Processamento extra<br>▪ Troca de contexto<br>▪ Espera<br>▪ Movimentação<br>▪ Defeitos<br>▪ Entrega abaixo da capacidade |
+| ➔ Maximizar o valor<br>➔ Minimizar o desperdício | ✓ Kaisen<br>✓ Just-in-Time (JIT)<br>✓ Jidoka<br>✓ Poka-Yoke | • Valor<br>• Fluxo de Valor<br>• Fluxo Contínuo<br>• Produção Puxada<br>• Perfeição | ▪ Trabalho parcialmente feito<br>▪ Processamento extra<br>▪ Troca de contexto<br>▪ Espera<br>▪ Movimentação<br>▪ Defeitos<br>▪ Entrega abaixo da capacidade |
 
 - **KANBAN**
 
