@@ -4,14 +4,14 @@
       - pre-clean
       - clean (remove o diretório **target/**)
       - post-clean
-   - **Padrão (Default - Build LifeCycle)**
-      - validate → valida o projeto (pom.xml, estrutura)
+   - **Padrão (Default - *Build LifeCycle*)**
+      - validate
          - *initialize*
          - *generate-sources*
          - *process-sources*
          - *generate-resources*
          - *process-resources*
-      - compile → compila o código-fonte
+      - compile
          - *process-classes*
          - *generate-test-sources*
          - *process-test-sources*
@@ -19,15 +19,15 @@
          - *process-test-resources*
          - *test-compile*
          - *process-test-classes*
-      - test → executa testes unitários
+      - test
          - *prepare-package*
-      - package → gera o artefato (JAR, WAR, etc.)
+      - package
          - *pre-integration-test*
          - *integration-test*
          - *post-integration-test*
-      - verify → valida qualidade do pacote
-      - install → instala no repositório local **.m2**
-      - deploy → envia para repositório remoto
+      - verify
+      - install
+      - deploy
    - **Site**
       - pre-site
       - site (gera documentação - HTML)
