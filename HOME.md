@@ -15,7 +15,7 @@
    - **import** = suportado somente em uma dependência do tipo pom na \<dependencyManagement\>
 ```
 -----------------------------
-| Declaração de dependência |
+| Declaração de dependência |   pom.xml
 -----------------------------
 <dependency>
     <groupId </groupId>
