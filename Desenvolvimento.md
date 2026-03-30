@@ -37,8 +37,13 @@
 
 ### JUnit
 - **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
-- **Dependências no Maven**:
-   - maven-surefire-plugin
+```
+Dependências no Maven:      maven-surefire-plugin
+Pular os testes:            $ mvn package -Dmaven.test.skip=true
+
+Anotações:
+@Test
+```
 
 # Qualidade de Software
 - Métricas **estáticas** de qualidade
