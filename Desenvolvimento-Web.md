@@ -151,7 +151,7 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - **Hibernate Envers**: auditoria e versionamento automatizados de classes/entidades
    - **Hibernate OGM**: persistência em bancos NoSQL
    - **Hibernate Spatial**: suporte a dados geoespaciais
-   - **Cache**
+   - **Cache**: otimizaação de desempenho
       - 1º nível (automático)
       - 2º nível (configurável)
    - **Dirty checking** (atualização automática do banco)
