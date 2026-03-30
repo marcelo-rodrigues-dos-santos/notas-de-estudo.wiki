@@ -50,6 +50,7 @@ $ sudo update-alternatives --config java
    - **system** = similar a *provide* dexceto que você tem que fornecer o JAR que o contém explicitamente
    - **import** = suportado somente em uma dependência do tipo pom na <dependencyManagement>
 
+
 ```
 Instalação do Apache Maven [Linux]:  $ sudo apt-get -y install maven
 
