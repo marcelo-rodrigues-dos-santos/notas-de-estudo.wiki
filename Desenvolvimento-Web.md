@@ -162,6 +162,18 @@ fetchType.LAZY   →  estratégia de carregamento sob demanda (@OneToMany e @Man
    - **Dirty checking** (atualização automática do banco)
    - @Inheritance = Herança
 ```
+Parâmetro de configuração para lidar com DDL:
+
+hibernate.hbm2ddl.auto=validate      → valida o esquema
+hibernate.hbm2ddl.auto=create-only   → criação do banco de dados
+hibernate.hbm2ddl.auto=create        → cria o esquema, destruindo os dados anteriores
+hibernate.hbm2ddl.auto=drop          → destruição do banco de dados
+hibernate.hbm2ddl.auto=update        → atualiza o esquema
+hibernate.hbm2ddl.auto=create-drop   → elimina o esquema quando o SessionFactory é fechado explicitamente
+hibernate.hbm2ddl.auto=none          → não faz nenhuma mudança
+```
+
+```
 << Classe Session >>
 
 session.persist();         → Inserção (JPA)
