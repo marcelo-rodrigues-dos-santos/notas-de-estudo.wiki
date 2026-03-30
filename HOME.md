@@ -94,14 +94,6 @@ $ mvn site      → executa o Ciclo Site
 mvn install:install-file -Dfile= -DgroupId= -DartifactId= -Dversion= -Dpackaging=jar
 ```
 
-## GCC
-
-- Instalação do GCC:
-```
-$ sudo apt-get install build-essential
-$ gcc --version
-```
-
 ## GIT
 
 - Instalação do Git:
