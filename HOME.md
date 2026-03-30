@@ -2,7 +2,7 @@
 - **Ciclo de vida (fases) do Build**
    - **Limpo (Clean)**
       - pre clean → executa tarefas antes da limpeza
-      - clean → remove o diretório target/
+      - clean → remove o diretório **target/**
       - post-clean → executa tarefas após a limpeza
    - **Padrão (Default - Build LifeCycle)**
       - validate → valida o projeto (pom.xml, estrutura)
@@ -10,7 +10,7 @@
       - test → executa testes unitários
       - package → gera o artefato (JAR, WAR, etc.)
       - verify → valida qualidade do pacote
-      - install → instala no repositório local (.m2)
+      - install → instala no repositório local **.m2**
       - deploy → envia para repositório remoto
       - generate-sources
       - process-sources
