@@ -35,6 +35,11 @@
 - **Teste de Capacidade**: Determina o **número máximo de usuários ou transações** que o sistema consegue suportar
 - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
 
+### JUnit
+- **JUnit Platform**: Plataforma principal dos testes
+- **JUnit Jupiter API**: Novo modelo de programação e extensão
+- **JUnit Vintage**: TestEngine de backward compatibility para JUnit 3 e 4
+
 # Qualidade de Software
 - Métricas **estáticas** de qualidade
    - Tamanho do código
