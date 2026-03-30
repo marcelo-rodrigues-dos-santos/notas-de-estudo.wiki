@@ -36,19 +36,19 @@ $ sudo update-alternatives --config java
 
 ## MAVEN
 - **Escopos de dependência**
-   - **compile**: escopo padrão
-   - **test**: fases de compilação e execução de teste
-   - **provided**: adicionada ao *classpath* usado para compilação e teste, mas não ao *classpath* do tempo de execução
-   - **runtime**: fase de execução
-   - **system**: similar a *provide* dexceto que você tem que fornecer o JAR que o contém explicitamente
-   - **import**: suportado somente em uma dependência do tipo pom na <dependencyManagement>
+   - **compile** = escopo padrão
+   - **test** = fases de compilação e execução de teste
+   - **provided** = adicionada ao *classpath* usado para compilação e teste, mas não ao *classpath* do tempo de execução
+   - **runtime** = fase de execução
+   - **system** = similar a *provide* dexceto que você tem que fornecer o JAR que o contém explicitamente
+   - **import** = suportado somente em uma dependência do tipo pom na <dependencyManagement>
 - **Ciclo de vida (fases) do Build**
-   - **validate**: valida estrutura do projeto
-   - **compile**: compila código fonte
-   - **test**: executa testes unitários
-   - **package**: gera artefato (JAR/WAR)
-   - **install**: instala no repositório local
-   - **deploy**: publica em repositório remoto
+   - **validate** = valida estrutura do projeto
+   - **compile** = compila código fonte
+   - **test** = executa testes unitários
+   - **package** = gera artefato (JAR/WAR)
+   - **install** = instala no repositório local
+   - **deploy** = publica em repositório remoto
 
 ```
 Instalação do Apache Maven [Linux]:  $ sudo apt-get -y install maven
