@@ -1,10 +1,10 @@
 ## MAVEN
 - **Ciclo de vida (fases) do Build**
-   - Clean
-      - 1. pre clean → executa tarefas antes da limpeza
-      - 2. clean → remove o diretório target/
-      - 3. post-clean → executa tarefas após a limpeza
-   - Build (Default)
+   - **Clean**
+      - pre clean → executa tarefas antes da limpeza
+      - clean → remove o diretório target/
+      - post-clean → executa tarefas após a limpeza
+   - **Build (Default)**
       - validate → valida o projeto (pom.xml, estrutura)
       - compile → compila o código-fonte
       - test → executa testes unitários
@@ -18,7 +18,7 @@
       - test-compile
       - integration-test
       - pre/post-integration-test
-   - Site
+   - **Site**
       - pre-site → preparação
       - site → gera documentação (HTML)
       - post-site → pós-processamento
