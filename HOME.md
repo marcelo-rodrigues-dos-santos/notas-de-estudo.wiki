@@ -1,17 +1,17 @@
-## GIT
-
-- Instalação do Git:
-```
-$ sudo apt-get install git
-$ git --version
-```
-
 ## GCC
 
 - Instalação do GCC:
 ```
 $ sudo apt-get install build-essential
 $ gcc --version
+```
+
+## GIT
+
+- Instalação do Git:
+```
+$ sudo apt-get install git
+$ git --version
 ```
 
 ## JAVA
