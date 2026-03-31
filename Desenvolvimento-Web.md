@@ -295,25 +295,25 @@ session.isOpen();          → Verifica se a sessão está aberta
 
 ### Spring
 
-### Angular
+### Angular (Typescript)
 ```
 --------------
 | Typescript |
 --------------
 
-idade: number = 30;                        // inteiro
-nome: string = "Marcelo";                  // string
-condicao: boolean = true;                  // booleano
-var1: null = null;                         // nulo
-var2: undefined = undefiened;              // indefinido
-var3: any = 3.14;                          // qualquer valor
-let dado: unknown = 10;                    // unknown (exige verificação antes de usar)
+let idade: number = 30;                        // inteiro
+let nome: string = "Marcelo";                  // string
+let condicao: boolean = true;                  // booleano
+let var1: null = null;                         // nulo
+let var2: undefined = undefiened;              // indefinido
+let var3: any = 3.14;                          // qualquer valor
+let dado: unknown = 10;                        // unknown (exige verificação antes de usar)
 
-lista: number[] = [1, 2, 3];               // Array
-tupla: [string, number] = ["João", 25];    // Tuple
-enum Cor { Vermelho, Verde, Azul }         // Enum
-usuario: object = {name:"Ana",age:20};     // Objeto
-type CPF = string;                         // alias
+let lista: number[] = [1, 2, 3];               // Array
+let tupla: [string, number] = ["João", 25];    // Tuple
+let usuario: object = {name:"Ana",age:20};     // Objeto
+enum Cor { Vermelho, Verde, Azul };            // Enum
+type CPF = string;                             // alias
 
 type A = { };
 type B = { };
