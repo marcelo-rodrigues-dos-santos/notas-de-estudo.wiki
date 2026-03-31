@@ -38,8 +38,9 @@
 ### JUnit
 - **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
 ```
-Dependências no Maven:         maven-surefire-plugin
-Importação das Assertions:     import static org.junit.jupiter.api.Assertions
+Dependências no Maven:       maven-surefire-plugin
+Importações:                 import static org.junit.jupiter.api.Assertions.*
+                             import static org.junit.jupiter.api.Test
 
 -------------
 | Anotações |
@@ -71,7 +72,7 @@ assertNotSame(unexpected, actual)              → Verifica se duas referências
 assertThrows(expectedException, executable)    → Verifica se uma exceção é lançada
 assertAll(...)                                 → Agrupa várias asserções e executa todas, mesmo que algumas falhem
 
-Pular os testes:               $ mvn package -Dmaven.test.skip=true
+Pular os testes:             $ mvn package -Dmaven.test.skip=true
 ```
 
 # Qualidade de Software
