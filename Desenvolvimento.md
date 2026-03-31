@@ -36,7 +36,8 @@
 - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
 
 ### JUnit
-- **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
+- **JUnit 5**
+   - JUnit Platform + JUnit Jupiter API + JUnit Vintage
 ```
 Dependências no Maven:       maven-surefire-plugin
 Importações:                 import static org.junit.jupiter.api.Assertions.*
