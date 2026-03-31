@@ -308,12 +308,12 @@ let var1: null = null;                         // nulo
 let var2: undefined = undefiened;              // indefinido
 let var3: any = 3.14;                          // qualquer valor
 let dado: unknown = 10;                        // unknown (exige verificação antes de usar)
+type CPF = string;                             // alias
 
 let lista: number[] = [1, 2, 3];               // Array
 let tupla: [string, number] = ["João", 25];    // Tuple
 let user1: object = {name:"Ana",age:20};       // Objeto
 enum Cor { Vermelho, Verde, Azul };            // Enum
-type CPF = string;                             // alias
 
 type A = { };
 type B = { };
