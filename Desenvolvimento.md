@@ -51,7 +51,7 @@ Dependências:
     <dependency>                                     <!-- Mockito -->
         <groupId>org.mockito</groupId>
         <artifactId>mockito-junit-jupiter</artifactId>
-        <configuration>
+        <configuration>                              <!-- Java -->
             <source>${java.version}</source>
             <target>${java.version}</target>
         </configuration>
