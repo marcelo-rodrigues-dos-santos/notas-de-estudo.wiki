@@ -35,7 +35,7 @@
 - **Teste de Capacidade**: Determina o **número máximo de usuários ou transações** que o sistema consegue suportar
 - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
 
-### JUnit
+### JUnit e Mockito
 - **JUnit 5**
    - JUnit Platform + JUnit Jupiter API + JUnit Vintage
 ```
