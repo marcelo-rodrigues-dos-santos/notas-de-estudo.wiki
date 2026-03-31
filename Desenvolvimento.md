@@ -88,22 +88,27 @@ Nomenclatura de testes:      test[nomeSistemaTestado]_[Condição ou Estado]_[Re
 | Anotações |
 -------------
 
-@Test             → Marca um método como caso de teste
-@BeforeEach       → Executa antes de cada teste, geralmente para inicializar variáveis
-@AfterEach        → Executa após cada teste, útil para liberar recursos
-@BeforeAll        → Executa uma vez antes de todos os testes da classe (método estático)
-@AfterAll         → Executa uma vez após todos os testes da classe (método estático)
-@Disable          → Desabilita um teste temporariamente
-@DisplayName      → Dá um nome legível ao teste, útil em relatórios
-@ExtendWith       → Permite integrar extensões, como o Mockito
-@Tag              → Classifica testes em grupos (ex.: rápido, lento)
-@Nested           → Permite organizar testes em classes internas
-@EnabledOnOs      → Executa ou ignora testes dependendo do sistema operacional
-@EnabledOnJre     → Controla execução conforme a versão da JRE
+@Test                → Marca um método como caso de teste
+@BeforeEach          → Executa antes de cada teste, geralmente para inicializar variáveis
+@AfterEach           → Executa após cada teste, útil para liberar recursos
+@BeforeAll           → Executa uma vez antes de todos os testes da classe (método estático)
+@AfterAll            → Executa uma vez após todos os testes da classe (método estático)
+@Disable             → Desabilita um teste temporariamente
+@DisplayName         → Dá um nome legível ao teste, útil em relatórios
+@ParameterizedTest   → Indica que um método é um teste parametrizado (argumentos vindos de fonte de dados externa)
+@ValueSource         → Fornece uma lista de valores para um teste parametrizado
+@CsvSource           → Fornece uma lista de valores separados por vírgula em um formato CSV para um teste parametrizado
+@RepeatedTest        → Indica que um método deve ser repetido um número específico de vezes
+@Timeout             → Define um limite de tempo para a execução de um teste
+@TestFactory         → Indica que um método é uma fábrica de testes, que gera dinamicamente os testes em tempo de execução
+@Tag                 → Classifica testes em grupos (ex.: rápido, lento)
+@Nested              → Permite organizar testes em classes internas
+@EnabledOnOs         → Executa ou ignora testes dependendo do sistema operacional
+@EnabledOnJre        → Controla execução conforme a versão da JRE
 @EnabledIfSystemProperty       → Condiciona execução com base em propriedades do sistema
 @EnabledIfEnvironmentVariable  → Condiciona execução conforme variáveis de ambiente
-@EnabledIf        → Permite habilitar testes com base em uma expressão dinâmica (SpEL ou script)
-
+@EnabledIf           → Permite habilitar testes com base em uma expressão dinâmica (SpEL ou script)
+@ExtendWith          → Permite integrar extensões, como o Mockito
 ---------------------
 | Classe Assertions |
 ---------------------
