@@ -36,8 +36,11 @@
 - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
 
 ### JUnit e Mockito
-- **JUnit 5**
-   - JUnit Platform + JUnit Jupiter API + JUnit Vintage
+- **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
+- **JUnit Test Suite**: São usados para criar estruturas de teste que agrupam várias classes de teste em um único objeto de execução
+- **JUnit Test Class**: É uma classe que contém métodos de teste para verificar múltiplas funcionalidades de um único objeto
+- **JUnit Runner**: É responsável por executar os testes e reportar os resultados, podendo executar múltiplas classes de teste em conjunto
+- **Setup e Teardown**: São métodos que definem a lógica para a inicialização e finalização de testes em uma classe de teste
 ```
 Dependências:
 
