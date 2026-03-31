@@ -75,11 +75,14 @@ Dependências:
         </plugin>
     </plugins>
 </build>
+```
+```
+---------
+| JUnit |
+---------
 
 Importações:                 import static org.junit.jupiter.api.Assertions.*
                              import static org.junit.jupiter.api.Test
-```
-```
 Nomenclatura de testes:      test[nomeSistemaTestado]_[Condição ou Estado]_[Resultado Esperado]
 
 -------------
@@ -113,6 +116,53 @@ assertThrows(expectedException, executable)    → Verifica se uma exceção é 
 assertAll(...)                                 → Agrupa várias asserções e executa todas, mesmo que algumas falhem
 
 Pular os testes:             $ mvn package -Dmaven.test.skip=true
+```
+```
+-----------
+| Mockito |
+-----------
+
+Mock            → objeto falso que simula dependências reais
+Stub            → configuração de retorno pré-definido para métodos do mock
+Spy             → objeto que envolve uma instância real, permitindo monitorar chamadas e sobrescrever comportamentos
+Verify          → usado para confirmar se métodos foram chamados, quantas vezes e com quais parâmetros
+ArgumentCaptor  → captura argumentos passados para métodos de mocks, útil para validar valores
+
+-------------
+| Anotações |
+-------------
+
+@ExtendWith()   → Cria um objeto mock automaticamente
+@Mock           → Cria a instância da classe sob teste e injeta os mocks nas dependências
+@InjectMocks    → Cria um spy de uma instância real
+@Spy            → Cria um capturador de argumentos
+@Captor         → Integra Mockito com JUnit
+
+------------------
+| Classe Mockito |
+------------------
+
+mock(Class.class)                   → cria um mock manualmente
+when(...).thenReturn(...)           → define comportamento de métodos
+verify(mock).metodo(...)            → verifica se o método foi chamado
+doReturn(...).when(spy).metodo(...) → sobrescreve comportamento em spies
+any() / eq()                        → matchers para parâmetros
+times(n)                            → verifica número de chamadas
+never()                             → garante que método não foi chamado
+```
+```
+------------
+| Hamcrest |
+------------
+
+is(value)                          → verifica igualdade
+equalTo(value)                     → igual ao esperado
+not(value)                         → negação
+nullValue() / notNullValue()       → nulo ou não nulo
+greaterThan(x), lessThan(x)        → comparações numéricas
+hasItem(x), hasItems(x,y)          → verifica se lista contém elementos
+containsString("abc")              → verifica substring em texto
+startsWith("abc"), endsWith("xyz") → início/fim de string
 ```
 
 # Qualidade de Software
