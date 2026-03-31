@@ -39,9 +39,37 @@
 - **JUnit 5**
    - JUnit Platform + JUnit Jupiter API + JUnit Vintage
 ```
-Dependências no Maven:       maven-surefire-plugin
+Dependências:
+
+<dependencies>
+    <dependency>
+        <groupId>org.junit.jupiter</groupId>
+        <artifactId>junit-jupiter</artifactId>
+        <version>${junit.version}</version>
+        <scope>test</scope>
+    </dependency>
+    <dependency>
+        <groupId>org.mockito</groupId>
+        <artifactId>mockito-junit-jupiter</artifactId>
+        <version>${mockito.version}</version>
+        <scope>test</scope>
+    </dependency>
+</dependencies>
+
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>${maven.compliler.plugin.version}</version>
+        </plugin>
+    </plugins>
+</build>
+
 Importações:                 import static org.junit.jupiter.api.Assertions.*
                              import static org.junit.jupiter.api.Test
+```
+```
 Nomenclatura de testes:      test[nomeSistemaTestado]_[Condição ou Estado]_[Resultado Esperado]
 
 -------------
