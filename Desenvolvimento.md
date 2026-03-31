@@ -98,7 +98,11 @@ Nomenclatura de testes:      test[nomeSistemaTestado]_[Condição ou Estado]_[Re
 @ExtendWith       → Permite integrar extensões, como o Mockito
 @Tag              → Classifica testes em grupos (ex.: rápido, lento)
 @Nested           → Permite organizar testes em classes internas
-@EnabledOnOs      → Usada para habilitar a execução de um teste apenas em determinados sistemas operacionais
+@EnabledOnOs      → Executa ou ignora testes dependendo do sistema operacional
+@EnabledOnJre     → Controla execução conforme a versão da JRE
+@EnabledIfSystemProperty       → Condiciona execução com base em propriedades do sistema
+@EnabledIfEnvironmentVariable  → Condiciona execução conforme variáveis de ambiente
+@EnabledIf        → Permite habilitar testes com base em uma expressão dinâmica (SpEL ou script)
 
 ---------------------
 | Classe Assertions |
