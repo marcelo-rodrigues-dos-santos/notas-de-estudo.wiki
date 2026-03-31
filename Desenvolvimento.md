@@ -42,13 +42,13 @@
 Dependências:
 
 <dependencies>
-    <dependency>
+    <dependency>                                     <!-- JUnit -->
         <groupId>org.junit.jupiter</groupId>
         <artifactId>junit-jupiter</artifactId>
         <version>${junit.version}</version>
         <scope>test</scope>
     </dependency>
-    <dependency>
+    <dependency>                                     <!-- Mockito -->
         <groupId>org.mockito</groupId>
         <artifactId>mockito-junit-jupiter</artifactId>
         <configuration>
@@ -56,6 +56,12 @@ Dependências:
             <target>${java.version}</target>
         </configuration>
         <version>${mockito.version}</version>
+        <scope>test</scope>
+    </dependency>
+    <dependency>                                     <!-- BDD -->
+        <groupId>org.hamcrest</groupId>
+        <artifactId>hamcrest</artifactId>
+        <version>${hamcrest.version}</version>
         <scope>test</scope>
     </dependency>
 </dependencies>
