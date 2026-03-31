@@ -54,8 +54,8 @@ Nomenclatura de testes:      test[nomeSistemaTestado]_[Condição ou Estado]_[Re
 @BeforeAll        → Executa uma vez antes de todos os testes da classe (método estático)
 @AfterAll         → Executa uma vez após todos os testes da classe (método estático)
 @Disable          → Desabilita um teste temporariamente
-@ExtendWith       → Permite integrar extensões, como o Mockito
 @DisplayName      → Dá um nome legível ao teste, útil em relatórios
+@ExtendWith       → Permite integrar extensões, como o Mockito
 @Tag              → Classifica testes em grupos (ex.: rápido, lento)
 @Nested           → Permite organizar testes em classes internas
 
