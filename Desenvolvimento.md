@@ -132,11 +132,11 @@ ArgumentCaptor  → captura argumentos passados para métodos de mocks, útil pa
 | Anotações |
 -------------
 
-@ExtendWith()   → Cria um objeto mock automaticamente
-@Mock           → Cria a instância da classe sob teste e injeta os mocks nas dependências
-@InjectMocks    → Cria um spy de uma instância real
-@Spy            → Cria um capturador de argumentos
-@Captor         → Integra Mockito com JUnit
+@Mock         → Cria um objeto mock automaticamente
+@InjectMocks  → Cria a instância da classe sob teste e injeta os mocks nas dependências
+@Spy          → Cria um spy de uma instância real
+@Captor       → Cria um capturador de argumentos
+@ExtendWith() → Integra Mockito com JUnit
 
 ------------------
 | Classe Mockito |
