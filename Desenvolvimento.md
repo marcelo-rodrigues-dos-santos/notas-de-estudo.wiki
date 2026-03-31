@@ -42,6 +42,7 @@
 Dependências no Maven:       maven-surefire-plugin
 Importações:                 import static org.junit.jupiter.api.Assertions.*
                              import static org.junit.jupiter.api.Test
+Nomenclatura de testes:      test[nomeSistemaTestado]_[Condição ou Estado]_[Resultado Esperado]
 
 -------------
 | Anotações |
