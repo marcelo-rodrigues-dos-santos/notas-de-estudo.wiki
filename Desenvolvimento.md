@@ -40,7 +40,21 @@
 ```
 Dependências no Maven:         maven-surefire-plugin
 Importação das Assertions:     import static org.junit.jupiter.api.Assertions
-Anotações:                     @Test
+
+-------------
+| Anotações |
+-------------
+
+@Test             → Marca um método como caso de teste
+@BeforeEach       → Executa antes de cada teste, geralmente para inicializar variáveis
+@AfterEach        → Executa após cada teste, útil para liberar recursos
+@BeforeAll        → Executa uma vez antes de todos os testes da classe (método estático)
+@AfterAll         → Executa uma vez após todos os testes da classe (método estático)
+@Disable          → Desabilita um teste temporariamente
+@ExtendWith       → Permite integrar extensões, como o Mockito
+@DisplayName      → Dá um nome legível ao teste, útil em relatórios
+@Tag              → Classifica testes em grupos (ex.: rápido, lento)
+@Nested           → Permite organizar testes em classes internas
 
 ---------------------
 | Classe Assertions |
