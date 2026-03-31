@@ -58,7 +58,7 @@ Dependências:
         <version>${mockito.version}</version>
         <scope>test</scope>
     </dependency>
-    <dependency>                                     <!-- BDD -->
+    <dependency>                                     <!-- Matchers -->
         <groupId>org.hamcrest</groupId>
         <artifactId>hamcrest</artifactId>
         <version>${hamcrest.version}</version>
