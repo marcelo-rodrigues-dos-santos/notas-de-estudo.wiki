@@ -97,10 +97,10 @@ Nomenclatura de testes:      test[nomeSistemaTestado]_[Condição ou Estado]_[Re
 @DisplayName         → Dá um nome legível ao teste, útil em relatórios
 @ParameterizedTest   → Indica que um método é um teste parametrizado (argumentos vindos de fonte de dados externa)
 @ValueSource         → Fornece uma lista de valores para um teste parametrizado
-@CsvSource           → Fornece uma lista de valores separados por vírgula em um formato CSV para um teste parametrizado
+@CsvSource           → Fornece uma lista de valores em um formato CSV para um teste parametrizado
 @RepeatedTest        → Indica que um método deve ser repetido um número específico de vezes
 @Timeout             → Define um limite de tempo para a execução de um teste
-@TestFactory         → Indica que um método é uma fábrica de testes, que gera dinamicamente os testes em tempo de execução
+@TestFactory         → Indica que um método é uma fábrica de testes, gerando os testes em runtime
 @Tag                 → Classifica testes em grupos (ex.: rápido, lento)
 @Nested              → Permite organizar testes em classes internas
 @EnabledOnOs         → Executa ou ignora testes dependendo do sistema operacional
