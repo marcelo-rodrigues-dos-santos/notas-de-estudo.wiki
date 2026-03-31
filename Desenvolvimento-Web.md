@@ -318,10 +318,16 @@ type CPF = string;                         // alias
 type A = { };
 type B = { };
 type C = A & B;                            // intersection
+let var1: string | number;                 // union
 
 function identidade(valor: T): T           // generics
 function logar(): void                     // void
 function erro(): never                     // never
 
+interface nomeClasse() {                   // interface
+}
+class Carro {
+   constructor() { }                       // Classe
+}
 
 ```
