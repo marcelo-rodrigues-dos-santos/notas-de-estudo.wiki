@@ -43,6 +43,21 @@ Pular os testes:            $ mvn package -Dmaven.test.skip=true
 
 Anotações:
 @Test
+
+---------------------
+| Classe Assertions |
+---------------------
+
+assertEquals(expected, actua)                  → Verifica se dois valores são iguais
+assertNotEquals(unexpected, actual)            → Verifica se dois valores são diferentes
+assertTrue(condition)                          → Verifica se a condição é verdadeira
+assertFalse(condition)                         → Verifica se a condição é falsa
+assertNull(actual)                             → Verifica se o objeto é nulo
+assertNotNull(actual)                          → Verifica se o objeto não é nulo
+assertSame(expected, actual)                   → Verifica se duas referências apontam para o mesmo objeto
+assertNotSame(unexpected, actual)              → Verifica se duas referências não são o mesmo objeto
+assertThrows(expectedException, executable)    → Verifica se uma exceção é lançada
+assertAll(...)                                 → Agrupa várias asserções e executa todas, mesmo que algumas falhem
 ```
 
 # Qualidade de Software
