@@ -37,10 +37,6 @@
 
 ### JUnit e Mockito
 - **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
-- **JUnit Test Suite**: Cria estruturas de teste que agrupam várias classes de teste em um único objeto de execução
-- **JUnit Test Class**: É uma classe que contém métodos de teste para verificar múltiplas funcionalidades de um único objeto
-- **JUnit Runner**: Executa os testes e reporta os resultados, podendo executar múltiplas classes de teste em conjunto
-- **Setup e Teardown**: São métodos que definem a lógica para a inicialização e finalização de testes em uma classe de teste
 ```
 Dependências:
 
