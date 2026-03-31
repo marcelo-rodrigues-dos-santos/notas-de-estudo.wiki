@@ -294,3 +294,34 @@ session.isOpen();          → Verifica se a sessão está aberta
    - **template**: Criação de modelos dinâmicos de páginas JSP que compartilham de um formato comum
 
 ### Spring
+
+### Angular
+```
+--------------
+| Typescript |
+--------------
+
+idade: number = 30;                        // inteiro
+nome: string = "Marcelo";                  // string
+condicao: boolean = true;                  // booleano
+var1: null = null;                         // nulo
+var2: undefined = undefiened;              // indefinido
+var3: any = 3.14;                          // qualquer valor
+let dado: unknown = 10;                    // unknown (exige verificação antes de usar)
+
+lista: number[] = [1, 2, 3];               // Array
+tupla: [string, number] = ["João", 25];    // Tuple
+enum Cor { Vermelho, Verde, Azul }         // Enum
+usuario: object = {name:"Ana",age:20};     // Objeto
+type CPF = string;                         // alias
+
+type A = { };
+type B = { };
+type C = A & B;                            // intersection
+
+function identidade(valor: T): T           // generics
+function logar(): void                     // void
+function erro(): never                     // never
+
+
+```
