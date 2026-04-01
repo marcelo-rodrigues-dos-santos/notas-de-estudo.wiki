@@ -214,7 +214,7 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
      -  **Manutenibilidade**: facilidade para fazer alterações
      -  **Portabilidade**: facilidade de ser portado para outro ambiente
 
-# Segurança no Desenvolvimento (*Secure SLDC*)
+# Segurança no Desenvolvimento (*Secure SDLC*)
 
 - **Programação Segura**: Conjunto de práticas e técnicas usadas durante a codificação para prevenir que o software introduza vulnerabilidades conhecidas
 - **Práticas de programação segura**
@@ -241,7 +241,7 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
    - **OWASP Top 10**: É um **guia de referência** que lista as **10 vulnerabilidades** de segurança mais críticas para aplicações web
    - **OWASP SAMM** (*Software Assurance Maturity Model*): Fornece um framework para as organizações avaliarem a **maturidade** de seu processo de desenvolvimento seguro e estabelecerem um roteiro de melhoria contínua
 
-- **Secure SLDC** e **Threat Modeling**
+- **Secure SDLC** e **Threat Modeling**
    - **Princípio**: *shift left*
    - **Threat Modeling**: técnica estruturada para identificar, comunicar e mitigar ameaças de segurança e vulnerabilidades em um sistema antes que o código seja escrito
      - **Framework STRIDE**
