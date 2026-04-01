@@ -296,10 +296,11 @@ class Carro {
 
 ```
 ### Spring
-Spring é um framework baseado em **Inversão de Controle (IoC)** e **Injeção de Dependência (DI)** para desenvolvimento Java<br>
+Spring é um framework baseado em  para desenvolvimento Java<br>
 - **Spring Framework** (núcleo)
    - Conceitos
-      - IoC, DI, Beans
+      - **Inversão de Controle (IoC)**
+      - **Injeção de Dependência (DI)**
       - ApplicationContext
       - BeanFactory
       - @Component, @Service, @Repository, @Controller
