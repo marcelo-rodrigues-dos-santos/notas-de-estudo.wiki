@@ -302,3 +302,18 @@ Spring é um framework baseado em **Inversão de Controle (IoC)** e **Injeção 
 - **Spring Boot** (produtividade/configuração)
 - **Spring Data** (persistência)
 - **Spring Security** (segurança)
+   - Conceitos
+      - Autorização (*Authorization*)
+      - Autenticação (*Authentication*)
+      - *Filters*
+   - Tipos de autenticação
+      - In-memory
+      - JDBC
+      - OAuth2
+      - JWT
+   - Anotações
+```
+@EnableWebSecurity
+@PreAuthorize
+@Secured
+```
