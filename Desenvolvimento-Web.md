@@ -298,7 +298,26 @@ class Carro {
 ### Spring
 Spring é um framework baseado em **Inversão de Controle (IoC)** e **Injeção de Dependência (DI)** para desenvolvimento Java<br>
 - **Spring Framework** (núcleo)
+   - Conceitos
+      - IoC, DI, Beans
+      - ApplicationContext
+      - BeanFactory
+      - @Component, @Service, @Repository, @Controller
+      - @Autowired
 - **Spring MVC** (web)
+   - Fluxo
+      - [1] Requisição chega no DispatcherServlet
+      - [2] Vai para um Controller
+      - [3] Controller chama serviço
+      - [4] Retorna View ou JSON
+   - Anotações
+      - @Controller
+      - @RestController
+      - @RequestMapping
+      - @GetMapping, @PostMapping
+      - @RequestParam
+      - @PathVariable
+      - @RequestBody
 - **Spring Boot** (produtividade/configuração)
    - Arquivo
       - **application.properties** ou **application.yml**
