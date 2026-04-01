@@ -302,10 +302,8 @@ Spring é um framework baseado em **Inversão de Controle (IoC)** e **Injeção 
 - **Spring Boot** (produtividade/configuração)
    - Arquivo
       - **application.properties** ou **application.yml**
-```
-server.port=8081
-spring.datasource.url=jdbc:mysql://localhost:3306/db
-```
+         - server.port=8081
+         - spring.datasource.url=jdbc:mysql://localhost:3306/db
    - Características
       - Auto-configuração
       - Convention over Configuration
