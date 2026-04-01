@@ -27,8 +27,6 @@
    - Comportamento humano
 
 # Gestão e Governança de TI (COBIT)
-- **Versão**
-   - 2019
 - **Princípios**
    - Fornecer valor às partes interessadas
    - Cobrir a organização de ponta a ponta
@@ -54,8 +52,6 @@
 ![COBIT](/marcelo-d3v/documentation/blob/main/imgs/COBIT_2019.png)
 
 # Gestão de Serviços (ITIL)
-- **Versão**
-   - ITIL v4
 - **Modelo de 4 dimensões**
    - Organizações e Pessoas <> Informação e Tecnologia <> Parceiros e Fornecedores <> Fluxos de valor e Processos
 - **SVS - Sistema de Valor de Serviços**
