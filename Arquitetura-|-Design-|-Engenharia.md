@@ -57,7 +57,7 @@
    - *Closed*
    - *Open*
    - *Half-Open*
-- **PADRÕES WEB**
+- **PADRÕES CORPORATIVOS**
 
 | Categoria                   | Design Pattern                 | Descrição resumida                                     |
 |-----------------------------|--------------------------------|--------------------------------------------------------|
@@ -92,3 +92,5 @@
 | Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
 
 # Engenharia de Software
+
+- **Engenharia de Requisitos**
