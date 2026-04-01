@@ -313,6 +313,13 @@ Spring é um framework baseado em **Inversão de Controle (IoC)** e **Injeção 
       - @EnableAutoConfiguration
       - @ComponentScan
 - **Spring Data** (persistência)
+   - Módulo principal
+      - Spring Data JPA
+   - Interface-chave
+      - public interface UsuarioRepository extends JpaRepository<Usuario, Long>
+   - Responsabilidades
+      - CRUD, paginação, queries por nome de método
+         - List<Usuario> findByNome(String nome);
 - **Spring Security** (segurança)
    - Conceitos
       - Autorização (*Authorization*)
