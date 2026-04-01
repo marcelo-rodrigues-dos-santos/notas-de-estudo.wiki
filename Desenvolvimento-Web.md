@@ -206,40 +206,6 @@ createCriteria();                    → Consulta legada
 session.close();           → Fecha a sessão (Entidades viram Detached)
 session.isOpen();          → Verifica se a sessão está aberta
 ```
-
-### Design Patterns
-| Categoria                   | Design Pattern                 | Descrição resumida                                     |
-|-----------------------------|--------------------------------|--------------------------------------------------------|
-| Arquitetural                | MVC                            | Separa aplicação em Model, View e Controller           |
-| Apresentação (Web Tier)     | Front Controller               | Centraliza requisições em um único controller          |
-| Apresentação (Web Tier)     | View Helper                    | Auxilia a View com lógica de apresentação              |
-| Apresentação (Web Tier)     | Composite View                 | Monta páginas com componentes reutilizáveis            |
-| Apresentação (Web Tier)     | Dispatcher View                | View processa a requisição após encaminhamento         |
-| Apresentação (Web Tier)     | Intercepting Filter            | Filtra requisições/respostas (ex: autenticação, log)   |
-| Apresentação (Web Tier)     | Service to Worker              | Controller processa e encaminha para View              |
-| Apresentação (Web Tier)     | Application Controller         |                                                        |
-| Apresentação (Web Tier)     | Context Object                 |                                                        |
-| Negócio (Business Tier)     | Business Delegate              | Abstrai acesso à lógica de negócio                     |
-| Negócio (Business Tier)     | Session Facade                 | Interface simplificada para EJBs                       |
-| Negócio (Business Tier)     | Application Service            | Centraliza casos de uso da aplicação                   |
-| Negócio (Business Tier)     | Data Transfer Object (DTO)     | Transporta dados entre camadas                         |
-| Negócio (Business Tier)     | Transfer Object Assembler      | Monta DTOs a partir de múltiplas fontes                |
-| Negócio (Business Tier)     | Service Locator                | Localiza serviços via JNDI                             |
-| Negócio (Business Tier)     | Business Object                | Localiza serviços via JNDI                             |
-| Negócio (Business Tier)     | Composite Entity               | Localiza serviços via JNDI                             |
-| Negócio (Business Tier)     | Value List Handler             | Localiza serviços via JNDI                             |
-| Persistência/Integração     | Data Access Object (DAO)       | Abstrai acesso a dados (JDBC/JPA)                      |
-| Persistência/Integração     | Service Activator              |                                                        |
-| Persistência/Integração     | Domain Store                   |                                                        |
-| Persistência/Integração     | Web Service Broker             |                                                        |
-| Persistência                | Repository                     | Variante moderna do DAO                                |
-| Persistência                | Unit of Work                   | Controla transações e mudanças                         |
-| Persistência                | Identity Map                   | Garante uma única instância por entidade               |
-| Persistência                | Lazy Loading                   | Carregamento sob demanda                               |
-| Plataforma / Infraestrutura | Dependency Injection (DI)      | Injeta dependências automaticamente                    |
-| Plataforma / Infraestrutura | Inversion of Control (IoC)     | Container gerencia ciclo de vida dos objetos           |
-| Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
-
 # Web Services
 - Tecnologias e protocolos antigos para integração
    - RPC
