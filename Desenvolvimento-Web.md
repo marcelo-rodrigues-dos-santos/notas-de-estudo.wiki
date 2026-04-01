@@ -259,8 +259,6 @@ session.isOpen();          → Verifica se a sessão está aberta
    - **nested**: Definição de modelos de objetos aninhados e a capacidade de representá-los e administrá-los
    - **template**: Criação de modelos dinâmicos de páginas JSP que compartilham de um formato comum
 
-### Spring
-
 ### Angular (Typescript)
 ```
 --------------
@@ -297,3 +295,9 @@ class Carro {
 }
 
 ```
+### Spring
+- **Spring Framework** (núcleo)
+- **Spring MVC** (web)
+- **Spring Boot** (produtividade/configuração)
+- **Spring Data** (persistência)
+- **Spring Security** (segurança)
