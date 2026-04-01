@@ -312,8 +312,6 @@ Spring é um framework baseado em **Inversão de Controle (IoC)** e **Injeção 
       - OAuth2
       - JWT
    - Anotações
-```
-@EnableWebSecurity
-@PreAuthorize
-@Secured
-```
+      - @EnableWebSecurity
+      - @PreAuthorize
+      - @Secured
