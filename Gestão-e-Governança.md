@@ -102,8 +102,8 @@
       - Priorização
       - Balanceamento
       - Autorização
-- **Escritório de Projetos** (*Project Management Office* - PMO)
-   - Estruturas de PMO
+- **Escritório de Gerenciamento de Projetos (EGP)** (*Project Management Office* - PMO)
+   - Estruturas de EGP
       - **Diretivo**: gerencia os projetos diretamente. O controle é **alto**
       - **Controle**: exige conformidade, padroniza metodologias e usa ferramentas específicas. O controle é **médio**
       - **Suporte**: (consultivo), fornece boas práticas, lições aprendidas, treinamentos e repositório. O controle é **baixo**
