@@ -42,16 +42,16 @@
 
 - **cmdlets**<br>
 
-**Gerenciamento de Máquinas Virtuais** <br>
-VMWare e Hyper-V
 ```
-New-VM     → cria uma nova VM
-Start-VM   → inicia uma VM
-Stop-VM    → desliga uma VM
-Remove-VM  → exclui uma VM
-Get-VM     → lista VMs
+----------              -----------
+| VMWare |              | Hyper-V |
+----------              -----------
 
-VMWare:              Hyper-V:
+New-VM                  New-VM                   → cria uma nova VM
+Start-VM                Start-VM                 → inicia uma VM
+Get-VM                  Get-VM                   → lista VMs
+Stop-VM                 Stop-VM                  → desliga uma VM
+Remove-VM               Remove-VM                → exclui uma VM
 
 Get-HardDisk            Get-VMHardDiskDrive      → lista discos virtuais de uma VM
 New-HardDisk            New-VHD                  → criar um novo disco virtual
