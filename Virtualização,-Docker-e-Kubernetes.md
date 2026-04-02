@@ -129,7 +129,7 @@ docker compose build          Reconstrói imagens definidas no Compose
 ```
 
 ## Kubernetes
-- Arquivo YAML:
+- Arquivo de configuração YAML:
 ```
 apiVersion:
 kind:
