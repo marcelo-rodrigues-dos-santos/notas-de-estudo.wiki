@@ -52,8 +52,16 @@ Remove-VM  → exclui uma VM
 Get-VM     → lista informações sobre VMs
 ```
 **Discos e Armazenamentos**<br>
-Hyper-V
 ```
+VMWare:
+
+Get-HardDisk         → lista discos virtuais de uma VM
+New-HardDisk         → adiciona novo disco a uma VM
+Set-HardDisk         → altera propriedades de discos
+Get-Datastore        → consulta datastores disponíveis
+
+Hyper-V:
+
 Add-VMHardDiskDrive  → adiciona um disco rígido a uma VM
 New-VHD              → cria um novo disco virtual
 Resize-VHD           → altera o tamanho de um disco virtual
