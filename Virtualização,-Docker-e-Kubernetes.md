@@ -64,7 +64,7 @@ Get-NetworkAdapter    Get-VMNetworkAdapter     → mostra adaptadores de rede da
 Set-NetworkAdapter    Set-VMNetworkAdapter     → configura adaptadores de rede
 Set-NetworkAdapter    Connect-VMNetworkAdapter → conecta adaptador de rede de uma VM a um switch
 
-Move-VM               Move-VM                  → migra uma VM entre hosts ou datastores (migra uma VM p/ outro host)
+Move-VM               Move-VM                  → migra uma VM entre hosts ou datastores (migra VM p/ outro host)
 Export-VApp           Export-VM                → exporta aplicações virtuais (exporta uma VM para backup)
 Import-VApp           Import-VM                → importa aplicações virtuais (importa uma VM previamente exportada)
 
