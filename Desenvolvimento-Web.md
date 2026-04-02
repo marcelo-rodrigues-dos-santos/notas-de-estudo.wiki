@@ -288,10 +288,10 @@ function identidade(valor: T): T           // generics
 function logar(): void                     // void
 function erro(): never                     // never
 
-interface nomeClasse() {                   // interface
+interface NomeClasse() {                   // interface
 }
-class Carro {
-   constructor() { }                       // Classe
+
+class NomeClasse{                          // Classe                   
 }
 
 ```
