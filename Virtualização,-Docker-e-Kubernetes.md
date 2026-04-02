@@ -49,7 +49,7 @@ New-VM     → cria uma nova VM
 Start-VM   → inicia uma VM
 Stop-VM    → desliga uma VM
 Remove-VM  → exclui uma VM
-Get-VM     → lista informações sobre VMs
+Get-VM     → lista VMs
 ```
 **Discos e Armazenamentos**<br>
 ```
