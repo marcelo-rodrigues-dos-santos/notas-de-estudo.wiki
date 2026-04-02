@@ -129,9 +129,19 @@ docker compose build          Reconstrói imagens definidas no Compose
 ```
 
 ## Kubernetes
-- **Objetos** (Arquivo YAML: apiVersion, kind, metadata, spec)
+- Arquivo YAML:
+```
+apiVersion:
+kind:
+metadata:
+  name:
+spec:
+  selector:
+    
+  ports:
+```
 
-| **Categoria**               | **Valores possíveis em `kind:`**                                                                 | **Uso principal**                                |
+| **Categoria**               | **Objetos possíveis em `kind:`**                                                                 | **Uso principal**                                |
 |------------------------------|-------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | **Workloads (aplicações)**   | `Pod`, `Deployment`, `ReplicaSet`, `StatefulSet`, `DaemonSet`, `Job`, `CronJob`                 | Executar e gerenciar aplicações                  |
 | **Serviços de rede**         | `Service`, `Ingress`, `Endpoint`, `NetworkPolicy`                                               | Expor aplicações e controlar tráfego             |
