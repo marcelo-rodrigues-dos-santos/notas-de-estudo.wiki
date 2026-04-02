@@ -147,11 +147,11 @@ docker compose build          Reconstrói imagens definidas no Compose
 - **Namespace**: divide o cluster em ambientes lógicos (desenvolvimento, teste, produção)
 - **Ingress**: controla acesso externo aos serviços via HTTP/HTTPS
 - **Controllers**: garantem que o estado desejado seja mantido
-   - ReplicaSet: número mínimo de *pods* em execução (inicialização em paralelo)
-   - StatefulSet: informações com estado (inicialização sequencial)
-   - DaemonSet: um *pod* por nó do cluster
+   - ReplicaSet: garante que um número mínimo de **pods** esteja sempre em execução (pode inicializar em paralelo)
+   - StatefulSet: informações com estado, aqui a ordem é importante para criação e deleção (inicialização em sequencial)
+   - DaemonSet: garante um **pod** por por nó do cluster; normalmente usado para monitoramento
    - Job: recurso usado para executar tarefas pontuais
-      - CronJob
-      - Parallel Jobs
+      - CronJob: execução de ações repetitivas em horários agendados
+      - Parallel Jobs: 
 - **Liveness Probe**: verifica se o container está vivo; se falhar, o container é reiniciado
 - **Readness Probe**: verifica se o container está pronto para receber tráfego, se não estiver é temporariamente removido do Service
