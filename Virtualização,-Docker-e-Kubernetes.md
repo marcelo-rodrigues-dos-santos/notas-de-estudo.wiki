@@ -53,36 +53,23 @@ Get-VM     → lista VMs
 ```
 **Discos e Armazenamentos**<br>
 ```
-VMWare:
+VMWare:              Hyper-V:
 
-Get-HardDisk         → lista discos virtuais de uma VM
-New-HardDisk         → adiciona novo disco a uma VM
-Set-HardDisk         → altera propriedades de discos
-Get-Datastore        → consulta datastores disponíveis
-
-Hyper-V:
-
-Add-VMHardDiskDrive  → adiciona um disco rígido a uma VM
-New-VHD              → cria um novo disco virtual
-Resize-VHD           → altera o tamanho de um disco virtual
-Convert-VHD          → converte o formato de um disco virtual
+Get-HardDisk         Get-VMHardDiskDrive      → lista discos virtuais de uma VM
+New-HardDisk         Add-VMHardDiskDrive      → adiciona novo disco rígido a uma VM
+New-HardDisk         New-VHD                  → criar um novo disco virtual
+Set-HardDisk         Set-VHD                  → altera propriedades de discos
 ```
 **Redes**<br>
 
 ```
-VMWare:
+VMWare:                    Hyper-V:
 
-Get-VirtualSwitch    → lista switches virtuais
-New-VirtualSwitch    → cria um novo switch
-Get-NetworkAdapter   → mostra adaptadores de rede das VMs
-Set-NetworkAdapter   → configura adaptadores de rede
-
-Hyper-V:
-
-New-VMSwitch               → cria um switch virtual
-Get-VMSwitch               → lista switches virtuais
-Connect-VMNetworkAdapter   → conecta adaptador de rede de uma VM a um switch
-Set-VMNetworkAdapter       → configura propriedades de adaptadores de rede
+Get-VirtualSwitch          Get-VMSwitch             → lista switches virtuais
+New-VirtualSwitch          New-VMSwitch             → cria um novo switch
+Get-NetworkAdapter         Get-VMNetworkAdapter     → mostra adaptadores de rede das VMs
+Set-NetworkAdapter         Set-VMNetworkAdapter     → configura adaptadores de rede
+Connect-VMNetworkAdapter   Connect-VMNetworkAdapter → conecta adaptador de rede de uma VM a um switch
 ```
 **Migração e Backup**<br>
 
