@@ -129,11 +129,17 @@ docker compose build          Reconstrói imagens definidas no Compose
 ```
 
 ## Kubernetes
-- **Objetos** (Arquivo YAML)
-   - apiVersion
-   - kind
-   - metadata
-   - spec
+- **Objetos** (Arquivo YAML: apiVersion, kind, metadata, spec)
+
+| **Categoria**               | **Valores possíveis em `kind:`**                                                                 | **Uso principal**                                |
+|------------------------------|-------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| **Workloads (aplicações)**   | `Pod`, `Deployment`, `ReplicaSet`, `StatefulSet`, `DaemonSet`, `Job`, `CronJob`                 | Executar e gerenciar aplicações                  |
+| **Serviços de rede**         | `Service`, `Ingress`, `Endpoint`, `NetworkPolicy`                                               | Expor aplicações e controlar tráfego             |
+| **Configuração e dados**     | `ConfigMap`, `Secret`, `PersistentVolume`, `PersistentVolumeClaim`, `StorageClass`              | Armazenar configurações e dados persistentes     |
+| **Gerenciamento de cluster** | `Node`, `Namespace`, `ResourceQuota`, `LimitRange`                                              | Organizar e limitar recursos do cluster          |
+| **Controle de acesso**       | `Role`, `ClusterRole`, `RoleBinding`, `ClusterRoleBinding`, `ServiceAccount`                    | Definir permissões e segurança                   |
+| **Outros recursos úteis**    | `HorizontalPodAutoscaler`, `PodDisruptionBudget`, `PriorityClass`                               | Escalabilidade, disponibilidade e prioridades    |
+
 - **Cluster**: conjunto de máquinas (nós) que executam aplicações containerizadas
    - *Master Node* (Plano de Controle): responsável por gerenciar o cluster
    - *Worker Nodes*: executam os containers (Pods)
