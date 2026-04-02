@@ -56,8 +56,8 @@ Get-VM     → lista VMs
 VMWare:              Hyper-V:
 
 Get-HardDisk         Get-VMHardDiskDrive      → lista discos virtuais de uma VM
-New-HardDisk         Add-VMHardDiskDrive      → adiciona novo disco rígido a uma VM
 New-HardDisk         New-VHD                  → criar um novo disco virtual
+New-HardDisk         Add-VMHardDiskDrive      → conecta novo disco rígido a uma VM
 Set-HardDisk         Set-VHD                  → altera propriedades de discos
 ```
 **Redes**<br>
