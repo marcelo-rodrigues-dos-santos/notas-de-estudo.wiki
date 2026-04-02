@@ -140,13 +140,13 @@ docker compose build          Reconstrói imagens definidas no Compose
 | **Controle de acesso**       | `Role`, `ClusterRole`, `RoleBinding`, `ClusterRoleBinding`, `ServiceAccount`                    | Definir permissões e segurança                   |
 | **Outros recursos úteis**    | `HorizontalPodAutoscaler`, `PodDisruptionBudget`, `PriorityClass`                               | Escalabilidade, disponibilidade e prioridades    |
 
-- **Cluster**: conjunto de máquinas (nós) que executam aplicações containerizadas
+- **Cluster**
    - *Master Node* (Plano de Controle): responsável por gerenciar o cluster
    - *Worker Nodes*: executam os containers (Pods)
 - **Pod**: menor unidade de execução
-- **Service**: Abstração que expõe Pods para comunicação interna ou externa
+- **Service**:
    - ClusterIP: comunicação interna
-   - NodePort: expôe serviço em uma porta
+   - NodePort: expõe serviço em uma porta
    - LoadBalancer: integra com balanceadores externos
 - **ConfigMap**: armazena configurações não sensíveis (variáveis de ambiente, arquivos)
 - **Secret**: armazena dados sensíveis (senhas, tokens, chaves)
