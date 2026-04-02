@@ -43,30 +43,30 @@
 - **cmdlets**<br>
 
 ```
-----------              -----------
-| VMWare |              | Hyper-V |
-----------              -----------
+----------            -----------
+| VMWare |            | Hyper-V |
+----------            -----------
 
-New-VM                  New-VM                   → cria uma nova VM
-Start-VM                Start-VM                 → inicia uma VM
-Get-VM                  Get-VM                   → lista VMs
-Stop-VM                 Stop-VM                  → desliga uma VM
-Remove-VM               Remove-VM                → exclui uma VM
+New-VM                New-VM                   → cria uma nova VM
+Start-VM              Start-VM                 → inicia uma VM
+Get-VM                Get-VM                   → lista VMs
+Stop-VM               Stop-VM                  → desliga uma VM
+Remove-VM             Remove-VM                → exclui uma VM
 
-Get-HardDisk            Get-VMHardDiskDrive      → lista discos virtuais de uma VM
-New-HardDisk            New-VHD                  → criar um novo disco virtual
-New-HardDisk            Add-VMHardDiskDrive      → conecta novo disco rígido a uma VM
-Set-HardDisk            Set-VHD                  → altera propriedades de discos
+Get-HardDisk          Get-VMHardDiskDrive      → lista discos virtuais de uma VM
+New-HardDisk          New-VHD                  → criar um novo disco virtual
+New-HardDisk          Add-VMHardDiskDrive      → conecta novo disco rígido a uma VM
+Set-HardDisk          Set-VHD                  → altera propriedades de discos
 
-Get-VirtualSwitch       Get-VMSwitch             → lista switches virtuais
-New-VirtualSwitch       New-VMSwitch             → cria um novo switch
-Get-NetworkAdapter      Get-VMNetworkAdapter     → mostra adaptadores de rede das VMs
-Set-NetworkAdapter      Set-VMNetworkAdapter     → configura adaptadores de rede
-Set-NetworkAdapter      Connect-VMNetworkAdapter → conecta adaptador de rede de uma VM a um switch
+Get-VirtualSwitch     Get-VMSwitch             → lista switches virtuais
+New-VirtualSwitch     New-VMSwitch             → cria um novo switch
+Get-NetworkAdapter    Get-VMNetworkAdapter     → mostra adaptadores de rede das VMs
+Set-NetworkAdapter    Set-VMNetworkAdapter     → configura adaptadores de rede
+Set-NetworkAdapter    Connect-VMNetworkAdapter → conecta adaptador de rede de uma VM a um switch
 
-Move-VM                 Move-VM                  → migra uma VM entre hosts ou datastores (migra uma VM para outro host)
-Export-VApp             Export-VM                → exporta aplicações virtuais (exporta uma VM para backup)
-Import-VApp             Import-VM                → importa aplicações virtuais (importa uma VM previamente exportada)
+Move-VM               Move-VM                  → migra uma VM entre hosts ou datastores (migra uma VM p/ outro host)
+Export-VApp           Export-VM                → exporta aplicações virtuais (exporta uma VM para backup)
+Import-VApp           Import-VM                → importa aplicações virtuais (importa uma VM previamente exportada)
 
 Configurações avançadas:
 
