@@ -291,7 +291,7 @@ function erro(): never                     // never
 interface NomeClasse() {                   // interface
 }
 
-class NomeClasse{                          // Classe                   
+class NomeClasse() {                          // Classe                   
 }
 
 ```
