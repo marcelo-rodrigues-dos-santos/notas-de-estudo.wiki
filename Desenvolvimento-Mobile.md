@@ -1,5 +1,16 @@
 # Flutter/Dart
-
+- Comandos CLI
+```
+flutter --version              // Versão do Flutter
+flutter create meuProjeto      // Criação do projeto
+flutter doctor                 // Diagnóstico de dependências e configurações
+flutter pub get                // Instalações de dependências
+flutter run                    // Compilação e execução
+flutter build apk              // Geração de apk para Android
+```
+- Arquivos do projeto
+   - /lib (pasta do arquivo **main.dart**)
+   - pubspec.yaml (dependências e recursos)
 - Configuração do celular **Android** para teste de Apps
 ```
 Configurações → Sobre o telefone         // Ativar modo desenvolvedor
