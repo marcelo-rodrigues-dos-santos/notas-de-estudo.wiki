@@ -1,4 +1,4 @@
-# Flutter
+# Flutter/Dart
 
 - Configuração do celular **Android** para teste de Apps
 ```
