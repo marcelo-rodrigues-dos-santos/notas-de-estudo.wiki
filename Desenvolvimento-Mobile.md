@@ -1,6 +1,6 @@
 # Flutter
 
-- Configuração do celular Android para testar Apps
+- Configuração do celular **Android** para teste de Apps
 ```
 Configurações → Sobre o telefone         // Ativar modo desenvolvedor
 toque 7x em “Número da versão”
