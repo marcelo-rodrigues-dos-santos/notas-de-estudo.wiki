@@ -8,4 +8,14 @@ Configurações → Sistema → Desenvolvedor  // Ativar depuração USB
 Ativar Depuração USB
 adb devices                              // Conectar no PC
 flutter run -d android                   // Rodar o App
-``` 
+```
+- Ativar **KVM** (*Kernel-based Virtual Machine*)
+```
+egrep -c '(vmx|svm)' /proc/cpuinfo       // Verificar suporte da CPU
+sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils // Instalar KVM
+sudo adduser $USER kvm                   // Adicionar seu usuário ao grupo KVM
+sudo adduser $USER libvirt
+ls /dev/kvm                              // Verificar se KVM está ativo
+ls -l /dev/kvm                           // Verificar permissões
+sudo chmod 666 /dev/kvm                  // Dar a permissão
+```
