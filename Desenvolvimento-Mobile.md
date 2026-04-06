@@ -9,8 +9,8 @@ flutter run                    // Compilação e execução
 flutter build apk              // Geração de apk para Android
 ```
 - Arquivos do projeto
-   - /lib (pasta do arquivo **main.dart**)
-   - pubspec.yaml (dependências e recursos)
+   - **/lib** (pasta do arquivo **main.dart**)
+   - **pubspec.yaml** (dependências e recursos)
 - Configuração do celular **Android** para teste de Apps
 ```
 Configurações → Sobre o telefone         // Ativar modo desenvolvedor
