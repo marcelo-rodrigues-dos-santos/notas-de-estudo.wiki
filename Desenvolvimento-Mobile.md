@@ -11,6 +11,19 @@ flutter build apk              // Geração de apk para Android
 - Arquivos do projeto
    - **/lib** (pasta do arquivo **main.dart**)
    - **pubspec.yaml** (dependências e recursos)
+- Padrões de Gerenciamento de Estado
+   - Redux
+   - Provider
+   - GetX
+   - Riverpod
+- Widgets
+   - MaterialApp
+   - Scaffold
+   - Container
+   - Text
+   - Image
+   - Row/Column
+   - GestureDetector
 ```
 Ciclo de vida de um StatefulWidget:
 
