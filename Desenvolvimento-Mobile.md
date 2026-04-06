@@ -11,6 +11,21 @@ flutter build apk              // Geração de apk para Android
 - Arquivos do projeto
    - **/lib** (pasta do arquivo **main.dart**)
    - **pubspec.yaml** (dependências e recursos)
+```
+Ciclo de vida de um StatefulWidget:
+
+1) createState()
+2) initState()
+3) buildState()
+4) setState()
+5) disposeState()
+
+Navegação entre telas:
+
+Navigator.push()
+Navigator.pop()
+```
+
 <hr>
 
 - Configuração do celular **Android** para teste de Apps
