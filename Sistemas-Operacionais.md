@@ -1,7 +1,7 @@
 # Shell Script
 
 
-## Fundamentos de SO
+# Fundamentos de SO
 - **Tipos**
    - **Monoprogramado**
       - Estados: Novo -> Executando -> Terminado
@@ -20,7 +20,7 @@
    - **Traps** (interrupção síncrona gerada por software)
    - Interrupções (interrupção assíncronas gerada por hardware)
 
-## Gerenciamento de Processos
+# Gerenciamento de Processos
 - **Características/tipos**
    - CPU-bound
    - I/O-bound
@@ -88,7 +88,7 @@
       - Mais fáceis de criar e destruir
       - Sobreposição com atividades de E/S
 
-## Gerenciamento de Memória
+# Gerenciamento de Memória
 - **Conceitos básicos**
    - MMU (*Memory Management Unit*)
       - Endereço lógico → endereço físico
@@ -122,7 +122,7 @@
       - *Thrashing*
       - Fragmentação interna
 
-## Gerenciamento de E/S
+# Gerenciamento de E/S
 - **Estruturas**: Controladoras, *Drivers*
 - **Classificação de E/S**
    - Tipo de conexão: Serial e Paralela
@@ -146,7 +146,7 @@
    - SCAN (*Elevator Algorithm*)
    - C-SCAN (*Circular SCAN*)
 
-## Gerenciamento do Sistema de Arquivos
+# Gerenciamento do Sistema de Arquivos
 - **Alocação**
    - Contínua, Encadeada, Indexada
 - **Estruturas**
