@@ -281,8 +281,8 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
       - "*Indivíduos e interações mais que processos e ferramentas*"
       - "*Software em funcionamento mais que documentação abrangente*"
       - "*Colaboração com o cliente mais que negociação de contratos*"
-      - "*Responder a mudanças mais que seguir um plano*"
-<br>
+      - "*Responder a mudanças mais que seguir um plano*" 
+
 | SCRUM TEAM (10 pessoas) | EVENTOS | ARTEFATOS |
 | --- | --- | --- |
 | - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
