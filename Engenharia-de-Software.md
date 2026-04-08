@@ -18,10 +18,10 @@
 ![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
 
 - Elicitação e análise de requisitos
-   - [1] Descoberta de requisitos
+   - [1] Descoberta
    - [2] Classificação e organização
    - [3] Priorização e negociação
-   - [4] Especificação de requisitos
+   - [4] Especificação
 
 ## ■ Modelagem de Software
 - **UML**
