@@ -8,9 +8,8 @@
 ![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
 
 ## ■ Engenharia de Requisitos
-- Níveis
-   - Requisitos de usuário (alto nível)
-   - Requisitos de sistema (baixo nível)
+- **Requisitos de usuário** (alto nível)
+- **Requisitos de sistema** (baixo nível)
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
 
