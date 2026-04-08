@@ -279,6 +279,14 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
 ![Kanban](/marcelo-d3v/documentation/blob/main/imgs/Kanban.png)
 
 - **XP**
+   - **Ciclo de um *release***
+      - Selecionar histórias de usuário
+      - Dividir histórias em tarefas
+      - Planejar release
+      - Desenvolver/integrar/testar
+      - Liberar software
+      - Avaliar sistema
+
 - **SCRUM**
    - **Pilares empíricos**
       - Transparência → Inspeção → Adaptação
