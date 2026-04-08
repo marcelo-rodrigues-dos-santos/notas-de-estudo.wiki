@@ -99,3 +99,155 @@
 
 ## Implementação de Software
 ## Teste de Software
+- **Testes unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
+- **Teste de integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
+- **Teste de validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
+- **Teste de sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
+- **Teste de aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
+- **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
+- **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
+- **Teste de Volume**: Verifica a performance do software ao processar **grandes volumes de dados**
+- **Teste de Escalabilidade**: Avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
+- **Teste de Confiabilidade**: Mede a estabilidade do software em **uso contínuo** por um longo período
+- **Teste de Pico**: Analisa a resposta do sistema a **picos súbitos de carga** ou acesso
+- **Teste de Capacidade**: Determina o **número máximo de usuários ou transações** que o sistema consegue suportar
+- **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
+
+### JUnit e Mockito
+- **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
+```
+Dependências:
+
+<dependencies>
+    <dependency>                                     <!-- JUnit -->
+        <groupId>org.junit.jupiter</groupId>
+        <artifactId>junit-jupiter</artifactId>
+        <version>${junit.version}</version>
+        <scope>test</scope>
+    </dependency>
+    <dependency>                                     <!-- Mockito -->
+        <groupId>org.mockito</groupId>
+        <artifactId>mockito-junit-jupiter</artifactId>
+        <configuration>                              <!-- Java -->
+            <source>${java.version}</source>
+            <target>${java.version}</target>
+        </configuration>
+        <version>${mockito.version}</version>
+        <scope>test</scope>
+    </dependency>
+    <dependency>                                     <!-- Hamcrest -->
+        <groupId>org.hamcrest</groupId>
+        <artifactId>hamcrest</artifactId>
+        <version>${hamcrest.version}</version>
+        <scope>test</scope>
+    </dependency>
+</dependencies>
+
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>${maven.compliler.plugin.version}</version>
+        </plugin>
+    </plugins>
+</build>
+```
+```
+---------
+| JUnit |
+---------
+
+Importações:                 import static org.junit.jupiter.api.Assertions.*
+                             import static org.junit.jupiter.api.Test
+Nomenclatura de testes:      test[nomeSistemaTestado]_[Condição ou Estado]_[Resultado Esperado]
+
+-------------
+| Anotações |
+-------------
+
+@Test                → Marca um método como caso de teste
+@BeforeEach          → Executa antes de cada teste, geralmente para inicializar variáveis
+@AfterEach           → Executa após cada teste, útil para liberar recursos
+@BeforeAll           → Executa uma vez antes de todos os testes da classe (método estático)
+@AfterAll            → Executa uma vez após todos os testes da classe (método estático)
+@Disable             → Desabilita um teste temporariamente
+@DisplayName         → Dá um nome legível ao teste, útil em relatórios
+@ParameterizedTest   → Indica que um método é um teste parametrizado (argumentos vindos de fonte de dados externa)
+@ValueSource         → Fornece uma lista de valores para um teste parametrizado
+@CsvSource           → Fornece uma lista de valores em um formato CSV para um teste parametrizado
+@RepeatedTest        → Indica que um método deve ser repetido um número específico de vezes
+@Timeout             → Define um limite de tempo para a execução de um teste
+@TestFactory         → Indica que um método é uma fábrica de testes, gerando os testes em runtime
+@Tag                 → Classifica testes em grupos (ex.: rápido, lento)
+@Nested              → Permite organizar testes em classes internas
+@EnabledOnOs         → Executa ou ignora testes dependendo do sistema operacional
+@EnabledOnJre        → Controla execução conforme a versão da JRE
+@EnabledIfSystemProperty       → Condiciona execução com base em propriedades do sistema
+@EnabledIfEnvironmentVariable  → Condiciona execução conforme variáveis de ambiente
+@EnabledIf           → Permite habilitar testes com base em uma expressão dinâmica (SpEL ou script)
+@ExtendWith          → Permite integrar extensões, como o Mockito
+---------------------
+| Classe Assertions |
+---------------------
+
+assertEquals(expected, actua)                  → Verifica se dois valores são iguais
+assertNotEquals(unexpected, actual)            → Verifica se dois valores são diferentes
+assertTrue(condition)                          → Verifica se a condição é verdadeira
+assertFalse(condition)                         → Verifica se a condição é falsa
+assertNull(actual)                             → Verifica se o objeto é nulo
+assertNotNull(actual)                          → Verifica se o objeto não é nulo
+assertSame(expected, actual)                   → Verifica se duas referências apontam para o mesmo objeto
+assertNotSame(unexpected, actual)              → Verifica se duas referências não são o mesmo objeto
+assertThrows(expectedException, executable)    → Verifica se uma exceção é lançada
+assertAll(...)                                 → Agrupa várias asserções e executa todas, mesmo que algumas falhem
+
+Pular os testes:             $ mvn package -Dmaven.test.skip=true
+```
+```
+-----------
+| Mockito |
+-----------
+
+Mock        → objeto falso que simula dependências reais
+Stub         → configuração de retorno pré-definido para métodos do mock
+Spy           → objeto que envolve uma instância real, permitindo monitorar chamadas e sobrescrever comportamentos
+Verify         → usado para confirmar se métodos foram chamados, quantas vezes e com quais parâmetros
+ArgumentCaptor  → captura argumentos passados para métodos de mocks, útil para validar valores
+
+-------------
+| Anotações |
+-------------
+
+@Mock         → Cria um objeto mock automaticamente
+@InjectMocks  → Cria a instância da classe sob teste e injeta os mocks nas dependências
+@Spy          → Cria um spy de uma instância real
+@Captor       → Cria um capturador de argumentos
+@ExtendWith() → Integra Mockito com JUnit
+
+------------------
+| Classe Mockito |
+------------------
+
+mock(Class.class)                   → cria um mock manualmente
+when(...).thenReturn(...)           → define comportamento de métodos
+verify(mock).metodo(...)            → verifica se o método foi chamado
+doReturn(...).when(spy).metodo(...) → sobrescreve comportamento em spies
+any() / eq()                        → matchers para parâmetros
+times(n)                            → verifica número de chamadas
+never()                             → garante que método não foi chamado
+```
+```
+------------
+| Hamcrest |
+------------
+
+is(value)                          → verifica igualdade
+equalTo(value)                     → igual ao esperado
+not(value)                         → negação
+nullValue() / notNullValue()       → nulo ou não nulo
+greaterThan(x), lessThan(x)        → comparações numéricas
+hasItem(x), hasItems(x,y)          → verifica se lista contém elementos
+containsString("abc")              → verifica substring em texto
+startsWith("abc"), endsWith("xyz") → início/fim de string
+```
