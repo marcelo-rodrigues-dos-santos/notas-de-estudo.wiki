@@ -15,6 +15,8 @@
 
 ![Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/rnf.jpg)
 
+![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
+
 ## ■ Modelagem de Software
 - **UML**
 
