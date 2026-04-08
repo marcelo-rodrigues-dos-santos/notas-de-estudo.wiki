@@ -1,3 +1,6 @@
+# Engenharia de Software
+### ■ Engenharia de Requisitos
+
 # Arquitetura de Software
 - Monolítica
 - Camadas (*Layers*)
@@ -90,7 +93,3 @@
 | Plataforma / Infraestrutura | Dependency Injection (DI)      | Injeta dependências automaticamente                    |
 | Plataforma / Infraestrutura | Inversion of Control (IoC)     | Container gerencia ciclo de vida dos objetos           |
 | Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
-
-# Engenharia de Software
-
-### **Engenharia de Requisitos**
