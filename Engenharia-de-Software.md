@@ -33,9 +33,11 @@
 - **Validação**
 - **Gerenciamento**
 
-## ■ Modelagem de Software
+## ■ Modelagem de Software 
+
 - **Modelagem Orientada a Objetos**
-   - 
+   - Estado (atributos), Comportamento (métodos)
+   - Classe, Objeto, Herança, Encapsulamento, Polimorfismo
 - **UML** (*Unified Modeling Language*)
    - Diagramas
       - Casos de Uso, Classes, Sequência, Atividades, Máquinas de Estado
