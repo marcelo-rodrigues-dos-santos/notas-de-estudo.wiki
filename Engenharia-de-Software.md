@@ -21,6 +21,7 @@
 - **Análise e negociação** = os requisitos são examinados para verificar viabilidade, consistência e ambiguidades. Os conflitos entre stakeholders são resolvidos e os requisitos são priorizados
 - **Especificação** = os requisitos são formalizados em um documento técnico, como a Especificação de Requisitos de Software (ERS) ou histórias de usuário
 - **Validação** = confirmação se os requisitos especificados realmente atendem às necessidades dos usuários e do negócio
+   - Validade/corretude, consistência, completude, realismo, testabilidade
 - **Gerenciamento** = gestão de mudanças nos requisitos ao longo do ciclo de vida do projeto
 
 ## ■ Modelagem de Software
