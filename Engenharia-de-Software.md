@@ -1,5 +1,5 @@
 ## Modelos de Processo
-- Cascata
+- ✓ Cascata
 - Incremental
 - Orientado a Reuso
 - Espiral
