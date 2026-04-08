@@ -1,9 +1,9 @@
 ## Modelos de Processo
-- ✓ Cascata
-- Incremental
-- Orientado a Reuso
-- Espiral
-- **IBM Rational Unified Process (RUP)**
+✓ Cascata<br>
+✓ Incremental<br>
+✓ Orientado a Reuso<br>
+✓ Espiral<br>
+**IBM Rational Unified Process (RUP)**
 
 ![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
 
