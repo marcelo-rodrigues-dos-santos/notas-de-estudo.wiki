@@ -3,7 +3,7 @@
 - Incremental
 - Orientado a Reuso
 - Espiral
-- Processo Unificado - RUP
+- **IBM Rational Unified Process (RUP)**
 ## ■ Engenharia de Requisitos
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
