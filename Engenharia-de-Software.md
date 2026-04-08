@@ -2,6 +2,7 @@
 - Cascata
 - Incremental
 - Orientado a Reuso
+- Espiral
 - Processo Unificado - RUP
 ## ■ Engenharia de Requisitos
 - **Requisitos funcionais**
