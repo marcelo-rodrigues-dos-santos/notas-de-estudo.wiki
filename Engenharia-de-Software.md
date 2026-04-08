@@ -1,7 +1,7 @@
 ## Processo Unificado (RUP)
 ## ■ Engenharia de Requisitos
-- ✔** Requisitos funcionais**
-- ✔** Requisitos não funcionais**
+- **Requisitos funcionais**
+- **Requisitos não funcionais**
 ## ■ Modelagem de Software
 - **UML**
 ## ■ Projeto de Software
