@@ -1,10 +1,10 @@
 ## Processo Unificado (RUP)
-## Engenharia de Requisitos
+## ■ Engenharia de Requisitos
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
-## Modelagem de Software
+## ■ Modelagem de Software
 - **UML**
-## Projeto de Software
+## ■ Projeto de Software
 ### **Arquitetura de Software**
    - Monolítica
    - Camadas (*Layers*)
@@ -98,7 +98,7 @@
 | Plataforma / Infraestrutura | Inversion of Control (IoC)     | Container gerencia ciclo de vida dos objetos           |
 | Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
 
-## Implementação de Software
+## ■ Implementação de Software
 ### Metodologias de Desenvolvimento
 - **LEAN**
 
@@ -121,8 +121,7 @@
 | --- | --- | --- |
 | - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
 
-
-## Teste de Software
+## ■ Teste de Software
 - **Testes unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
 - **Teste de integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
 - **Teste de validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
@@ -275,3 +274,42 @@ hasItem(x), hasItems(x,y)          → verifica se lista contém elementos
 containsString("abc")              → verifica substring em texto
 startsWith("abc"), endsWith("xyz") → início/fim de string
 ```
+### Qualidade de Software
+- Métricas **estáticas** de qualidade
+   - Tamanho do código
+   - Complexidade ciclomática
+   - Número de funções
+     - fan-in/fan-out
+   - Profundidade de condicionais
+- Métricas **dinâmicas** de qualidade
+   - Número de relatórios de bugs
+   - Tempo de inicialização
+   - Tempo de resposta
+   - Uso de memória
+   - Velocidade
+- **SLI** (Indicador de Nível de Serviço)
+   - **MTTF** (*Mean Time to Failure*): tempo médio até a primeira falha de um sistema ou componente
+   - **MTBF** (*Mean Time Between Falire*): tempo médio entre falhas sucessivas
+   - **MTTR** (*Mean Time To Repare*):  tempo médio para reparar
+   - **Uptime** (Disponibilidade): tempo em que o sistema está disponível para o usuário
+   - **Response Time** (Latência): tempo necessário para o servidor responder a uma solicitação
+   - **Error Rate** (Taxa de Erro): proporção de requisições que resultam em falhas ou erros
+   - **Success Rate** (Taxa de Sucesso): porcentagem de requisições bem sucedidas
+   - **Throughput** (Carga de trabalho): quantidade de trabalho ou número de operações executadas por unidade de tempo
+   - **Recovery Time** (Tempo de recuperação): tempo necessário para restaurar o serviço após uma falha
+- Atividades de **SQA** (*Software Quality Assurance*)
+   - (1) aplicação de métodos técnicos
+   - (2) realização de revisões técnicas formais
+   - (3) atividades de testes de software
+   - (4) aplicação de padrões e procedimentos
+   - (5) controle de mudanças
+   - (6) medição
+   - (7) anotação e manutenção de registros
+- **ISO/IEC 9126**
+   - Norma ISO para qualidade de produto de software. Ela define um conjunto de **parâmetros** com o objetivo de padronizar a avaliação da qualidade de software
+     -  **Funcionalidade**: funções para satisfazer necessidades explícitas e implícitas
+     -  **Confiabilidade**: capacidade do software de manter o seu nível de desempenho dentro de condições estabelecidas por um dado período de tempo
+     -  **Usabilidade**: facilidade de uso e de aprendizagem
+     -  **Eficiência**: relação entre os resultados obtidos e os recursos empregados
+     -  **Manutenibilidade**: facilidade para fazer alterações
+     -  **Portabilidade**: facilidade de ser portado para outro ambiente
