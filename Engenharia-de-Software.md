@@ -1,40 +1,37 @@
-# Engenharia de Software
+### Processo Unificado (RUP)
 ### Engenharia de Requisitos
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
 ### Modelagem de Software
+
 ### Projeto de Software
-### Implementação de Software
-### Teste de Software
-
-# Arquitetura de Software
-- Monolítica
-- Camadas (*Layers*)
-- Hexágono
-- Dutos e Filtros (*Pipes-and-Filters*)
-- Repositório
-- Cliente-Servidor
-- MVC (*Model-View-Controller*)
-- Orientada a Serviços (SOA)
-- Microsserviços
-- Orientada a Eventos
-- CQRS (*Command Query Responsibility Segregation*)
-- Nuvem (*Cloud*)
-
-# Design de Software
-- **Acoplamento & Coesão**
-   - Acoplamento: de Conteúdo, de Controle, de Comunicação, de Dados, Estrutural, Externo
-   - Coesão: Comunicacional, Funcional, Procedural, Temporal
-- **PRINCÍPIOS**
-   - **DRY** (Don't Repeat Yourself)
-   - **KISS** (Keep It Simple, Stupid)
-   - **YAGNI** (You Ain't Gonna Need It)
-   - **SOLID**
-     - Single Responsibility  
-     - Open/Closed  
-     - Liskov Substitution  
-     - Interface Segregation  
-     - Dependency Invertion  
+- **Arquitetura de Software**
+   - Monolítica
+   - Camadas (*Layers*)
+   - Hexágono
+   - Dutos e Filtros (*Pipes-and-Filters*)
+   - Repositório
+   - Cliente-Servidor
+   - MVC (*Model-View-Controller*)
+   - Orientada a Serviços (SOA)
+   - Microsserviços
+   - Orientada a Eventos
+   - CQRS (*Command Query Responsibility Segregation*)
+   - Nuvem (*Cloud*)
+- **Design de Software**
+   - **Acoplamento & Coesão**
+      - Acoplamento: de Conteúdo, de Controle, de Comunicação, de Dados, Estrutural, Externo
+      - Coesão: Comunicacional, Funcional, Procedural, Temporal
+   - **PRINCÍPIOS**
+      - **DRY** (Don't Repeat Yourself)
+      - **KISS** (Keep It Simple, Stupid)
+      - **YAGNI** (You Ain't Gonna Need It)
+      - **SOLID**
+         - Single Responsibility
+         - Open/Closed  
+         - Liskov Substitution  
+         - Interface Segregation  
+         - Dependency Invertion  
 
 - **PADRÕES GOF**
 
@@ -99,3 +96,6 @@
 | Plataforma / Infraestrutura | Dependency Injection (DI)      | Injeta dependências automaticamente                    |
 | Plataforma / Infraestrutura | Inversion of Control (IoC)     | Container gerencia ciclo de vida dos objetos           |
 | Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
+
+### Implementação de Software
+### Teste de Software
