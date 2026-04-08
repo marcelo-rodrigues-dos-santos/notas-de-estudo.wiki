@@ -35,7 +35,10 @@
 - **Gerenciamento**
 
 ## ■ Modelagem de Software 
-
+- **Modelos contextuais**
+- **Modelos de interação**
+- **Modelos estruturais**
+- **Modelos comportamentais**
 - **Modelagem Orientada a Objetos**
    - Estado (atributos), Comportamento (métodos)
    - Classe, Objeto, Herança, Encapsulamento, Polimorfismo
