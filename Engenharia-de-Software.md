@@ -17,11 +17,11 @@
 
 ![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
 
-- Elicitação e análise de requisitos
-   - [1] Descoberta
-   - [2] Classificação e organização
-   - [3] Priorização e negociação
-   - [4] Especificação
+- **Elicitação** = Identificar as partes interessadas (stakeholders), o domínio do problema e as necessidades funcionais e não funcionais por meio de técnicas como entrevistas, workshops, observação (etnografia) e prototipação
+- **Análise e negociação** = os requisitos são examinados para verificar viabilidade, consistência e ambiguidades. Os conflitos entre stakeholders são resolvidos e os requisitos são priorizados
+- **Especificação** = os requisitos são formalizados em um documento técnico, como a Especificação de Requisitos de Software (ERS) ou histórias de usuário
+- **Validação** = confirmação se os requisitos especificados realmente atendem às necessidades dos usuários e do negócio
+- **Gerenciamento** = gestão de mudanças nos requisitos ao longo do ciclo de vida do projeto
 
 ## ■ Modelagem de Software
 - **UML**
