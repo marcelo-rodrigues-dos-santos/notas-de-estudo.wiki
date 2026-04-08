@@ -1,5 +1,7 @@
 # Engenharia de Software
-### ■ Engenharia de Requisitos
+### Engenharia de Requisitos
+■ Requisitos funcionais
+■ Requisitos não funcionais
 
 # Arquitetura de Software
 - Monolítica
