@@ -1,16 +1,16 @@
 # Arquitetura de Software
 - Monolítica
-- Camadas (Layers)
+- Camadas (*Layers*)
 - Hexágono
-- Dutos e Filtros (Pipes-and-Filters)
+- Dutos e Filtros (*Pipes-and-Filters*)
 - Repositório
 - Cliente-Servidor
-- MVC (Model-View-Controller)
+- MVC (*Model-View-Controller*)
 - Orientada a Serviços (SOA)
 - Microsserviços
 - Orientada a Eventos
-- CQRS (Command Query Responsibility Segregation)
-- Nuvem
+- CQRS (*Command Query Responsibility Segregation*)
+- Nuvem (*Cloud*)
 
 # Design de Software
 - **Acoplamento & Coesão**
