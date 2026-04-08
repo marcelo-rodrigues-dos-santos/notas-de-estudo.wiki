@@ -286,6 +286,17 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
       - Desenvolver/integrar/testar
       - Liberar software
       - Avaliar sistema
+   - **Práticas**
+      - Planejamento incremental
+      - Pequenos releases
+      - Projeto simples
+      - Desenvolvimento test-first
+      - Refatoração
+      - Programação em pares
+      - Propriedade coletiva
+      - Integração contínua
+      - Ritmo sustentável
+      - Cliente no local
 
 - **SCRUM**
    - **Pilares empíricos**
