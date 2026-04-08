@@ -40,7 +40,8 @@
    - Classe, Objeto, Herança, Encapsulamento, Polimorfismo
 - **UML** (*Unified Modeling Language*)
    - Diagramas
-      - Casos de Uso, Classes, Sequência, Atividades, Máquinas de Estado
+      - Estruturais: Classes, Objetos, Componentes, Pacotes, Estruturas Compostas
+      - Comportamentais: Casos de Uso, Sequência, Sistema, Atividades, Integração, Máquinas de Estado, Tempo
 
 ## ■ Projeto de Software
 - **Análise de viabilidade**
