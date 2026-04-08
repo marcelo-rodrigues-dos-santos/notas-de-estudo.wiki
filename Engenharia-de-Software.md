@@ -7,26 +7,44 @@
 
 ![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
 
+- Conjunto de atividades para produzir software:
+   - Especificação
+   - Desenvolvimento
+   - Validação
+   - Evolução
+
 ## ■ Engenharia de Requisitos
 - **Requisitos de usuário** (alto nível)
 - **Requisitos de sistema** (baixo nível)
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
+   - Desempenho, Segurança, Usabilidade, Escalabilidade
 
 ![Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/rnf.jpg)
 
 ![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
 
 - **Elicitação**
+   - Entrevistas, Questionários, Observação, Workshops
 - **Análise e negociação**
+   - Refinamento e validação, eliminação de ambiguidades
 - **Especificação**
+   - Documento formal (SRS)
 - **Validação**
 - **Gerenciamento**
 
 ## ■ Modelagem de Software
-- **UML**
+- **Modelagem Orientada a Objetos**
+   - 
+- **UML** (*Unified Modeling Language*)
+   - Diagramas
+      - Casos de Uso, Classes, Sequência, Atividades, Máquinas de Estado
 
 ## ■ Projeto de Software
+- **Análise de viabilidade**
+   - Técnica
+   - Econômica
+   - Operacional
 ### **Arquitetura de Software**
    - Monolítica
    - Camadas (*Layers*)
