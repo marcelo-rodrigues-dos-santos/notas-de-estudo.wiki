@@ -1,7 +1,11 @@
 # Engenharia de Software
 ### Engenharia de Requisitos
-■ Requisitos funcionais
-■ Requisitos não funcionais
+- **Requisitos funcionais**
+- **Requisitos não funcionais**
+### Modelagem de Software
+### Projeto de Software
+### Implementação
+### Teste de Software
 
 # Arquitetura de Software
 - Monolítica
