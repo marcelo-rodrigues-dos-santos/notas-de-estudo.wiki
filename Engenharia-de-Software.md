@@ -99,27 +99,6 @@
 | Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
 
 ## ■ Implementação de Software
-### Metodologias de Desenvolvimento
-- **LEAN**
-
-| Objetivo/Foco | Conceitos chave | Princípios | Desperdícios |
-| --- | --- | --- | --- |
-| ➔ Maximizar o valor<br>➔ Minimizar o desperdício | ✓ Kaisen<br>✓ Just-in-Time (JIT)<br>✓ Jidoka<br>✓ Poka-Yoke | • Valor<br>• Fluxo de Valor<br>• Fluxo Contínuo<br>• Produção Puxada<br>• Perfeição | ▪ Trabalho parcialmente feito<br>▪ Processamento extra<br>▪ Troca de contexto<br>▪ Espera<br>▪ Movimentação<br>▪ Defeitos<br>▪ Entrega abaixo da capacidade |
-
-- **KANBAN**
-
-![Kanban](/marcelo-d3v/documentation/blob/main/imgs/Kanban.png)
-
-- **XP**
-- **SCRUM**
-   - Pilares empíricos
-      - Transparência → Inspeção → Adaptação
-   - Valores
-      - Compromisso, Foco, Abertura, Respeito, Coragem
-
-| SCRUM TEAM (10 pessoas) | EVENTOS | ARTEFATOS |
-| --- | --- | --- |
-| - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
 
 ## ■ Teste de Software
 - **Testes unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
@@ -274,7 +253,30 @@ hasItem(x), hasItems(x,y)          → verifica se lista contém elementos
 containsString("abc")              → verifica substring em texto
 startsWith("abc"), endsWith("xyz") → início/fim de string
 ```
-### Qualidade de Software
+
+## ★ Metodologias de Desenvolvimento
+- **LEAN**
+
+| Objetivo/Foco | Conceitos chave | Princípios | Desperdícios |
+| --- | --- | --- | --- |
+| ➔ Maximizar o valor<br>➔ Minimizar o desperdício | ✓ Kaisen<br>✓ Just-in-Time (JIT)<br>✓ Jidoka<br>✓ Poka-Yoke | • Valor<br>• Fluxo de Valor<br>• Fluxo Contínuo<br>• Produção Puxada<br>• Perfeição | ▪ Trabalho parcialmente feito<br>▪ Processamento extra<br>▪ Troca de contexto<br>▪ Espera<br>▪ Movimentação<br>▪ Defeitos<br>▪ Entrega abaixo da capacidade |
+
+- **KANBAN**
+
+![Kanban](/marcelo-d3v/documentation/blob/main/imgs/Kanban.png)
+
+- **XP**
+- **SCRUM**
+   - Pilares empíricos
+      - Transparência → Inspeção → Adaptação
+   - Valores
+      - Compromisso, Foco, Abertura, Respeito, Coragem
+
+| SCRUM TEAM (10 pessoas) | EVENTOS | ARTEFATOS |
+| --- | --- | --- |
+| - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
+
+## ★ Qualidade de Software
 - Métricas **estáticas** de qualidade
    - Tamanho do código
    - Complexidade ciclomática
