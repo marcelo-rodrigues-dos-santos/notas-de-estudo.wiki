@@ -276,7 +276,7 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
 | --- | --- | --- |
 | - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
 
-## ★ Qualidade de Software
+## ★ SQA
 - Métricas **estáticas** de qualidade
    - Tamanho do código
    - Complexidade ciclomática
@@ -316,7 +316,7 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
      -  **Manutenibilidade**: facilidade para fazer alterações
      -  **Portabilidade**: facilidade de ser portado para outro ambiente
 
-## ★ Segurança no Desenvolvimento (*Secure SDLC*)
+## ★ Secure SDLC
 - **Programação Segura**: Conjunto de práticas e técnicas usadas durante a codificação para prevenir que o software introduza vulnerabilidades conhecidas
 - **Práticas de programação segura**
    - Princípios chave:
