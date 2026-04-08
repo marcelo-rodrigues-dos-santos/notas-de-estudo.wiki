@@ -1,4 +1,8 @@
-## Processo Unificado (RUP)
+## Modelos de Processo
+- Cascata
+- Incremental
+- Orientado a Reuso
+- Processo Unificado - RUP
 ## ■ Engenharia de Requisitos
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
