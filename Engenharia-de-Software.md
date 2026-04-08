@@ -6,11 +6,17 @@
 - **IBM Rational Unified Process (RUP)**
 
 ![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
+
 ## ■ Engenharia de Requisitos
+- Níveis
+   - Requisitos de usuário (alto nível)
+   - Requisitos de sistema (baixo nível)
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
+
 ## ■ Modelagem de Software
 - **UML**
+
 ## ■ Projeto de Software
 ### **Arquitetura de Software**
    - Monolítica
