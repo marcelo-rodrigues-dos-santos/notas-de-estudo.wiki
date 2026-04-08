@@ -13,6 +13,8 @@
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
 
+![Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/rnf.png)
+
 ## ■ Modelagem de Software
 - **UML**
 
