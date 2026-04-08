@@ -277,7 +277,7 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
    - **Pilares empíricos**
       - Transparência → Inspeção → Adaptação
    - **Valores**
-      - Compromisso, Foco, Abertura, Respeito, Coragem
+      - | Compromisso | Foco | Abertura | Respeito | Coragem |
       - "*Indivíduos e interações mais que processos e ferramentas*"
       - "*Software em funcionamento mais que documentação abrangente*"
       - "*Colaboração com o cliente mais que negociação de contratos*"
