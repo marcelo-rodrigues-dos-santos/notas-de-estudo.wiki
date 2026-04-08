@@ -5,7 +5,7 @@
 ## Modelagem de Software
 - **UML**
 ## Projeto de Software
-- **Arquitetura de Software**
+### **Arquitetura de Software**
    - Monolítica
    - Camadas (*Layers*)
    - Hexágono
@@ -18,7 +18,7 @@
    - Orientada a Eventos
    - CQRS (*Command Query Responsibility Segregation*)
    - Nuvem (*Cloud*)
-- **Design de Software**
+### **Design de Software**
    - **Acoplamento & Coesão**
       - Acoplamento: de Conteúdo, de Controle, de Comunicação, de Dados, Estrutural, Externo
       - Coesão: Comunicacional, Funcional, Procedural, Temporal
@@ -28,11 +28,12 @@
       - **YAGNI** (You Ain't Gonna Need It)
       - **SOLID**
          - Single Responsibility
-         - Open/Closed  
-         - Liskov Substitution  
-         - Interface Segregation  
-         - Dependency Invertion  
+         - Open/Closed
+         - Liskov Substitution
+         - Interface Segregation
+         - Dependency Invertion
 
+### Padrões de Projeto
 - **PADRÕES GOF**
 
 | Padrões criacionais | Padrões estruturais | Padrões comportamentais
