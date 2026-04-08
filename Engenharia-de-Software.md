@@ -262,6 +262,11 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
 ```
 
 ## ★ Metodologias Ágeis
+- "*Indivíduos e interações mais que processos e ferramentas*"
+- "*Software em funcionamento mais que documentação abrangente*"
+- "*Colaboração com o cliente mais que negociação de contratos*"
+- "*Responder a mudanças mais que seguir um plano*" 
+
 - **LEAN**
 
 | Objetivo/Foco | Conceitos chave | Princípios | Desperdícios |
@@ -278,10 +283,6 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
       - Transparência → Inspeção → Adaptação
    - **Valores**
       - | Compromisso | Foco | Abertura | Respeito | Coragem |
-      - "*Indivíduos e interações mais que processos e ferramentas*"
-      - "*Software em funcionamento mais que documentação abrangente*"
-      - "*Colaboração com o cliente mais que negociação de contratos*"
-      - "*Responder a mudanças mais que seguir um plano*" 
 
 | SCRUM TEAM (10 pessoas) | EVENTOS | ARTEFATOS |
 | --- | --- | --- |
