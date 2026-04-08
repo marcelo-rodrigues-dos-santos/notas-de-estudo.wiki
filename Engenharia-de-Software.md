@@ -4,6 +4,7 @@
 - Orientado a Reuso
 - Espiral
 - **IBM Rational Unified Process (RUP)**
+![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
 ## ■ Engenharia de Requisitos
 - **Requisitos funcionais**
 - **Requisitos não funcionais**
