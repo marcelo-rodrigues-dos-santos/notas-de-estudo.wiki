@@ -41,7 +41,7 @@
    - Classe, Objeto, Herança, Encapsulamento, Polimorfismo
 - **UML** (*Unified Modeling Language*)
 
-![UML](/marcelo-d3v/documentation/blob/main/imgs/uml.png)
+![UML](/marcelo-d3v/documentation/blob/main/imgs/UML.png)
 
 ## ■ Projeto de Software
 - **Análise de viabilidade**
