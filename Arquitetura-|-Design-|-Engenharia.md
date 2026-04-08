@@ -21,7 +21,7 @@
    - **KISS** (Keep It Simple, Stupid)
    - **YAGNI** (You Ain't Gonna Need It)
    - **SOLID**
-     - Single Responsability  
+     - Single Responsibility  
      - Open/Closed  
      - Liskov Substitution  
      - Interface Segregation  
