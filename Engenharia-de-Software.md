@@ -25,6 +25,7 @@
 - **Especificação**
    - Documento formal (SRS)
 - **Validação**
+   - Validade/corretude, consistência, completude, realismo, testabilidade
 - **Gerenciamento**
 
 ## ■ Modelagem de Software 
