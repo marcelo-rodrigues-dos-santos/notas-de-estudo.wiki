@@ -31,6 +31,10 @@
    - Verificação, validação, consistência, completude, realismo, testabilidade
 - **Gerenciamento**
    - Rastreabilidade
+   - Atvidades de gerenciamento de mudanças
+      - Análise do Problema e Especificação das Mudanças
+      - Análise e Custo das Mudanças Propostas
+      - Implementação das Mudanças
 
 ## ■ Modelagem de Software 
 - **Modelos contextuais**
