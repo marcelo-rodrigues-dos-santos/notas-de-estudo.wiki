@@ -65,12 +65,10 @@
       - **DRY** (Don't Repeat Yourself)
       - **KISS** (Keep It Simple, Stupid)
       - **YAGNI** (You Ain't Gonna Need It)
-      - **SOLID**
-         - Single Responsibility
-         - Open/Closed
-         - Liskov Substitution
-         - Interface Segregation
-         - Dependency Invertion
+      - **LoD** (Law of Demeter)
+      - **SoC** (Separation of Concerns) 
+      - **COI** (Composition Over Inheritance)
+      - **SOLID** (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Invertion)
 
 ### Padrões de Projeto
 - **PADRÕES GOF**
