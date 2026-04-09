@@ -8,11 +8,7 @@
 ![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
 
 ## ■ Engenharia de Requisitos
-- **Requisitos de usuário** (alto nível)
-- **Requisitos de sistema** (baixo nível)
-- **Requisitos funcionais**
-- **Requisitos não funcionais**
-   - Desempenho, Segurança, Usabilidade, Escalabilidade
+
 
 ![Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/rnf.jpg)
 
@@ -21,8 +17,13 @@
 - **Elicitação**
    - Entrevistas, Etnografia, Questionários, Workshops, Prototipagem, JAD, JORD
 - **Análise e negociação**
-   - Refinamento, classificação
-   - Técnicas: FURPS – Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suporte
+   - classificação
+      - **Requisitos de usuário** (alto nível)
+      - **Requisitos de sistema** (baixo nível)
+      - **Requisitos funcionais**
+      - **Requisitos não funcionais** (Desempenho, Segurança, Usabilidade, Escalabilidade)
+   - Técnicas
+      - FURPS – Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suporte
 - **Especificação**
    - Estudo de viabilidade: Técnica, Econômica, Operacional
    - Documento formal (SRS)
