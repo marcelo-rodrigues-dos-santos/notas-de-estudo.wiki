@@ -23,6 +23,7 @@
 - **Análise e negociação**
    - Refinamento e validação, eliminação de ambiguidades
 - **Especificação**
+   - **Estudo de viabilidade**: Técnica, Econômica, Operacional
    - Documento formal (SRS)
 - **Validação**
    - Validade/corretude, consistência, completude, realismo, testabilidade
@@ -41,10 +42,7 @@
 ![UML](/marcelo-d3v/documentation/blob/main/imgs/UML.png)
 
 ## ■ Projeto de Software
-- **Análise de viabilidade**
-   - Técnica
-   - Econômica
-   - Operacional
+
 ### **Arquitetura de Software**
    - Monolítica
    - Camadas (*Layers*)
