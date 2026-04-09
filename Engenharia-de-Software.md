@@ -1,5 +1,5 @@
 
-| **Modelos de Processo** | **Atividades para produzir software** | **Ciclo de vida (NBR ISO/IEC 12207)** |
+| **Modelos de Processo** | **Atividades de engenharia (Sommerville)** | **Ciclo de vida (NBR ISO/IEC 12207)** |
 | --- | --- | --- |
 |✓ Cascata<br>✓ Incremental<br>✓ Orientado a Reuso<br>✓ Espiral| ✓ Especificação<br>✓ Desenvolvimento<br>✓ Validação<br>✓ Evolução |✓ Aquisição <br>✓ Fornecimento <br>✓ Desenvolvimento <br>✓ Operação <br>✓ Manutenção |
 
