@@ -19,7 +19,7 @@
 ![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
 
 - **Elicitação**
-   - Entrevistas, Etnografia, Questionários, Workshops
+   - Entrevistas, Etnografia, Questionários, Workshops, Prototipagem, JAD, JORD
 - **Análise e negociação**
    - Refinamento, classificação
 - **Especificação**
