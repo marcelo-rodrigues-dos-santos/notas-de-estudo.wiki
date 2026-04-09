@@ -23,7 +23,7 @@
 - **Análise e negociação**
    - Refinamento e validação, eliminação de ambiguidades
 - **Especificação**
-   - **Estudo de viabilidade**: Técnica, Econômica, Operacional
+   - Estudo de viabilidade: Técnica, Econômica, Operacional
    - Documento formal (SRS)
 - **Validação**
    - Validade/corretude, consistência, completude, realismo, testabilidade
