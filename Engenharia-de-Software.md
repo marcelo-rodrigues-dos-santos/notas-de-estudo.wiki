@@ -3,16 +3,15 @@
 ✓ Incremental<br>
 ✓ Orientado a Reuso<br>
 ✓ Espiral<br>
-
-**IBM Rational Unified Process (RUP)**
-
-![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
-
-- Conjunto de atividades para produzir software:
+- Atividades para produzir software (Sommerville):
    - Especificação
    - Desenvolvimento
    - Validação
    - Evolução
+
+**IBM Rational Unified Process (RUP)**
+
+![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
 
 ## ■ Engenharia de Requisitos
 - **Requisitos de usuário** (alto nível)
