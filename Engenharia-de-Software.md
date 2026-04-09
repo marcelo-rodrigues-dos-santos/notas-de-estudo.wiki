@@ -21,7 +21,7 @@
 - **Elicitação**
    - Entrevistas, Etnografia, Questionários, Workshops
 - **Análise e negociação**
-   - Refinamento e validação, eliminação de ambiguidades
+   - Refinamento, classificação
 - **Especificação**
    - Estudo de viabilidade: Técnica, Econômica, Operacional
    - Documento formal (SRS)
