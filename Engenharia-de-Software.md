@@ -1,13 +1,7 @@
-- **Modelos de Processo**<br>
-✓ Cascata<br>
-✓ Incremental<br>
-✓ Orientado a Reuso<br>
-✓ Espiral<br>
-- Atividades para produzir software (Sommerville):
-   - Especificação
-   - Desenvolvimento
-   - Validação
-   - Evolução
+
+| **Modelos de Processo** | **Atividades para produzir software (Sommerville)** | **Ciclo de vida de um Software (NBR ISO/IEC 12207)** |
+| --- | --- | --- |
+|✓ Cascata<br>✓ Incremental<br>✓ Orientado a Reuso<br>✓ Espiral| Especificação<br>Desenvolvimento<br>Validação<br>Evolução |Aquisição <br>Fornecimento <br>Desenvolvimento <br>Operação <br>Manutenção |
 
 **IBM Rational Unified Process (RUP)**
 
