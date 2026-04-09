@@ -29,6 +29,7 @@
    - Técnicas: revisões de requisitos, prototipação, geração de casos de teste
    - Validade/corretude, consistência, completude, realismo, testabilidade
 - **Gerenciamento**
+   - Rastreabilidade
 
 ## ■ Modelagem de Software 
 - **Modelos contextuais**
