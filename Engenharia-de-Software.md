@@ -58,17 +58,17 @@
    - CQRS (*Command Query Responsibility Segregation*)
    - Nuvem (*Cloud*)
 ### **Design de Software**
-   - **Acoplamento & Coesão**
+   - **Acoplamento x Coesão**
       - Acoplamento: de Conteúdo, de Controle, de Comunicação, de Dados, Estrutural, Externo
       - Coesão: Comunicacional, Funcional, Procedural, Temporal
-   - **PRINCÍPIOS**
-      - **DRY** (Don't Repeat Yourself)
+   - **Princípios**
+      - **SOLID** (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Invertion)
       - **KISS** (Keep It Simple, Stupid)
+      - **DRY** (Don't Repeat Yourself)
       - **YAGNI** (You Ain't Gonna Need It)
       - **LoD** (Law of Demeter)
       - **SoC** (Separation of Concerns) 
       - **COI** (Composition Over Inheritance)
-      - **SOLID** (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Invertion)
 
 ### Padrões de Projeto
 - **PADRÕES GOF**
