@@ -8,12 +8,6 @@
 ![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
 
 ## ■ Engenharia de Requisitos
-
-
-![Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/rnf.jpg)
-
-![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
-
 - **Elicitação**
    - Entrevistas, Etnografia, Questionários, Workshops, Prototipagem, JAD, JORD
 - **Análise e negociação**
@@ -36,6 +30,10 @@
       - Análise do Problema e Especificação das Mudanças
       - Análise e Custo das Mudanças Propostas
       - Implementação das Mudanças
+
+![Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/rnf.jpg)
+
+![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
 
 ## ■ Modelagem de Software 
 - **Modelos contextuais**
