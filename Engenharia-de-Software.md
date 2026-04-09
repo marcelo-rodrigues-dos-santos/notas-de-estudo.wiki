@@ -22,6 +22,7 @@
    - Entrevistas, Etnografia, Questionários, Workshops, Prototipagem, JAD, JORD
 - **Análise e negociação**
    - Refinamento, classificação
+   - Técnicas: FURPS – Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suporte
 - **Especificação**
    - Estudo de viabilidade: Técnica, Econômica, Operacional
    - Documento formal (SRS)
