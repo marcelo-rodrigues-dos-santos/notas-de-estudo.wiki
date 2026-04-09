@@ -1,5 +1,5 @@
 
-| **Modelos de Processo** | **Processos de Engenharia (Pressman)** | **Processos de Engenharia (Sommerville)** | **Ciclo de vida (NBR ISO/IEC 12207)** |
+| **Modelos de Processo** | **Etapas de Engenharia (Pressman)** | **Etapas de Engenharia (Sommerville)** | **Ciclo de vida (NBR ISO/IEC 12207)** |
 | --- | --- | --- | --- |
 |✓ Cascata<br>✓ Incremental<br>✓ Orientado a Reuso<br>✓ Espiral<br>| ✓ Comunicação <br>✓ Planejamento <br>✓ Modelagem <br>✓ Construção <br>✓ Entrega |✓ Especificação<br>✓ Desenvolvimento<br>✓ Validação<br>✓ Evolução<br>|✓ Aquisição <br>✓ Fornecimento <br>✓ Desenvolvimento <br>✓ Operação <br>✓ Manutenção |
 
