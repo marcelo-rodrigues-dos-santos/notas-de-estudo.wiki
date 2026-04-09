@@ -26,6 +26,7 @@
    - Estudo de viabilidade: Técnica, Econômica, Operacional
    - Documento formal (SRS)
 - **Validação**
+   - Técnicas: revisões de requisitos, prototipação, geração de casos de teste
    - Validade/corretude, consistência, completude, realismo, testabilidade
 - **Gerenciamento**
 
