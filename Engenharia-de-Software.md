@@ -1,7 +1,7 @@
 
-| **Modelos de Processo** | **Atividades de engenharia (Sommerville)** | **Ciclo de vida (NBR ISO/IEC 12207)** |
-| --- | --- | --- |
-|✓ Cascata<br>✓ Incremental<br>✓ Orientado a Reuso<br>✓ Espiral| ✓ Especificação<br>✓ Desenvolvimento<br>✓ Validação<br>✓ Evolução |✓ Aquisição <br>✓ Fornecimento <br>✓ Desenvolvimento <br>✓ Operação <br>✓ Manutenção |
+| **Modelos de Processo** | **Atividades (Pressman)** | **Atividades (Sommerville)** | **Ciclo de vida (NBR ISO/IEC 12207)** |
+| --- | --- | --- | --- |
+|✓ Cascata<br>✓ Incremental<br>✓ Orientado a Reuso<br>✓ Espiral| ✓ Comunicação <br>✓ Planejamento <br>✓ Modelagem <br>✓ Construção <br>✓ Entrega |✓ Especificação<br>✓ Desenvolvimento<br>✓ Validação<br>✓ Evolução |✓ Aquisição <br>✓ Fornecimento <br>✓ Desenvolvimento <br>✓ Operação <br>✓ Manutenção |
 
 **IBM Rational Unified Process (RUP)**
 
