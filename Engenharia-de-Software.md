@@ -27,7 +27,7 @@
    - Documento formal (SRS)
 - **Validação**
    - Técnicas: revisões de requisitos, prototipação, geração de casos de teste
-   - Validade/corretude, consistência, completude, realismo, testabilidade
+   - Verificação, validação, consistência, completude, realismo, testabilidade
 - **Gerenciamento**
    - Rastreabilidade
 
