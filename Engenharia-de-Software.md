@@ -61,7 +61,7 @@
 - **Casos de Uso**
 - **Sequência** (interação entre objetos ao longo do tempo)
 - **Atividades** (fluxo de atividades, sequência de ações e decisões)
-- **Máquina de Estados**
+- **Máquina de Estados** (transições de um objeto entre diferentes estados em resposta a eventos)
 - **Comunicação**
 - **Visão Geral de Interação**
 - **Tempo**
