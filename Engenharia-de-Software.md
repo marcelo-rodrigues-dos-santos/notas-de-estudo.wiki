@@ -11,7 +11,7 @@
 - **Elicitação**
    - Entrevistas, Etnografia, Questionários, Workshops, Prototipagem, JAD, JORD
 - **Análise e negociação**
-   - classificação
+   - Classificação
       - **Requisitos de usuário** (alto nível)
       - **Requisitos de sistema** (baixo nível)
       - **Requisitos funcionais**
