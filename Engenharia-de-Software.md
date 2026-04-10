@@ -58,7 +58,7 @@
 - **Estrutura Composta** = decompõe a estrutura interna de uma classe ou componente
 - **Implantação** = hardware e como o software é distribuído neles
 - **Perfil** = estender o metamodelo da UML para domínios específicos (estereótipos, tagged values, constraints)
-- **Casos de Uso** = funcionalidades sob a ótica do usuário
+- **Casos de Uso** = funcionalidades (requisitos) sob a ótica do usuário
 - **Sequência** = interação entre objetos ao longo do tempo
 - **Atividades** = fluxo de atividades, sequência de ações e decisões
 - **Máquina de Estados** = transições de um objeto entre diferentes estados em resposta a eventos
