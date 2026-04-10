@@ -40,6 +40,8 @@
 - **Modelos de interação**
 - **Modelos estruturais**
 - **Modelos comportamentais**
+- **Modelagem Orientada a Dados**
+- **Modelagem Orientada a Eventos**
 - **Modelagem Orientada a Objetos**
    - Estado (atributos), Comportamento (métodos)
    - Classe, Objeto, Herança, Encapsulamento, Polimorfismo
