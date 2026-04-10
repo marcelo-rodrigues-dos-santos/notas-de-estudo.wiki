@@ -52,19 +52,19 @@
 - **Classes** (estrutura estática de classes, atributos, métodos e relacionamentos)
    - *Associação* e *Generalização* são relacionamentos fundamentais
    - *Agregação* e *Composição* são especializações formais da associação
-- **Objetos** 
+- **Objetos** (instâncias das classes em um momento específico)
 - **Pacotes** (módulos do sistema, estrutura de pacotes e dependências entre eles)
-- **Componentes**
-- **Estrutura Composta**
-- **Implantação**
-- **Perfil**
-- **Casos de Uso**
+- **Componentes** (organização e dependências entre componentes de software)
+- **Estrutura Composta** (decompõe a estrutura interna de uma classe ou componente)
+- **Implantação** (hardware e como o software é distribuído neles)
+- **Perfil**  
+- **Casos de Uso** (funcionalidades sob a ótica do usuário)
 - **Sequência** (interação entre objetos ao longo do tempo)
 - **Atividades** (fluxo de atividades, sequência de ações e decisões)
 - **Máquina de Estados** (transições de um objeto entre diferentes estados em resposta a eventos)
-- **Comunicação**
-- **Visão Geral de Interação**
-- **Tempo**
+- **Comunicação** (organização estrutural dos objetos que trocam mensagens)
+- **Visão Geral de Interação** (mistura de diagrama de atividades com sequência)
+- **Tempo** (foco em restrições de tempo e mudanças de estado)
 
 ## ■ Projeto de Software
 
