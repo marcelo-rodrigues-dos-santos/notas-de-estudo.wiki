@@ -46,7 +46,7 @@
 <br>
 ✓ <b>Model-Driven Engineering</b> (MDE): Código gerado automaticamente a partir de modelos
 
-### **UML** (*Unified Modeling Language*)
+### UML
 
 ![UML](/marcelo-d3v/documentation/blob/main/imgs/UML.png)
 
