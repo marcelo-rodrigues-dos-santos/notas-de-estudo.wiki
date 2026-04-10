@@ -44,7 +44,7 @@
 - **Modelagem Orientada a Eventos**
 - **Modelagem Orientada a Objetos**
 <br>
-✓ <b>Model-Driven Engineering</b> (MDE): Programa gerado automaticamente a partir de modelos
+✓ <b>Model-Driven Engineering</b> (MDE): Código gerado automaticamente a partir de modelos
 
 ### **UML** (*Unified Modeling Language*)
 
