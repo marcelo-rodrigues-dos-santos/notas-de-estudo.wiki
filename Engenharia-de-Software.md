@@ -49,6 +49,20 @@
 ### UML
 
 ![UML](/marcelo-d3v/documentation/blob/main/imgs/UML.png)
+- **Diagrama de Classes**: Modela a estrutura estática de classes, atributos, métodos e relacionamentos
+- **Diagrama de Objetos**: 
+- **Diagrama de Pacotes**: Modela os módulos do sistema, a estrutura de pacotes e dependências entre eles
+- **Diagrama de Componentes**:
+- **Diagrama de Estrutura Composta**:
+- **Diagrama de Implantação**:
+- **Diagrama de Perfil**:
+- **Diagrama de Casos de Uso**:
+- **Diagrama de Sequência**: Modela a interação entre objetos ao longo do tempo
+- **Diagrama de Atividades**: Modela o fluxo de atividades em um caso de uso, mostrando a sequência de ações e decisões
+- **Diagrama de Máquina de Estados**:
+- **Diagrama de Comunicação**:
+- **Diagrama de Visão Geral de Interação**:
+- **Diagrama de Tempo**:
 
 ## ■ Projeto de Software
 
