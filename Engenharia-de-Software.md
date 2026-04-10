@@ -43,9 +43,11 @@
 - **Modelagem Orientada a Dados**
 - **Modelagem Orientada a Eventos**
 - **Modelagem Orientada a Objetos**
-   - Estado (atributos), Comportamento (métodos)
-   - Classe, Objeto, Herança, Encapsulamento, Polimorfismo
-- **UML** (*Unified Modeling Language*)
+<br>
+- **Model-Driven Engineering (MDE)**
+   - Programa gerado automaticamente a partir de modelos
+
+### **UML** (*Unified Modeling Language*)
 
 ![UML](/marcelo-d3v/documentation/blob/main/imgs/UML.png)
 
