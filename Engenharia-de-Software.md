@@ -50,6 +50,8 @@
 
 ![UML](/marcelo-d3v/documentation/blob/main/imgs/UML.png)
 - **Classes** (estrutura estática de classes, atributos, métodos e relacionamentos)
+   - *Associação* e *generalização* são relacionamentos fundamentais
+   - *Agregação* e *composição* são especializações formais da associação
 - **Objetos** 
 - **Pacotes** (módulos do sistema, estrutura de pacotes e dependências entre eles)
 - **Componentes**
