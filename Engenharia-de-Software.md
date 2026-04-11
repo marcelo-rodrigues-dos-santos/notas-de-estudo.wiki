@@ -159,6 +159,14 @@
 | Plataforma / Infraestrutura | Inversion of Control (IoC)     | Container gerencia ciclo de vida dos objetos           |
 | Plataforma / Infraestrutura | Container-Managed Transactions | Container gerencia transações automaticamente          |
 
+### CK Metrics
+- **WMC** (*Weighted Methods per Class*)
+- **DIT** (*Depth of Inheritance Tree*)
+- **NOC** (*Number of Children*)
+- **CBO** (*Coupling Between Object Classes*)
+- **RFC** (*Response For a Class*)
+- **LCOM** (*Lack of Cohesion in Methods*)
+
 ## ■ Implementação de Software
 
 ## ■ Teste de Software
