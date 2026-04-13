@@ -351,14 +351,14 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
    - **Práticas**
       - Planejamento incremental
       - Pequenos releases
-      - Projeto simples
-      - Desenvolvimento test-first
-      - Refatoração
       - Programação em pares
       - Propriedade coletiva
-      - Integração contínua
+      - Projeto simples
+      - Refatoração
       - Ritmo sustentável
       - Cliente no local
+      - Integração contínua
+      - TDD
 
 - **SCRUM**
    - **Pilares empíricos**
