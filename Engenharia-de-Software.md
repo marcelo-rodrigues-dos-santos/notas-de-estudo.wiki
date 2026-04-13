@@ -349,23 +349,16 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
       - Liberar software
       - Avaliar sistema
    - **Práticas**
-      - Planejamento incremental
+      - Cliente no local
+      - Integração contínua
       - Pequenos releases
+      - Planejamento incremental
       - Programação em pares
       - Propriedade coletiva
       - Projeto simples
-      - Cliente no local
-      - Integração contínua
-      - TDD
-      - Ritmo sustentável
       - Refatoração
-         - *Pull Up Field*
-         - *Push Down Field*
-         - *Pull Up Method*
-         - *Push Down Method*
-         - *Extract Subclass*
-         - *Extract Superclass*
-         - *ReplaceTempwith Query*
+      - Ritmo sustentável
+      - TDD
 
 - **SCRUM**
    - **Pilares empíricos**
