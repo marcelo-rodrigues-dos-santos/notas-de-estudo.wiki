@@ -354,11 +354,18 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
       - Programação em pares
       - Propriedade coletiva
       - Projeto simples
-      - Refatoração
-      - Ritmo sustentável
       - Cliente no local
       - Integração contínua
       - TDD
+      - Ritmo sustentável
+      - Refatoração
+         - *Pull Up Field*
+         - *Push Down Field*
+         - *Pull Up Method*
+         - *Push Down Method*
+         - *Extract Subclass*
+         - *Extract Superclass*
+         - *ReplaceTempwith Query*
 
 - **SCRUM**
    - **Pilares empíricos**
