@@ -97,7 +97,7 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
    - **Registry**: repositório de imagens Docker
    - **Docker Swarm**: orquestração de múltiplos containers
 - **Melhores práticas**
-   - **Multistage**
+   - **Multi-stage build**
    - **Base image**
    - **Ephemeral**
    - **Build cache**
