@@ -179,3 +179,4 @@ spec:
 - **Liveness Probe**: verifica se o container está vivo; se falhar, o container é reiniciado
 - **Readness Probe**: verifica se o container está pronto para receber tráfego, se não estiver é temporariamente removido do Service
 
+![Kubernetes](/marcelo-d3v/documentation/blob/main/imgs/Kubernetes.png)
