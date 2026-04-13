@@ -96,6 +96,13 @@ Checkpoint-VM             → cria um ponto de verificação (snapshot)
    - **Volumes**: mecanismo para persistência de dados fora do ciclo de vida do container
    - **Registry**: repositório de imagens Docker
    - **Docker Swarm**: orquestração de múltiplos containers
+- **Melhores práticas**
+   - **Multistage**
+   - **Base image**
+   - **Ephemeral**
+   - **Build cache**
+   - **.dockerignore**
+   - **RUN concatenados**
 
 - **Comandos**
 ```
