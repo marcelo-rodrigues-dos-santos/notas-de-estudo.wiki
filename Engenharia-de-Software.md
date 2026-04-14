@@ -186,6 +186,7 @@
    - Testes Beta
 - **Teste de Sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
 - **Teste de Aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
+- **Fuzzing Test**: é um recurso automatizado que insere dados de aleatórios e inválidos na aplicação para aferir tanto vulnerabilidades quanto outros tipos de falhas no sistema
 - **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
 - **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
 - **Teste de Recuperação**: é um teste do sistema que obriga o software a falhar de várias formas e verifica se a recuperação é executada corretamente
