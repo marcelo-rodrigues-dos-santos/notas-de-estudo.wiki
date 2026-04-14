@@ -28,13 +28,14 @@ git diff
 git restore
 git reset
 git revert
+git stash
 git commit -m ""
 git commit --amend -m ""
+git tag
 git branch
 git checkout
 git merge
 git rebase
-
 ```
 ### Nomenclatura de branches
 - Prefixos
