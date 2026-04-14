@@ -171,9 +171,15 @@
 
 ## ■ Teste de Software
 - **Testes Unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
-- **Teste de Integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
+- **Testes de Integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
+   - Integração Ascendente (*Bottom-Up*)
+   - Integração Descendente (*top-down*)
+      - Primeiro-em-profundidade (*Depth-first*)
+      - Primeiro-em-largura (*Breadth-first*)
    - Teste de Fumaça
 - **Teste de Validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
+      - Testes Alfa
+      - Testes Beta
 - **Teste de Sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
 - **Teste de Aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
 - **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
