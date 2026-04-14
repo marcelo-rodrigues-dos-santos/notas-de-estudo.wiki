@@ -204,6 +204,7 @@
    - **Teste de Confiabilidade**: foca em garantir que o sistema não apresente falhas ou erros lógicos durante o **uso contínuo**
    - **Teste de Disponibilidade**: mede o tempo em que o sistema fica operacional em relação ao tempo total esperado
    - **Teste de Configuração**: altera o hardware ou software para ver qual **configuração** oferece o melhor desempenho
+   - **Teste de Segurança**: visa prevenir ataques, detectar vulnerabilidades e preparar medidas de contingência
 
 ### JUnit e Mockito
 - **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
