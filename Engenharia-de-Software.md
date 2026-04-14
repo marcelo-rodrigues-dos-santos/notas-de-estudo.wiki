@@ -169,7 +169,11 @@
 
 ## ■ Implementação de Software
 
-## ■ Teste de Software
+## ■ Testes de Software
+- **Teste de caixa preta**: o testador não vê o código; foca apenas nas entradas e saídas (funcionalidade)
+- **Teste de caixa branca**: o testador tem acesso ao código fonte; foca na lógica interna, caminhos, condições e fluxos de dados
+   - Teste de Caminho Básico: utiliza a métrica da complexidade ciclomática V(G)=E−N+2P
+- **Teste de caixa cinza**: modelo híbrido
 - **Testes Unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
 - **Testes de Integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
    - Integração Ascendente (*Bottom-Up*)
@@ -177,7 +181,7 @@
       - Primeiro-em-profundidade (*Depth-first*)
       - Primeiro-em-largura (*Breadth-first*)
    - Teste de Fumaça
-- **Teste de Validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
+- **Testes de Validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
    - Testes Alfa
    - Testes Beta
 - **Teste de Sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
@@ -381,7 +385,7 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
 - Métricas **estáticas** de qualidade
    - Tamanho do código
    - Complexidade ciclomática
-      - V = E-N+2
+      - V(G)=E−N+2P
    - Número de funções
      - fan-in/fan-out
    - Profundidade de condicionais
