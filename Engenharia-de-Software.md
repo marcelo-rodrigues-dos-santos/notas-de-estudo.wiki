@@ -191,12 +191,13 @@
 - **Testes de Desempenho**
    - **Teste de Carga**: avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
    - **Teste de Estresse**: mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
+   - **Teste de Capacidade**: determina o **número máximo de usuários ou transações** que o sistema consegue suportar
+   - **Teste de Escalabilidade**: avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
+   - **Teste de Estabilidade/Resistência**: o sistema é submetido a uma carga significativa por um longo período de tempo
    - **Teste de Recuperação**: teste que obriga o software a falhar de várias formas e verifica se a recuperação é executada corretamente
    - **Teste de Volume**: verifica a performance do software ao processar **grandes volumes de dados**
-   - **Teste de Escalabilidade**: avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
-   - **Teste de Confiabilidade**: mede a estabilidade do software em **uso contínuo** por um longo período
-   - **Teste de Pico**: analisa a resposta do sistema a **picos súbitos de carga** ou acesso
-   - **Teste de Capacidade**: determina o **número máximo de usuários ou transações** que o sistema consegue suportar
+   - **Teste de Confiabilidade**: foca em garantir que o sistema não apresente falhas ou erros lógicos durante o **uso contínuo**
+   - **Teste de configuração**: altera o hardware ou software para ver qual **configuração** oferece o melhor desempenho
 
 ### JUnit e Mockito
 - **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
