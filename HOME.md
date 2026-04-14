@@ -14,7 +14,9 @@ $ git --version
 git version
 git init
 git clone
-
+git pull
+git fetch
+git push
 git config --global user.name ""
 git config --global user.email ""
 git config --global core.editor "/path/editor.bin"
