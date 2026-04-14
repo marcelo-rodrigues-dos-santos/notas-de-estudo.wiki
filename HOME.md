@@ -8,16 +8,8 @@ $ git --version
    - Working directory
    - Stage
    - Head
-- ★ **Nomeações de branches**
-   - feature/
-   - fix/ ou bugfix/
-   - hotfix/
-   - release/
-   - docs/
-   - refactor/
-   - test/
 
-## Comandos
+### Comandos
 ```
 git version
 git init
@@ -32,8 +24,14 @@ git log
 git add
 
 ```
-
-### ★ Nomeações de branches
+### ★ Nomenclatura de branches
+   - feature/
+   - fix/ ou bugfix/
+   - hotfix/
+   - release/
+   - docs/
+   - refactor/
+   - test/
 
 # MAVEN
 - **Ciclo de vida (fases) do Build**
