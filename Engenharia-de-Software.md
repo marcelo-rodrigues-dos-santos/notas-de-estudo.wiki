@@ -174,6 +174,7 @@
    - Estrutura de controle (condição, fluxo de dado, ciclo)
    - Caminho básico
 - **Teste de Caixa Preta**
+   - *Error guessing*
    - Análise de valor limite
    - Particionamento básico
    - Matriz de grafos
