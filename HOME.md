@@ -18,20 +18,18 @@ git clone
 git config --global user.name ""
 git config --global user.email ""
 git config --global core.editor "/path/editor.bin"
-
 git status
 git log
-
 git add
 git diff
-
 git restore
 git reset
 git revert
-
 git commit -m ""
 git commit --amend -m ""
 
+git branch
+git checkout
 git merge
 git rebase
 
