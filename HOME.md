@@ -8,8 +8,30 @@ $ git --version
    - Working directory
    - Stage
    - Head
+- ★ **Nomeações de branches**
+   - feature/
+   - fix/ ou bugfix/
+   - hotfix/
+   - release/
+   - docs/
+   - refactor/
+   - test/
 
-## ■ Comandos
+## Comandos
+```
+git version
+git init
+git clone
+
+git config --global user.name ""
+git config --global user.email ""
+git config --global core.editor "/path/editor.bin"
+
+git status
+git log
+git add
+
+```
 
 ### ★ Nomeações de branches
 
