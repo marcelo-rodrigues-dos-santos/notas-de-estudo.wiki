@@ -204,7 +204,7 @@
    - **Teste de Recuperação**: força o software a falhar e verificar se a sua recuperação ocorre adequadamente
    - **Teste de Volume**: verifica a performance do software ao processar **grandes volumes de dados**
    - **Teste de Confiabilidade**: objetiva que o sistema não apresente falhas ou erros lógicos durante o **uso contínuo**
-   - **Teste de Disponibilidade**: mede o tempo em que o sistema fica operacional em relação ao tempo total esperado
+   - **Teste de Disponibilidade**: mede o tempo operacional do sistema em relação ao tempo total esperado
    - **Teste de Configuração**: altera hardware/software para ver qual **configuração** oferece o melhor desempenho
    - **Teste de Segurança**: visa prevenir ataques, detectar vulnerabilidades e preparar medidas de contingência
 
