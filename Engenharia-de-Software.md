@@ -171,12 +171,13 @@
 
 ## ■ Testes de Software
 - **Teste de Caixa Preta**: o testador não vê o código; foca apenas nas entradas e saídas (funcionalidade)
-   - **Particionamento Básico**: divide o domínio de entrada em classes de dados a partir das quais podem ser criados casos de teste
-   - **Análise de Valor Limite**: a BVA conduz à seleção de casos de teste nas “bordas” da classe
+   - **Métodos de teste com base em grafo**
+   - **Particionamento básico**
+   - **Análise de valor limite**
+   - **Teste da matriz ortogonal**
 - **Teste de Caixa Branca**: o testador tem acesso ao código fonte; foca na lógica interna, caminhos, condições e fluxos de dados
-   - **Teste de Fluxo de Dados**: seleciona caminhos de teste de um programa de acordo com a localização de definições e usos de variáveis no programa
-   - **Teste de Condição**: método de projeto de caso de teste que exercita as condições lógicas contidas em um módulo de programa
-   - **Teste de Caminho Básico**: utiliza a métrica da complexidade ciclomática V(G)=E−N+2P
+   - **Teste de Estrutura de Controle** (condição, fluxo de dado, ciclo)
+   - **Teste do Caminho Básico**
 - **Teste de Caixa Cinza**: modelo híbrido
 - **Testes Unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
 - **Testes de Integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
@@ -187,8 +188,8 @@
    - **Teste de Fumaça**
    - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejados
 - **Testes de Validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
-   - Testes Alfa
-   - Testes Beta
+   - **Testes Alfa**
+   - **Testes Beta**
 - **Teste de Sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
 - **Teste de Aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
 - **Fuzzing Test**: é um recurso automatizado que insere dados de aleatórios e inválidos na aplicação para aferir tanto vulnerabilidades quanto outros tipos de falhas no sistema
