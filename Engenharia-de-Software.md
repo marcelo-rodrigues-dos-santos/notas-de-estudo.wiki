@@ -188,7 +188,7 @@
 - **Teste de Aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
 - **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
 - **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
-- **Teste de Recuperação*: é um teste do sistema que obriga o software a falhar de várias formas e verifica se a recuperação é executada corretamente
+- **Teste de Recuperação**: é um teste do sistema que obriga o software a falhar de várias formas e verifica se a recuperação é executada corretamente
 - **Teste de Volume**: Verifica a performance do software ao processar **grandes volumes de dados**
 - **Teste de Escalabilidade**: Avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
 - **Teste de Confiabilidade**: Mede a estabilidade do software em **uso contínuo** por um longo período
