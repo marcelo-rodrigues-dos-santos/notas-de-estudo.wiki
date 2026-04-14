@@ -198,14 +198,14 @@
 - **Testes de Desempenho**
    - **Teste de Carga**: avalia o desempenho sob condições específicas de **carga**
    - **Teste de Estresse**: mede a capacidade em **condições extremas**, além da carga esperada, até o ponto de falha
-   - **Teste de Capacidade**: determina o **número máximo de usuários ou transações** que o sistema consegue suportar
-   - **Teste de Escalabilidade**: avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
-   - **Teste de Estabilidade/Resistência**: o sistema é submetido a uma carga significativa por um longo período de tempo
+   - **Teste de Capacidade**: verifica o **número máximo de usuários/transações** que o sistema consegue suportar
+   - **Teste de Escalabilidade**: avalia o desempenho ao **aumentar gradualmente carga e recursos**
+   - **Teste de Estabilidade/Resistência**: é submetido uma carga significativa por um longo período de tempo
    - **Teste de Recuperação**: força o software a falhar e verificar se a sua recuperação ocorre adequadamente
    - **Teste de Volume**: verifica a performance do software ao processar **grandes volumes de dados**
-   - **Teste de Confiabilidade**: foca em garantir que o sistema não apresente falhas ou erros lógicos durante o **uso contínuo**
+   - **Teste de Confiabilidade**: objetiva que o sistema não apresente falhas ou erros lógicos durante o **uso contínuo**
    - **Teste de Disponibilidade**: mede o tempo em que o sistema fica operacional em relação ao tempo total esperado
-   - **Teste de Configuração**: altera o hardware ou software para ver qual **configuração** oferece o melhor desempenho
+   - **Teste de Configuração**: altera hardware/software para ver qual **configuração** oferece o melhor desempenho
    - **Teste de Segurança**: visa prevenir ataques, detectar vulnerabilidades e preparar medidas de contingência
 
 ### JUnit e Mockito
