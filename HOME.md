@@ -12,6 +12,7 @@ $ git --version
 ### Comandos
 ```
 git version
+git help
 git init
 git clone
 git pull
@@ -29,7 +30,6 @@ git reset
 git revert
 git commit -m ""
 git commit --amend -m ""
-
 git branch
 git checkout
 git merge
