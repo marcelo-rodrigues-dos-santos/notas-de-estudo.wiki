@@ -28,12 +28,11 @@
 
 # Gestão e Governança de TI (COBIT)
 - **Princípios**
-   - Fornecer valor às partes interessadas
+   - Atender às necessidades das partes interessadas
    - Cobrir a organização de ponta a ponta
-   - Aplicar um único framework integrado
+   - Aplicar um framework único e integrado
    - Permitir um abordagem holística
    - Separar governança de gestão
-   - Adaptar-se às necessidades da empresa
 - **Objetivos de controle**
    - Alinhamento estratégico
    - Entrega de valor
@@ -48,6 +47,12 @@
    - **Informação** = Dados e relatórios necessários para suportar decisões e operações
    - **Serviços, infraestrutura e aplicações** = Recursos tecnológicos que suportam os processos de negócio
    - **Pessoas, habilidades e competências** = Profissionais com conhecimento e experiência para executar processos
+- **Domínios de Processos**
+   - **EDM** (*Evaluate, Direct and Monitor*) → Governança
+   - **APO** (*Align, Plan and Organize*) → Planejamento e alinhamento estratégico
+   - **BAI** (*Build, Acquire and Implement*) → Desenvolvimento e implementação de soluções
+   - **DSS** (*Deliver, Service and Support*) → Entrega e suporte operacional
+   - **MEA** (*Monitor, Evaluate and Assess*) → Monitoramento e auditoria
 
 ![COBIT](/marcelo-d3v/documentation/blob/main/imgs/COBIT_2019.png)
 
