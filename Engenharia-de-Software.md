@@ -281,8 +281,8 @@ Pular os testes:             $ mvn package -Dmaven.test.skip=true
 | Mockito |
 -----------
 
-Mock        → objeto falso que simula dependências reais
-Stub         → configuração de retorno pré-definido para métodos do mock
+Stub        → configuração de retorno pré-definido para métodos do mock
+Mock         → objeto falso que simula dependências reais
 Spy           → objeto que envolve uma instância real, permitindo monitorar chamadas e sobrescrever comportamentos
 Verify         → usado para confirmar se métodos foram chamados, quantas vezes e com quais parâmetros
 ArgumentCaptor  → captura argumentos passados para métodos de mocks, útil para validar valores
