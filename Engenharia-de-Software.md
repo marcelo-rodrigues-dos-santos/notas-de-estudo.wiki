@@ -171,13 +171,13 @@
 
 ## ■ Testes de Software
 - **Teste de Caixa Preta**: o testador não vê o código; foca apenas nas entradas e saídas (funcionalidade)
-   - **Métodos de teste com base em grafo**
-   - **Particionamento básico**
-   - **Análise de valor limite**
-   - **Teste da matriz ortogonal**
+   - Métodos de teste com base em grafo
+   - Particionamento básico
+   - Análise de valor limite
+   - Teste da matriz ortogonal
 - **Teste de Caixa Branca**: o testador tem acesso ao código fonte; foca na lógica interna, caminhos, condições e fluxos de dados
-   - **Teste de Estrutura de Controle** (condição, fluxo de dado, ciclo)
-   - **Teste do Caminho Básico**
+   - Teste de estrutura de controle (condição, fluxo de dado, ciclo)
+   - Teste de caminho básico
 - **Teste de Caixa Cinza**: modelo híbrido
 - **Testes Unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
 - **Testes de Integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
