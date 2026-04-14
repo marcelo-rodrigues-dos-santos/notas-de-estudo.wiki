@@ -21,12 +21,18 @@ git config --global core.editor "/path/editor.bin"
 
 git status
 git log
+
 git add
 git diff
-git reset
+
 git restore
+git reset
+git revert
+
 git commit -m ""
 git commit --amend -m ""
+
+git merge
 git rebase
 
 ```
