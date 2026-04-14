@@ -381,6 +381,7 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
 - Métricas **estáticas** de qualidade
    - Tamanho do código
    - Complexidade ciclomática
+      - (E-N-2)
    - Número de funções
      - fan-in/fan-out
    - Profundidade de condicionais
