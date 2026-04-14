@@ -26,7 +26,7 @@ git diff
 git reset
 git restore
 git commit -m ""
-git commit --amend ""
+git commit --amend -m ""
 git rebase
 
 ```
