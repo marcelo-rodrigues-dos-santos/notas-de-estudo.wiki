@@ -22,6 +22,12 @@ git config --global core.editor "/path/editor.bin"
 git status
 git log
 git add
+git diff
+git reset
+git restore
+git commit -m ""
+git commit --amend ""
+git rebase
 
 ```
 ### Nomenclatura de branches
