@@ -192,6 +192,7 @@
    - Testes Alfa
    - Testes Beta
 - **Teste de Sistema**
+- **Teste de Release**
 - **Teste de Aceitação**
 - **Fuzzing Test**: é um recurso automatizado que insere dados de aleatórios e inválidos na aplicação para aferir tanto vulnerabilidades quanto outros tipos de falhas no sistema
 - **Testes de Desempenho**
