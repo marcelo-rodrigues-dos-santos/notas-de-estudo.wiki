@@ -170,10 +170,10 @@
 ## ■ Implementação de Software
 
 ## ■ Testes de Software
-- **Teste de caixa preta**: o testador não vê o código; foca apenas nas entradas e saídas (funcionalidade)
-- **Teste de caixa branca**: o testador tem acesso ao código fonte; foca na lógica interna, caminhos, condições e fluxos de dados
+- **Teste de Caixa Preta**: o testador não vê o código; foca apenas nas entradas e saídas (funcionalidade)
+- **Teste de Caixa Branca**: o testador tem acesso ao código fonte; foca na lógica interna, caminhos, condições e fluxos de dados
    - Teste de Caminho Básico: utiliza a métrica da complexidade ciclomática V(G)=E−N+2P
-- **Teste de caixa cinza**: modelo híbrido
+- **Teste de Caixa Cinza**: modelo híbrido
 - **Testes Unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
 - **Testes de Integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
    - Integração Ascendente (*Bottom-Up*)
@@ -188,6 +188,7 @@
 - **Teste de Aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
 - **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
 - **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
+- **Teste de Recuperação*: é um teste do sistema que obriga o software a falhar de várias formas e verifica se a recuperação é executada corretamente
 - **Teste de Volume**: Verifica a performance do software ao processar **grandes volumes de dados**
 - **Teste de Escalabilidade**: Avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
 - **Teste de Confiabilidade**: Mede a estabilidade do software em **uso contínuo** por um longo período
