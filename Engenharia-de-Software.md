@@ -180,22 +180,23 @@
    - Integração Descendente (*top-down*)
       - Primeiro-em-profundidade (*Depth-first*)
       - Primeiro-em-largura (*Breadth-first*)
-   - Teste de Fumaça
+   - **Teste de Fumaça**
+   - **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejados
 - **Testes de Validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
    - Testes Alfa
    - Testes Beta
 - **Teste de Sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
 - **Teste de Aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
 - **Fuzzing Test**: é um recurso automatizado que insere dados de aleatórios e inválidos na aplicação para aferir tanto vulnerabilidades quanto outros tipos de falhas no sistema
-- **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
-- **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
-- **Teste de Recuperação**: é um teste do sistema que obriga o software a falhar de várias formas e verifica se a recuperação é executada corretamente
-- **Teste de Volume**: Verifica a performance do software ao processar **grandes volumes de dados**
-- **Teste de Escalabilidade**: Avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
-- **Teste de Confiabilidade**: Mede a estabilidade do software em **uso contínuo** por um longo período
-- **Teste de Pico**: Analisa a resposta do sistema a **picos súbitos de carga** ou acesso
-- **Teste de Capacidade**: Determina o **número máximo de usuários ou transações** que o sistema consegue suportar
-- **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejados
+- **Testes de Desempenho**
+   - **Teste de Carga**: avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
+   - **Teste de Estresse**: mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
+   - **Teste de Recuperação**: teste que obriga o software a falhar de várias formas e verifica se a recuperação é executada corretamente
+   - **Teste de Volume**: verifica a performance do software ao processar **grandes volumes de dados**
+   - **Teste de Escalabilidade**: avalia se o software mantém desempenho ao **aumentar gradualmente carga e recursos**
+   - **Teste de Confiabilidade**: mede a estabilidade do software em **uso contínuo** por um longo período
+   - **Teste de Pico**: analisa a resposta do sistema a **picos súbitos de carga** ou acesso
+   - **Teste de Capacidade**: determina o **número máximo de usuários ou transações** que o sistema consegue suportar
 
 ### JUnit e Mockito
 - **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
