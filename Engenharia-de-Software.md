@@ -171,6 +171,8 @@
 
 ## ■ Testes de Software
 - **Teste de Caixa Preta**: o testador não vê o código; foca apenas nas entradas e saídas (funcionalidade)
+   - **Particionamento Básico**: divide o domínio de entrada em classes de dados a partir das quais podem ser criados casos de teste
+   - **Análise de Valor Limite**: a BVA conduz à seleção de casos de teste nas “bordas” da classe
 - **Teste de Caixa Branca**: o testador tem acesso ao código fonte; foca na lógica interna, caminhos, condições e fluxos de dados
    - **Teste de Fluxo de Dados**: seleciona caminhos de teste de um programa de acordo com a localização de definições e usos de variáveis no programa
    - **Teste de Condição**: método de projeto de caso de teste que exercita as condições lógicas contidas em um módulo de programa
