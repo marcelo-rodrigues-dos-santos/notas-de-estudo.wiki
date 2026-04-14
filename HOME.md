@@ -25,6 +25,7 @@ git add
 
 ```
 ### Nomenclatura de branches
+- Prefixos
    - feature/
    - fix/ ou bugfix/
    - hotfix/
@@ -32,6 +33,7 @@ git add
    - docs/
    - refactor/
    - test/
+- ID da tarefa (Jira/Trello/Issue)
 
 # MAVEN
 - **Ciclo de vida (fases) do Build**
