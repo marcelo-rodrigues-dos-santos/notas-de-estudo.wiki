@@ -1,4 +1,19 @@
-## MAVEN
+# GIT
+- Instalação do Git:
+```
+$ sudo apt-get install git
+$ git --version
+```
+- **Ambientes**
+   - Working directory
+   - Stage
+   - Head
+
+## ■ Comandos
+
+### ★ Nomeações de branches
+
+# MAVEN
 - **Ciclo de vida (fases) do Build**
    - **Limpo (Clean)**
       - pre-clean
@@ -92,12 +107,4 @@ $ mvn site      → executa o Ciclo Site
 | Instalação de Arquivos de terceiros |
 ---------------------------------------
 mvn install:install-file -Dfile= -DgroupId= -DartifactId= -Dversion= -Dpackaging=jar
-```
-
-## GIT
-
-- Instalação do Git:
-```
-$ sudo apt-get install git
-$ git --version
 ```
