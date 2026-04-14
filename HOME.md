@@ -24,7 +24,7 @@ git log
 git add
 
 ```
-### ★ Nomenclatura de branches
+### Nomenclatura de branches
    - feature/
    - fix/ ou bugfix/
    - hotfix/
