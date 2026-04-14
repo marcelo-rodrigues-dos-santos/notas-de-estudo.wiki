@@ -101,24 +101,3 @@ mvn install:install-file -Dfile= -DgroupId= -DartifactId= -Dversion= -Dpackaging
 $ sudo apt-get install git
 $ git --version
 ```
-
-## JAVA
-
-- Instalação do Java:
-```
-$ sudo apt install default-jre
-$ sudo apt install default-jdk
-$ java --version
-$ javac --version
-```
-- Configuração da variável de ambiente:
-```
-$ sudo nano ~/.bashrc
-$ export JAVA_HOME=/diretório/do/jdk
-$ echo $JAVA_HOME
-```
-- Gerenciamento/troca da versão padrão do Java:
-```
-$ sudo update-alternatives --config java
-```
-
