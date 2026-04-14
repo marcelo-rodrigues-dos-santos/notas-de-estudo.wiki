@@ -170,11 +170,12 @@
 ## ■ Implementação de Software
 
 ## ■ Teste de Software
-- **Testes unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
-- **Teste de integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
-- **Teste de validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
-- **Teste de sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
-- **Teste de aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
+- **Testes Unitários**:  validar individualmente cada função ou classe para garantir que elas funcionem conforme esperado
+- **Teste de Integração**: verificar se diferentes módulos ou componentes do sistema funcionam bem juntos
+   - Teste de Fumaça
+- **Teste de Validação**: assegurar que o software atende aos requisitos e expectativas do cliente ou usuário final
+- **Teste de Sistema**: simular a produção para verificar a funcionalidade completa e o desempenho do software (funcionamento, segurança, usabilidade)
+- **Teste de Aceitação**: validar se o software está pronto para ser lançado e utilizado no ambiente real
 - **Teste de Carga**: Avalia o desempenho do software sob condições específicas de **carga**, como usuários simultâneos
 - **Teste de Estresse**: Mede a capacidade do software em **condições extremas**, além da carga esperada, até o ponto de falha
 - **Teste de Volume**: Verifica a performance do software ao processar **grandes volumes de dados**
@@ -182,7 +183,7 @@
 - **Teste de Confiabilidade**: Mede a estabilidade do software em **uso contínuo** por um longo período
 - **Teste de Pico**: Analisa a resposta do sistema a **picos súbitos de carga** ou acesso
 - **Teste de Capacidade**: Determina o **número máximo de usuários ou transações** que o sistema consegue suportar
-- **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejado
+- **Teste de Regressão**: **reexecução** do mesmo subconjunto de testes que já foram executados, para assegurar que as alterações não tenham propagado efeitos colaterais indesejados
 
 ### JUnit e Mockito
 - **JUnit 5**: JUnit Platform + JUnit Jupiter API + JUnit Vintage
