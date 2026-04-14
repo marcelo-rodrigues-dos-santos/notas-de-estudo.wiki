@@ -1,7 +1,5 @@
 # Java EE (J2EE)
-## JAVA
-
-- Instalação do Java:
+- Instalação do Java
 ```
 $ sudo apt install default-jre
 $ sudo apt install default-jdk
