@@ -5,9 +5,9 @@ $ sudo apt-get install git
 $ git --version
 ```
 - **Ambientes**
-   - Working directory
-   - Stage
-   - Head
+   - Diretório de Trabalho (*Working directory*)
+   - Área de Staging (*Staging Area/Index*)
+   - Repositório (*Git Directory/Repository*)
 
 ### Comandos
 ```
