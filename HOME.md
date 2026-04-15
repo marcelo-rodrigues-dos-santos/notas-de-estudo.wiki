@@ -11,32 +11,54 @@ $ git --version
 
 ### Comandos
 ```
-git version
-git help
-git init
-git clone
-git pull
-git fetch
-git push
-git config --global user.name ""
-git config --global user.email ""
-git config --global core.editor "/path/editor.bin"
-git status
-git log
-git add
-git diff
-git restore
-git reset
-git revert
-git stash
-git commit -m ""
-git commit --amend -m ""
-git tag
-git branch
-git checkout
-git merge
-git mergetool
-git rebase
+Inicialização
+   git version
+   git help
+   git init
+   git clone
+Configuração
+   git config --global user.name ""
+   git config --global user.email ""
+   git config --global core.editor "/path/editor.bin"
+Mudanças
+   git status
+   git add
+   git restore
+   git reset
+   git revert
+   git commit -m ""
+   git commit --amend -m ""
+   git diff
+   git stash
+   git stash list
+   git stash pop
+   git stash drop
+Sincronzação
+   git pull
+   git fetch
+   git push
+   git cherry-pick [commit_id]
+Branches
+   git branch
+   git branch -vv
+   git branch -r
+   git branch -m <new_name>
+   git push origin -u <new_name>
+   git push origin --delete <old>
+   git checkout -
+   git checkout <branch> -- <file>
+   git merge
+   git mergetool
+   git rebase
+Remoto
+   git remote -v
+   git remote add
+   git remote rm
+   git remote set-url origin [git_url]
+Logs
+   git log
+Marcação/versionamento
+   git tag
 ```
 ### Nomenclatura de branches
 - Prefixos
