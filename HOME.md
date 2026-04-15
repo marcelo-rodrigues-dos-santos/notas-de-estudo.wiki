@@ -35,10 +35,10 @@ git stash list               git remote add                 git mergetool
 git stash pop                git remote rm                  git rebase
 git stash drop               git remote set-url origin [git_url]
 
---------                     ------------
-| Logs |                     | Marcação |
---------                     ------------
-git log                      git tag
+--------                     ------------                   -------------
+| Logs |                     | Marcação |                   | Debugging |
+--------                     ------------                   -------------
+git log                      git tag                        git bisect
 ```
 ### Nomenclatura de branches
 - Prefixos
