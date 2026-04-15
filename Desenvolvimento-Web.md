@@ -313,7 +313,7 @@ int numero = jsonObject.getInt("campoNumerico");
 
 
 ### REST
-***Constraints*** <br>
+- ***Constraints*** <br>
    ↔️ Cliente-servidor <br>
    ∅ Stateless <br>
    💾 Cacheável <br>
