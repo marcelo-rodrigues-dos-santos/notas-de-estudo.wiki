@@ -268,14 +268,14 @@ session.isOpen();          → Verifica se a sessão está aberta
    - **Header**
       - {  "alg": "HS256",  "typ": "JWT" }
    - **Payload**
-   - **Signature**
-      ✓ iss (issuer) quem criou o token
-      ✓ sub (subject) sobre quem o token se refere
-      ✓ aud (audience) para quem o token é esperado
-      ✓ exp (expiration) data de expiração
-      ✓ nbf (not before) a partir de quando o token é valido
-      ✓ iat (issued at) data de criação
-      ✓ jti (jwt id) identificador único
+   - **Signature** <br>
+      ✓ iss (issuer) quem criou o token <br>
+      ✓ sub (subject) sobre quem o token se refere <br>
+      ✓ aud (audience) para quem o token é esperado <br>
+      ✓ exp (expiration) data de expiração <br>
+      ✓ nbf (not before) a partir de quando o token é valido <br>
+      ✓ iat (issued at) data de criação <br>
+      ✓ jti (jwt id) identificador único <br>
 ```
 --------------
 | JavaScript |
