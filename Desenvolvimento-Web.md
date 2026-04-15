@@ -248,6 +248,14 @@ session.isOpen();          → Verifica se a sessão está aberta
 JSON.parse()         → Conversão de strings JSON para objetos JavaScript
 JSON.stringify()     → Conversão de objetos JavaScript para strings JSON
 ```
+JSON.parse()         → Conversão de strings JSON para objetos JavaScript
+JSON.stringify()     → Conversão de objetos JavaScript para strings JSON
+```
+**JWT** (*JSON Web Token*)
+   - Cabeçalho (header)
+   - Payload (corpo)
+   - Signature (assinaura)
+
 ### SOAP
 ### REST
 - Anotações
