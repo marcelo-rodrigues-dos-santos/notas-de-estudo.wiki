@@ -309,8 +309,18 @@ String valor = jsonObject.getString("campo");
 int numero = jsonObject.getInt("campoNumerico");
 ```
 ### SOAP
+- Estrutura
+
+
 ### REST
-- Anotações
+- ***Constraints*** <br>
+   ↔️ Client-Server <br>
+   🧊 Stateless <br>
+   💾 Cacheable <br>
+   ⚙️ Code on Demand <br>
+   🥞 Layered System <br>
+   📐 Uniform Interface <br>
+
 ```
 -- MAPEAMENTO DE RECURSOS
 @Path              → Define o caminho do recurso (endpoint)
