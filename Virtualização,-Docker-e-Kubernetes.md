@@ -181,8 +181,8 @@ spec:
 
 ![Kubernetes](/marcelo-d3v/documentation/blob/main/imgs/Kubernetes.png)
 
-- **kube-apiserver** = o servidor API é o frontend do plano de controle do Kubernetes
-- **etcd** = armazenamento de apoio do Kubernetes para todos os dados do cluster
-- **kubescheduler** = monitora pods recém-criados sem nenhum nó atribuído e seleciona um nó para execução
-- **kube-controller-manager** = executa processos do controlador
-- **cloud-controller-manager** = incorpora lógica de controle específica da nuvem
+✵ **kube-apiserver** = o servidor API é o frontend do plano de controle do Kubernetes<br>
+✵ **etcd** = armazenamento de apoio do Kubernetes para todos os dados do cluster<br>
+✵ **kubescheduler** = monitora pods recém-criados sem nenhum nó atribuído e seleciona um nó para execução<br>
+✵ **kube-controller-manager** = executa processos do controlador<br>
+✵ **cloud-controller-manager** = incorpora lógica de controle específica da nuvem<br>
