@@ -6,13 +6,13 @@
 
 ### Comandos
 ```
------------------          ----------------                           ------------------
-| Inicialização |          | Configuração |                           | Geração de SSH |
------------------          ----------------                           ------------------
-git version                git config --global user.name ""           ssh-keygen -t ed25519 -C "mail"
-git help                   git config --global user.email ""          cat ~/.ssh/id_ed25519.pub
-git init                   git config --global core.editor "/path"    git remote set-url origin git@github.com:user/proj
-git clone                  $ git config --global --edit               ssh -T git@github.com
+-----------------          ----------------                      ------------------
+| Inicialização |          | Configuração |                      | Geração de SSH |
+-----------------          ----------------                      ------------------
+git version                git config --global user.name ""      ssh-keygen -t ed25519 -C "mail"
+git help                   git config --global user.email ""     cat ~/.ssh/id_ed25519.pub
+git init                   git config --global core.editor ""    git remote set-url origin git@github.com:user/proj
+git clone                  $ git config --global --edit          ssh -T git@github.com
 
 ------------               ----------------               ------------
 | Mudanças |               | Sincronzação |               | Branches |
