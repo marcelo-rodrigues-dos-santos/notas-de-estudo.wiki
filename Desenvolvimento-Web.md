@@ -240,8 +240,8 @@ session.isOpen();          → Verifica se a sessão está aberta
    ✓ Os valores podem ser **strings**, **números**, **objetos**, **arrays**, **booleanos**, ou **null**<br>
    ✓ A chave e o valor são separados por **dois-pontos** : <br>
    ✓ Os pares chave-valor são separados por **vírgulas** , <br>
-   ✓ Os objetos JSON são delimitados por chaves {}<br>
-   ✓ Os arrays JSON são delimitados por colchetes []<br>
+   ✓ Os objetos JSON são delimitados por **chaves** {}<br>
+   ✓ Os arrays JSON são delimitados por **colchetes** []<br>
 
 ```
 JSON.parse()         → Conversão de strings JSON para objetos JavaScript
