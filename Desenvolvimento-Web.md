@@ -234,8 +234,9 @@ session.isOpen();          → Verifica se a sessão está aberta
 
 ### JSON
 - **Padronização** <br>
-   📖 **RFC 8259**: define o padrão para o formato de intercâmbio de dados JSON <br>
-   📖 **JSON Schema** (json-schema.org): permite definir validações estruturais (tipos, formatos) para documentos JSON <br>
+   📖 **ECMA 404**: definição mínima do formato JSON como um subconjunto da linguagem ECMAScript (JavaScript)
+   📖 **RFC 8259**: definição das regras formais de sintaxe e interoperabilidade, é o padrão Internet oficial para JSON <br>
+   📖 **JSON Schema** (json-schema.org): validação e documentação de dados JSON <br>
 - **Arquivos JSON** <br>
    - Tipo de arquivo: ".json"
    - MIME Type: "application/json"
@@ -264,17 +265,17 @@ session.isOpen();          → Verifica se a sessão está aberta
 \u 	Trailed by four hex digits
 ```
 - **JWT** (*JSON Web Token*)
-   - Header (cabeçalho)
+   - **Header**
       - {  "alg": "HS256",  "typ": "JWT" }
-   - Payload (corpo)
-   - Signature (assinaura)
-      - **iss** (issuer) quem criou o token
-      - **sub** (subject) sobre quem o token se refere
-      - **aud** (audience) para quem o token é esperado
-      - **exp** (expiration) data de expiração
-      - **nbf** (not before) a partir de quando o token é valido
-      - **iat** (issued at) data de criação
-      - **jti** (jwt id) identificador único
+   - **Payload**
+   - **Signature**
+      ✓ iss (issuer) quem criou o token
+      ✓ sub (subject) sobre quem o token se refere
+      ✓ aud (audience) para quem o token é esperado
+      ✓ exp (expiration) data de expiração
+      ✓ nbf (not before) a partir de quando o token é valido
+      ✓ iat (issued at) data de criação
+      ✓ jti (jwt id) identificador único
 ```
 --------------
 | JavaScript |
