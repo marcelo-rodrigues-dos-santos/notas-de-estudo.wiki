@@ -233,17 +233,17 @@ session.isOpen();          → Verifica se a sessão está aberta
 ### XML
 
 ### JSON
-- **Padronização**
-   - **RFC 8259**: define o padrão para o formato de intercâmbio de dados JSON
-   - **JSON Schema** (json-schema.org): permite definir validações estruturais (tipos, formatos) para documentos JSON
+- **Padronização** <br>
+   📖 **RFC 8259**: define o padrão para o formato de intercâmbio de dados JSON
+   📖 **JSON Schema** (json-schema.org): permite definir validações estruturais (tipos, formatos) para documentos JSON
 - **Sintaxe** <br>
-   ✓ Os dados em JSON são representados em **pares de chave-valor**<br>
-   ✓ As chaves (nomes) devem ser strings entre **aspas duplas**<br>
-   ✓ A chave e o valor são separados por **dois-pontos** : <br>
-   ✓ Os pares chave-valor são separados por **vírgulas** , <br>
-   ✓ Os objetos JSON são delimitados por **chaves** {}<br>
-   ✓ Os arrays JSON são delimitados por **colchetes** []<br>
-- **Tipos**
+   ◆ Os dados em JSON são representados em **pares de chave-valor**<br>
+   ◆ As chaves (nomes) devem ser strings entre **aspas duplas**<br>
+   ◆ A chave e o valor são separados por **dois-pontos** : <br>
+   ◆ Os pares chave-valor são separados por **vírgulas** , <br>
+   ◆ Os objetos JSON são delimitados por **chaves** {}<br>
+   ◆ Os arrays JSON são delimitados por **colchetes** []<br>
+- **Tipos** <br>
    ✓ **Strings**, **Numbers**, **Objects**, **Arrays**, **Booleans**,**Null** <br>
 
 ```
