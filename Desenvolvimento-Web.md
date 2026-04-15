@@ -236,7 +236,7 @@ session.isOpen();          → Verifica se a sessão está aberta
 - **Padronização** <br>
    📖 **RFC 8259**: define o padrão para o formato de intercâmbio de dados JSON <br>
    📖 **JSON Schema** (json-schema.org): permite definir validações estruturais (tipos, formatos) para documentos JSON <br>
-- **Arquivos json** <br>
+- **Arquivos JSON** <br>
    - Tipo de arquivo: ".json"
    - MIME Type: "application/json"
 - **Sintaxe** <br>
