@@ -257,7 +257,18 @@ session.isOpen();          → Verifica se a sessão está aberta
 \t 	Tab
 \u 	Trailed by four hex digits
 ```
-
+- **JWT** (*JSON Web Token*)
+   - Header (cabeçalho)
+      - {  "alg": "HS256",  "typ": "JWT" }
+   - Payload (corpo)
+   - Signature (assinaura)
+      - **iss** (issuer) quem criou o token
+      - **sub** (subject) sobre quem o token se refere
+      - **aud** (audience) para quem o token é esperado
+      - **exp** (expiration) data de expiração
+      - **nbf** (not before) a partir de quando o token é valido
+      - **iat** (issued at) data de criação
+      - **jti** (jwt id) identificador único
 ```
 --------------
 | JavaScript |
@@ -290,20 +301,6 @@ JSONObject jsonObject = new JSONObject(jsonString);       → Desserialização
 String valor = jsonObject.getString("campo");
 int numero = jsonObject.getInt("campoNumerico");
 ```
-
-- **JWT** (*JSON Web Token*)
-   - Header (cabeçalho)
-      - {  "alg": "HS256",  "typ": "JWT" }
-   - Payload (corpo)
-   - Signature (assinaura)
-      - **iss** (issuer) quem criou o token
-      - **sub** (subject) sobre quem o token se refere
-      - **aud** (audience) para quem o token é esperado
-      - **exp** (expiration) data de expiração
-      - **nbf** (not before) a partir de quando o token é valido
-      - **iat** (issued at) data de criação
-      - **jti** (jwt id) identificador único
-
 ### SOAP
 ### REST
 - Anotações
