@@ -32,7 +32,7 @@
    - Cobrir a organização de ponta a ponta
    - Aplicar um framework único e integrado
    - Permitir um abordagem holística
-   - Separar governança de gestão
+   - Separar governança de gestão <br>
 🎯 **Objetivos de controle**
    - Alinhamento estratégico
    - Entrega de valor
