@@ -233,14 +233,14 @@ session.isOpen();          → Verifica se a sessão está aberta
 ### XML
 
 ### JSON
-- Sintaxe
-   - ✓ Os dados em JSON são representados em **pares de chave-valor**
-   - ✓ As chaves (nomes) devem ser strings entre **aspas duplas**
-   - ✓ Os valores podem ser **strings, números, objetos, arrays, booleanos, ou null**
-   - ✓ A chave e o valor são separados por **dois-pontos** ( : )
-   - ✓ Os pares chave-valor são separados por **vírgulas** ( , )
-   - ✓ Os objetos JSON são delimitados por chaves {}
-   - ✓ Os arrays JSON são delimitados por colchetes []
+- Sintaxe<br>
+   ✓ Os dados em JSON são representados em **pares de chave-valor**<br>
+   ✓ As chaves (nomes) devem ser strings entre **aspas duplas**<br>
+   ✓ Os valores podem ser **strings, números, objetos, arrays, booleanos, ou null**<br>
+   ✓ A chave e o valor são separados por **dois-pontos** : <br>
+   ✓ Os pares chave-valor são separados por **vírgulas** , <br>
+   ✓ Os objetos JSON são delimitados por chaves {}<br>
+   ✓ Os arrays JSON são delimitados por colchetes []<br>
 
 ```
 JSON.parse()         → Conversão de strings JSON para objetos JavaScript
