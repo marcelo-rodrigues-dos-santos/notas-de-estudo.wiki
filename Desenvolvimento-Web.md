@@ -313,13 +313,14 @@ int numero = jsonObject.getInt("campoNumerico");
 
 
 ### REST
-- ***Constraints*** <br>
-   ↔️ Client-Server <br>
-   🧊 Stateless <br>
-   💾 Cacheable <br>
-   ⚙️ Code on Demand <br>
-   🥞 Layered System <br>
-   📐 Uniform Interface <br>
+***Constraints*** <br>
+   ↔️ Cliente-servidor <br>
+   ∅ Stateless <br>
+   💾 Cacheável <br>
+   ⚙️ Código sob demanda <br>
+   🥞 Sistema em camadas <br>
+   📐 Interface uniforme <br>
+   🔗 HATEOAS (Nível 3 de Richardson) <br>
 
 ```
 -- MAPEAMENTO DE RECURSOS
