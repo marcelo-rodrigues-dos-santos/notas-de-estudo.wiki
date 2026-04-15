@@ -19,36 +19,26 @@ git help                     git config --global user.email ""
 git init                     git config --global core.editor "/path/editor.bin"
 git clone
 
-------------                 ----------------
-| Mudanças |                 | Sincronzação |
-------------                 ----------------
-git status                   git pull
-git add                      git fetch
-git restore                  git push
-git reset                    git cherry-pick [commit_id]
-git revert
-git commit -m ""             ----------
-git commit --amend -m ""     | Remoto |
-git diff                     ----------
-git stash                    git remote -v
-git stash list               git remote add
-git stash pop                git remote rm
+------------                 ----------------               ------------
+| Mudanças |                 | Sincronzação |               | Branches |
+------------                 ----------------               ------------
+git status                   git pull                       git branch 
+git add                      git fetch                      git branch -vv
+git restore                  git push                       git branch -r
+git reset                    git cherry-pick [commit_id]    git branch -m <new_name>
+git revert                                                  git push origin -u <new_name>
+git commit -m ""             ----------                     git push origin --delete <old>
+git commit --amend -m ""     | Remoto |                     git checkout -
+git diff                     ----------                     git checkout <branch> -- <file>
+git stash                    git remote -v                  git merge
+git stash list               git remote add                 git mergetool
+git stash pop                git remote rm                  git rebase
 git stash drop               git remote set-url origin [git_url]
 
-------------                 ------------
-| Branches |                 | Marcação |
-------------                 ------------
-git branch                   git tag
-git branch -vv
-git branch -r
-git branch -m <new_name>
-git push origin -u <new_name>
-git push origin --delete <old>
-git checkout -
-git checkout <branch> -- <file>
-git merge
-git mergetool
-git rebase
+------------
+| Marcação |
+------------
+git tag
 
 --------
 | Logs |
