@@ -229,11 +229,14 @@ session.isOpen();          → Verifica se a sessão está aberta
    - RPC
    - RMI
    - CORBA
+
 ### XML
+
 ### JSON
-
-JSON.parse()
-
+```
+JSON.parse()         → Conversão de strings JSON para objetos JavaScript
+JSON.stringify()     → Conversão de objetos JavaScript para strings JSON
+```
 ### SOAP
 ### REST
 - Anotações
