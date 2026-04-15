@@ -231,6 +231,9 @@ session.isOpen();          → Verifica se a sessão está aberta
    - CORBA
 ### XML
 ### JSON
+
+JSON.parse()
+
 ### SOAP
 ### REST
 - Anotações
