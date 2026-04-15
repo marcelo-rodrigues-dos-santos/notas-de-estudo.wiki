@@ -1,10 +1,5 @@
 # GIT
-- Instalação do Git:
-```
-$ sudo apt-get install git
-$ git --version
-```
-- **Ambientes**
+- **Ambiente local**
    - Diretório de Trabalho (*Working directory*)
    - Área de Staging (*Staging Area/Index*)
    - Repositório (*Git Directory/Repository*)
