@@ -249,7 +249,7 @@ JSON.parse()         → Conversão de strings JSON para objetos JavaScript
 JSON.stringify()     → Conversão de objetos JavaScript para strings JSON
 ```
 
-**JWT** (*JSON Web Token*)
+- **JWT** (*JSON Web Token*)
    - Cabeçalho (header)
    - Payload (corpo)
    - Signature (assinaura)
