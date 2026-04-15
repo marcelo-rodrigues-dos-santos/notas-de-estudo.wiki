@@ -277,7 +277,7 @@ session.isOpen();          → Verifica se a sessão está aberta
 | JavaScript |
 --------------
 JSON.stringify()     → Conversão de objetos JavaScript para strings JSON
-JSON.parse()         → Conversão de strings JSON para objetos JavaScript
+JSON.parse()         → Conversão de strings JSON para objetos ou strings JavaScript
 
 --------
 | Java |
