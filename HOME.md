@@ -22,7 +22,7 @@ git add                      git fetch                      git branch -vv
 git restore                  git push                       git branch -r
 git reset                    git cherry-pick [commit_id]    git branch -m <new_name>
 git revert                                                  git push origin -u <new_name>
-git commit -m ""             ----------                     git push origin --delete <old>
+git commit -m ""             ----------                     git push origin -d <old>
 git commit --amend -m ""     | Remoto |                     git checkout -
 git diff                     ----------                     git checkout <branch> -- <file>
 git stash                    git remote -v                  git merge
