@@ -11,54 +11,54 @@ $ git --version
 
 ### Comandos
 ```
-Inicialização
-   git version
-   git help
-   git init
-   git clone
-Configuração
-   git config --global user.name ""
-   git config --global user.email ""
-   git config --global core.editor "/path/editor.bin"
-Mudanças
-   git status
-   git add
-   git restore
-   git reset
-   git revert
-   git commit -m ""
-   git commit --amend -m ""
-   git diff
-   git stash
-   git stash list
-   git stash pop
-   git stash drop
-Sincronzação
-   git pull
-   git fetch
-   git push
-   git cherry-pick [commit_id]
-Branches
-   git branch
-   git branch -vv
-   git branch -r
-   git branch -m <new_name>
-   git push origin -u <new_name>
-   git push origin --delete <old>
-   git checkout -
-   git checkout <branch> -- <file>
-   git merge
-   git mergetool
-   git rebase
-Remoto
-   git remote -v
-   git remote add
-   git remote rm
-   git remote set-url origin [git_url]
-Logs
-   git log
-Marcação/versionamento
-   git tag
+-----------------         ----------------
+| Inicialização |         | Configuração |
+-----------------         ----------------
+git version               git config --global user.name ""
+git help                  git config --global user.email ""
+git init                  git config --global core.editor "/path/editor.bin"
+git clone
+
+------------             ----------------
+| Mudanças |             | Sincronzação |
+------------             ----------------
+git status               git pull
+git add                  git fetch
+git restore              git push
+git reset                git cherry-pick [commit_id]
+git revert
+git commit -m ""
+git commit --amend -m ""
+git diff
+git stash
+git stash list
+git stash pop
+git stash drop
+
+------------                   ----------
+| Branches |                   | Remoto |
+------------                   ----------
+git branch                     git remote -v
+git branch -vv                 git remote add
+git branch -r                  git remote rm
+git branch -m <new_name>       git remote set-url origin [git_url]
+git push origin -u <new_name>
+git push origin --delete <old>
+git checkout -
+git checkout <branch> -- <file>
+git merge
+git mergetool
+git rebase
+
+--------
+| Logs |
+--------
+git log
+
+------------
+| Marcação |
+------------
+git tag
 ```
 ### Nomenclatura de branches
 - Prefixos
