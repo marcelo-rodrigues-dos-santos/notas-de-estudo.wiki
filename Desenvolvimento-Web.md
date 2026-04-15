@@ -243,6 +243,20 @@ session.isOpen();          → Verifica se a sessão está aberta
    ✓ Os pares chave-valor são separados por **vírgulas** , <br>
    ✓ Os objetos JSON são delimitados por **chaves** {}<br>
    ✓ Os arrays JSON são delimitados por **colchetes** []<br>
+```
+-------------------
+| Strings válidas |
+-------------------
+\" 	Double quote
+\\ 	Backslash
+\/ 	Forward slash
+\b 	Backspace
+\f 	Form feed
+\n 	Newline
+\r 	Carriage return
+\t 	Tab
+\u 	Trailed by four hex digits
+```
 
 ```
 JSON.parse()         → Conversão de strings JSON para objetos JavaScript
