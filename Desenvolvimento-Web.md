@@ -309,7 +309,12 @@ String valor = jsonObject.getString("campo");
 int numero = jsonObject.getInt("campoNumerico");
 ```
 ### SOAP
-- Estrutura
+✱ **Características** <br>
+   - Baseado em XML
+   - Usa WSDL (Web Services Description Language) para descrever serviços
+   - Transportado geralmente via HTTP ou SMTP
+   - Suporta segurança, transações e confiabilidade
+   - Mais pesado e formal, usado em sistemas corporativos
 
 
 ### REST
@@ -320,7 +325,7 @@ int numero = jsonObject.getInt("campoNumerico");
    ⚙️  Código sob demanda <br>
    🥞  Sistema em camadas <br>
    📐  Interface uniforme <br>
-   🔗  HATEOAS (Nível 3 de Richardson) <br>
+   🔗  HATEOAS (navegabilidade, desacoplamento, autodescritivo) <br>
 
 ```
 -- 🗺️ MAPEAMENTO DE RECURSOS
