@@ -33,7 +33,7 @@
    - Aplicar um framework único e integrado
    - Permitir um abordagem holística
    - Separar governança de gestão <br>
-🎯 **Objetivos de controle**
+- 🎯 **Objetivos de controle**
    - Alinhamento estratégico
    - Entrega de valor
    - Gestão de riscos
