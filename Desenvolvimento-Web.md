@@ -259,8 +259,36 @@ session.isOpen();          → Verifica se a sessão está aberta
 ```
 
 ```
+--------------
+| JavaScript |
+--------------
 JSON.parse()         → Conversão de strings JSON para objetos JavaScript
 JSON.stringify()     → Conversão de objetos JavaScript para strings JSON
+
+--------
+| Java |
+--------
+<<< Biblioteca Jackson (com.fasterxml.jackson) >>>
+ObjectMapper mapper = new ObjectMapper();
+String json = mapper.writeValueAsString(objeto);          → Serialização
+MeuObjeto obj = mapper.readValue(json, MeuObjeto.class);  → Desserialização
+
+<<< Biblioteca Gson (com.google.gson) >>>
+Gson gson = new Gson();
+String json = gson.toJson(objeto);                        → Serialização
+MeuObjeto obj = gson.fromJson(json, MeuObjeto.class);     → Desserialização
+
+<<< Biblioteca JSON-B (Jakarta EE / Eclipse Yasson) >>>
+Jsonb jsonb = JsonbBuilder.create();
+String json = jsonb.toJson(objeto);                       → Serialização
+MeuObjeto obj = jsonb.fromJson(json, MeuObjeto.class);    → Desserialização
+
+<<< Biblioteca org.json (JSONObject) >>>
+JSONObject jsonObject = new JSONObject(objetoMap);        → Serialização
+String json = jsonObject.toString();
+JSONObject jsonObject = new JSONObject(jsonString);       → Desserialização
+String valor = jsonObject.getString("campo");
+int numero = jsonObject.getInt("campoNumerico");
 ```
 
 - **JWT** (*JSON Web Token*)
