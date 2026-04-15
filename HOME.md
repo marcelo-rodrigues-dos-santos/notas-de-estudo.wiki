@@ -35,6 +35,7 @@ git tag
 git branch
 git checkout
 git merge
+git mergetool
 git rebase
 ```
 ### Nomenclatura de branches
