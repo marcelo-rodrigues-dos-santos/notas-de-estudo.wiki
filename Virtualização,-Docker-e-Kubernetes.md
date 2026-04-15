@@ -180,3 +180,9 @@ spec:
 - **Readness Probe**: verifica se o container está pronto para receber tráfego, se não estiver é temporariamente removido do Service
 
 ![Kubernetes](/marcelo-d3v/documentation/blob/main/imgs/Kubernetes.png)
+
+- **kube-apiserver** = o servidor API é o frontend do plano de controle do Kubernetes
+- **etcd** = armazenamento de apoio do Kubernetes para todos os dados do cluster
+- **kubescheduler** = monitora pods recém-criados sem nenhum nó atribuído e seleciona um nó para execução
+- **kube-controller-manager** = executa processos do controlador
+- **cloud-controller-manager** = incorpora lógica de controle específica da nuvem
