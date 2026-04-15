@@ -265,13 +265,7 @@ JSON.stringify()     → Conversão de objetos JavaScript para strings JSON
 
 - **JWT** (*JSON Web Token*)
    - Header (cabeçalho)
-```
-{
-  "alg": "HS256",
-  "typ": "JWT"
-}
-
-```
+      - {  "alg": "HS256",  "typ": "JWT" }
    - Payload (corpo)
    - Signature (assinaura)
       - **iss** (issuer) quem criou o token
