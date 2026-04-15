@@ -108,7 +108,7 @@
      - **Declarativa**: define o **estado** desejado do sistema
        - Terraform
      - **Imperativa**: define os **comandos** específicos necessários para a configuração desejada
-       - Ansible
+       - Ansible (Arquivo YAML chamado **Playbook**, composto por *plays*, que são sequências de *tasks* que chamam *modules*)
      - **Mista**: combina elementos das abordagens **imperativa** e *declarativa**
 - **Práticas DevSecOps**
    - *Shift Left*
