@@ -244,7 +244,7 @@ session.isOpen();          → Verifica se a sessão está aberta
    ◆ Os objetos JSON são delimitados por **chaves** {}<br>
    ◆ Os arrays JSON são delimitados por **colchetes** []<br>
 - **Tipos** <br>
-   ✓ **Strings**, **Numbers**, **Objects**, **Arrays**, **Booleans**,**Null** <br>
+   ✓ Strings, Numbers, Objects, Arrays, Booleans, Null <br>
 
 ```
 -------------------
