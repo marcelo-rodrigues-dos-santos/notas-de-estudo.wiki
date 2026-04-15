@@ -90,6 +90,7 @@
 ## DevOps e DevSecOps
 - **Práticas DevOps**
    - Comunicação e colaboração
+   - Conteinerização
    - Microsserviços
    - Monitoramento e Observabilidade
    - Automação de testes
