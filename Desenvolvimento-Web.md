@@ -323,7 +323,7 @@ int numero = jsonObject.getInt("campoNumerico");
    🔗  HATEOAS (Nível 3 de Richardson) <br>
 
 ```
--- MAPEAMENTO DE RECURSOS
+-- 🗺️ MAPEAMENTO DE RECURSOS
 @Path              → Define o caminho do recurso (endpoint)
 @ApplicationPath   → Define o path base da aplicação REST
 
