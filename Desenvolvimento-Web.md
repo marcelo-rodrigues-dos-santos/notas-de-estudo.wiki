@@ -318,7 +318,11 @@ int numero = jsonObject.getInt("campoNumerico");
 ### SOAP
 - 🛡️ **Padrões**
    - **XML**: linguagem base
-   - **WSDL**: descrição de serviços (operações, mensagens, protocolos)
+   - **WSDL**: descrição de serviços
+      - <message> → define as mensagens (entrada/saída), mas não as operações
+      - <portType> → define o conjunto de operações que o serviço oferece e quais mensagens estão envolvidas em cada operação
+      - <binding> → especifica como essas operações e mensagens são transmitidas (protocolos, formatos)
+      - <service> → agrupa os endpoints disponíveis
    - **UDDI**: diretório de serviços SOAP
    - **URI**: identificação do recurso
    - **WS-Security**: autenticação e criptografia
