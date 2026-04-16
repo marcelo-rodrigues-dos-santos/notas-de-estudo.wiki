@@ -368,10 +368,13 @@ int numero = jsonObject.getInt("campoNumerico");
       - Representações padronizadas (JSON, XML)
       - Uso adequado de códigos de status HTTP
    - **Código sob demanda** (OPCIONAL) = o servidor pode fornecer código executável ao cliente (ex.: scripts)
-- 🔗 **HATEOAS**
-   - Navegabilidade
-   - Desacoplamento
-   - Autodescritivo
+- **Modelo de Maturidade de Richardson**
+   - Níveis
+      - [0] - **POX**: HTTP usado apenas como transporte; geralmente um único endpoint e só POST
+      - [1] - **Recursos**: Introdução de URIs distintas para diferentes recursos. Ainda pode usar só POST
+      - [2] - **Verbos HTTP**: Uso correto de métodos (GET, POST, PUT, DELETE) e códigos de status
+      - [3] - **HATEOAS**: API fornece links para navegação dinâmica entre recursos, guiando o cliente
+
 - 📑 **Estrutura dos Cabeçalhos HTTP**
 
 ```
