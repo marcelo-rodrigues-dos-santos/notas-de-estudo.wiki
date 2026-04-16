@@ -328,6 +328,7 @@ int numero = jsonObject.getInt("campoNumerico");
       - `<service>` → agrupa os endpoints disponíveis
    - **UDDI**: diretório de serviços SOAP
    - **URI**: identificação do recurso
+   - **BPEL**: linguagem para orquestrar Web Services SOAP em processos de negócio complexos
    - **WS- specifications**
       - WS-Policy = descreve políticas adicionais
       - WS-Security = padrão que trata da segurança em mensagens SOAP
