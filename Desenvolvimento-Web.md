@@ -311,7 +311,7 @@ String valor = jsonObject.getString("campo");
 int numero = jsonObject.getInt("campoNumerico");
 ```
 ### SOAP
-- **Padrões**
+- 🛡️ **Padrões**
    - **XML**: linguagem base
    - **WSDL**: descrição de serviços (operações, mensagens, protocolos)
    - **UDDI**: diretório de serviços SOAP
@@ -345,14 +345,17 @@ int numero = jsonObject.getInt("campoNumerico");
 ```
 
 ### REST
-- ***Constraints*** <br>
-   ↔️  Cliente-servidor <br>
-   ∅   Stateless <br>
-   💾  Cacheável <br>
-   ⚙️  Código sob demanda <br>
-   🥞  Sistema em camadas <br>
-   📐  Interface uniforme <br>
-   🔗  HATEOAS (navegabilidade, desacoplamento, autodescritivo) <br>
+- 🛡️ ***Constraints*** <br>
+   Cliente-servidor <br>
+   Stateless <br>
+   Cacheável <br>
+   Código sob demanda <br>
+   Sistema em camadas <br>
+   Interface uniforme <br>
+- 🔗 **HATEOAS**
+   - Navegabilidade
+   - Desacoplamento
+   - Autodescritivo
 
 ```
 -- 🗺️ MAPEAMENTO DE RECURSOS
