@@ -345,13 +345,23 @@ int numero = jsonObject.getInt("campoNumerico");
 ```
 
 ### REST
-- 🛡️ ***Constraints*** <br>
-   - Cliente-servidor <br>
-   - Stateless <br>
-   - Cacheável <br>
-   - Código sob demanda <br>
-   - Sistema em camadas <br>
-   - Interface uniforme <br>
+- ⚓ ***Constraints*** (RESTful) <br>
+   - **Cliente-servidor**
+      - Separação clara entre cliente (quem consome) e servidor (quem fornece)
+   - **Stateless**
+      - O servidor não mantém contexto entre chamadas.
+   - **Cacheável**
+      - Respostas devem indicar se podem ou não ser armazenadas em cache
+   - **Código sob demanda**
+      - O servidor pode fornecer código executável ao cliente (ex.: scripts)
+   - **Sistema em camadas**
+      - A arquitetura pode ter intermediários (gateways, proxies, load balancers)
+      - O cliente não precisa saber se está falando com o servidor final ou com um intermediário.
+   - **Interface uniforme**
+      - Recursos identificados por URIs
+      - Métodos HTTP usados corretamente (GET, POST, PUT, DELETE)
+      - Representações padronizadas (JSON, XML)
+      - Uso adequado de códigos de status HTTP
 - 🔗 **HATEOAS**
    - Navegabilidade
    - Desacoplamento
