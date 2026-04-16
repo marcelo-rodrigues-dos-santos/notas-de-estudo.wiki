@@ -318,10 +318,10 @@ int numero = jsonObject.getInt("campoNumerico");
    - **URI**: identificação do recurso
    - **WS-Security**: autenticação e criptografia
 - ✉️ **Estrutura**
-   - **Envelope** (obrigatório): raiz da mensagem
-   - **Header** (opcional): usado para autenticação e controle de transação
-   - **Body** (obrigatório): corpo da mensagem
-   - **Fault** (opcional): substitui o conteúdo normal do Body, não coexistindo com outras operações
+   - **Envelope** (OBRIAGÓRIO): raiz da mensagem
+   - **Header** (OPCIONAL): usado para autenticação e controle de transação
+   - **Body** (OBRIAGÓRIO): corpo da mensagem
+   - **Fault** (OPCIONAL): substitui o conteúdo normal do Body, não coexistindo com outras operações
 ```
 <soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
   <soap:Header>
@@ -349,18 +349,32 @@ int numero = jsonObject.getInt("campoNumerico");
    - **Cliente-servidor** = separação clara entre cliente (quem consome) e servidor (quem fornece)
    - **Stateless** = o servidor não mantém contexto entre chamadas.
    - **Cacheável** = respostas devem indicar se podem ou não ser armazenadas em cache
-   - **Código sob demanda** = o servidor pode fornecer código executável ao cliente (ex.: scripts)
    - **Sistema em camadas** = a arquitetura pode ter intermediários (gateways, proxies, load balancers)
    - **Interface uniforme**
       - Recursos identificados por URIs
       - Métodos HTTP usados corretamente (GET, POST, PUT, DELETE)
       - Representações padronizadas (JSON, XML)
       - Uso adequado de códigos de status HTTP
+   - **Código sob demanda** (OPCIONAL) = o servidor pode fornecer código executável ao cliente (ex.: scripts)
 - 🔗 **HATEOAS**
    - Navegabilidade
    - Desacoplamento
    - Autodescritivo
-
+- 📑 **Estrutura dos Cabeçalhos HTTP**
+   - **Tipos de cabeçalho**
+      - **Requisição**: cliente → servidor
+      - **Resposta**: servidor → cliente
+      - **Gerais**: ambos (cliente ⇄ servidor)
+      - **Entidade**: descrevem o corpo da mensagem (formato, tamanho, codificação)
+   - **Campos do cabeçalho**
+      - **Content-Type**: Define formato do corpo
+      - **Accept**: Formatos aceitos pelo cliente
+      - **Authorization**: Autenticação
+      - **Cache-Control**: Política de cache
+      - **ETag**: Versão do recurso
+      - **Location**: URI de novo recurso
+      - **User-Agent**: Identificação do cliente
+      - **Host**: Servidor de destino
 ```
 -- MAPEAMENTO DE RECURSOS
 @Path              → Define o caminho do recurso (endpoint)
