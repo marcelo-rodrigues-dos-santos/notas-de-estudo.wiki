@@ -321,9 +321,12 @@ int numero = jsonObject.getInt("campoNumerico");
 ```
 -- ✉️ ESTRUTURA
 
+Envelope (obrigatório): raiz da mensagem
+Header (opcional): usado para autenticação e controle de transação
+Body (obrigatório): corpo da mensagem
+Fault (opcional): substitui o conteúdo normal do Body, não coexistindo com outras operações
+
 <soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
-  
-  <!-- HEADER: opcional, usado para metadados -->
   <soap:Header>
     <auth:Authentication xmlns:auth="http://exemplo.com/auth">
       <auth:Token>ABC123XYZ</auth:Token>
@@ -332,8 +335,6 @@ int numero = jsonObject.getInt("campoNumerico");
       <trans:Id>7890</trans:Id>
     </trans:Transaction>
   </soap:Header>
-
-  <!-- BODY: obrigatório, aqui contém Fault (opcional) -->
   <soap:Body>
     <soap:Fault>
       <faultcode>soap:Client</faultcode>
@@ -343,7 +344,6 @@ int numero = jsonObject.getInt("campoNumerico");
       </detail>
     </soap:Fault>
   </soap:Body>
-
 </soap:Envelope>
 ```
 
