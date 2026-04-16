@@ -225,10 +225,12 @@ session.close();           → Fecha a sessão (Entidades viram Detached)
 session.isOpen();          → Verifica se a sessão está aberta
 ```
 # Web Services
+✱ **Características**
+
 - Tecnologias e protocolos antigos para integração
-   - RPC
-   - RMI
-   - CORBA
+   - **RPC**
+   - **RMI**
+   - **CORBA**
 
 ### XML
 
@@ -309,13 +311,24 @@ String valor = jsonObject.getString("campo");
 int numero = jsonObject.getInt("campoNumerico");
 ```
 ### SOAP
-✱ **Características** <br>
-   - Baseado em XML
-   - Usa WSDL (Web Services Description Language) para descrever serviços
-   - Transportado geralmente via HTTP ou SMTP
-   - Suporta segurança, transações e confiabilidade
-   - Mais pesado e formal, usado em sistemas corporativos
+- Protocolos/Formatos/Padrões
+   - **XML**: linguagem base
+   - **WSDL**: descrição de serviços (operações, mensagens, protocolos)
+   - **UDDI**: diretório de serviços SOAP
+   - **URI**: identificação do recurso
+   - **WS-Security**: autenticação e criptografia
+- ✉️ Estrutura
+```
+<soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
+  <soap:Header>
+    <!-- Informações opcionais, como autenticação, transações -->
+  </soap:Header>
+  <soap:Body>
+    <!-- Conteúdo principal da requisição ou resposta -->
+  </soap:Body>
+</soap:Envelope>
 
+```
 
 ### REST
 - ***Constraints*** <br>
