@@ -225,7 +225,7 @@ session.close();           → Fecha a sessão (Entidades viram Detached)
 session.isOpen();          → Verifica se a sessão está aberta
 ```
 # Web Services
-- Tecnologias e protocolos antigos para integração
+- **Tecnologias/Protocolos** antigos para integração
    - **RPC**
    - **RMI**
    - **CORBA**
@@ -234,6 +234,9 @@ session.isOpen();          → Verifica se a sessão está aberta
    - Vantagem: vita polling e economiza recursos
    - Uso: integrações modernas (pagamentos, GitHub, Slack, etc.)
    - **Webhook Secret**: chave compartilhada entre o servidor e o cliente para garantir que a requisição recebida realmente veio do servidor legítimo, evitando falsificações
+- **Endpoint de API**
+   - Definição: é um ponto no qual uma API se conecta ao programa de software
+
 ### XML
 
 ### JSON
