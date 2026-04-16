@@ -346,17 +346,11 @@ int numero = jsonObject.getInt("campoNumerico");
 
 ### REST
 - ⚓ ***Constraints*** (RESTful) <br>
-   - **Cliente-servidor**
-      - Separação clara entre cliente (quem consome) e servidor (quem fornece)
-   - **Stateless**
-      - O servidor não mantém contexto entre chamadas.
-   - **Cacheável**
-      - Respostas devem indicar se podem ou não ser armazenadas em cache
-   - **Código sob demanda**
-      - O servidor pode fornecer código executável ao cliente (ex.: scripts)
-   - **Sistema em camadas**
-      - A arquitetura pode ter intermediários (gateways, proxies, load balancers)
-      - O cliente não precisa saber se está falando com o servidor final ou com um intermediário.
+   - **Cliente-servidor** = separação clara entre cliente (quem consome) e servidor (quem fornece)
+   - **Stateless** = o servidor não mantém contexto entre chamadas.
+   - **Cacheável** = respostas devem indicar se podem ou não ser armazenadas em cache
+   - **Código sob demanda** = o servidor pode fornecer código executável ao cliente (ex.: scripts)
+   - **Sistema em camadas** = a arquitetura pode ter intermediários (gateways, proxies, load balancers)
    - **Interface uniforme**
       - Recursos identificados por URIs
       - Métodos HTTP usados corretamente (GET, POST, PUT, DELETE)
@@ -368,7 +362,7 @@ int numero = jsonObject.getInt("campoNumerico");
    - Autodescritivo
 
 ```
--- 🗺️ MAPEAMENTO DE RECURSOS
+-- MAPEAMENTO DE RECURSOS
 @Path              → Define o caminho do recurso (endpoint)
 @ApplicationPath   → Define o path base da aplicação REST
 
