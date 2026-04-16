@@ -333,7 +333,7 @@ int numero = jsonObject.getInt("campoNumerico");
     </trans:Transaction>
   </soap:Header>
 
-  <!-- BODY: obrigatório, aqui contém Fault -->
+  <!-- BODY: obrigatório, aqui contém Fault (opcional) -->
   <soap:Body>
     <soap:Fault>
       <faultcode>soap:Client</faultcode>
