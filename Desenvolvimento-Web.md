@@ -363,25 +363,25 @@ int numero = jsonObject.getInt("campoNumerico");
 - 📑 **Estrutura dos Cabeçalhos HTTP**
 
 ```
----------    -------------------                           -------------
-| Campo |    | Valores aceitos |                           | Descrição |
----------    -------------------                           -------------
-Host:        api.exemplo.com, localhost:8080               Servidor de destino
-User-Agent:  Mozilla/5.0, curl/7.68.0                      Identificação do cliente
-Accept:      application/json, application/xml, */*        Formatos aceitos pelo cliente
-Accept-Language: pt-BR, en-US                              Idiomas preferidos
-Accept-Encoding: gzip, deflate, br                         Algoritmos de compressão aceitos
-Authorization: Basic dXNlcjpwYXNz, Bearer <token JWT>      Credenciais de autenticação
-Content-Type: application/json, application/xml, text/html Formato do corpo da mensagem
-Content-Length: 348                                        Tamanho do corpo em bytes
-Cache-Control: no-cache, no-store, max-age=3600            Política de cache
-ETag: "abc123", "W/\"xyz789\""                             Identificador de versão do recurso
-Expires: Wed, 21 Oct 2026 07:28:00 GMT                     Data de expiração
-Connection: keep-alive, close                              Controle da conexão
-Location: /usuarios/1, https://api.exemplo.com/login       URI para redirecionamento ou novo recurso
-Retry-After: 120, 'Wed, 21 Oct 2026 07:28:00 GMT'          Tempo para tentar novamente
-Set-Cookie: sessionId=abc123; HttpOnly; Secure             Define cookies no cliente
-Server: Apache/2.4.41 (Ubuntu), nginx/1.18.0               Identificação do software do servidor
+---------        -------------------                          -------------
+| Campo |        | Valores aceitos |                          | Descrição |
+---------        -------------------                          -------------
+Host:            api.exemplo.com, localhost:8080              Servidor de destino
+User-Agent:      Mozilla/5.0, curl/7.68.0                     Identificação do cliente
+Accept:          application/json, application/xml, */*       Formatos aceitos pelo cliente
+Accept-Language: pt-BR, en-US                                 Idiomas preferidos
+Accept-Encoding: gzip, deflate, br                            Algoritmos de compressão aceitos
+Authorization:   Basic dXNlcjpwYXNz, Bearer <token JWT>       Credenciais de autenticação
+Content-Type:    application/json, application/xml, text/html Formato do corpo da mensagem
+Content-Length:  348                                          Tamanho do corpo em bytes
+Cache-Control:   no-cache, no-store, max-age=3600             Política de cache
+ETag:            "abc123", "W/\"xyz789\""                     Identificador de versão do recurso
+Expires:         Wed, 21 Oct 2026 07:28:00 GMT                Data de expiração
+Connection:      keep-alive, close                            Controle da conexão
+Location:        /usuarios/1, https://api.exemplo.com/login   URI para redirecionamento ou novo recurso
+Retry-After:     120, 'Wed, 21 Oct 2026 07:28:00 GMT'         Tempo para tentar novamente
+Set-Cookie:      sessionId=abc123; HttpOnly; Secure           Define cookies no cliente
+Server:          Apache/2.4.41 (Ubuntu), nginx/1.18.0         Identificação do software do servidor
 ```
 
 ```
