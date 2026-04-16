@@ -375,6 +375,27 @@ int numero = jsonObject.getInt("campoNumerico");
       - **Location**: URI de novo recurso
       - **User-Agent**: Identificação do cliente
       - **Host**: Servidor de destino
+# 📑 Campos do Cabeçalho HTTP
+
+| Campo             | Descrição breve | Valores aceitos / exemplos |
+|-------------------|-----------------|----------------------------|
+| **Host**          | Servidor de destino | `api.exemplo.com`, `localhost:8080` |
+| **User-Agent**    | Identificação do cliente | `Mozilla/5.0`, `curl/7.68.0` |
+| **Accept**        | Formatos aceitos pelo cliente | `application/json`, `application/xml`, `*/*` |
+| **Accept-Language** | Idiomas preferidos | `pt-BR`, `en-US`, `fr-FR` |
+| **Accept-Encoding** | Algoritmos de compressão aceitos | `gzip`, `deflate`, `br` |
+| **Authorization** | Credenciais de autenticação | `Basic dXNlcjpwYXNz`, `Bearer <token JWT>` |
+| **Content-Type**  | Formato do corpo da mensagem | `application/json`, `application/xml`, `text/html` |
+| **Content-Length**| Tamanho do corpo em bytes | `348` |
+| **Cache-Control** | Política de cache | `no-cache`, `no-store`, `max-age=3600` |
+| **ETag**          | Identificador de versão do recurso | `"abc123"`, `"W/\"xyz789\""` |
+| **Expires**       | Data de expiração | `Wed, 21 Oct 2026 07:28:00 GMT` |
+| **Connection**    | Controle da conexão | `keep-alive`, `close` |
+| **Location**      | URI para redirecionamento ou novo recurso | `/usuarios/1`, `https://api.exemplo.com/login` |
+| **Retry-After**   | Tempo para tentar novamente | `120` (segundos), `Wed, 21 Oct 2026 07:28:00 GMT` |
+| **Set-Cookie**    | Define cookies no cliente | `sessionId=abc123; HttpOnly; Secure` |
+| **Server**        | Identificação do software do servidor | `Apache/2.4.41 (Ubuntu)`, `nginx/1.18.0` |
+
 ```
 -- MAPEAMENTO DE RECURSOS
 @Path              → Define o caminho do recurso (endpoint)
