@@ -235,7 +235,7 @@ session.isOpen();          → Verifica se a sessão está aberta
 - **API**: conjunto de regras, protocolos, rotinas e ferramentas para integração de sistemas
    - **Tipos**: privadas, públicas, de parceiros, compostas
    - **Endpoints**: URL específica (ou endereço de rede) que representa um recurso ou operação exposta por uma API
-      - URI + Método HTTP + Parâmetros
+      - Método HTTP + URI + Parâmetros (OPCIONAL)
       - Segurança: Tokens de autentização e chaves de API
 - **Postman**: plataforma de desenvolvimento e testes de APIs
 - **Documentação de APIs**: Swagger, OpenAPI
