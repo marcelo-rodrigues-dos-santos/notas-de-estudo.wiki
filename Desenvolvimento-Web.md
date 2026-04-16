@@ -225,8 +225,7 @@ session.close();           → Fecha a sessão (Entidades viram Detached)
 session.isOpen();          → Verifica se a sessão está aberta
 ```
 # Web Services
-✱ **Características**
-- Tecnologias e protocolos antigos para integração
+✱ Tecnologias e protocolos antigos para integração <br>
    - **RPC**
    - **RMI**
    - **CORBA**
@@ -234,9 +233,7 @@ session.isOpen();          → Verifica se a sessão está aberta
    - Definição: notificação automática via HTTP
    - Vantagem: vita polling e economiza recursos
    - Uso: integrações modernas (pagamentos, GitHub, Slack, etc.)
-   - **Secret**
-      - Chave compartilhada entre o servidor e o cliente para garantir que a requisição recebida realmente veio do servidor legítimo, evitando falsificações
-
+   - **Secret**: chave compartilhada entre o servidor e o cliente para garantir que a requisição recebida realmente veio do servidor legítimo, evitando falsificações
 ### XML
 
 ### JSON
