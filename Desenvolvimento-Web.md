@@ -311,14 +311,15 @@ String valor = jsonObject.getString("campo");
 int numero = jsonObject.getInt("campoNumerico");
 ```
 ### SOAP
-- Protocolos/Formatos/Padrões
+- Formatos/Padrões
    - **XML**: linguagem base
    - **WSDL**: descrição de serviços (operações, mensagens, protocolos)
    - **UDDI**: diretório de serviços SOAP
    - **URI**: identificação do recurso
    - **WS-Security**: autenticação e criptografia
-- ✉️ Estrutura
+
 ```
+-- ✉️ Estrutura
 <soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
   <soap:Header>
     <!-- Informações opcionais, como autenticação, transações -->
