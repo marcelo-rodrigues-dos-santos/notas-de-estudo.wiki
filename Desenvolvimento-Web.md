@@ -233,12 +233,12 @@ session.isOpen();          → Verifica se a sessão está aberta
    - Definição: notificação automática via HTTP
    - Vantagem: vita polling e economiza recursos
    - Uso: integrações modernas (pagamentos, GitHub, Slack, etc.)
-   - **Secret**: chave compartilhada entre o servidor e o cliente para garantir que a requisição recebida realmente veio do servidor legítimo, evitando falsificações
+   - **Webhook Secret**: chave compartilhada entre o servidor e o cliente para garantir que a requisição recebida realmente veio do servidor legítimo, evitando falsificações
 ### XML
 
 ### JSON
 - **Padronização** <br>
-   📖 **ECMA 404**: definição mínima do formato JSON como um subconjunto da linguagem ECMAScript (JavaScript)
+   📖 **ECMA 404**: definição mínima do formato JSON como um subconjunto da linguagem ECMAScript (JavaScript) <br>
    📖 **RFC 8259**: definição das regras formais de sintaxe e interoperabilidade, é o padrão Internet oficial para JSON <br>
    📖 **JSON Schema** (json-schema.org): validação e documentação de dados JSON <br>
 - **Arquivos JSON** <br>
