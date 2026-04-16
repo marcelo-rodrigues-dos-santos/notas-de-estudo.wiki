@@ -396,6 +396,24 @@ Set-Cookie:      sessionId=abc123; HttpOnly; Secure           Define cookies no 
 Server:          Apache/2.4.41 (Ubuntu), nginx/1.18.0         Identificação do software do servidor
 ```
 
+- **1xx Informativo**
+   - 100 Continue (cliente deve continuar a requisição)
+- **2xx Sucesso**
+   - 200 OK: requisição bem-sucedida
+   - 201 Created: recurso criado com sucesso
+   - 204 No Content: operação realizada sem corpo de resposta
+- **3xx Redirecionamento**
+   - 301 Moved Permanently: recurso mudou de endereço
+   - 302 Found: redirecionamento temporário
+- **4xx Erro do Cliente**
+   - 400 Bad Request: requisição inválida
+   - 401 Unauthorized: falta autenticação
+   - 403 Forbidden: acesso negado
+   - 404 Not Found: recurso não encontrado
+** 5xx Erro do Servidor**
+   - 500 Internal Server Error: erro genérico no servidor
+   - 503 Service Unavailable: serviço indisponível
+
 ```
 -- MAPEAMENTO DE RECURSOS
 @Path              → Define o caminho do recurso (endpoint)
