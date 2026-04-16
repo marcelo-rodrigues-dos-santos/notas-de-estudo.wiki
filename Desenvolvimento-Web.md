@@ -363,9 +363,9 @@ int numero = jsonObject.getInt("campoNumerico");
 - 📑 **Estrutura dos Cabeçalhos HTTP**
 
 ```
----------        -------------------                          -------------
-| Campo |        | Valores aceitos |                          | Descrição |
----------        -------------------                          -------------
+---------        -----------------------                      -------------
+| Campo |        | Exemplos de valores |                      | Descrição |
+---------        -----------------------                      -------------
 Host:            api.exemplo.com, localhost:8080              Servidor de destino
 User-Agent:      Mozilla/5.0, curl/7.68.0                     Identificação do cliente
 Accept:          application/json, application/xml, */*       Formatos aceitos pelo cliente
