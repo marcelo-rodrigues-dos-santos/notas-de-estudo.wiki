@@ -233,9 +233,8 @@ session.isOpen();          → Verifica se a sessão está aberta
 - **Webhook**: **notificação automática** de eventos
    - **Webhook Secret**: chave compartilhada entre servidor e cliente para garantir a autenticidade da requisição recebida
 - **API**: conjunto de regras, protocolos, rotinas e ferramentas para integração de sistemas
-- **Documentação de APIs**
-   - Swagger
-   - OpenAPI
+- **Postman**: plataforma de desenvolvimento e testes de APIs
+- **Documentação de APIs**: Swagger, OpenAPI
 
 ### XML
 
