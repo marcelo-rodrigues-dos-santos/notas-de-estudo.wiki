@@ -346,12 +346,12 @@ int numero = jsonObject.getInt("campoNumerico");
 
 ### REST
 - 🛡️ ***Constraints*** <br>
-   Cliente-servidor <br>
-   Stateless <br>
-   Cacheável <br>
-   Código sob demanda <br>
-   Sistema em camadas <br>
-   Interface uniforme <br>
+   - Cliente-servidor <br>
+   - Stateless <br>
+   - Cacheável <br>
+   - Código sob demanda <br>
+   - Sistema em camadas <br>
+   - Interface uniforme <br>
 - 🔗 **HATEOAS**
    - Navegabilidade
    - Desacoplamento
