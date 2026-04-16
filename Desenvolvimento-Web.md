@@ -230,10 +230,12 @@ session.isOpen();          → Verifica se a sessão está aberta
    - **RPC**
    - **RMI**
    - **CORBA**
-- **Webhooks**
-   - Webhook = notificação automática via HTTP
-   - Evita polling e economiza recursos
-   - Muito usado em integrações modernas (pagamentos, GitHub, Slack, etc.)
+- **Webhook**
+   - Definição: notificação automática via HTTP
+   - Vantagem: vita polling e economiza recursos
+   - Uso: integrações modernas (pagamentos, GitHub, Slack, etc.)
+   - **Secret**
+      - Chave compartilhada entre o servidor e o cliente para garantir que a requisição recebida realmente veio do servidor legítimo, evitando falsificações
 
 ### XML
 
