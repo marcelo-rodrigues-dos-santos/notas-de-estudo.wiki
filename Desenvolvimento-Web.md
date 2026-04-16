@@ -225,7 +225,7 @@ session.close();           → Fecha a sessão (Entidades viram Detached)
 session.isOpen();          → Verifica se a sessão está aberta
 ```
 # Web Services
-✱ Tecnologias e protocolos antigos para integração <br>
+✱ Tecnologias e protocolos antigos para integração
    - **RPC**
    - **RMI**
    - **CORBA**
