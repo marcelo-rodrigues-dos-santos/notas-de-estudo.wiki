@@ -442,8 +442,20 @@ Server:          Apache/2.4.41 (Ubuntu), nginx/1.18.0         Identificação do
 @FormParam         → Dados de formulário
 @CookieParam       → Cookie
 @MatrixParam       → Parâmetros de matriz na URL
-```
 
+-- Principais parâmetros em APIs RESTful
+fields             → Seleciona quais atributos retornar
+filter ou q        → Filtra resultados por critérios
+sort               → Ordena resultados
+order              → Define direção da ordenação
+limit              → Define quantidade máxima de registros
+offset             → Define a partir de qual registro começar
+page               → Paginação baseada em páginas
+expand             → Expande relacionamentos (joins)
+include            → Similar ao expand, mas pode incluir recursos extras
+search             → Busca textual
+lang               → Define idioma da resposta
+```
 ### GraphQL
 
 # FRAMEWORKS
