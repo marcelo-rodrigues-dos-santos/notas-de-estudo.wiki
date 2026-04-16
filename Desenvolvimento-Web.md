@@ -319,7 +319,8 @@ int numero = jsonObject.getInt("campoNumerico");
    - **WS-Security**: autenticação e criptografia
 
 ```
--- ✉️ Estrutura
+-- ✉️ ESTRUTURA
+
 <soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
   <soap:Header>
     <!-- Informações opcionais, como autenticação, transações -->
@@ -328,7 +329,6 @@ int numero = jsonObject.getInt("campoNumerico");
     <!-- Conteúdo principal da requisição ou resposta -->
   </soap:Body>
 </soap:Envelope>
-
 ```
 
 ### REST
