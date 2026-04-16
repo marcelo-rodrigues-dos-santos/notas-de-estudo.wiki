@@ -229,13 +229,13 @@ session.isOpen();          → Verifica se a sessão está aberta
    - **RPC**
    - **RMI**
    - **CORBA**
+- **Websocket**
+   - Definição: comunicação **bidirecional (**full duplex*) e contínua em tempo real** em uma única conexão TCP
 - **Webhook**
-   - Definição: notificação automática via HTTP
+   - Definição: **notificação automática** de eventos
    - Vantagem: vita polling e economiza recursos
    - Uso: integrações modernas (pagamentos, GitHub, Slack, etc.)
    - **Webhook Secret**: chave compartilhada entre o servidor e o cliente para garantir que a requisição recebida realmente veio do servidor legítimo, evitando falsificações
-- **Endpoint de API**
-   - Definição: é um ponto no qual uma API se conecta ao programa de software. Ele disponibiliza as funcionalidades da API para sistemas externos
 
 ### XML
 
