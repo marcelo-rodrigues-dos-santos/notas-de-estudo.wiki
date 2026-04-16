@@ -233,6 +233,10 @@ session.isOpen();          → Verifica se a sessão está aberta
 - **Webhook**: **notificação automática** de eventos
    - **Webhook Secret**: chave compartilhada entre servidor e cliente para garantir a autenticidade da requisição recebida
 - **API**: conjunto de regras, protocolos, rotinas e ferramentas para integração de sistemas
+   - **Tipos**: privadas, públicas, de parceiros, compostas
+   - **Endpoints**: URL específica (ou endereço de rede) que representa um recurso ou operação exposta por uma API
+      - URI + Método HTTP + Parâmetros
+      - Segurança: Tokens de autentização e chaves de API
 - **Postman**: plataforma de desenvolvimento e testes de APIs
 - **Documentação de APIs**: Swagger, OpenAPI
 
@@ -418,6 +422,9 @@ Server:          Apache/2.4.41 (Ubuntu), nginx/1.18.0         Identificação do
 @CookieParam       → Cookie
 @MatrixParam       → Parâmetros de matriz na URL
 ```
+
+### GraphQL
+
 # FRAMEWORKS
 ### Struts
 - Classes
