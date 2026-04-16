@@ -317,15 +317,12 @@ int numero = jsonObject.getInt("campoNumerico");
    - **UDDI**: diretório de serviços SOAP
    - **URI**: identificação do recurso
    - **WS-Security**: autenticação e criptografia
-
+- ✉️ ESTRUTURA
+   - **Envelope** (obrigatório): raiz da mensagem
+   - **Header** (opcional): usado para autenticação e controle de transação
+   - **Body** (obrigatório): corpo da mensagem
+   - **Fault** (opcional): substitui o conteúdo normal do Body, não coexistindo com outras operações
 ```
--- ✉️ ESTRUTURA
-
-Envelope (obrigatório): raiz da mensagem
-Header (opcional): usado para autenticação e controle de transação
-Body (obrigatório): corpo da mensagem
-Fault (opcional): substitui o conteúdo normal do Body, não coexistindo com outras operações
-
 <soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
   <soap:Header>
     <auth:Authentication xmlns:auth="http://exemplo.com/auth">
