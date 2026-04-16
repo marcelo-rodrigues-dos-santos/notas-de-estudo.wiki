@@ -235,7 +235,7 @@ session.isOpen();          → Verifica se a sessão está aberta
    - Uso: integrações modernas (pagamentos, GitHub, Slack, etc.)
    - **Webhook Secret**: chave compartilhada entre o servidor e o cliente para garantir que a requisição recebida realmente veio do servidor legítimo, evitando falsificações
 - **Endpoint de API**
-   - Definição: é um ponto no qual uma API se conecta ao programa de software
+   - Definição: é um ponto no qual uma API se conecta ao programa de software. Ele disponibiliza as funcionalidades da API para sistemas externos
 
 ### XML
 
