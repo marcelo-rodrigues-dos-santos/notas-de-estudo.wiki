@@ -226,11 +226,14 @@ session.isOpen();          → Verifica se a sessão está aberta
 ```
 # Web Services
 ✱ **Características**
-
 - Tecnologias e protocolos antigos para integração
    - **RPC**
    - **RMI**
    - **CORBA**
+- **Webhooks**
+   - Webhook = notificação automática via HTTP
+   - Evita polling e economiza recursos
+   - Muito usado em integrações modernas (pagamentos, GitHub, Slack, etc.)
 
 ### XML
 
