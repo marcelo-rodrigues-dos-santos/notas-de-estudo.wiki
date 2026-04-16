@@ -328,7 +328,14 @@ int numero = jsonObject.getInt("campoNumerico");
       - `<service>` → agrupa os endpoints disponíveis
    - **UDDI**: diretório de serviços SOAP
    - **URI**: identificação do recurso
-   - **WS-Security**: autenticação e criptografia
+   - **WS- specifications**
+      - WS-Policy = descreve políticas adicionais
+      - WS-Security = padrão que trata da segurança em mensagens SOAP
+      - WS-ReliableMessaging = garante entrega confiável de mensagens (sem perda ou duplicação)
+      - WS-Addressing = adiciona informações de roteamento e endereçamento às mensagens SOAP
+      - WS-Trust = define como estabelecer relações de confiança entre serviços
+      - WS-Federation = trata de identidade e autenticação entre domínios diferentes
+      - WS-Transaction = suporte a transações distribuídas entre serviços
 - ✉️ **Estrutura**
    - **Envelope** (OBRIAGÓRIO): raiz da mensagem
    - **Header** (OPCIONAL): usado para autenticação e controle de transação
