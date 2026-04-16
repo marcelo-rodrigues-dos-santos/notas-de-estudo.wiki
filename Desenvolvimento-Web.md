@@ -322,12 +322,28 @@ int numero = jsonObject.getInt("campoNumerico");
 -- ✉️ ESTRUTURA
 
 <soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
+  
+  <!-- HEADER: opcional, usado para metadados -->
   <soap:Header>
-    <!-- Informações opcionais, como autenticação, transações -->
+    <auth:Authentication xmlns:auth="http://exemplo.com/auth">
+      <auth:Token>ABC123XYZ</auth:Token>
+    </auth:Authentication>
+    <trans:Transaction xmlns:trans="http://exemplo.com/trans">
+      <trans:Id>7890</trans:Id>
+    </trans:Transaction>
   </soap:Header>
+
+  <!-- BODY: obrigatório, aqui contém Fault -->
   <soap:Body>
-    <!-- Conteúdo principal da requisição ou resposta -->
+    <soap:Fault>
+      <faultcode>soap:Client</faultcode>
+      <faultstring>Requisição inválida</faultstring>
+      <detail>
+        <mensagem>O campo 'id' é obrigatório</mensagem>
+      </detail>
+    </soap:Fault>
   </soap:Body>
+
 </soap:Envelope>
 ```
 
