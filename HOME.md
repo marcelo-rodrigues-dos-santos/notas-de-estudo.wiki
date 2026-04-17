@@ -1,10 +1,11 @@
 ### 📚 Estudos em TI
-🧠 Fundamentos de Computação<br>
+🧠 Fundamentos da Computação<br>
 🌐 Infraestrutura, Redes e Plataforma<br>
-💾 Dados e Bancos de Dados<br>
+💾 Bancos de Dados, BI e Engenharia de Dados<br>
 ⚙️ Engenharia de Software<br>
 💻 Desenvolvimento de Software<br>
-🤖 Inteligência Artificial e Ciência de Dados<br>
+🧪 Ciência de Dados<br>
+🤖 Inteligência Artificial<br>
 🔐 Segurança da Informação<br>
 🏛️ Gestão e Governança de TI<br>
 ⚖️ Legislação em TI<br>
