@@ -1,14 +1,11 @@
 # 📚 Índice [Tópicos] de Estudos
 
-| Bancos de Dados | Bancos de Dados SGBDs |
-| --- | --- |
-| Modelos<br>NoSQL<br>DBaaS<br>DDB<br>- DataOps<br>- Data Mesh/Data Fabric | SGBDs<br>- SQL Server<br>SQL Oracle<br>SQL<br>PL/SQL |
+| Bancos de Dados | Bancos de Dados SGBDs | Ciência de Dados |
+| --- | --- | --- |
+| Modelos<br>NoSQL<br>DBaaS<br>DDB<br>- DataOps<br>- Data Mesh/Data Fabric
+| SGBDs<br>- SQL Server<br>SQL Oracle<br>SQL<br>PL/SQL
+| Tratamento, Ingestão e Processamento de Dados<br>MLOps<br>Explainable AI (XAI)<br>Data Ethics |
 
-### Ciência de Dados
-- Tratamento, Ingestão e Processamento de Dados
-- MLOps
-- Explainable AI (XAI)
-- Data Ethics
 ### Desenvolvimento Mobile
 - Flutter/Dart
 ### Desenvolvimento Web
