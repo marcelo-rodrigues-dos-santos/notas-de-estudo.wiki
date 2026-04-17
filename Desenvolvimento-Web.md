@@ -259,7 +259,7 @@ session.isOpen();          → Verifica se a sessão está aberta
 - **Arquivos JSON**
    - Tipo de arquivo: ".json"
    - MIME Type: "application/json"
-- **Sintaxe**
+- **Sintaxe** <br>
    ◆ Os dados em JSON são representados em **pares de chave-valor**<br>
    ◆ As chaves (nomes) devem ser strings entre **aspas duplas**<br>
    ◆ A chave e o valor são separados por **dois-pontos** : <br>
