@@ -138,3 +138,49 @@
 | **Riscos (7)** | Planejar riscos, Identificar, Análise qualitativa, Análise quantitativa, Planejar respostas, Implementar respostas, Monitorar riscos | Plano de riscos, registro de riscos | Brainstorming, análise SWOT, simulações | Planos de resposta, atualizações |
 | **Aquisições (3)** | Planejar aquisições, Conduzir aquisições, Controlar aquisições | Plano de aquisições, propostas | Licitação, negociação, análise de contratos | Contratos, acordos, atualizações |
 | **Stakeholders (4)** | Identificar stakeholders, Planejar engajamento, Gerenciar engajamento, Monitorar engajamento | Registro de stakeholders, planos | Análise de poder/interesse, reuniões | Plano de engajamento, atualizações |
+
+# DMBOK
+- **Arquitetura de Dados**
+   - Define **modelos** de dados (conceitual, lógico e físico)
+   - Estabelece **padrões** de dados corporativos
+   - Define **integração** de dados, **interoperabilidade** e padronização
+   - Dá suporte à arquitetura corporativa (TOGAF)
+   - Supervisiona **linhagem** e **fluxo dos dados**
+   - Define **domínios** de dados (ex.: cliente, produto, contratos)
+   - Conecta-se diretamente com governança e metadados
+- **Qualidade de Dados**
+   - **Dimensões**:
+     - Acurácia, Completude, Consistência, Integridade, Razoabilidade, Atualidade, Unicidade, Validade
+   - **Técnicas**:
+     - **Data Profiling** (Perfilamento): examinar dados de fontes existentes, identificando a qualidade real dos dados
+     - **Data Enrichment** (Enriquecimento): adicionar valor aos dados existente
+     - **Data Cleansing** (Limpeza de Dados): corrigir ou remover dados incorretos, incompletos, inconsistentes
+     - **Data Matching** (Correspondência): comparar registros para identificar aqueles que representam a mesma entidade real
+     - **Deduplicação**: eliminar ou mesclar dados duplicados
+   - **Boas Práticas**:
+     - **Data Ownership**: definição de responsabilidades
+     - **KPIs**: definição de indicadores-chave de desempenho
+     - **Monitoramento Contínuo**
+     - **Treinamento de usuários**
+- **Metadados**
+   - Tipos de Metadados:
+     - Metadados **Técnicos** (Tabelas, campos, tipos de dados, estruturas físicas)
+     - Metadados **de Negócio** (Glossário de termos, regras de negócio, significados)
+     - Metadados **Operacionais** (Logs, histórico de carga, horários de atualização)
+     - Metadados **de Processo** (Fluxos, linhagem de dados)
+   - Atividades:
+     - **Catálogo de Metadados** (Gerenciamento do inventário)
+     - **Linhagem de Dados** (Rastreamento: origem → transformações → destino)
+
+- **Data Stewardship** (Responsabilidade dos Dados)
+   - Responsabilidades:
+     - Definir e aplicar a política de dados em um domínio específico
+     - Qualidade
+     - Documentação
+     - Identificação e resolução de problemas relacionados à qualidade de dados
+     - Conformidade e políticas
+       - **Governança**, **Segurança** e **Privacidade** (**LGPD**)
+     - Integração entre Negócio e TI
+     - **Data Owner** -> **Data Steward** -> **Data Custodian**
+
+![DMBOK](/marcelo-d3v/documentation/blob/main/imgs/dmbok.webp)
