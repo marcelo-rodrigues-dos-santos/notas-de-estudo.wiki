@@ -1,4 +1,4 @@
-## 📚 Índice de Tópicos de Estudos
+## 📚 Índice [Tópicos] de Estudos
 
 ### Bancos de Dados
 - Modelos de Bancos de Dados
