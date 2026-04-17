@@ -10,8 +10,8 @@
 1.2 Sistemas de Informação<br>
 &nbsp;&nbsp;  ● SIG<br>
 </details>
-🌐 Infraestrutura, Redes e Plataforma<br>
-💾 Banco de Dados, BI e Engenharia de Dados<br>
+
+
 ⚙️ Engenharia de Software<br>
 💻 Desenvolvimento de Software<br>
 🧪 Ciência de Dados<br>
@@ -19,3 +19,41 @@
 🔐 Segurança da Informação<br>
 🏛️ Gestão e Governança de TI<br>
 ⚖️ Legislação em TI<br>
+<details>
+<summary>🌐 Infraestrutura, Redes e Plataforma<br></summary>
+dfgsdfgsdfs
+sfdvhhh
+ss
+<summary>💾 Banco de Dados, BI e Engenharia de Dados<br></summary>
+12343f
+35466
+gdf
+3466
+</details>
+<details>
+<summary></summary>
+</details>
+<details>
+<summary></summary>
+</details>
+<details>
+<summary></summary>
+</details>
+<details>
+<summary></summary>
+</details>
+<details>
+<summary></summary>
+</details>
+<details>
+<summary></summary>
+</details>
+<details>
+<summary></summary>
+</details>
+<details>
+<summary></summary>
+</details>
+<details>
+<summary></summary>
+</details>
