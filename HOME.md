@@ -38,6 +38,7 @@
 <summary>⚖️ Legislação em TI</summary>
 </details>
 
+<!--
 # 📚 Estudos em TI
 
 ## 🧠 Fundamentos de Computação
@@ -180,3 +181,4 @@
 - [[Marco-Civil-da-Internet]]
 - [[LGPD]]
 - [[Governo-Digital]]
+-- >
