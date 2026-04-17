@@ -29,7 +29,7 @@
    - Desgin de Sofware
    - Design Patterns
    - CK Metrics
-- Iplementação
+- Implementação
    - Metodologias Ágeis
    - SQA
    - Secure SDLC
