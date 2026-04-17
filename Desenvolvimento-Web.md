@@ -241,12 +241,21 @@ session.isOpen();          → Verifica se a sessão está aberta
 - **Documentação de APIs**: Swagger, OpenAPI
 
 ### XML
+- 🛡️ **Padrões** <br>
+   - XML DTD
+   - XML Schema
+   - XML XSLT
+   - XML Path
+   - XML XQuery
+- **Classificação**
+   - XML bem formado: segue a sintaxe básica
+   - XML válido: sintaxe + esquema (DTD/XSD)
 
 ### JSON
-- **Padronização** <br>
-   📖 **ECMA 404**: definição mínima do formato JSON como um subconjunto da linguagem ECMAScript (JavaScript) <br>
-   📖 **RFC 8259**: definição das regras formais de sintaxe e interoperabilidade, é o padrão Internet oficial para JSON <br>
-   📖 **JSON Schema** (json-schema.org): validação e documentação de dados JSON <br>
+📖 **Documentação** <br>
+   - **ECMA 404**: definição mínima do formato JSON como um subconjunto da linguagem ECMAScript (JavaScript) <br>
+   - **RFC 8259**: definição das regras formais de sintaxe e interoperabilidade, é o padrão Internet oficial para JSON <br>
+   - **JSON Schema** (json-schema.org): validação e documentação de dados JSON <br>
 - **Arquivos JSON** <br>
    - Tipo de arquivo: ".json"
    - MIME Type: "application/json"
