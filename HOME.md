@@ -10,50 +10,30 @@
 1.2 Sistemas de Informação<br>
 &nbsp;&nbsp;  ● SIG<br>
 </details>
-
-
-⚙️ Engenharia de Software<br>
-💻 Desenvolvimento de Software<br>
-🧪 Ciência de Dados<br>
-🤖 Inteligência Artificial<br>
-🔐 Segurança da Informação<br>
-🏛️ Gestão e Governança de TI<br>
-⚖️ Legislação em TI<br>
 <details>
 <summary>🌐 Infraestrutura, Redes e Plataforma<br></summary>
-dfgsdfgsdfs
-sfdvhhh
-ss
+</details>
+<details>
 <summary>💾 Banco de Dados, BI e Engenharia de Dados<br></summary>
-12343f
-35466
-gdf
-3466
 </details>
 <details>
-<summary></summary>
+<summary>⚙️ Engenharia de Software</summary>
 </details>
 <details>
-<summary></summary>
+<summary>💻 Desenvolvimento de Software</summary>
 </details>
 <details>
-<summary></summary>
+<summary>🧪 Ciência de Dados</summary>
 </details>
 <details>
-<summary></summary>
+<summary>🤖 Inteligência Artificial</summary>
 </details>
 <details>
-<summary></summary>
+<summary>🔐 Segurança da Informação</summary>
 </details>
 <details>
-<summary></summary>
+<summary>🏛️ Gestão e Governança de TI</summary>
 </details>
 <details>
-<summary></summary>
-</details>
-<details>
-<summary></summary>
-</details>
-<details>
-<summary></summary>
+<summary>⚖️ Legislação em TI</summary>
 </details>
