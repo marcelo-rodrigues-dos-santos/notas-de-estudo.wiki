@@ -38,6 +38,145 @@
 <summary>⚖️ Legislação em TI</summary>
 </details>
 
+# 📚 Estudos em TI
+
 ## 🧠 Fundamentos de Computação
-- [Processos](/wiki/1.-🧠-Fundamentos-da-Computação#--processos)
-- [Arquitetura de Computadores](link)
+- [[Sistemas-Operacionais]]
+  - [[Fundamentos-de-SO]]
+  - [[Gerenciamento-de-Processos]]
+  - [[Gerenciamento-de-Memoria]]
+  - [[Gerenciamento-de-ES]]
+  - [[Sistema-de-Arquivos]]
+- [[Arquitetura-de-Computadores]]
+- [[Sistemas-de-Informacao]]
+  - [[SIG]]
+
+---
+
+## 🌐 Infraestrutura, Redes e Plataforma
+- [[Redes-de-Computadores]]
+  - [[Modelos-OSI-e-TCP-IP]]
+  - [[Topologias]]
+  - [[Protocolos]]
+
+- [[Infraestrutura]]
+  - [[Cloud-Computing]]
+  - [[Edge-Computing]]
+  - [[Telefonia-IP]]
+
+- [[Virtualizacao-e-Containers]]
+  - [[Virtualizacao]]
+    - [[VMware]]
+    - [[Hyper-V]]
+  - [[Containers]]
+    - [[Docker]]
+    - [[Kubernetes]]
+
+- [[Operacao-e-Confiabilidade]]
+  - [[Observabilidade]]
+  - [[FinOps]]
+  - [[SASE]]
+
+---
+
+## 💾 Dados e Bancos de Dados
+- [[Fundamentos-de-Dados]]
+  - [[Modelos-de-Dados]]
+
+- [[Bancos-de-Dados]]
+  - [[SQL]]
+    - [[PLSQL]]
+  - [[NoSQL]]
+  - [[Bancos-Distribuidos]]
+  - [[DBaaS]]
+
+- [[SGBDs]]
+  - [[SQL-Server]]
+  - [[Oracle]]
+
+- [[Engenharia-de-Dados]]
+  - [[DataOps]]
+  - [[Data-Mesh]]
+  - [[Data-Fabric]]
+
+---
+
+## 🏗️ Engenharia de Software
+- [[Engenharia-de-Requisitos]]
+- [[Modelagem-de-Software]]
+
+- [[Projeto-de-Software]]
+  - [[Arquitetura-de-Software]]
+  - [[Design-de-Software]]
+  - [[Design-Patterns]]
+  - [[CK-Metrics]]
+
+- [[Implementacao]]
+  - [[Metodologias-Ageis]]
+  - [[SQA]]
+  - [[Secure-SDLC]]
+
+- [[Testes-de-Software]]
+
+- [[Configuracao-e-Mudanca]]
+  - [[Git]]
+  - [[Maven]]
+
+---
+
+## 💻 Desenvolvimento de Software
+- [[Linguagens-de-Programacao]]
+
+- [[Desenvolvimento-Web]]
+  - [[Java-EE]]
+  - [[Web-Services]]
+  - [[Frameworks]]
+
+- [[Desenvolvimento-Mobile]]
+  - [[Flutter-Dart]]
+
+---
+
+## 🤖 Inteligência Artificial e Ciência de Dados
+- [[Ciencia-de-Dados]]
+  - [[Processamento-de-Dados]]
+  - [[Data-Ethics]]
+
+- [[Inteligencia-Artificial]]
+  - [[Machine-Learning]]
+  - [[Deep-Learning]]
+  - [[IA-Generativa]]
+  - [[PLN]]
+  - [[Federated-Learning]]
+
+- [[MLOps-e-IA-Responsavel]]
+  - [[MLOps]]
+  - [[XAI]]
+
+---
+
+## 🔐 Segurança da Informação
+- [[Fundamentos-de-Seguranca]]
+- [[IAM]]
+- [[Zero-Trust]]
+
+---
+
+## 🏛️ Gestão e Governança de TI
+- [[Planejamento-de-TI]]
+- [[Governanca]]
+  - [[COBIT]]
+  - [[ISO-38500]]
+- [[Gestao-de-Servicos]]
+  - [[ITIL]]
+- [[Gestao-de-Projetos]]
+  - [[PMBOK]]
+
+---
+
+## ⚖️ Legislação em TI
+- [[LAI]]
+- [[Lei-Carolina-Dieckmann]]
+- [[Marco-Civil-da-Internet]]
+- [[LGPD]]
+- [[Governo-Digital]]
