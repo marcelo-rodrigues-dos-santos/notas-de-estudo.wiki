@@ -1,5 +1,5 @@
 ## SQL (*Structured Query Language*)
-
+```
 -------
 | DDL |
 -------
@@ -41,6 +41,7 @@ REVOKE <permissão> ON <tabela> FROM <usuário>;
 DENY <permissão> ON <tabela> TO <usuario>;
 WITH GRANT OPTION;
 ```
+
 Lista de privilégios aplicáveis:<br>
 SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, TRIGGER, EXECUTE
 - **DTL/TCL** (*Data Transaction Language*)
