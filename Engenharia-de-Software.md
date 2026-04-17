@@ -7,7 +7,7 @@
 
 ![RUP](/marcelo-d3v/documentation/blob/main/imgs/RUP.png)
 
-## ■ Engenharia de Requisitos
+## ★ Engenharia de Requisitos
 - **Elicitação**
    - Entrevistas, Etnografia, Questionários, Workshops, Prototipagem, JAD, JORD
 - **Análise e negociação**
@@ -35,7 +35,7 @@
 
 ![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
 
-## ■ Modelagem de Software 
+## ★ Modelagem
 - **Modelos contextuais**
 - **Modelos de interação**
 - **Modelos estruturais**
@@ -66,7 +66,7 @@
 - **Visão Geral de Interação** = mistura de diagrama de atividades com sequência
 - **Tempo** = foco em restrições de tempo e mudanças de estado
 
-## ■ Projeto de Software
+## ★ Projeto
 
 ### **Arquitetura de Software**
    - Monolítica
@@ -167,9 +167,9 @@
 - **RFC** (*Response For a Class*)
 - **LCOM** (*Lack of Cohesion in Methods*)
 
-## ■ Implementação de Software
+## ★ Implementação de Software
 
-## ★ Metodologias Ágeis
+### Metodologias Ágeis
 - Princípios gerais
    - "*Indivíduos e interações mais que processos e ferramentas*"
    - "*Software em funcionamento mais que documentação abrangente*"
@@ -217,7 +217,7 @@
 | - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
 
 
-## ★ SQA
+### SQA
 - Métricas **estáticas** de qualidade
    - Tamanho do código
    - Complexidade ciclomática
@@ -258,7 +258,7 @@
      -  **Manutenibilidade**: facilidade para fazer alterações
      -  **Portabilidade**: facilidade de ser portado para outro ambiente
 
-## ★ Secure SDLC
+### Secure SDLC
 - **Programação Segura**: Conjunto de práticas e técnicas usadas durante a codificação para prevenir que o software introduza vulnerabilidades conhecidas
 - **Práticas de programação segura**
    - Princípios chave:
@@ -293,7 +293,7 @@
    - **Teste**: DAST, IAST e Teste de Penetração
    - **Implantação**: Análise de Configuração de Infraestrutura e Monitoramento
 
-## ■ Testes de Software
+## ★ Teste
 - **Teste de Caixa Branca**
    - Estrutura de controle (condição, fluxo de dado, ciclo)
    - Caminho básico
