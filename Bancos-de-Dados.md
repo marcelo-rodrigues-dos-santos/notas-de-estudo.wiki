@@ -1,4 +1,4 @@
-## Modelos
+## Modelos de Bancos de Dados
 - **Modelo Hierárquico**
    - Dados são armazenados em **registros**
       - **Registro Proprietário**: é o registro pai
@@ -140,7 +140,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 | Orientado a Colunas | Cassandra, Hbase | consultas analíticas, otimização de leitura e gravação |
 | Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semiestruturados) |
 
-## Bancos de Dados em Nuvem (DBaaS)
+## Bancos de Dados em Nuvem
 - Elementos centrais:
    - **Escalabilidade automática** (*auto-scaling*)
    - **Alta disponibilidade**<br>
@@ -192,7 +192,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
    - Falha de Temporização: o componente responde muito cedo ou muito tarde
    - Falha Bizantina: o componente se comporta de forma arbitrária
 
-## DataOps
+### DataOps
 - **Definição**: Metodologia para a **governança** dos dados através da criação e **automação** de **pipelines de dados**
 - **Características**: Rastreabilidade, Reprodutibilidade, Observabilidade, Colaboração, Autoatendimento, Democratização
 - **Automação e Governança de *pipelines* de dados**
@@ -211,7 +211,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
      - Monitoramento de **Qualidade** (*drifts* e anomalias)
      - Prometeus, Grafana
 
-## Data Mesh / Data Fabric
+### Data Mesh / Data Fabric
 - **Data Mesh**
    - Conceitos:
      - Orientação ao **domínio**
@@ -233,7 +233,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
        - Metadados ativos
        - Machine Learning
 
-## Governança de Dados (DAMA DMBOK)
+## Governança de Dados (DMBOK)
 - **Arquitetura de Dados**
    - Define **modelos** de dados (conceitual, lógico e físico)
    - Estabelece **padrões** de dados corporativos
