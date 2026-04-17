@@ -239,7 +239,7 @@ session.isOpen();          → Verifica se a sessão está aberta
    - **Endpoints**: verbo/método HTTP + URI + Parâmetros (OPCIONAL)
 
 ### XML
-- 🛡️ **Padrões**
+- 📖 **Padronização**
    - XML DTD
    - XML Schema
    - XML XSLT
@@ -296,7 +296,7 @@ session.isOpen();          → Verifica se a sessão está aberta
 ```
 
 ### JSON
-- 📖 **Documentação**
+- 📖 **Padronização**
    - **ECMA 404**: definição mínima do formato JSON como um subconjunto da linguagem ECMAScript (JavaScript) <br>
    - **RFC 8259**: definição das regras formais de sintaxe e interoperabilidade, é o padrão Internet oficial para JSON <br>
    - **JSON Schema** (json-schema.org): validação e documentação de dados JSON <br>
