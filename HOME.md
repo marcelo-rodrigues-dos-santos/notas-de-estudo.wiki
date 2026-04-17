@@ -9,3 +9,15 @@
 🔐 Segurança da Informação<br>
 🏛️ Gestão e Governança de TI<br>
 ⚖️ Legislação em TI<br>
+
+<details>
+<summary>🧠 Fundamentos de Computação</summary>
+
+- Sistemas Operacionais
+  - Processos
+  - Memória
+  - E/S
+- Sistemas de Informação
+  - SIG
+
+</details>
