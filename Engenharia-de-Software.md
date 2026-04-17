@@ -478,7 +478,7 @@ startsWith("abc"), endsWith("xyz") → início/fim de string
    - Área de Staging (*Staging Area/Index*)
    - Repositório (*Git Directory/Repository*)
 
-### Comandos
+Comandos
 ```
 -----------------          ----------------                      ------------------
 | Inicialização |          | Configuração |                      | Geração de SSH |
@@ -509,7 +509,7 @@ git stash drop             git remote set-url origin [git_url]
 --------                   ------------                   -------------
 git log                    git tag                        git bisect
 ```
-### Boas práticas para nomenclatura
+- **Boas práticas para nomenclatura**
 
 | Repositórios | Branches | Commits |
 | --- | --- | --- |
@@ -517,7 +517,7 @@ git log                    git tag                        git bisect
 
 - Usar ID da tarefa (Jira/Trello/Issue)
 
-# MAVEN
+### MAVEN
 - **Ciclo de vida (fases) do Build**
    - **Limpo (Clean)**
       - pre-clean
