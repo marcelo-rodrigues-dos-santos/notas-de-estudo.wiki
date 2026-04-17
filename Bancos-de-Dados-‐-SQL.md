@@ -4,11 +4,11 @@
 -------                                           -----------                        -------
 | DCL |                                           | DTL/TCL |                        | DDL |
 -------                                           -----------                        -------
-GRANT <permissão> ON <tabela> TO <usuario>;       WITH GRANT OPTION;                 CREATE TABLE <tabela> (
+GRANT <permissão> ON <tabela> TO <usuario>;       WITH GRANT OPTION;                 CREATE TABLE tabela (
 REVOKE <permissão> ON <tabela> FROM <usuário>;    COMMIT;                               coluna1 tipo1,
 DENY <permissão> ON <tabela> TO <usuario>;        ROLLBACK;                             coluna2 tipo2,
                                                   SAVEPOINT <nome_ponto>;               coluna3 tipo3
-                                                  RELEASE SAVEPOINT <nome_ponto>;    };
+                                                  RELEASE SAVEPOINT <nome_ponto>;    );
                                                                                      ALTER TABLE
                                                                                      DROP TABLE <tabela>
 -------                                           -------
