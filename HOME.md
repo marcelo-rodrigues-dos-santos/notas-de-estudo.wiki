@@ -1,14 +1,8 @@
 # 📚 Índice [Tópicos] de Estudos
 
-### Bancos de Dados
-- Modelos de Bancos de Dados
-- SGBDs
-- Bancos de Dados NoSQL
-- Bancos de Dados em Nuvem
-- Bancos de Dados Distribuídos
-   - DataOps
-   - Data Mesh/Data Fabric
-- Governança de Dados (DMBOK)
+| Bancos de Dados | Bancos de Dados SGBDs |
+| --- | --- |
+| Modelos<br>NoSQL<br>DBaaS<br>DDB<br>- DataOps<br>- Data Mesh/Data Fabric | SGBDs<br>- SQL Server<br>SQL Oracle<br>SQL<br>PL/SQL |
 
 ### Ciência de Dados
 - Tratamento, Ingestão e Processamento de Dados
