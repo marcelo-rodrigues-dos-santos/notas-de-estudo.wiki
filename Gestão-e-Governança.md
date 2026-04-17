@@ -26,7 +26,7 @@
    - Conformidade
    - Comportamento humano
 
-# Gestão e Governança de TI (COBIT)
+# COBIT
 - **Princípios**
    - Atender às necessidades das partes interessadas
    - Cobrir a organização de ponta a ponta
@@ -56,7 +56,7 @@
 
 ![COBIT](/marcelo-d3v/documentation/blob/main/imgs/COBIT_2019.png)
 
-# Gestão de Serviços (ITIL)
+# ITIL
 - **Modelo de 4 dimensões**
    - Organizações e Pessoas <> Informação e Tecnologia <> Parceiros e Fornecedores <> Fluxos de valor e Processos
 - **SVS - Sistema de Valor de Serviços**
@@ -94,7 +94,7 @@
 
 ![Práticas](/marcelo-d3v/documentation/blob/main/imgs/itil_praticas.png)
 
-# Gestão de Projetos (PMBok)
+# PMBok
 - **Versão**
    - 6ª edição
 - **Ciclo de vida** de um projeto
