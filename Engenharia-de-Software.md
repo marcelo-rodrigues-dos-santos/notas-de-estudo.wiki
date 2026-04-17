@@ -216,6 +216,83 @@
 | --- | --- | --- |
 | - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
 
+
+## ★ SQA
+- Métricas **estáticas** de qualidade
+   - Tamanho do código
+   - Complexidade ciclomática
+      - V(G)=E−N+2P
+   - Número de funções
+     - fan-in/fan-out
+   - Profundidade de condicionais
+- Métricas **dinâmicas** de qualidade
+   - Número de relatórios de bugs
+   - Tempo de inicialização
+   - Tempo de resposta
+   - Uso de memória
+   - Velocidade
+- **SLI** (Indicador de Nível de Serviço)
+   - **MTTF** (*Mean Time to Failure*): tempo médio até a primeira falha de um sistema ou componente
+   - **MTBF** (*Mean Time Between Falire*): tempo médio entre falhas sucessivas
+   - **MTTR** (*Mean Time To Repare*):  tempo médio para reparar
+   - **Uptime** (Disponibilidade): tempo em que o sistema está disponível para o usuário
+   - **Response Time** (Latência): tempo necessário para o servidor responder a uma solicitação
+   - **Error Rate** (Taxa de Erro): proporção de requisições que resultam em falhas ou erros
+   - **Success Rate** (Taxa de Sucesso): porcentagem de requisições bem sucedidas
+   - **Throughput** (Carga de trabalho): quantidade de trabalho ou número de operações executadas por unidade de tempo
+   - **Recovery Time** (Tempo de recuperação): tempo necessário para restaurar o serviço após uma falha
+- Atividades de **SQA** (*Software Quality Assurance*)
+   - (1) aplicação de métodos técnicos
+   - (2) realização de revisões técnicas formais
+   - (3) atividades de testes de software
+   - (4) aplicação de padrões e procedimentos
+   - (5) controle de mudanças
+   - (6) medição
+   - (7) anotação e manutenção de registros
+- **ISO/IEC 9126**
+   - Norma ISO para qualidade de produto de software. Ela define um conjunto de **parâmetros** com o objetivo de padronizar a avaliação da qualidade de software
+     -  **Funcionalidade**: funções para satisfazer necessidades explícitas e implícitas
+     -  **Confiabilidade**: capacidade do software de manter o seu nível de desempenho dentro de condições estabelecidas por um dado período de tempo
+     -  **Usabilidade**: facilidade de uso e de aprendizagem
+     -  **Eficiência**: relação entre os resultados obtidos e os recursos empregados
+     -  **Manutenibilidade**: facilidade para fazer alterações
+     -  **Portabilidade**: facilidade de ser portado para outro ambiente
+
+## ★ Secure SDLC
+- **Programação Segura**: Conjunto de práticas e técnicas usadas durante a codificação para prevenir que o software introduza vulnerabilidades conhecidas
+- **Práticas de programação segura**
+   - Princípios chave:
+     - **Princípio do privilégio mínimo**: permissões necessárias apenas para realizar suas funções
+     - **Defesa em profundidade**: utilizar múltiplas camadas de segurança
+     - **Fail Securely (Falha segura)**: em caso de erro ou falha, o sistema deve entrar em um estado mais restritivo e seguro
+
+- **Revisão de Código** (*Code Review*): Processo essencial onde desenvolvedores examinam o código de seus pares para identificar bugs, falhas lógicas e, crucialmente, vulnerabilidades de segurança antes que o código seja mesclado ao branch principal (branch principal)
+
+- **Controles e Testes de Segurança para Aplicações Web**
+   - **SAST** (*Static Application Security Testing*): análise **estática** (código-fonte)
+   - **DAST** (*Dynamic Application Security Testing*): análise **dinâmica** (aplicação em execução)
+   - **IAST** (*Interactive Application Security Testing*): combina SAST e DAST
+   - **Pen Test** (Teste de Penetração): análise manual e exploratória
+
+- **Controles e Testes de Segurança para Web Services**
+   - **Autenticação e Autorização**: implementar o padrão **OAuth 2.0** e protocolos como **OIDC** (*OpenID Connect*)
+   - **Rate Limiting** (Limite de Requisições): Prevenir abusos e ataques de Denial of Service (DoS) limitando o número de requisições que um cliente pode fazer em um período
+   - **Validação de Schema**: garantir que as cargas de dados (JSON/XML) que entram e saem da API sigam exatamente o esquema de dados esperado, prevenindo injeções
+   - **Testes Específicos**: aplicação de DAST e SAST focado nos *endpoints* da API
+
+- **Melhores práticas de codificação segura OWASP**
+   - **OWASP Top 10**: É um **guia de referência** que lista as **10 vulnerabilidades** de segurança mais críticas para aplicações web
+   - **OWASP SAMM** (*Software Assurance Maturity Model*): Fornece um framework para as organizações avaliarem a **maturidade** de seu processo de desenvolvimento seguro e estabelecerem um roteiro de melhoria contínua
+
+- **Secure SDLC** e **Threat Modeling**
+   - **Princípio**: *shift left*
+   - **Threat Modeling**: técnica estruturada para identificar, comunicar e mitigar ameaças de segurança e vulnerabilidades em um sistema antes que o código seja escrito
+     - **Framework STRIDE**
+   - **Requisitos/design**: *Threat Modeling* e Definição de Requisitos de Segurança
+   - **Implementação**: Revisão de Código e SAST
+   - **Teste**: DAST, IAST e Teste de Penetração
+   - **Implantação**: Análise de Configuração de Infraestrutura e Monitoramento
+
 ## ■ Testes de Software
 - **Teste de Caixa Branca**
    - Estrutura de controle (condição, fluxo de dado, ciclo)
@@ -393,79 +470,3 @@ hasItem(x), hasItems(x,y)          → verifica se lista contém elementos
 containsString("abc")              → verifica substring em texto
 startsWith("abc"), endsWith("xyz") → início/fim de string
 ```
-
-## ★ SQA
-- Métricas **estáticas** de qualidade
-   - Tamanho do código
-   - Complexidade ciclomática
-      - V(G)=E−N+2P
-   - Número de funções
-     - fan-in/fan-out
-   - Profundidade de condicionais
-- Métricas **dinâmicas** de qualidade
-   - Número de relatórios de bugs
-   - Tempo de inicialização
-   - Tempo de resposta
-   - Uso de memória
-   - Velocidade
-- **SLI** (Indicador de Nível de Serviço)
-   - **MTTF** (*Mean Time to Failure*): tempo médio até a primeira falha de um sistema ou componente
-   - **MTBF** (*Mean Time Between Falire*): tempo médio entre falhas sucessivas
-   - **MTTR** (*Mean Time To Repare*):  tempo médio para reparar
-   - **Uptime** (Disponibilidade): tempo em que o sistema está disponível para o usuário
-   - **Response Time** (Latência): tempo necessário para o servidor responder a uma solicitação
-   - **Error Rate** (Taxa de Erro): proporção de requisições que resultam em falhas ou erros
-   - **Success Rate** (Taxa de Sucesso): porcentagem de requisições bem sucedidas
-   - **Throughput** (Carga de trabalho): quantidade de trabalho ou número de operações executadas por unidade de tempo
-   - **Recovery Time** (Tempo de recuperação): tempo necessário para restaurar o serviço após uma falha
-- Atividades de **SQA** (*Software Quality Assurance*)
-   - (1) aplicação de métodos técnicos
-   - (2) realização de revisões técnicas formais
-   - (3) atividades de testes de software
-   - (4) aplicação de padrões e procedimentos
-   - (5) controle de mudanças
-   - (6) medição
-   - (7) anotação e manutenção de registros
-- **ISO/IEC 9126**
-   - Norma ISO para qualidade de produto de software. Ela define um conjunto de **parâmetros** com o objetivo de padronizar a avaliação da qualidade de software
-     -  **Funcionalidade**: funções para satisfazer necessidades explícitas e implícitas
-     -  **Confiabilidade**: capacidade do software de manter o seu nível de desempenho dentro de condições estabelecidas por um dado período de tempo
-     -  **Usabilidade**: facilidade de uso e de aprendizagem
-     -  **Eficiência**: relação entre os resultados obtidos e os recursos empregados
-     -  **Manutenibilidade**: facilidade para fazer alterações
-     -  **Portabilidade**: facilidade de ser portado para outro ambiente
-
-## ★ Secure SDLC
-- **Programação Segura**: Conjunto de práticas e técnicas usadas durante a codificação para prevenir que o software introduza vulnerabilidades conhecidas
-- **Práticas de programação segura**
-   - Princípios chave:
-     - **Princípio do privilégio mínimo**: permissões necessárias apenas para realizar suas funções
-     - **Defesa em profundidade**: utilizar múltiplas camadas de segurança
-     - **Fail Securely (Falha segura)**: em caso de erro ou falha, o sistema deve entrar em um estado mais restritivo e seguro
-
-- **Revisão de Código** (*Code Review*): Processo essencial onde desenvolvedores examinam o código de seus pares para identificar bugs, falhas lógicas e, crucialmente, vulnerabilidades de segurança antes que o código seja mesclado ao branch principal (branch principal)
-
-- **Controles e Testes de Segurança para Aplicações Web**
-   - **SAST** (*Static Application Security Testing*): análise **estática** (código-fonte)
-   - **DAST** (*Dynamic Application Security Testing*): análise **dinâmica** (aplicação em execução)
-   - **IAST** (*Interactive Application Security Testing*): combina SAST e DAST
-   - **Pen Test** (Teste de Penetração): análise manual e exploratória
-
-- **Controles e Testes de Segurança para Web Services**
-   - **Autenticação e Autorização**: implementar o padrão **OAuth 2.0** e protocolos como **OIDC** (*OpenID Connect*)
-   - **Rate Limiting** (Limite de Requisições): Prevenir abusos e ataques de Denial of Service (DoS) limitando o número de requisições que um cliente pode fazer em um período
-   - **Validação de Schema**: garantir que as cargas de dados (JSON/XML) que entram e saem da API sigam exatamente o esquema de dados esperado, prevenindo injeções
-   - **Testes Específicos**: aplicação de DAST e SAST focado nos *endpoints* da API
-
-- **Melhores práticas de codificação segura OWASP**
-   - **OWASP Top 10**: É um **guia de referência** que lista as **10 vulnerabilidades** de segurança mais críticas para aplicações web
-   - **OWASP SAMM** (*Software Assurance Maturity Model*): Fornece um framework para as organizações avaliarem a **maturidade** de seu processo de desenvolvimento seguro e estabelecerem um roteiro de melhoria contínua
-
-- **Secure SDLC** e **Threat Modeling**
-   - **Princípio**: *shift left*
-   - **Threat Modeling**: técnica estruturada para identificar, comunicar e mitigar ameaças de segurança e vulnerabilidades em um sistema antes que o código seja escrito
-     - **Framework STRIDE**
-   - **Requisitos/design**: *Threat Modeling* e Definição de Requisitos de Segurança
-   - **Implementação**: Revisão de Código e SAST
-   - **Teste**: DAST, IAST e Teste de Penetração
-   - **Implantação**: Análise de Configuração de Infraestrutura e Monitoramento
