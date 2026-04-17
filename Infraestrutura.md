@@ -120,7 +120,7 @@
 
 ![DevOps](/marcelo-d3v/documentation/blob/main/imgs/devops.webp)
 
-## *Edge Computing*
+## Edge Computing
 - **Fog computing**: camada intermediária (*middleware*) entre a nuvem (*cloud*) e a borda (*edge*)
 - **Características**/**vantagens**:
    - Latência ultra baixa
@@ -139,7 +139,7 @@
      - Foco: entrega rápida
      - Importância: Experiência do usuário
 
-## Nuvem (*Cloud Computing*)
+## Cloud Computing
 - **Objetivos e vantagens**:
    - Escalabilidade, elasticidade, mobilidade, redução de custos e acesso a redes privadas de alto desempenho
    - **ISO/IEC 27017**: norma específica para segurança da informação na nuvem
@@ -170,8 +170,8 @@
    - **Retiring**
    - **Relocating**
 
-## **SASE** (***Secure Access Service Edge***)
-- **Conceito**: **Convergência** de rede e segurança em uma plataforma única na nuvem
+## SASE
+- ***Secure Access Service Edge***: **Convergência** de rede e segurança em uma plataforma única na nuvem
 - **Vantagem**: Ao distribuir a segurança por pontos de presença (PoPs) globais, o SASE garante que o tráfego seja inspecionado perto do usuário (*Service Edge*), evitando o *hairpinning* (roteamento desnecessário para o datacenter central)
 - **Componentes**:
    - **SD-WAN** (*Software-Defined Wide Area Network*): É o componente de **rede** do SASE
