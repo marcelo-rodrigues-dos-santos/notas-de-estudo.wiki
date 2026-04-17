@@ -513,7 +513,7 @@ git log                    git tag                        git bisect
 
 | Repositórios | Branches | Commits |
 | --- | --- | --- |
-| kebab-case | feature/ <br>fix/ ou bugfix/ <br>hotfix/ <br>release/ <br>docs/<br> refactor/ <br>test/ | <tipo>(domínio): descrição <br> | 
+| kebab-case | feature/ <br>fix/ ou bugfix/ <br>hotfix/ <br>release/ <br>docs/<br> refactor/ <br>test/ | tipo(domínio): descrição <br> | 
 
 - Usar ID da tarefa (Jira/Trello/Issue)
 
