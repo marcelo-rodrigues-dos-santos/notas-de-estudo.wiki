@@ -509,16 +509,13 @@ git stash drop             git remote set-url origin [git_url]
 --------                   ------------                   -------------
 git log                    git tag                        git bisect
 ```
-### Nomenclatura de branches
-- Prefixos
-   - feature/
-   - fix/ ou bugfix/
-   - hotfix/
-   - release/
-   - docs/
-   - refactor/
-   - test/
-- ID da tarefa (Jira/Trello/Issue)
+### Boas práticas para nomenclatura
+
+| Repositórios | Branches | Commits |
+| --- | --- | --- |
+| kebab-case | feature/ <br>fix/ ou bugfix/ <br>hotfix/ <br>release/ <br>docs/<br> refactor/ <br>test/ | <tipo>(domínio): descrição <br> | 
+
+- Usar ID da tarefa (Jira/Trello/Issue)
 
 # MAVEN
 - **Ciclo de vida (fases) do Build**
