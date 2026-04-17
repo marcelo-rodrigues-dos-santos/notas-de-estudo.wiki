@@ -249,6 +249,52 @@ session.isOpen();          → Verifica se a sessão está aberta
    - XML bem formado: segue a sintaxe básica
    - XML válido: sintaxe + esquema (DTD/XSD)
 
+### SOAP
+- 🛡️ **Padrões**
+   - **XML**: linguagem base
+   - **WSDL**: linguagem de descrição de serviços
+      - `<message>` → define as mensagens (entrada/saída), mas não as operações
+      - `<portType>` → define o conjunto de operações que o serviço oferece e quais mensagens estão envolvidas em cada operação
+      - `<binding>` → especifica como essas operações e mensagens são transmitidas (protocolos, formatos)
+      - `<service>` → agrupa os endpoints disponíveis
+   - **UDDI**: catálogo (registro e busca) de serviços SOAP
+   - **URI**: identificação do recurso
+   - **BPEL**: linguagem para orquestrar Web Services SOAP em processos de negócio complexos
+   - **WS- specifications**
+      - WS-Policy = descreve políticas adicionais
+      - WS-Security = padrão que trata da segurança em mensagens SOAP
+      - WS-ReliableMessaging = garante entrega confiável de mensagens (sem perda ou duplicação)
+      - WS-Addressing = adiciona informações de roteamento e endereçamento às mensagens SOAP
+      - WS-Trust = define como estabelecer relações de confiança entre serviços
+      - WS-Federation = trata de identidade e autenticação entre domínios diferentes
+      - WS-Transaction = suporte a transações distribuídas entre serviços
+- ✉️ **Estrutura**
+   - **Envelope** (OBRIAGÓRIO): raiz da mensagem
+   - **Header** (OPCIONAL): usado para autenticação e controle de transação
+   - **Body** (OBRIAGÓRIO): corpo da mensagem
+   - **Fault** (OPCIONAL): substitui o conteúdo normal do Body, não coexistindo com outras operações
+```
+<soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
+  <soap:Header>
+    <auth:Authentication xmlns:auth="http://exemplo.com/auth">
+      <auth:Token>ABC123XYZ</auth:Token>
+    </auth:Authentication>
+    <trans:Transaction xmlns:trans="http://exemplo.com/trans">
+      <trans:Id>7890</trans:Id>
+    </trans:Transaction>
+  </soap:Header>
+  <soap:Body>
+    <soap:Fault>
+      <faultcode>soap:Client</faultcode>
+      <faultstring>Requisição inválida</faultstring>
+      <detail>
+        <mensagem>O campo 'id' é obrigatório</mensagem>
+      </detail>
+    </soap:Fault>
+  </soap:Body>
+</soap:Envelope>
+```
+
 ### JSON
 - 📖 **Documentação**
    - **ECMA 404**: definição mínima do formato JSON como um subconjunto da linguagem ECMAScript (JavaScript) <br>
@@ -324,51 +370,6 @@ String json = jsonObject.toString();
 JSONObject jsonObject = new JSONObject(jsonString);       → Desserialização
 String valor = jsonObject.getString("campo");
 int numero = jsonObject.getInt("campoNumerico");
-```
-### SOAP
-- 🛡️ **Padrões**
-   - **XML**: linguagem base
-   - **WSDL**: linguagem de descrição de serviços
-      - `<message>` → define as mensagens (entrada/saída), mas não as operações
-      - `<portType>` → define o conjunto de operações que o serviço oferece e quais mensagens estão envolvidas em cada operação
-      - `<binding>` → especifica como essas operações e mensagens são transmitidas (protocolos, formatos)
-      - `<service>` → agrupa os endpoints disponíveis
-   - **UDDI**: catálogo (registro e busca) de serviços SOAP
-   - **URI**: identificação do recurso
-   - **BPEL**: linguagem para orquestrar Web Services SOAP em processos de negócio complexos
-   - **WS- specifications**
-      - WS-Policy = descreve políticas adicionais
-      - WS-Security = padrão que trata da segurança em mensagens SOAP
-      - WS-ReliableMessaging = garante entrega confiável de mensagens (sem perda ou duplicação)
-      - WS-Addressing = adiciona informações de roteamento e endereçamento às mensagens SOAP
-      - WS-Trust = define como estabelecer relações de confiança entre serviços
-      - WS-Federation = trata de identidade e autenticação entre domínios diferentes
-      - WS-Transaction = suporte a transações distribuídas entre serviços
-- ✉️ **Estrutura**
-   - **Envelope** (OBRIAGÓRIO): raiz da mensagem
-   - **Header** (OPCIONAL): usado para autenticação e controle de transação
-   - **Body** (OBRIAGÓRIO): corpo da mensagem
-   - **Fault** (OPCIONAL): substitui o conteúdo normal do Body, não coexistindo com outras operações
-```
-<soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope">
-  <soap:Header>
-    <auth:Authentication xmlns:auth="http://exemplo.com/auth">
-      <auth:Token>ABC123XYZ</auth:Token>
-    </auth:Authentication>
-    <trans:Transaction xmlns:trans="http://exemplo.com/trans">
-      <trans:Id>7890</trans:Id>
-    </trans:Transaction>
-  </soap:Header>
-  <soap:Body>
-    <soap:Fault>
-      <faultcode>soap:Client</faultcode>
-      <faultstring>Requisição inválida</faultstring>
-      <detail>
-        <mensagem>O campo 'id' é obrigatório</mensagem>
-      </detail>
-    </soap:Fault>
-  </soap:Body>
-</soap:Envelope>
 ```
 
 ### REST
