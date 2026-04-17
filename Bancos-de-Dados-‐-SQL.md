@@ -1,38 +1,41 @@
 ## SQL (*Structured Query Language*)
-- **DDL** (*Data Definition Language*)
-```
+
+-------
+| DDL |
+-------
 CREATE TABLE <tabela> (
    coluna1 tipo1,
    coluna2 tipo2 (tamanho),
    coluna3 tipo3 (tamanho)
 );
-```
-```
+
 ALTER TABLE
+
 DROP TABLE <tabela>
-```
-- **DML** (*Data Manipulation Language*)
-```
-INSERT INTO tabela (coluna1, <coluna2...)
-VALUES (valor1, valor2...);
-```
-```
+
+-------
+| DML |
+------
+INSERT INTO tabela (coluna1, coluna2...) VALUES (valor1, valor2...);
+
 UPDATE tabela
 SET coluna = valor
 WHERE condição;
-```
-```
+
+
 DELETE FROM tabela
 WHERE condição;
-```
-- **DQL** (*Data Query Language*)
-```
+
+-------
+| DQL |
+-------
 SELECT <colunas>
 FROM <tabela>
 WHERE <condição>
-```
-- **DCL** (*Data Control Language*)
-```
+
+-------
+| DCL |
+-------
 GRANT <permissão> ON <tabela> TO <usuario>;
 REVOKE <permissão> ON <tabela> FROM <usuário>;
 DENY <permissão> ON <tabela> TO <usuario>;
