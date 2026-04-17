@@ -37,3 +37,7 @@
 <details>
 <summary>⚖️ Legislação em TI</summary>
 </details>
+
+## 🧠 Fundamentos de Computação
+- [Processos](/wiki/1.-🧠-Fundamentos-da-Computação#--processos)
+- [Arquitetura de Computadores](link)
