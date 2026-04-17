@@ -1,4 +1,4 @@
-## Modelos de Bancos de Dados
+## Modelos
 - **Modelo Hierárquico**
    - Dados são armazenados em **registros**
       - **Registro Proprietário**: é o registro pai
@@ -140,7 +140,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 | Orientado a Colunas | Cassandra, Hbase | consultas analíticas, otimização de leitura e gravação |
 | Orientado a Pesquisas | Amazon ES, Expedia | (indexação, agregação, dados semiestruturados) |
 
-## Bancos de Dados em Nuvem
+## DBaaS
 - Elementos centrais:
    - **Escalabilidade automática** (*auto-scaling*)
    - **Alta disponibilidade**<br>
@@ -154,7 +154,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 | Integrações nativas | Ecossistema AWS | Ecossistema Microsoft | Ecossistema Google Cloud |
 | Diferencial principal | Variedade de BDs e facilidade de uso | Automação, segurança (TDE, MFA) e integração com soluções MS | Escala global (TrueTime), consistência forte |
 
-## Bancos de Dados Distribuídos
+## DDB
 - **Fragmentação**
    - Horizontal: separação por **linhas** (aumenta o número de nós)
    - Vertical: separação por **colunas** (aumenta a performance)
