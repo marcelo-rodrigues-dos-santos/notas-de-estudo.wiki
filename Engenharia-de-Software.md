@@ -169,6 +169,53 @@
 
 ## ■ Implementação de Software
 
+## ★ Metodologias Ágeis
+- Princípios gerais
+   - "*Indivíduos e interações mais que processos e ferramentas*"
+   - "*Software em funcionamento mais que documentação abrangente*"
+   - "*Colaboração com o cliente mais que negociação de contratos*"
+   - "*Responder a mudanças mais que seguir um plano*" 
+
+- **LEAN**
+
+| Objetivo/Foco | Conceitos chave | Princípios | Desperdícios |
+| --- | --- | --- | --- |
+| ➔ Maximizar o valor<br>➔ Minimizar o desperdício | ✓ Kaisen<br>✓ Just-in-Time (JIT)<br>✓ Jidoka<br>✓ Poka-Yoke | • Valor<br>• Fluxo de Valor<br>• Fluxo Contínuo<br>• Produção Puxada<br>• Perfeição | ▪ Trabalho parcialmente feito<br>▪ Processamento extra<br>▪ Troca de contexto<br>▪ Espera<br>▪ Movimentação<br>▪ Defeitos<br>▪ Entrega abaixo da capacidade |
+
+- **KANBAN**
+
+![Kanban](/marcelo-d3v/documentation/blob/main/imgs/Kanban.png)
+
+- **XP**
+   - **Ciclo de um *release***
+      - Selecionar histórias de usuário
+      - Dividir histórias em tarefas
+      - Planejar release
+      - Desenvolver/integrar/testar
+      - Liberar software
+      - Avaliar sistema
+   - **Práticas**
+      - Cliente no local
+      - Integração contínua
+      - Pequenos releases
+      - Planejamento incremental
+      - Programação em pares
+      - Propriedade coletiva
+      - Projeto simples
+      - Refatoração
+      - Ritmo sustentável
+      - TDD
+
+- **SCRUM**
+   - **Pilares empíricos**
+      - Transparência → Inspeção → Adaptação
+   - **Valores**
+      - | Compromisso | Foco | Abertura | Respeito | Coragem |
+
+| SCRUM TEAM (10 pessoas) | EVENTOS | ARTEFATOS |
+| --- | --- | --- |
+| - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
+
 ## ■ Testes de Software
 - **Teste de Caixa Branca**
    - Estrutura de controle (condição, fluxo de dado, ciclo)
@@ -346,53 +393,6 @@ hasItem(x), hasItems(x,y)          → verifica se lista contém elementos
 containsString("abc")              → verifica substring em texto
 startsWith("abc"), endsWith("xyz") → início/fim de string
 ```
-
-## ★ Metodologias Ágeis
-- Princípios gerais
-   - "*Indivíduos e interações mais que processos e ferramentas*"
-   - "*Software em funcionamento mais que documentação abrangente*"
-   - "*Colaboração com o cliente mais que negociação de contratos*"
-   - "*Responder a mudanças mais que seguir um plano*" 
-
-- **LEAN**
-
-| Objetivo/Foco | Conceitos chave | Princípios | Desperdícios |
-| --- | --- | --- | --- |
-| ➔ Maximizar o valor<br>➔ Minimizar o desperdício | ✓ Kaisen<br>✓ Just-in-Time (JIT)<br>✓ Jidoka<br>✓ Poka-Yoke | • Valor<br>• Fluxo de Valor<br>• Fluxo Contínuo<br>• Produção Puxada<br>• Perfeição | ▪ Trabalho parcialmente feito<br>▪ Processamento extra<br>▪ Troca de contexto<br>▪ Espera<br>▪ Movimentação<br>▪ Defeitos<br>▪ Entrega abaixo da capacidade |
-
-- **KANBAN**
-
-![Kanban](/marcelo-d3v/documentation/blob/main/imgs/Kanban.png)
-
-- **XP**
-   - **Ciclo de um *release***
-      - Selecionar histórias de usuário
-      - Dividir histórias em tarefas
-      - Planejar release
-      - Desenvolver/integrar/testar
-      - Liberar software
-      - Avaliar sistema
-   - **Práticas**
-      - Cliente no local
-      - Integração contínua
-      - Pequenos releases
-      - Planejamento incremental
-      - Programação em pares
-      - Propriedade coletiva
-      - Projeto simples
-      - Refatoração
-      - Ritmo sustentável
-      - TDD
-
-- **SCRUM**
-   - **Pilares empíricos**
-      - Transparência → Inspeção → Adaptação
-   - **Valores**
-      - | Compromisso | Foco | Abertura | Respeito | Coragem |
-
-| SCRUM TEAM (10 pessoas) | EVENTOS | ARTEFATOS |
-| --- | --- | --- |
-| - Product Owner (PO)<br>- Scrum Master<br>- Developers<br><br><br> | - Sprint (1 mês)<br>- Sprint Planning (8 horas)<br>- Daily Scrum (15 minutos)<br>- Sprint Review (4 horas)<br>- Sptrint Retrospective (3 horas)<br> | - Product Backlog → Product Goal<br>- Sprint Backlog → Sprint Goal<br>- Increment → Definition of Done<br><br><br> |
 
 ## ★ SQA
 - Métricas **estáticas** de qualidade
