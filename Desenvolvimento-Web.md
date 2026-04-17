@@ -234,11 +234,9 @@ session.isOpen();          → Verifica se a sessão está aberta
    - **Webhook Secret**: chave compartilhada entre servidor e cliente para garantir a autenticidade da requisição recebida
 - **API**: conjunto de regras, protocolos, rotinas e ferramentas para integração de sistemas
    - **Tipos**: privadas, públicas, de parceiros, compostas
-   - **Endpoints**: URL específica (ou endereço de rede) que representa um recurso ou operação exposta por uma API
-      - Método HTTP + URI + Parâmetros (OPCIONAL)
-      - Segurança: Tokens de autentização e chaves de API
-- **Postman**: plataforma de desenvolvimento e testes de APIs
-- **Documentação de APIs**: Swagger, OpenAPI
+   - **Documentação de APIs**: Swagger, OpenAPI
+   - **Postman**: plataforma de desenvolvimento e testes de APIs
+   - **Endpoints**: verbo/método HTTP + URI + Parâmetros (OPCIONAL)
 
 ### XML
 - 🛡️ **Padrões**
