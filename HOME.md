@@ -1,5 +1,4 @@
 ### 📚 Estudos em TI
-<br>
 🧠 Fundamentos de Computação<br>
 🌐 Infraestrutura, Redes e Plataforma<br>
 💾 Dados e Bancos de Dados<br>
