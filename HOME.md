@@ -2,11 +2,11 @@
 <details>
 <summary>🧠 Fundamentos de Computação</summary>
 1.1 Sistemas Operacionais<br>
-  ● Processos<br>
-  ● Memória<br>
-  ● E/S<br>
-  ● Sistema de Arquivos<br>
-  ● Shell Script<br>
+&nbsp;&nbsp;● Processos<br>
+&nbsp;&nbsp;  ● Memória<br>
+&nbsp;&nbsp;  ● E/S<br>
+&nbsp;&nbsp;  ● Sistema de Arquivos<br>
+&nbsp;&nbsp;  ● Shell Script<br>
 1.2 Sistemas de Informação<br>
   ● SIG<br>
 </details>
