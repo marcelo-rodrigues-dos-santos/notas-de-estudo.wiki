@@ -110,7 +110,7 @@ NAVIGATE           → comandos para percorrer conjuntos (ex.: FIND OWNER, FIND 
 ### SQL Oracle
 - Linguagem: PL/SQL
 
-## Bancos de Dados NoSQL
+## NoSQL
 
 - **Características**:
    - **Escalabilidade**
