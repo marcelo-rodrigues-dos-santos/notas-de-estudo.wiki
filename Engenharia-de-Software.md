@@ -68,7 +68,7 @@
 
 ## ★ Projeto
 
-### **Arquitetura de Software**
+### Arquitetura
    - Monolítica
    - Camadas (*Layers*)
    - Hexágono
@@ -81,7 +81,7 @@
    - Orientada a Eventos
    - CQRS (*Command Query Responsibility Segregation*)
    - Nuvem (*Cloud*)
-### **Design de Software**
+### Design
    - **Acoplamento x Coesão**
       - Acoplamento: de Conteúdo, de Controle, de Comunicação, de Dados, Estrutural, Externo
       - Coesão: Comunicacional, Funcional, Procedural, Temporal
@@ -469,7 +469,7 @@ hasItem(x), hasItems(x,y)          → verifica se lista contém elementos
 containsString("abc")              → verifica substring em texto
 startsWith("abc"), endsWith("xyz") → início/fim de string
 ```
-## Gerenciamento de Configuração e Mudança
+## ★ Gerenciamento de Configuração e Mudança
 
 ### GIT
 - **Ambiente local**
