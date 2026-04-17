@@ -35,7 +35,7 @@
 
 ![Métricas de Requisitos Não Funcionais](/marcelo-d3v/documentation/blob/main/imgs/metricas_requisitos_nao_funcionais.png)
 
-## ★ Modelagem
+## ★ Modelagem de Software
 - **Modelos contextuais**
 - **Modelos de interação**
 - **Modelos estruturais**
@@ -66,7 +66,7 @@
 - **Visão Geral de Interação** = mistura de diagrama de atividades com sequência
 - **Tempo** = foco em restrições de tempo e mudanças de estado
 
-## ★ Projeto
+## ★ Projeto de Software
 
 ### Arquitetura
    - Monolítica
@@ -292,7 +292,7 @@
    - **Teste**: DAST, IAST e Teste de Penetração
    - **Implantação**: Análise de Configuração de Infraestrutura e Monitoramento
 
-## ★ Teste
+## ★ Testes
 - **Teste de Caixa Branca**
    - Estrutura de controle (condição, fluxo de dado, ciclo)
    - Caminho básico
