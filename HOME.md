@@ -1,4 +1,4 @@
-📚 Estudos em TI
+<p align="center">📚 Estudos em TI</p>
 
 <details>
 <summary>🧠 Fundamentos de Computação</summary>
