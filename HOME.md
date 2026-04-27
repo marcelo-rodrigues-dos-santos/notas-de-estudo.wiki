@@ -1,4 +1,5 @@
-## 📚 Estudos em TI
+📚 Estudos em TI
+
 <details>
 <summary>🧠 Fundamentos de Computação</summary>
 1.1 Sistemas Operacionais<br>
