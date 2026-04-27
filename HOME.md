@@ -6,6 +6,8 @@
 &nbsp;&nbsp;  ● Memória<br>
 &nbsp;&nbsp;  ● E/S<br>
 &nbsp;&nbsp;  ● Sistema de Arquivos<br>
+1.2 Windows
+1.3 Linux
 &nbsp;&nbsp;  ● Shell Script<br>
 1.2 Sistemas de Informação<br>
 &nbsp;&nbsp;  ● SIG<br>
