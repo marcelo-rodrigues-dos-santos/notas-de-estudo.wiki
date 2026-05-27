@@ -1,10 +1,10 @@
-# Computação Quântica
-## Conceitos
+# 1. Fundamentos
+## 1.1 Conceitos
 - Qubit
 
-## Algoritmos quânticos
+# 2. Algoritmos quânticos
 - Algoritmo de Shor
 - Algoritmo de Grover
 
-## Frameworks
+# 3. Frameworks
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929ECE2?style=for-the-badge&logo=qiskit&logoColor=white)
