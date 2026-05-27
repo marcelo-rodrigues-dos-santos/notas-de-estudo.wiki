@@ -1,6 +1,8 @@
 # 1. Fundamentos
 ## ● Conceitos
 - Qubit
+- Portas quânticas
+- Emaranhamento
 
 # 2. Algoritmos quânticos
 ## ● Algoritmo de Shor
