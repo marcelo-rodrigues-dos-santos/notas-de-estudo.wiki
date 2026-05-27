@@ -1,6 +1,7 @@
 # Computação Quântica
 ## Conceitos
-- Quibit ![Qubit](https://img.shields.io/badge/Qubit-
+- Qubit
+
 ## Algoritmos quânticos
 - Algoritmo de Shor
 - Algoritmo de Grover
