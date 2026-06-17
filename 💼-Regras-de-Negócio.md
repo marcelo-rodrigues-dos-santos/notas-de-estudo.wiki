@@ -1,7 +1,7 @@
 # ✈️ Aeronáutica
-### ● Alfabeto fonético da OTAN
+### ● &nbsp; <u>Alfabeto fonético da OTAN</u>
 - Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu
-### ● Siglas da Aeronáutica
+### ● &nbsp; <u>Siglas da Aeronáutica</u>
 - **ATC** (*Air Traffic Control* / Controle de Tráfego Aéreo): Serviço que controla e orienta o voo
 - **IFR** (*Instrument Flight Rules* / Regras de Voo por Instrumentos): Voo guiado pelos instrumentos da aeronave, sem depender de visibilidade externa
 - **VFR** (*Visual Flight Rules* / Regras de Voo Visual): Voo onde o piloto navega guiando-se visualmente pela paisagem e pelo horizonte
