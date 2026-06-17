@@ -2,13 +2,48 @@
 ### ● &nbsp; <u>Alfabeto fonético da OTAN</u>
 - Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu
 ### ● &nbsp; <u>Siglas da Aeronáutica</u>
-- **ATC** (*Air Traffic Control* / Controle de Tráfego Aéreo): Serviço que controla e orienta o voo
-- **IFR** (*Instrument Flight Rules* / Regras de Voo por Instrumentos): Voo guiado pelos instrumentos da aeronave, sem depender de visibilidade externa
-- **VFR** (*Visual Flight Rules* / Regras de Voo Visual): Voo onde o piloto navega guiando-se visualmente pela paisagem e pelo horizonte
-- **METAR** (*Meteorological Aerodrome Report* / Relatório de Aeródromo): Código internacional que informa as condições meteorológicas atuais do aeroporto
-- **NOTAM** (*Notice To Air Missions*): Aviso aos aeronautas contendo informações críticas sobre alterações de procedimentos, perigos ou funcionamento de equipamentos em rota
-- **QNH**: Ajuste altimétrico para que o altímetro da aeronave indique a altitude do avião em relação ao nível médio do mar
-- **QNE**: Ajuste de altitude padrão (1013.2 hPa) usado acima do nível de transição
-- **VOR**: *VHF Omnidirectional Range* / Rádio-farol Omnidirecional em VHF, um equipamento de auxílio à navegação
-- **ETA** (*Estimated Time of Arrival*): Hora Estimada de Chegada
-- **ETD** (*Estimated Time of Departure*): Hora Estimada de Partida.
+- **Organizações**
+   - **ICAO**: International Civil Aviation Organization
+   - **IATA**: International Air Transport Association
+   - **ANAC**: Agência Nacional de Aviação Civil
+   - **DECEA**: Departamento de Controle do Espaço Aéreo
+   - **CINDACTA**: Centro Integrado de Defesa Aérea e Controle de Tráfego Aéreo
+   - **INFRAERO**: Empresa Brasileira de Infraestrutura Aeroportuária
+   - **NAV Brasil**: Serviços de Navegação Aérea S.A.
+- **Controle de Tráfego Aéreo (ATC)**
+   - **ATC** (*Air Traffic Control* / Controle de Tráfego Aéreo): Serviço que controla e orienta o voo
+   - **ATS** (*Air Traffic Services*)
+   - **ACC** (*Area Control Center*)
+   - **APP** (*Approach Control*)
+   - **TWR** (*Aerodrome Control Tower*)
+   - **FIS** (*Flight Information Service*)
+   - **AFIS** (*Aerodrome Flight Information Service*)
+- **Aeródromos e Aeroportos**
+   - AD	- Aeródromo, AP - Aeroporto, RWY - Runway (Pista), TWY - Taxiway, STAND - Posição de estacionamento
+- **Regras de vôo**
+   - **IFR** (*Instrument Flight Rules* / Regras de Voo por Instrumentos): Voo guiado pelos instrumentos da aeronave, sem depender de visibilidade externa
+   - **VFR** (*Visual Flight Rules* / Regras de Voo Visual): Voo onde o piloto navega guiando-se visualmente pela paisagem e pelo horizonte
+   - **IMC** (*Instrument Meteorological Conditions*)
+   - **VMC** (*Visual Meteorological Conditions*)
+- **Navegação aérea**
+   - **VOR** (*VHF Omnidirectional Range*)
+   - **DME** (*Distance Measuring Equipment*)
+   - **NDB** (*Non-Directional Beacon*)
+   - **ILS** (*Instrument Landing System*)
+   - **GNSS** (*Global Navigation Satellite System*)
+   - **RNAV** (*Area Navigation*)
+   - **RNP** (*Required Navigation Performance*)
+   - **NOTAM** (*Notice To Air Missions*): Aviso aos aeronautas contendo informações críticas sobre alterações de procedimentos, perigos ou funcionamento de equipamentos em rota
+- **Meteorologia**
+   - **METAR** (*Meteorological Aerodrome Report* / Relatório de Aeródromo): Código internacional que informa as condições meteorológicas atuais do aeroporto
+   - **SPECI** (*Special Report*)
+   - **TAF** (*Terminal Aerodrome Forecast*)
+   - **SIGMET** (*Significant Meteorological Information*)
+   - **QNH**: Ajuste altimétrico para que o altímetro da aeronave indique a altitude do avião em relação ao nível médio do mar
+   - **QNE**: Ajuste de altitude padrão (1013.2 hPa) usado acima do nível de transição
+   - **QFE**: Ajuste altimétrico ao nível do aeródromo
+- **Planos de vôo**
+   - **FPL** (*Flight Plan*)
+   - **EOBT** (*Estimated Off-Block Time*)
+   - **ETA** (*Estimated Time of Arrival*): Hora Estimada de Chegada
+   - **ETD** (*Estimated Time of Departure*): Hora Estimada de Partida
