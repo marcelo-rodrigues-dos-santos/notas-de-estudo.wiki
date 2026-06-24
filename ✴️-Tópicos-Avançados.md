@@ -10,6 +10,14 @@
    - Manutenção preditiva
    - Otimização da cadeia de suprimentos
    - Desenvolvimento de produtos
+- **Componentes**
+   - Ativo físico
+   - Modelo virtual
+   - Fontes de dados
+   - Pipeline de dados
+   - Ciclo de feedback
+   - Mecanismo de análise
+   - Interfaces/dashboards
 
 # 🦾 IoT
 
