@@ -1,12 +1,12 @@
-# Digital Twins
+# 👥 Digital Twins
 - **Objetivos**
    - Monitoramento
    - Simulação
    - Análise contínua
 
-# IoT
+# 🦾 IoT
 
-# Computação Quântica
+# ⚛️ Computação Quântica
 ## ● Conceitos
 - Qubit
 - Portas quânticas
@@ -21,6 +21,6 @@
 
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929ECE2?style=for-the-badge&logo=qiskit&logoColor=white)
 
-## ● Cirq (Google)
+- Cirq (Google)
 
-## ● PennyLane (Xanadu)
+- PennyLane (Xanadu)
