@@ -5,6 +5,11 @@
    - Análise contínua
 - **Características**
    - Troca de dados bidirecional
+- **Casos de uso**
+   - Otimização de processos
+   - Manutenção preditiva
+   - Otimização da cadeia de suprimentos
+   - Desenvolvimento de produtos
 
 # 🦾 IoT
 
