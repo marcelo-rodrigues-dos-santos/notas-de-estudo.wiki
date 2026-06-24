@@ -1,4 +1,8 @@
-# 1. Fundamentos
+# Digital Twins
+
+# IoT
+
+# Computação Quântica
 ## ● Conceitos
 - Qubit
 - Portas quânticas
