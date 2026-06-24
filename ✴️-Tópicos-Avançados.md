@@ -3,19 +3,23 @@
    - Monitoramento
    - Simulação
    - Análise contínua
+- **Características**
+   - Troca de dados bidirecional
 
 # 🦾 IoT
 
 # ⚛️ Computação Quântica
-- Conceitos
+- **Conceitos**
    - Qubit
    - Portas quânticas
    - Emaranhamento
-- Algoritmos quânticos
+- **Algoritmos quânticos**
    - Algoritmo de Shor
    - Algoritmo de Grover
-- Frameworks
+- **Frameworks**
    - Qiskit (IBM)
+
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929ECE2?style=for-the-badge&logo=qiskit&logoColor=white)
+
    - Cirq (Google)
    - PennyLane (Xanadu)
