@@ -19,6 +19,11 @@
    - Ciclo de feedback
    - Mecanismo de análise
    - Interfaces/dashboards
+- **Tipos**
+   - Component Twins
+   - Asset Twins
+   - System Twins
+   - Process Twins
 
 # ⚛️ Computação Quântica
 - **Conceitos**
