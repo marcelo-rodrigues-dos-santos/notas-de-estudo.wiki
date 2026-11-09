@@ -41,10 +41,10 @@
 <summary>🏛️ Gestão e Governança de TI</summary>
 </details>
 <details>
-<summary>Tópicos Especiais</summary>
+<summary>Tópicos Avançados</summary>
 </details>
 <details>
-<summary>Regras de Negócios</summary>
+<summary>Regras de Negócio</summary>
 </details>
 
 <!--
