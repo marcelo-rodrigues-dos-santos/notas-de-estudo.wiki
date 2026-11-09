@@ -1,6 +1,9 @@
 <p align="center">📚 Estudos em TI</p>
 
 <details>
+<summary>⚖️ Legislação em TI</summary>
+</details>
+<details>
 <summary>🧠 Fundamentos de Computação</summary>
 1.1 Sistemas Operacionais<br>
 &nbsp;&nbsp;  ● Processos<br>
@@ -38,7 +41,10 @@
 <summary>🏛️ Gestão e Governança de TI</summary>
 </details>
 <details>
-<summary>⚖️ Legislação em TI</summary>
+<summary>Tópicos Especiais</summary>
+</details>
+<details>
+<summary>Regras de Negócios</summary>
 </details>
 
 <!--
