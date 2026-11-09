@@ -17,7 +17,7 @@
 &nbsp;&nbsp;  ● SIG<br>
 </details>
 <details>
-<summary>🌐 Infraestrutura, Redes e Plataforma<br></summary>
+<summary>🌐 Infraestrutura e Redes<br></summary>
 </details>
 <details>
 <summary>💾 Banco de Dados, BI e Engenharia de Dados<br></summary>
