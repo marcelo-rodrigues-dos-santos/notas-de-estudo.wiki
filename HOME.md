@@ -4,7 +4,7 @@
 <summary>⚖️ Legislação em TI</summary>
 </details>
 <details>
-<summary>🧠 Fundamentos de Computação</summary>
+<summary>🧠 Fundamentos da Computação</summary>
 1.1 Sistemas Operacionais<br>
 &nbsp;&nbsp;  ● Processos<br>
 &nbsp;&nbsp;  ● Memória<br>
