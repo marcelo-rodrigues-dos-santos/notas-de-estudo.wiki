@@ -44,7 +44,7 @@
 <summary>✴️ Tópicos Avançados</summary>
 </details>
 <details>
-<summary>💼 Regras de Negócio</summary>
+<summary>💼 Regras de Negócios</summary>
 </details>
 
 <!--
